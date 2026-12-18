@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_billing"
+            model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.billing</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app string="SaaS Billing" name="esy_saas_billing"
+                     groups="esy_saas_manager.group_saas_admin">
+                    <block title="Package prices (per billing period)">
+                        <setting string="Basic price"
+                                 help="Empty / 0 = not decided yet: Basic periods create NO invoice, only a visible 'price not set' event.">
+                            <field name="esy_billing_price_basic"/>
+                        </setting>
+                        <setting string="Commercial price">
+                            <field name="esy_billing_price_commercial"/>
+                        </setting>
+                        <setting string="Full price">
+                            <field name="esy_billing_price_full"/>
+                        </setting>
+                        <setting string="Currency code"
+                                 help="Empty = the provider company's currency.">
+                            <field name="esy_billing_currency"/>
+                        </setting>
+                    </block>
+                    <block title="Payment discipline">
+                        <setting string="Payment grace (days)"
+                                 help="After an invoice's due date, the tenant keeps working for this many days; past it, non-payment escalates (expiry pulled back to the paid-through date, then the agent's read-only grace and block ladder).">
+                            <field name="esy_billing_grace_days"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_billing_settings" model="ir.actions.act_window">
+        <field name="name">Billing settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="context">{'module': 'esy_saas_billing'}</field>
+    </record>
+</odoo>

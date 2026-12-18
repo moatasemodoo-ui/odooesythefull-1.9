@@ -1,0 +1,894 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "A decided request cannot be cancelled."
+msgstr "لا يمكن إلغاء طلب تم البت فيه."
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/payment_request.py:0
+msgid "A paid payment request cannot be cancelled."
+msgstr "لا يمكن إلغاء طلب دفع تم سداده."
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_category__scope__account_payment
+msgid "Account Payment"
+msgstr "دفعة محاسبية"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_needaction
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "تزيين استثناء النشاط"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__amount
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "Amount: %s. Please approve or reject from the approval request."
+msgstr "المبلغ: %s. يرجى الاعتماد أو الرفض من طلب الاعتماد."
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__min_amount
+msgid "Applies From Amount"
+msgstr "يُطبق من مبلغ"
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_account_payment_form_esy_approval
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_purchase_order_form_esy_approval
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_sale_order_form_esy_approval
+msgid "Approval"
+msgstr "الاعتماد"
+
+#. module: esy_approvals
+#: model:ir.actions.act_window,name:esy_approvals.action_esy_approval_category
+msgid "Approval Categories"
+msgstr "فئات الاعتماد"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_account_payment__approval_request_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_mixin__approval_request_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__approval_request_id
+#: model:ir.model.fields,field_description:esy_approvals.field_purchase_order__approval_request_id
+#: model:ir.model.fields,field_description:esy_approvals.field_sale_order__approval_request_id
+msgid "Approval Request"
+msgstr "طلب اعتماد"
+
+#. module: esy_approvals
+#: model:ir.actions.act_window,name:esy_approvals.action_esy_approval_request
+#: model:ir.ui.menu,name:esy_approvals.menu_esy_approvals_requests
+msgid "Approval Requests"
+msgstr "طلبات الاعتماد"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_account_payment__approval_state
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_mixin__approval_state
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__approval_state
+#: model:ir.model.fields,field_description:esy_approvals.field_purchase_order__approval_state
+#: model:ir.model.fields,field_description:esy_approvals.field_sale_order__approval_state
+msgid "Approval State"
+msgstr "حالة الاعتماد"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid ""
+"Approval requested at step “%s” — any member of the group %s can decide."
+msgstr "طُلب الاعتماد في الخطوة «%s» — يمكن لأي عضو في المجموعة %s البت فيه."
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "Approval requested: %s"
+msgstr "طُلب الاعتماد: %s"
+
+#. module: esy_approvals
+#: model:ir.ui.menu,name:esy_approvals.menu_esy_approvals_root
+msgid "Approvals"
+msgstr "الاعتمادات"
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_form
+msgid "Approve"
+msgstr "اعتماد"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__account_payment__approval_state__approved
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_mixin__approval_state__approved
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request__state__approved
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request_line__state__approved
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__approval_state__approved
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__state__approved
+#: model:ir.model.fields.selection,name:esy_approvals.selection__purchase_order__approval_state__approved
+#: model:ir.model.fields.selection,name:esy_approvals.selection__sale_order__approval_state__approved
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_search
+msgid "Approved"
+msgstr "تم الاعتماد"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "Approved at step “%s” by %s."
+msgstr "تم الاعتماد في الخطوة «%s» بواسطة %s."
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__user_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__user_id
+msgid "Approver"
+msgstr "المُعتمِد"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__step_ids
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__line_ids
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_category_form
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_form
+msgid "Approver Chain"
+msgstr "سلسلة الاعتماد"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__group_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__group_id
+msgid "Approver Group"
+msgstr "مجموعة الاعتماد"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__approver_type
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__approver_type
+msgid "Approver Type"
+msgstr "نوع المُعتمِد"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_attachment_count
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid ""
+"Automatically approved: the amount is below the lowest approval tier of this"
+" category."
+msgstr "تم الاعتماد تلقائيًا: المبلغ أقل من أدنى مستوى اعتماد في هذه الفئة."
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_reject_wizard_form
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_form
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_payment_request_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request__state__cancelled
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__state__cancelled
+msgid "Cancelled"
+msgstr "ملغية"
+
+#. module: esy_approvals
+#: model:ir.ui.menu,name:esy_approvals.menu_esy_approval_categories
+msgid "Categories"
+msgstr "الفئات"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__category_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__category_id
+msgid "Category"
+msgstr "الفئة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__comment
+msgid "Comment"
+msgstr "التعليق"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__company_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__company_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: esy_approvals
+#: model:ir.ui.menu,name:esy_approvals.menu_esy_approvals_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__create_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__create_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_reject_wizard__create_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__create_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__create_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__create_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__create_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_reject_wizard__create_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__create_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__create_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__currency_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__currency_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__current_line_id
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_list
+msgid "Current Step"
+msgstr "الخطوة الحالية"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__can_approve
+msgid "Current User Can Decide"
+msgstr "يمكن للمستخدم الحالي البت"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__date_decision
+msgid "Date Decision"
+msgstr "تاريخ القرار"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__decided_at
+msgid "Decided At"
+msgstr "تاريخ البت"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__decided_by_id
+msgid "Decided By"
+msgstr "بتّ فيه"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__description
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_category_form
+msgid "Description"
+msgstr "الوصف"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_account_payment__display_name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__display_name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__display_name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_mixin__display_name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_reject_wizard__display_name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__display_name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__display_name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__display_name
+#: model:ir.model.fields,field_description:esy_approvals.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:esy_approvals.field_sale_order__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__document_name
+msgid "Document"
+msgstr "المستند"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__res_id
+msgid "Document ID"
+msgstr "معرّف المستند"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__res_model
+msgid "Document Model"
+msgstr "نموذج المستند"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request__state__draft
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: esy_approvals
+#: model:ir.model,name:esy_approvals.model_esy_approval_category
+msgid "ESY Approval Category"
+msgstr "فئة اعتماد ESY"
+
+#. module: esy_approvals
+#: model:ir.model,name:esy_approvals.model_esy_approval_category_step
+msgid "ESY Approval Chain Step"
+msgstr "خطوة سلسلة اعتماد ESY"
+
+#. module: esy_approvals
+#: model:ir.model,name:esy_approvals.model_esy_approval_mixin
+msgid "ESY Approval Gate Mixin"
+msgstr "مكوّن بوابة اعتماد ESY"
+
+#. module: esy_approvals
+#: model:ir.model,name:esy_approvals.model_esy_approval_request
+msgid "ESY Approval Request"
+msgstr "طلب اعتماد ESY"
+
+#. module: esy_approvals
+#: model:ir.model,name:esy_approvals.model_esy_approval_request_line
+msgid "ESY Approval Request Step"
+msgstr "خطوة طلب اعتماد ESY"
+
+#. module: esy_approvals
+#: model:ir.model,name:esy_approvals.model_esy_payment_request
+msgid "ESY Payment Request"
+msgstr "طلب دفع ESY"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_follower_ids
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_follower_ids
+msgid "Followers"
+msgstr "المتابِعون"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_partner_ids
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابِعون (الشركاء)"
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثل fa-tasks"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_category__scope__generic
+msgid "Generic Document"
+msgstr "مستند عام"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_category_step__approver_type__group
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request_line__approver_type__group
+msgid "Group"
+msgstr "المجموعة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__has_message
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_account_payment__id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_mixin__id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_reject_wizard__id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__id
+#: model:ir.model.fields,field_description:esy_approvals.field_purchase_order__id
+#: model:ir.model.fields,field_description:esy_approvals.field_sale_order__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثنائي."
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__message_needaction
+#: model:ir.model.fields,help:esy_approvals.field_esy_payment_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديده، تتطلب الرسائل الجديدة انتباهك."
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__message_has_error
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__message_has_sms_error
+#: model:ir.model.fields,help:esy_approvals.field_esy_payment_request__message_has_error
+#: model:ir.model.fields,help:esy_approvals.field_esy_payment_request__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديده، توجد رسائل بها خطأ في التسليم."
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_is_follower
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_is_follower
+msgid "Is Follower"
+msgstr "متابِع"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__write_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__write_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_reject_wizard__write_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__write_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__write_uid
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__write_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__write_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_reject_wizard__write_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__write_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__write_date
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_category__company_id
+msgid "Leave empty to apply to every company."
+msgstr "اتركه فارغًا للتطبيق على كل الشركات."
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_payment_request_form
+msgid "Mark Paid"
+msgstr "تعليم كمدفوع"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__max_discount_percent
+msgid "Max Discount Without Approval (%)"
+msgstr "أقصى خصم بدون اعتماد (٪)"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_has_error
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_ids
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__name
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث التقويم للنشاط التالي"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_mixin.py:0
+msgid "No approval category is configured for this kind of document."
+msgstr "لا توجد فئة اعتماد مُعدّة لهذا النوع من المستندات."
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__account_payment__approval_state__none
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_mixin__approval_state__none
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__approval_state__none
+#: model:ir.model.fields.selection,name:esy_approvals.selection__purchase_order__approval_state__none
+#: model:ir.model.fields.selection,name:esy_approvals.selection__sale_order__approval_state__none
+msgid "Not Requested"
+msgstr "لم يُطلب"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__notes
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_form
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_needaction_counter
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_has_error_counter
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__message_needaction_counter
+#: model:ir.model.fields,help:esy_approvals.field_esy_payment_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__message_has_error_counter
+#: model:ir.model.fields,help:esy_approvals.field_esy_payment_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__state__paid
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__partner_id
+msgid "Partner"
+msgstr "الشريك"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__partner_id
+msgid "Pay To"
+msgstr "ادفع إلى"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_category__scope__payment_request
+msgid "Payment Request"
+msgstr "طلب دفع"
+
+#. module: esy_approvals
+#: model:ir.actions.act_window,name:esy_approvals.action_esy_payment_request
+#: model:ir.ui.menu,name:esy_approvals.menu_esy_payment_requests
+msgid "Payment Requests"
+msgstr "طلبات الدفع"
+
+#. module: esy_approvals
+#: model:ir.model,name:esy_approvals.model_account_payment
+msgid "Payments"
+msgstr "المدفوعات"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request_line__state__pending
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_search
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__account_payment__approval_state__pending
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_mixin__approval_state__pending
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request__state__pending
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__approval_state__pending
+#: model:ir.model.fields.selection,name:esy_approvals.selection__purchase_order__approval_state__pending
+#: model:ir.model.fields.selection,name:esy_approvals.selection__sale_order__approval_state__pending
+msgid "Pending Approval"
+msgstr "بانتظار الاعتماد"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/wizard/reject_wizard.py:0
+msgid "Please give a reason for the rejection."
+msgstr "يرجى ذكر سبب الرفض."
+
+#. module: esy_approvals
+#: model:ir.model,name:esy_approvals.model_purchase_order
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_category__scope__purchase_order
+msgid "Purchase Order"
+msgstr "أمر شراء"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__memo
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_payment_request_form
+msgid "Purpose"
+msgstr "الغرض"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__rating_ids
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_reject_wizard_form
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_form
+msgid "Reject"
+msgstr "رفض"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+#: model:ir.model,name:esy_approvals.model_esy_approval_reject_wizard
+msgid "Reject Approval Request"
+msgstr "رفض طلب الاعتماد"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__account_payment__approval_state__rejected
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_mixin__approval_state__rejected
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request__state__rejected
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request_line__state__rejected
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__approval_state__rejected
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__state__rejected
+#: model:ir.model.fields.selection,name:esy_approvals.selection__purchase_order__approval_state__rejected
+#: model:ir.model.fields.selection,name:esy_approvals.selection__sale_order__approval_state__rejected
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_search
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "Rejected at step “%s” by %s. Reason: %s"
+msgstr "تم الرفض في الخطوة «%s» بواسطة %s. السبب: %s"
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_form
+msgid "Rejection"
+msgstr "الرفض"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_reject_wizard__reason
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__rejection_reason
+msgid "Rejection Reason"
+msgstr "سبب الرفض"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_reject_wizard__request_id
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__request_id
+msgid "Request"
+msgstr "الطلب"
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_account_payment_form_esy_approval
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_purchase_order_form_esy_approval
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_sale_order_form_esy_approval
+msgid "Request Approval"
+msgstr "طلب الاعتماد"
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_list
+msgid "Requested On"
+msgstr "تاريخ الطلب"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__requester_id
+msgid "Requester"
+msgstr "مقدّم الطلب"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__message_has_sms_error
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل النصية"
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_category__max_discount_percent
+msgid ""
+"Sale Discount scope only: orders with a line discount above this percentage "
+"need approval."
+msgstr ""
+"لنطاق خصم المبيعات فقط: الطلبات التي يتجاوز خصم بنودها هذه النسبة تحتاج إلى "
+"اعتماد."
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_category__scope__sale_discount
+msgid "Sale Order Discount"
+msgstr "خصم أمر البيع"
+
+#. module: esy_approvals
+#: model:ir.model,name:esy_approvals.model_sale_order
+msgid "Sales Order"
+msgstr "أمر بيع"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category__scope
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__scope
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_search
+msgid "Scope"
+msgstr "النطاق"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_category_step__sequence
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_category_step__approver_type__user
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_approval_request_line__approver_type__user
+msgid "Specific User"
+msgstr "مستخدم محدد"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__state
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__state
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__state
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_search
+msgid "State"
+msgstr "الحالة"
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تاريخ الاستحقاق مضى بالفعل\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"مخطط: أنشطة مستقبلية."
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request_line__step_id
+msgid "Step"
+msgstr "الخطوة"
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_form
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_payment_request_form
+msgid "Submit"
+msgstr "إرسال"
+
+#. module: esy_approvals
+#: model:ir.model.fields.selection,name:esy_approvals.selection__esy_payment_request__state__submitted
+msgid "Submitted"
+msgstr "تم الإرسال"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_mixin.py:0
+msgid ""
+"The approval for this document was rejected (%s). Request approval again "
+"before proceeding."
+msgstr "رُفض اعتماد هذا المستند (%s). اطلب الاعتماد مجددًا قبل المتابعة."
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "There is no pending step to approve."
+msgstr "لا توجد خطوة معلّقة للاعتماد."
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "There is no pending step to reject."
+msgstr "لا توجد خطوة معلّقة للرفض."
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_mixin.py:0
+msgid ""
+"This document needs approval before it can be confirmed. Use the “Request "
+"Approval” button first."
+msgstr ""
+"يحتاج هذا المستند إلى اعتماد قبل تأكيده. استخدم زر «طلب الاعتماد» أولًا."
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/payment_request.py:0
+msgid ""
+"This payment request cannot be marked paid before its approval is granted."
+msgstr "لا يمكن تعليم طلب الدفع هذا كمدفوع قبل منح الاعتماد."
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/payment_request.py:0
+msgid "This payment request cannot be submitted now."
+msgstr "لا يمكن إرسال طلب الدفع هذا الآن."
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "This request has already been submitted."
+msgstr "تم إرسال هذا الطلب بالفعل."
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_category_step__min_amount
+msgid "This step joins the chain when the document amount reaches this value."
+msgstr "تنضم هذه الخطوة إلى السلسلة عندما يصل مبلغ المستند إلى هذه القيمة."
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع نشاط الاستثناء في السجل."
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "Unsupported search on “Can Decide”."
+msgstr "بحث غير مدعوم على «يمكنه البت»."
+
+#. module: esy_approvals
+#: model:ir.actions.act_window,name:esy_approvals.action_esy_approval_request_mine
+#: model:ir.ui.menu,name:esy_approvals.menu_esy_approvals_waiting
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_request_search
+msgid "Waiting For Me"
+msgstr "بانتظار قراري"
+
+#. module: esy_approvals
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_approval_request__website_message_ids
+#: model:ir.model.fields,field_description:esy_approvals.field_esy_payment_request__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: esy_approvals
+#: model:ir.model.fields,help:esy_approvals.field_esy_approval_request__website_message_ids
+#: model:ir.model.fields,help:esy_approvals.field_esy_payment_request__website_message_ids
+msgid "Website communication history"
+msgstr "سجل مراسلات الموقع"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_request.py:0
+msgid "You are not the approver of the current step."
+msgstr "لست المُعتمِد للخطوة الحالية."
+
+#. module: esy_approvals
+#: model_terms:ir.ui.view,arch_db:esy_approvals.view_esy_approval_category_form
+msgid "e.g. Payments over 1,000"
+msgstr "مثال: مدفوعات فوق 1,000"
+
+#. module: esy_approvals
+#. odoo-python
+#: code:addons/esy_approvals/models/approval_mixin.py:0
+msgid "no reason given"
+msgstr "لم يُذكر سبب"

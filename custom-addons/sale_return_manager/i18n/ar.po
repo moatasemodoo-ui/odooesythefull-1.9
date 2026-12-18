@@ -1,0 +1,494 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "<strong>Credit Notes / الإشعارات الدائنة:</strong>"
+msgstr "<strong>Credit Notes / الإشعارات الدائنة:</strong>"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "<strong>Customer / العميل:</strong>"
+msgstr "<strong>Customer / العميل:</strong>"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "<strong>Date / التاريخ:</strong>"
+msgstr "<strong>Date / التاريخ:</strong>"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "<strong>Reference / المرجع:</strong>"
+msgstr "<strong>Reference / المرجع:</strong>"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "<strong>Sales Order / أمر البيع:</strong>"
+msgstr "<strong>Sales Order / أمر البيع:</strong>"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "<strong>Salesperson / المندوب:</strong>"
+msgstr "<strong>Salesperson / المندوب:</strong>"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "<strong>Stock Transfers / الحركات المخزنية:</strong>"
+msgstr "<strong>Stock Transfers / الحركات المخزنية:</strong>"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid ""
+"A POS refund order can only be linked when the original POS order is set."
+msgstr "لا يمكن ربط أمر استرداد نقطة بيع إلا عند تحديد طلب نقطة البيع الأصلي."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "Add at least one return line."
+msgstr "أضف بند مرتجع واحداً على الأقل."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "All return lines must belong to the selected POS order."
+msgstr "يجب أن تنتمي جميع سطور المرتجع إلى طلب نقطة البيع المحدد."
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__company_id
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "Could not find the invoiced line for %s."
+msgstr "تعذّر العثور على البند المفوتر لـ %s."
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__create_uid
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__create_uid
+msgid "Created by"
+msgstr "أُنشئ بواسطة"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__create_date
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__create_date
+msgid "Created on"
+msgstr "أُنشئ في"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__credit_note_count
+msgid "Credit Note Count"
+msgstr "عدد الإشعارات الدائنة"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__credit_note_ids
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.view_sale_return_form
+msgid "Credit Notes"
+msgstr "الإشعارات الدائنة"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__partner_id
+msgid "Customer"
+msgstr "العميل"
+
+#. module: sale_return_manager
+#: model:ir.model.fields.selection,name:sale_return_manager.selection__sale_return_line__return_type__damaged
+msgid "Damaged Return"
+msgstr "مرتجع تالف"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__display_name
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: sale_return_manager
+#: model:ir.model.fields.selection,name:sale_return_manager.selection__sale_return__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid ""
+"Each return line must refer to exactly one source: a sales order line or a "
+"POS order line."
+msgstr ""
+"يجب أن يشير كل سطر مرتجع إلى مصدر واحد فقط: سطر طلب بيع أو سطر طلب نقطة بيع."
+
+#. module: sale_return_manager
+#: model:ir.model.fields.selection,name:sale_return_manager.selection__sale_return_line__return_type__exchange
+msgid "Exchange / Stock Only"
+msgstr "استبدال / مخزون فقط"
+
+#. module: sale_return_manager
+#: model:ir.model.fields.selection,name:sale_return_manager.selection__sale_return_line__return_type__good
+msgid "Good Return"
+msgstr "مرتجع سليم"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__id
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "Invoiced / مفوتر"
+msgstr "Invoiced / مفوتر"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__invoiced_qty
+msgid "Invoiced Quantity"
+msgstr "الكمية المفوترة"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__write_uid
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__write_date
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "No posted customer invoice was found for this order."
+msgstr "لم يتم العثور على فاتورة عميل مرحّلة لهذا الطلب."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "No scrap location is configured for this company."
+msgstr "لم يتم ضبط موقع توالف لهذه الشركة."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "Only confirmed sales orders can be returned."
+msgstr "لا يمكن إرجاع إلا أوامر البيع المؤكدة."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "Only paid or posted POS orders can be returned."
+msgstr "لا يمكن إرجاع إلا طلبات نقاط البيع المدفوعة أو المرحّلة."
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "Order / أمر البيع"
+msgstr "Order / أمر البيع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__pos_order_id
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__pos_order_name
+#: model:ir.model.fields.selection,name:sale_return_manager.selection__sale_return__source_type__pos
+msgid "POS Order"
+msgstr "طلب نقطة البيع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__pos_order_line_id
+msgid "POS Order Line"
+msgstr "سطر طلب نقطة البيع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__refund_pos_order_id
+msgid "POS Refund Order"
+msgstr "أمر استرداد نقطة البيع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,help:sale_return_manager.field_sale_return__refund_pos_order_id
+msgid ""
+"POS refund order that actually pays the customer back and returns the goods "
+"to stock. The original POS order is kept in POS Order; this field links the "
+"back-office return record to the refund order. Full path: original POS order"
+" -> POS refund order -> this tracking-only return record."
+msgstr ""
+"أمر استرداد نقطة البيع الذي يردّ المال فعلاً للعميل ويعيد البضاعة إلى "
+"المخزون. يبقى طلب نقطة البيع الأصلي في حقل طلب نقطة البيع؛ ويربط هذا الحقل "
+"سجل المرتجع في المكتب الخلفي بأمر الاسترداد. المسار الكامل: طلب نقطة البيع "
+"الأصلي ← أمر استرداد نقطة البيع ← سجل المرتجع هذا (للتتبع فقط)."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "POS return lines do not create stock transfers."
+msgstr "سطور مرتجع نقاط البيع لا تنشئ تحويلات مخزون."
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__picking_count
+msgid "Picking Count"
+msgstr "عدد الانتقاءات"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.view_sale_return_form
+msgid "Print Return"
+msgstr "طباعة المرتجع"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.view_sale_return_form
+msgid "Process Return"
+msgstr "معالجة المرتجع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields.selection,name:sale_return_manager.selection__sale_return__state__done
+msgid "Processed"
+msgstr "تمت المعالجة"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "Product / المنتج"
+msgstr "Product / المنتج"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "Related Operations / العمليات المرتبطة"
+msgstr "Related Operations / العمليات المرتبطة"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__sale_line_id
+msgid "Related Sales Order"
+msgstr "أمر البيع المرتبط"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__return_id
+msgid "Return"
+msgstr "إرجاع"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "Return %s"
+msgstr "مرتجع %s"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__line_ids
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.view_sale_return_form
+msgid "Return Lines"
+msgstr "بنود المرتجع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__return_qty
+msgid "Return Quantity"
+msgstr "كمية المرتجع"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "Return Transfers"
+msgstr "تحويلات المرتجع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__return_type
+msgid "Return Type"
+msgstr "نوع المرتجع"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "Return quantities must be greater than zero."
+msgstr "يجب أن تكون كميات المرتجع أكبر من صفر."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "Return quantity cannot exceed the remaining returnable quantity."
+msgstr "لا يمكن أن تتجاوز كمية المرتجع الكمية المتبقية القابلة للإرجاع."
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "Returnable / قابل للإرجاع"
+msgstr "Returnable / قابل للإرجاع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__returnable_qty
+msgid "Returnable Quantity"
+msgstr "الكمية القابلة للإرجاع"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "Returned / مرتجع"
+msgstr "Returned / مرتجع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields.selection,name:sale_return_manager.selection__sale_return__source_type__sale
+msgid "Sale Order"
+msgstr "أمر بيع"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__sale_order_id
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__sale_order_name
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: sale_return_manager
+#: model:ir.actions.report,name:sale_return_manager.action_report_sale_return
+#: model:ir.model,name:sale_return_manager.model_sale_return
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.view_sale_return_form
+msgid "Sales Return"
+msgstr "مرتجع مبيعات"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "Sales Return / مرتجع مبيعات"
+msgstr "Sales Return / مرتجع مبيعات"
+
+#. module: sale_return_manager
+#: model:ir.model,name:sale_return_manager.model_sale_return_line
+msgid "Sales Return Line"
+msgstr "بند مرتجع مبيعات"
+
+#. module: sale_return_manager
+#: model:ir.actions.act_window,name:sale_return_manager.action_sale_return
+#: model:ir.ui.menu,name:sale_return_manager.menu_sale_return
+msgid "Sales Returns"
+msgstr "مرتجعات المبيعات"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__user_id
+msgid "Salesperson"
+msgstr "المندوب"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return_line__scrap_location_id
+msgid "Scrap Location"
+msgstr "موقع التوالف"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "Scrap Location / موقع التوالف"
+msgstr "Scrap Location / موقع التوالف"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "Select a related POS order line for every product."
+msgstr "حدد سطر طلب نقطة بيع مرتبط لكل منتج."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid ""
+"Select a related confirmed sales order for every product. All lines must "
+"belong to the same order."
+msgstr ""
+"اختر أمر بيع مؤكداً مرتبطاً لكل منتج. يجب أن تنتمي كل البنود إلى الأمر نفسه."
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__source_type
+msgid "Source"
+msgstr "المصدر"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.view_sale_return_form
+msgid "Stock Operations"
+msgstr "عمليات المخزون"
+
+#. module: sale_return_manager
+#: model:ir.model.fields,field_description:sale_return_manager.field_sale_return__picking_ids
+msgid "Stock Transfers"
+msgstr "التحويلات المخزنية"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "The POS refund order customer must match the return customer."
+msgstr "يجب أن يطابق عميل أمر استرداد نقطة البيع عميل المرتجع."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "The POS refund order must be different from the original POS order."
+msgstr "يجب أن يكون أمر استرداد نقطة البيع مختلفاً عن طلب نقطة البيع الأصلي."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "The POS refund order refunds a different POS order."
+msgstr "أمر استرداد نقطة البيع يسترد طلب نقطة بيع آخر."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid ""
+"The linked POS refund order must be paid or posted before the return is "
+"processed."
+msgstr ""
+"يجب أن يكون أمر استرداد نقطة البيع المرتبط مدفوعاً أو مرحّلاً قبل معالجة "
+"المرتجع."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "The selected POS order customer must match the return customer."
+msgstr "يجب أن يطابق عميل طلب نقطة البيع المحدد عميل المرتجع."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid ""
+"The selected order is not a POS refund order: refund orders contain negative"
+" quantities."
+msgstr ""
+"الطلب المحدد ليس أمر استرداد نقطة بيع: أوامر الاسترداد تحتوي على كميات "
+"سالبة."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "The selected sales order customer must match the return customer."
+msgstr "يجب أن يطابق عميل أمر البيع المحدد عميل المرتجع."
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "This return has already been processed."
+msgstr "تمت معالجة هذا المرتجع من قبل."
+
+#. module: sale_return_manager
+#: model_terms:ir.ui.view,arch_db:sale_return_manager.report_sale_return_document
+msgid "Type / النوع"
+msgstr "Type / النوع"
+
+#. module: sale_return_manager
+#. odoo-python
+#: code:addons/sale_return_manager/models/sale_return.py:0
+msgid "id"
+msgstr "المعرف"

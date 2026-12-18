@@ -1,0 +1,85 @@
+<odoo>
+  <record id="view_flousflow_obligation_list" model="ir.ui.view">
+    <field name="name">flousflow.obligation.list</field><field name="model">flousflow.obligation</field>
+    <field name="arch" type="xml">
+      <list decoration-danger="state == 'overdue'" decoration-success="state == 'paid'">
+        <field name="reference"/><field name="name"/><field name="company_id" groups="base.group_multi_company"/>
+        <field name="category"/><field name="partner_id"/><field name="date_from" optional="show"/><field name="date_to" optional="show"/><field name="due_date"/><field name="reminder_date" optional="show"/><field name="days_remaining" optional="show"/><field name="amount" sum="Total"/>
+        <field name="amount_paid"/><field name="fine_amount"/><field name="total_due"/><field name="responsible_id"/><field name="state"/>
+      </list>
+    </field>
+  </record>
+  <record id="view_flousflow_obligation_form" model="ir.ui.view">
+    <field name="name">flousflow.obligation.form</field><field name="model">flousflow.obligation</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_confirm" type="object" string="Confirm" class="btn-primary" invisible="state != 'draft'"/>
+          <button name="action_register_payment" type="object" string="Register Payment" invisible="state in ('draft','cancelled','paid')"/>
+          <button name="action_view_fines" type="object" string="Fines" invisible="state == 'draft'"/>
+          <button name="action_cancel" type="object" string="Cancel" invisible="state in ('cancelled','paid')"/>
+          <button name="action_reset_draft" type="object" string="Reset to Draft" invisible="state != 'cancelled'"/>
+          <field name="state" widget="statusbar" statusbar_visible="draft,open,overdue,paid"/>
+        </header>
+        <sheet>
+          <div class="oe_title"><h1><field name="name" placeholder="e.g. Residency renewal - employee"/></h1></div>
+          <group>
+            <group><field name="reference" readonly="1"/><field name="company_id" groups="base.group_multi_company"/>
+              <field name="category"/><field name="partner_id"/><field name="employee_id"/></group>
+            <group><field name="date_from"/><field name="date_to"/><field name="due_date"/>
+              <field name="reminder_days_before"/><field name="reminder_date" readonly="1"/>
+              <field name="days_remaining" readonly="1"/><field name="recurrence"/><field name="amount"/>
+              <field name="responsible_id"/><field name="phone" placeholder="International format, e.g. 9677..."/></group>
+          </group>
+          <group string="Financial Summary">
+            <field name="currency_id" invisible="1"/><field name="amount_paid" readonly="1"/>
+            <field name="balance_due" readonly="1"/><field name="fine_amount" readonly="1"/>
+            <field name="total_due" readonly="1"/><field name="account_move_id"/>
+          </group>
+          <notebook>
+            <page string="Payments"><field name="payment_ids" readonly="1"><list><field name="payment_date"/><field name="amount"/><field name="reference"/><field name="note"/></list></field></page>
+            <page string="Fines"><field name="fine_ids"><list editable="bottom"><field name="name"/><field name="fine_date"/><field name="amount"/><field name="reason"/><field name="state" readonly="1"/></list></field></page>
+            <page string="Description"><field name="description" placeholder="Additional details..."/></page>
+          </notebook>
+        </sheet><chatter/>
+      </form>
+    </field>
+  </record>
+  <record id="view_flousflow_obligation_search" model="ir.ui.view">
+    <field name="name">flousflow.obligation.search</field><field name="model">flousflow.obligation</field>
+    <field name="arch" type="xml"><search>
+      <field name="name"/><field name="reference"/><field name="employee_id"/><field name="partner_id"/><field name="reminder_date"/>
+      <filter name="overdue" string="Overdue" domain="[('state','=','overdue')]"/>
+      <filter name="upcoming" string="Upcoming 30 Days" domain="[('due_date','&gt;=',context_today()),('due_date','&lt;=',(context_today()+relativedelta(days=30)))]"/>
+      <filter name="unpaid" string="Unpaid" domain="[('state','in',['open','overdue'])]"/>
+      <filter name="prepare" string="Due for Preparation" domain="[('state','in',['open','overdue']),('reminder_date','&lt;=',context_today())]"/>
+      <filter name="company" string="Company" context="{'group_by':'company_id'}"/>
+        <filter name="category" string="Category" context="{'group_by':'category'}"/><filter name="state" string="Status" context="{'group_by':'state'}"/></search></field>
+  </record>
+  <record id="action_flousflow_obligations" model="ir.actions.act_window">
+    <field name="name">All Obligations</field><field name="res_model">flousflow.obligation</field>
+    <field name="view_mode">list,form</field><field name="search_view_id" ref="view_flousflow_obligation_search"/>
+  </record>
+  <record id="action_flousflow_obligations_overdue" model="ir.actions.act_window">
+    <field name="name">Overdue Obligations</field><field name="res_model">flousflow.obligation</field>
+    <field name="view_mode">list,form</field><field name="domain">[('state','=','overdue')]</field>
+  </record>
+  <record id="view_flousflow_obligation_prepare_list" model="ir.ui.view">
+    <field name="name">flousflow.obligation.prepare.list</field><field name="model">flousflow.obligation</field>
+    <field name="arch" type="xml">
+      <list default_order="reminder_date asc" decoration-danger="state == 'overdue'">
+        <field name="reference"/><field name="name"/><field name="category"/>
+        <field name="date_from"/><field name="date_to"/><field name="due_date"/>
+        <field name="reminder_date"/><field name="days_remaining"/>
+        <field name="total_due"/><field name="responsible_id"/><field name="state"/>
+      </list>
+    </field>
+  </record>
+  <record id="action_flousflow_obligations_prepare" model="ir.actions.act_window">
+    <field name="name">Due for Preparation</field><field name="res_model">flousflow.obligation</field>
+    <field name="view_mode">list,form</field>
+    <field name="domain">[('state','in',['open','overdue']),('reminder_date','&lt;=',context_today())]</field>
+    <field name="search_view_id" ref="view_flousflow_obligation_search"/>
+    <field name="view_ids" eval="[(5,0,0),(0,0,{'view_mode':'list','view_id':ref('view_flousflow_obligation_prepare_list')}),(0,0,{'view_mode':'form','view_id':ref('view_flousflow_obligation_form')})]"/>
+  </record>
+</odoo>

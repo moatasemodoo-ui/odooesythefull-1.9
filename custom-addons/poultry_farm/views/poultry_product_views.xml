@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_product_template_form_poultry" model="ir.ui.view">
+        <field name="name">product.template.form.poultry</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Poultry" name="poultry" invisible="not poultry_module_installed">
+                    <field name="poultry_module_installed" invisible="1"/>
+                    <group>
+                        <field name="is_poultry_product"/>
+                        <field name="poultry_purpose"
+                               invisible="not is_poultry_product"/>
+                    </group>
+                    <div class="text-muted"
+                         invisible="not is_poultry_product">
+                        الاستهلاك: علف ولقاحات وأدوية تُصرف من المخزون إلى المزرعة. البيع: دجاج حي وبيض يُباع للعملاء.
+                    </div>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_product_template_search_poultry" model="ir.ui.view">
+        <field name="name">product.template.search.poultry</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_search_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <filter name="poultry_products" string="Poultry Products"
+                        domain="[('is_poultry_product', '=', True)]"/>
+                <filter name="poultry_consumption"
+                        string="Poultry Consumption"
+                        domain="[('poultry_purpose', '=', 'consumption')]"/>
+                <filter name="poultry_sale" string="Poultry Sale"
+                        domain="[('poultry_purpose', '=', 'sale')]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

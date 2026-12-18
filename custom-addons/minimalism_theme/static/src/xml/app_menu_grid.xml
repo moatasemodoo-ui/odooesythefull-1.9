@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="minimalism_theme.NavBarAppsGrid" t-inherit="web.NavBar.AppsMenu" t-inherit-mode="extension">
+        <xpath expr="//div[@class='o_navbar_apps_menu']/Dropdown" position="attributes">
+            <attribute name="menuClass">'o_min_app_grid_menu'</attribute>
+        </xpath>
+        <xpath expr="//DropdownItem[@t-foreach='apps']" position="replace">
+            <DropdownItem t-foreach="apps" t-as="app" t-key="app.id"
+                class="{ 'o_app': true, 'o_min_app_grid_item': true, focus: menuService.getCurrentApp() === app }"
+                onSelected="() => this.onNavBarDropdownItemSelection(app)"
+                attrs="{ href: getMenuItemHref(app), 'data-menu-xmlid': app.xmlid, 'data-section': app.id }">
+                <div class="o_min_app_grid_card">
+                    <img t-if="app.webIconData" class="o_min_app_grid_icon" t-att-src="app.webIconData" alt="" />
+                    <span t-else="" class="o_min_app_grid_icon o_min_app_grid_icon_fallback"><t t-esc="app.name.slice(0, 1)" /></span>
+                    <span class="o_min_app_grid_label" t-esc="app.name" />
+                </div>
+            </DropdownItem>
+        </xpath>
+    </t>
+</templates>

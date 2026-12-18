@@ -1,0 +1,339 @@
+/* ESY AI Assistant — topbar systray chat widget.
+ *
+ * Phase 5 (2026-11-28, theme audit §5 row 10, §7.2): all hard-coded
+ * brand colours replaced by --esy-* tokens (light + dark via
+ * html[data-theme-mode="dark"] in esy_theme), so the panel is themed
+ * in both modes instead of a white panel on a dark page. Mappings:
+ * emerald #0e7c66 -> --esy-brand-emerald, deep #0a5f4f ->
+ * --esy-brand-deep, navy #0f2a43 -> --esy-brand-navy, gold #e9a426 ->
+ * --esy-brand-gold, soft #d9efe8 -> --esy-brand-soft, ink #16242e ->
+ * --esy-brand-ink, bg #f6f8f7 -> --esy-brand-bg, border #dee7e2 ->
+ * --esy-brand-border; white text on brand surfaces ->
+ * --esy-on-brand; warning strip #fff7e0/#7a5b00 ->
+ * --esy-warning-soft/--esy-warning; error bubble #fdecea/#8f1d13 ->
+ * --esy-danger-soft/--esy-danger. Shadows stay rgba (no hex).
+ * All rules are scoped under .esy-ai-systray so nothing leaks into
+ * the rest of the backend.
+ * 19.0.1.0.5 (2026-11-30, owner decision): the entry point moved
+ * from the 60px floating action button in the bottom corner (it
+ * overlaid page content) into the topbar systray, next to the
+ * Appearance/settings icon.
+ * 19.0.1.0.6 (2026-11-30, owner feedback on 19.0.1.0.5): the
+ * filled emerald badge is gone — "remove the green colour and
+ * make it a clear robot figure". The systray icon is now a
+ * thick-stroke line-art robot (antenna, head, body, arms) in
+ * currentColor on a transparent button, inheriting the topbar
+ * icon colour in light and dark chrome like its monochrome
+ * neighbours; only the small gold corner dot stays as the
+ * distinctive accent. The popup below is unchanged.
+ * The systray root is position:relative
+ * and the popup is absolutely anchored under it at the end side
+ * (inset-inline-end: 0), so it opens under the topbar in both AR
+ * RTL and EN LTR. The popup has no backdrop, so the underlying
+ * page remains interactive while the chat is open. Message
+ * alignment (user flex-start / assistant flex-end) already mirrors
+ * automatically in a column flex container.
+ */
+.esy-ai-systray {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    /* No colour here since 19.0.1.0.6: the systray button must
+       inherit the topbar's own icon colour (the theme styles
+       systray buttons directly), so the robot glyph's
+       currentColor matches its neighbours in light and dark
+       chrome. The popup carries the ink colour itself, below. */
+}
+
+/* Systray entry point (19.0.1.0.6): NO filled badge anymore.
+   The button is transparent like the neighbouring monochrome
+   systray items (dark-mode moon, settings sliders, chat bubble)
+   and the robot figure is drawn in currentColor, so it inherits
+   the topbar icon colour in light and dark chrome automatically.
+   The glyph is a whole little robot — antenna with ball tip,
+   rounded head with ear knobs and solid eyes, body with a chest
+   light and short arms — drawn with thick strokes and kept large
+   (21px in the 28px slot) so it reads at a glance. Hover/active
+   use the standard topbar treatment: a soft translucent wash
+   behind the glyph. The only colour left is the small gold dot
+   on the icon's top end-side corner, kept as the distinctive
+   accent the owner originally asked for. */
+.esy-ai-systray-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px 5px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.esy-ai-systray-icon {
+    position: relative;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.esy-ai-systray-btn:hover .esy-ai-systray-icon {
+    background: rgba(255, 255, 255, 0.16);
+}
+.esy-ai-systray-btn.esy-ai-active .esy-ai-systray-icon {
+    background: rgba(255, 255, 255, 0.24);
+}
+.esy-ai-systray-robot {
+    width: 21px;
+    height: 21px;
+    display: block;
+    flex-shrink: 0;
+    /* Second line of defence (the shapes also carry their own
+       fill attributes): the minimalism navbar rule
+       ".o_main_navbar :is(a, button, ...) :is(i, svg, span)
+       { fill: currentcolor }" targets this svg directly; keep
+       the root unfilled so nothing can inherit a fill into the
+       outline shapes. */
+    fill: none;
+}
+.esy-ai-systray-robot .esy-ai-solid {
+    fill: currentColor;
+    stroke: none;
+}
+.esy-ai-systray-dot {
+    position: absolute;
+    top: -3px;
+    inset-inline-end: -3px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--esy-brand-gold, #e9a426);
+    border: 1.5px solid var(--esy-on-brand, #ffffff);
+    pointer-events: none;
+}
+
+/* Popup panel — anchored under the systray icon (topbar), end side.
+   Height keeps the previous 540px where it fits and shrinks
+   gracefully on short screens (the topbar is ~46px + 8px gap). */
+.esy-ai-popup {
+    position: absolute;
+    top: calc(100% + 8px);
+    inset-inline-end: 0;
+    z-index: 1100;
+    color: var(--esy-brand-ink, #16242e);
+    width: 380px;
+    max-width: calc(100vw - 24px);
+    height: 540px;
+    max-height: calc(100vh - 70px);
+    background: var(--esy-card-bg, #ffffff);
+    border: 1px solid var(--esy-brand-border, #dee7e2);
+    border-radius: 14px;
+    box-shadow: 0 12px 40px rgba(15, 42, 67, 0.35);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.esy-ai-popup.esy-ai-minimized {
+    height: auto;
+}
+
+.esy-ai-popup-header {
+    background: var(--esy-brand-emerald, #0e7c66);
+    color: var(--esy-on-brand, #ffffff);
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-shrink: 0;
+}
+.esy-ai-popup-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+.esy-ai-popup-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--esy-brand-gold, #e9a426);
+    flex-shrink: 0;
+}
+.esy-ai-popup-title {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+.esy-ai-popup-subtitle {
+    font-size: 11px;
+    opacity: 0.9;
+    line-height: 1.3;
+}
+.esy-ai-popup-actions {
+    display: flex;
+    gap: 4px;
+    flex-shrink: 0;
+}
+.esy-ai-popup-btn {
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--esy-on-brand, #ffffff);
+    font-size: 17px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+.esy-ai-popup-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.esy-ai-popup-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    background: var(--esy-brand-bg, #f6f8f7);
+}
+
+.esy-ai-popup-warning {
+    background: var(--esy-warning-soft, #fff7e0);
+    border-bottom: 1px solid var(--esy-brand-gold, #e9a426);
+    color: var(--esy-warning, #7a5b00);
+    padding: 10px 14px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+.esy-ai-popup-settings {
+    margin-top: 6px;
+    background: var(--esy-brand-emerald, #0e7c66);
+    color: var(--esy-on-brand, #ffffff);
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.esy-ai-popup-messages {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 14px;
+}
+.esy-ai-msg {
+    max-width: 85%;
+    padding: 9px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+.esy-ai-msg-user {
+    align-self: flex-start;
+    background: var(--esy-brand-emerald, #0e7c66);
+    color: var(--esy-on-brand, #ffffff);
+}
+.esy-ai-msg-assistant {
+    align-self: flex-end;
+    background: var(--esy-card-bg, #ffffff);
+    border: 1px solid var(--esy-brand-border, #dee7e2);
+}
+.esy-ai-msg-error {
+    align-self: flex-end;
+    background: var(--esy-danger-soft, #fdecea);
+    border: 1px solid var(--esy-danger, #8f1d13);
+    color: var(--esy-danger, #8f1d13);
+}
+/* Mini-markdown rendering (19.0.1.0.4): the formatter emits only
+   <strong>, <em>, <ul>/<li> and <br/> inside message bubbles. The
+   list inherits the bubble colour, so bullets read correctly on the
+   emerald user bubble, the white assistant bubble and in dark mode. */
+.esy-ai-msg strong {
+    font-weight: 700;
+}
+.esy-ai-msg ul {
+    margin: 4px 0;
+    padding-inline-start: 20px;
+}
+.esy-ai-msg li {
+    margin: 2px 0;
+}
+.esy-ai-typing {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.esy-ai-typing span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--esy-brand-emerald, #0e7c66);
+    animation: esy-ai-blink 1.2s infinite;
+}
+.esy-ai-typing span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+.esy-ai-typing span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+@keyframes esy-ai-blink {
+    0%, 80%, 100% { opacity: 0.25; }
+    40% { opacity: 1; }
+}
+
+.esy-ai-popup-form {
+    display: flex;
+    gap: 8px;
+    padding: 12px 14px;
+    border-top: 1px solid var(--esy-brand-border, #dee7e2);
+    background: var(--esy-card-bg, #ffffff);
+    flex-shrink: 0;
+}
+.esy-ai-popup-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 9px 12px;
+    font-size: 14px;
+    border: 1px solid var(--esy-brand-border, #dee7e2);
+    border-radius: 8px;
+    outline: none;
+    background: var(--esy-input-bg, #ffffff);
+    color: var(--esy-brand-ink, #16242e);
+}
+.esy-ai-popup-form input:focus {
+    border-color: var(--esy-brand-emerald, #0e7c66);
+}
+.esy-ai-popup-form button {
+    background: var(--esy-brand-emerald, #0e7c66);
+    color: var(--esy-on-brand, #ffffff);
+    border: none;
+    border-radius: 8px;
+    padding: 0 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+.esy-ai-popup-form button:hover {
+    background: var(--esy-brand-deep, #0a5f4f);
+}
+.esy-ai-popup-form button:disabled,
+.esy-ai-popup-form input:disabled {
+    opacity: 0.55;
+    cursor: default;
+}

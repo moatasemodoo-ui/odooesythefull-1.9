@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Multi-company isolation for the farm groups (same pattern as
+         esy_payroll): farm users and managers only see the records of
+         the companies they are allowed to work in. -->
+    <record id="rule_house_company" model="ir.rule">
+        <field name="name">Poultry houses: company isolation</field>
+        <field name="model_id" ref="model_poultry_house"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_poultry_user')), (4, ref('group_poultry_manager'))]"/>
+    </record>
+
+    <record id="rule_flock_company" model="ir.rule">
+        <field name="name">Poultry flocks: company isolation</field>
+        <field name="model_id" ref="model_poultry_flock"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_poultry_user')), (4, ref('group_poultry_manager'))]"/>
+    </record>
+
+    <record id="rule_daily_log_company" model="ir.rule">
+        <field name="name">Poultry daily logs: company isolation</field>
+        <field name="model_id" ref="model_poultry_daily_log"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_poultry_user')), (4, ref('group_poultry_manager'))]"/>
+    </record>
+
+    <record id="rule_event_company" model="ir.rule">
+        <field name="name">Poultry vaccination events: company isolation</field>
+        <field name="model_id" ref="model_poultry_vaccination_event"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_poultry_user')), (4, ref('group_poultry_manager'))]"/>
+    </record>
+
+    <record id="rule_weighing_company" model="ir.rule">
+        <field name="name">Poultry weighings: company isolation</field>
+        <field name="model_id" ref="model_poultry_weighing"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_poultry_user')), (4, ref('group_poultry_manager'))]"/>
+    </record>
+
+    <record id="rule_expense_company" model="ir.rule">
+        <field name="name">Poultry flock expenses: company isolation</field>
+        <field name="model_id" ref="model_poultry_flock_expense"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_poultry_user')), (4, ref('group_poultry_manager'))]"/>
+    </record>
+
+    <record id="rule_sale_company" model="ir.rule">
+        <field name="name">Poultry flock sales: company isolation</field>
+        <field name="model_id" ref="model_poultry_flock_sale"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_poultry_user')), (4, ref('group_poultry_manager'))]"/>
+    </record>
+
+    <record id="rule_program_company" model="ir.rule">
+        <field name="name">Poultry vaccination programs: company isolation</field>
+        <field name="model_id" ref="model_poultry_vaccination_program"/>
+        <field name="domain_force">['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_poultry_user')), (4, ref('group_poultry_manager'))]"/>
+    </record>
+</odoo>

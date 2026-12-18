@@ -1,0 +1,7 @@
+<odoo>
+  <menuitem id="menu_flousflow_obligations_root" name="Obligations" sequence="65" groups="base.group_user"/>
+  <menuitem id="menu_flousflow_obligations_all" name="All Obligations" parent="menu_flousflow_obligations_root" action="action_flousflow_obligations" sequence="10"/>
+  <menuitem id="menu_flousflow_obligations_prepare" name="Due for Preparation" parent="menu_flousflow_obligations_root" action="action_flousflow_obligations_prepare" sequence="15"/>
+  <menuitem id="menu_flousflow_obligations_overdue" name="Overdue" parent="menu_flousflow_obligations_root" action="action_flousflow_obligations_overdue" sequence="20"/>
+  <menuitem id="menu_flousflow_obligations_fines" name="Fines" parent="menu_flousflow_obligations_root" action="action_flousflow_fines" sequence="30"/>
+</odoo>

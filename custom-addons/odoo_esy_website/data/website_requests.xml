@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Website requests home (owner order 2026-11-30 «حل لي مشكلة
+         طلبات الموقع»): website form submissions already created
+         crm.lead records, but they landed unmarked and unassigned in
+         the general CRM flow, so in practice they were invisible —
+         the owner had no «طلبات الموقع» place to look at. This data
+         gives them (1) a dedicated UTM source (stamped server-side
+         by models/crm_lead.py — the public forms cannot post
+         source_id themselves because core blacklists the UTM fields
+         for website forms; the forms post the module's own
+         esy_website_request marker field instead), and (2) a
+         top-level CRM menu listing exactly those leads. A
+         notification activity is scheduled on each such lead by
+         models/crm_lead.py. -->
+
+    <record id="source_website_requests" model="utm.source">
+        <field name="name">طلبات الموقع</field>
+    </record>
+
+    <!-- Core treats ir.model.fields.website_form_blacklisted as a
+         whitelist: it defaults to TRUE for every field, and the
+         public form controller silently drops non-whitelisted posted
+         fields. website_crm whitelists its snippet fields with this
+         exact <function>; we whitelist only our marker field. -->
+    <function model="ir.model.fields" name="formbuilder_whitelist">
+        <value>crm.lead</value>
+        <value eval="['esy_website_request']"/>
+    </function>
+
+    <record id="action_website_requests" model="ir.actions.act_window">
+        <field name="name">طلبات الموقع</field>
+        <field name="res_model">crm.lead</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="domain" eval="[('esy_website_request', '=', True)]"/>
+        <field name="context" eval="{'default_esy_website_request': True, 'default_source_id': ref('source_website_requests')}"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا توجد طلبات موقع بعد</p>
+            <p>كل طلب يُرسل من نماذج الموقع (طلب العرض الحي أو التواصل) يظهر هنا مباشرة، مع نشاط تنبيه عند وصوله.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_website_requests" name="طلبات الموقع"
+              parent="crm.crm_menu_root" action="action_website_requests"
+              sequence="3"/>
+</odoo>

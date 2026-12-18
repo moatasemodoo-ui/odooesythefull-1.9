@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_sale_contract_list" model="ir.ui.view">
+        <field name="name">esy.sale.contract.list</field>
+        <field name="model">esy.sale.contract</field>
+        <field name="arch" type="xml">
+            <list string="Sales Contracts" decoration-muted="state in ('expired', 'cancelled')">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="contract_type"/>
+                <field name="date_start"/>
+                <field name="date_end"/>
+                <field name="amount_total"/>
+                <field name="amount_invoiced"/>
+                <field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_sale_contract_search" model="ir.ui.view">
+        <field name="name">esy.sale.contract.search</field>
+        <field name="model">esy.sale.contract</field>
+        <field name="arch" type="xml">
+            <search string="Search Sales Contracts">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="contract_type"/>
+                <filter name="draft" string="Draft" domain="[('state', '=', 'draft')]"/>
+                <filter name="active" string="Active" domain="[('state', '=', 'active')]"/>
+                <filter name="expired" string="Expired" domain="[('state', '=', 'expired')]"/>
+                <filter name="cancelled" string="Cancelled" domain="[('state', '=', 'cancelled')]"/>
+                <group>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="group_partner" string="Customer" context="{'group_by': 'partner_id'}"/>
+                    <filter name="group_type" string="Contract Type" context="{'group_by': 'contract_type'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_esy_sale_contract_form" model="ir.ui.view">
+        <field name="name">esy.sale.contract.form</field>
+        <field name="model">esy.sale.contract</field>
+        <field name="arch" type="xml">
+            <form string="Sales Contract">
+                <header>
+                    <button name="action_activate" type="object" string="Activate" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_create_quotation" type="object" string="Create Quotation" invisible="state != 'active'"/>
+                    <button name="action_expire" type="object" string="Mark Expired" invisible="state != 'active'"/>
+                    <button name="action_cancel" type="object" string="Cancel" invisible="state not in ('draft', 'active')"/>
+                    <button name="action_reset_to_draft" type="object" string="Reset to Draft" invisible="state != 'cancelled'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,active,expired,cancelled"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_orders" type="object" class="oe_stat_button" icon="fa-shopping-cart">
+                            <field name="order_count" widget="statinfo" string="Orders / Quotations"/>
+                        </button>
+                        <button name="action_view_invoices" type="object" class="oe_stat_button" icon="fa-file-text-o">
+                            <field name="invoice_count" widget="statinfo" string="Invoices"/>
+                        </button>
+                    </div>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="partner_id" readonly="state not in ('draft', 'cancelled')"/>
+                            <field name="user_id" readonly="state not in ('draft', 'cancelled')"/>
+                            <field name="company_id" readonly="state not in ('draft', 'cancelled')"/>
+                            <field name="contract_type" readonly="state not in ('draft', 'cancelled')"/>
+                        </group>
+                        <group>
+                            <field name="date_start" readonly="state not in ('draft', 'cancelled')"/>
+                            <field name="date_end" readonly="state not in ('draft', 'cancelled')"/>
+                            <field name="currency_id"/>
+                            <field name="amount_total"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="amount_invoiced"/>
+                        <field name="amount_remaining"/>
+                    </group>
+                    <notebook>
+                        <page string="Contract Lines">
+                            <field name="line_ids" readonly="state not in ('draft', 'cancelled')">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="product_id" options="{'no_create': True}"/>
+                                    <field name="name"/>
+                                    <field name="product_uom_qty"/>
+                                    <field name="price_unit"/>
+                                    <field name="price_subtotal"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Terms and Conditions">
+                            <field name="terms" placeholder="Write the contract terms here..."/>
+                            <field name="notes"/>
+                        </page>
+                        <page string="Linked Documents">
+                            <group>
+                                <field name="order_ids" readonly="1">
+                                    <list>
+                                        <field name="name"/>
+                                        <field name="date_order"/>
+                                        <field name="state"/>
+                                        <field name="amount_total"/>
+                                    </list>
+                                </field>
+                                <field name="invoice_ids" readonly="1">
+                                    <list>
+                                        <field name="name"/>
+                                        <field name="invoice_date"/>
+                                        <field name="amount_total"/>
+                                        <field name="state"/>
+                                    </list>
+                                </field>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_sale_contract" model="ir.actions.act_window">
+        <field name="name">Sales Contracts</field>
+        <field name="res_model">esy.sale.contract</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_esy_sale_contract_search"/>
+        <field name="context">{'default_contract_type': 'sale'}</field>
+    </record>
+
+    <menuitem id="menu_esy_sale_contract" name="Sales Contracts" parent="sale.sale_menu_root" action="action_esy_sale_contract" sequence="80" groups="sales_team.group_sale_salesman"/>
+</odoo>

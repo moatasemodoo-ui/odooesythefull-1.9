@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_saas_subscriptions" name="Subscriptions"
+              parent="esy_saas_manager.menu_saas_root"
+              action="action_subscription"
+              groups="esy_saas_manager.group_saas_admin"
+              sequence="12"/>
+    <menuitem id="menu_saas_periods" name="Billing periods"
+              parent="esy_saas_manager.menu_saas_root"
+              action="action_period"
+              groups="esy_saas_manager.group_saas_admin"
+              sequence="13"/>
+    <menuitem id="menu_saas_billing_settings" name="Billing settings"
+              parent="esy_saas_manager.menu_saas_root"
+              action="action_billing_settings"
+              groups="esy_saas_manager.group_saas_admin"
+              sequence="35"/>
+</odoo>

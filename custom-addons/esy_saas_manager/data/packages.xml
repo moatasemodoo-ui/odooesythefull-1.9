@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- The 3 cumulative OdooESY packages. Source of truth:
+             your_files/odooesy-packages/odooesy-packages-permissions-ar.md
+             Module lists are cumulative (each tier includes the lower
+             ones). esy_saas_agent is NOT part of any package: it is
+             installed in every tenant by provisioning itself.
+             Excluded by design (see the packages doc): the 4 superseded
+             WhatsApp modules (flousflow_whatsapp replaces them),
+             web_dark_mode (conflicts with Minimalism), and the sector
+             add-ons construction_real_estate / travel_tourism /
+             international_procurement / carpentry_workshop, which the
+             provider adds per client on top of any package.
+             2026-11-30: odoo_gpt_chat DELETED from the tree and from
+             this package (owner order — foreign WhisperChat module;
+             the product's own assistant is esy_ai_assistant, whose
+             package membership is a separate pending owner decision). -->
+        <record id="package_basic" model="esy.saas.package">
+            <field name="name">الأساسية — Basic</field>
+            <field name="code">basic</field>
+            <field name="sequence">10</field>
+            <field name="max_users">3</field>
+            <field name="module_names">odoo_esy_brand,odoo_auto_direction,flousflow_accounting,warehouse_physical_count,sale_return_manager,esy_documents</field>
+            <field name="description">Small company: accounting, sales, purchases, inventory, physical count, sales returns.</field>
+        </record>
+        <record id="package_commercial" model="esy.saas.package">
+            <field name="name">التجارية — Commercial</field>
+            <field name="code">commercial</field>
+            <field name="sequence">20</field>
+            <field name="max_users">10</field>
+            <field name="module_names">odoo_esy_brand,odoo_auto_direction,flousflow_accounting,warehouse_physical_count,sale_return_manager,esy_documents,flousflow_whatsapp,flousflow_whatsapp_meta,flousflow_zatca,esy_sale_contract,flousflow_receipt_books,sale_stock_by_warehouse</field>
+            <field name="description">Basic + WhatsApp Business, ZATCA e-invoicing, sales contracts, receipt books, per-warehouse sales.</field>
+        </record>
+        <record id="package_full" model="esy.saas.package">
+            <field name="name">الشاملة — Full</field>
+            <field name="code">full</field>
+            <field name="sequence">30</field>
+            <field name="max_users">0</field>
+            <field name="module_names">odoo_esy_brand,odoo_auto_direction,flousflow_accounting,warehouse_physical_count,sale_return_manager,esy_documents,flousflow_whatsapp,flousflow_whatsapp_meta,flousflow_zatca,esy_sale_contract,flousflow_receipt_books,sale_stock_by_warehouse,mohammed_hr,esy_dashboard,esy_approvals,esy_helpdesk,esy_admin_tools,mohammed_home_launcher,telegram_bot_m2o</field>
+            <field name="description">Commercial + HR/payroll, executive dashboard, approvals, helpdesk, admin tools with automated backups, Telegram bot. Trials always run this package.</field>
+        </record>
+
+        <!-- Manager connection defaults (control DB only). Local proof
+             overrides: scheme http, domain odooesy.test, port 8091. -->
+        <record id="param_base_domain" model="ir.config_parameter">
+            <field name="key">esy_saas.base_domain</field>
+            <field name="value">odooesy.com</field>
+        </record>
+        <record id="param_url_scheme" model="ir.config_parameter">
+            <field name="key">esy_saas.url_scheme</field>
+            <field name="value">https</field>
+        </record>
+        <record id="param_url_port" model="ir.config_parameter">
+            <field name="key">esy_saas.url_port</field>
+            <field name="value"></field>
+        </record>
+    </data>
+</odoo>

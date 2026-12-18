@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <!-- Phase 7 fix: all user-visible strings are English source strings
+         so Odoo can translate them (see i18n/ar.po). Before, the Arabic
+         text below was hardcoded, so English users still saw Arabic.
+         Launcher cleanup (owner order 2026-11-29, from his live
+         screenshot): the centred brand block ("Odoo.Esy" wordmark +
+         "App Centre" subtitle + accent rule) and the "All apps"
+         section heading with its app-count badge are REMOVED — the
+         page is the tile grid on one flat background, nothing else.
+         The search pill markup stays (hidden by the brand layer;
+         filtering lives in the global command palette). -->
+    <t t-name="mohammed_home_launcher.MohammedHomeLauncher">
+        <div class="mh_launcher" dir="auto">
+
+            <header class="mh_header">
+                <div class="mh_search">
+                    <i class="fa fa-search"/>
+                    <input
+                        type="search"
+                        placeholder="Search for an app..."
+                        t-model="state.search"
+                    />
+                </div>
+            </header>
+
+            <main class="mh_content">
+
+                <div t-if="state.loading" class="mh_loading">
+                    Loading apps...
+                </div>
+
+                <div t-elif="filteredApps.length" class="mh_grid">
+                    <t t-foreach="filteredApps" t-as="app" t-key="app.id">
+                        <button
+                            type="button"
+                            class="mh_app"
+                            t-on-click="() => openApp(app)"
+                        >
+                            <div class="mh_icon">
+
+                                <img
+                                    t-if="app.webIconData"
+                                    t-att-src="app.webIconData"
+                                    t-att-alt="app.name"
+                                />
+
+                                <div
+                                    t-elif="app.webIcon and app.webIcon.iconClass"
+                                    class="mh_icon_symbol"
+                                    t-att-style="'background-color: ' + app.webIcon.backgroundColor + '; color: ' + app.webIcon.color"
+                                >
+                                    <i t-att-class="app.webIcon.iconClass"/>
+                                </div>
+
+                                <span t-else="">
+                                    <t t-esc="(app.name || '?').slice(0, 1)"/>
+                                </span>
+
+                            </div>
+
+                            <span class="mh_app_name" t-esc="app.name"/>
+                        </button>
+                    </t>
+                </div>
+
+                <div t-else="" class="mh_empty">
+                    No apps match your search.
+                </div>
+
+            </main>
+        </div>
+    </t>
+
+</templates>

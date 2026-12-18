@@ -1,0 +1,61 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flousflow_zatca
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 17:52+0000\n"
+"PO-Revision-Date: 2026-11-24 17:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "Clearance and reporting seem to have been mixed up. "
+msgstr ""
+
+#. module: flousflow_zatca
+#: model:ir.model.fields,field_description:flousflow_zatca.field_account_journal__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: flousflow_zatca
+#: model:ir.model.fields,field_description:flousflow_zatca.field_account_journal__id
+msgid "ID"
+msgstr ""
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "Invoice submission to ZATCA returned errors"
+msgstr ""
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "JSON response from ZATCA could not be decoded"
+msgstr ""
+
+#. module: flousflow_zatca
+#: model:ir.model,name:flousflow_zatca.model_account_journal
+msgid "Journal"
+msgstr ""
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "No response was received from ZATCA."
+msgstr ""
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "Server returned an unexpected error: %(error)s"
+msgstr ""

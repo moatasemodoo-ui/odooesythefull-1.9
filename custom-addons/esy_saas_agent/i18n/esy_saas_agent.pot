@@ -1,0 +1,148 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_saas_agent
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 17:26+0000\n"
+"PO-Revision-Date: 2026-11-26 17:26+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_saas_agent
+#: model:ir.model.fields,field_description:esy_saas_agent.field_esy_saas_guard__display_name
+#: model:ir.model.fields,field_description:esy_saas_agent.field_res_users__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: esy_saas_agent
+#: model:ir.model.fields,field_description:esy_saas_agent.field_esy_saas_guard__id
+#: model:ir.model.fields,field_description:esy_saas_agent.field_res_users__id
+msgid "ID"
+msgstr ""
+
+#. module: esy_saas_agent
+#: model:ir.model,name:esy_saas_agent.model_esy_saas_guard
+msgid "OdooESY SaaS tenant guard"
+msgstr ""
+
+#. module: esy_saas_agent
+#: model:ir.actions.server,name:esy_saas_agent.cron_saas_daily_ir_actions_server
+msgid "OdooESY SaaS: daily subscription check"
+msgstr ""
+
+#. module: esy_saas_agent
+#: model:ir.model,name:esy_saas_agent.model_res_users
+msgid "User"
+msgstr ""
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid "اشتراك OdooESY منتهٍ — بدأت فترة السماح (اطّلاع فقط)"
+msgstr ""
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"اشتراكك منتهٍ وأنت الآن في فترة السماح (للاطّلاع فقط). جدّد اشتراكك لاستعادة"
+" إمكانية الإدخال والتعديل."
+msgstr ""
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/readonly_guard.py:0
+msgid ""
+"النظام في وضع الاطّلاع فقط (فترة سماح بعد انتهاء الاشتراك). لا يمكن الإدخال "
+"أو التعديل حتى تجديد الاشتراك."
+msgstr ""
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"انتهى اشتراكك في نظام OdooESY. بياناتك محفوظة ولم تُحذف. جدّد اشتراكك "
+"لاستعادة الوصول: تواصل مع المزوّد."
+msgstr ""
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"انتهى اشتراككم بتاريخ %(date)s ودخل النظام فترة سماح مدتها %(grace)s أيام: "
+"يمكنكم الاطّلاع والطباعة والتصدير فقط، دون إدخال أو تعديل. جدّدوا الاشتراك "
+"قبل انتهاء فترة السماح حتى لا يتوقف الدخول."
+msgstr ""
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid "تنبيه: اشتراك OdooESY ينتهي بعد %(days)s يوم"
+msgstr ""
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"هذا الحساب موقوف مؤقتًا من مزوّد الخدمة. للاستفسار أو إعادة التفعيل تواصل مع"
+" المزوّد."
+msgstr ""
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"وصلت إلى الحد الأقصى لعدد المستخدمين في باقتك (%(limit)s مستخدمين). راسل "
+"المزوّد لترقية الباقة أو إضافة مستخدمين."
+msgstr ""
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"ينتهي اشتراككم في نظام OdooESY بتاريخ %(date)s (المتبقي %(days)s يوم). بعد "
+"الانتهاء تدخلون فترة سماح للاطّلاع فقط ثم يتوقف الدخول. بياناتكم محفوظة "
+"دائمًا. للتجديد تواصلوا مع المزوّد."
+msgstr ""
+
+#. module: esy_saas_agent
+#: model:res.groups,name:esy_saas_agent.group_company_manager
+msgid "Company Manager"
+msgstr ""
+
+#. module: esy_saas_agent
+#: model:ir.ui.menu,name:esy_saas_agent.menu_company_admin
+msgid "Company Administration"
+msgstr ""
+
+#. module: esy_saas_agent
+#: model:ir.ui.menu,name:esy_saas_agent.menu_company_users
+msgid "Company Users"
+msgstr ""
+
+#. module: esy_saas_agent
+#: code:addons/esy_saas_agent/models/package_guard.py:0
+msgid "تثبيت التطبيقات أو ترقيتها أو إزالتها من صلاحية صاحب النظام فقط. باقتك الحالية لا تشمل هذا الإجراء، تواصل مع مزوّد الخدمة."
+msgstr ""
+
+#. module: esy_saas_agent
+#: code:addons/esy_saas_agent/models/package_guard.py:0
+msgid "لا يمكنك منح صلاحية لا تملكها أنت. منح المجموعات خارج باقتك من صلاحية صاحب النظام فقط."
+msgstr ""
+
+#. module: esy_saas_agent
+#: code:addons/esy_saas_agent/models/package_guard.py:0
+msgid "لا يمكنك تعديل حساب صاحب النظام."
+msgstr ""
+
+#. module: esy_saas_agent
+#: code:addons/esy_saas_agent/models/package_guard.py:0
+msgid "تعديل المجموعات وقواعد الصلاحيات من صلاحية صاحب النظام فقط."
+msgstr ""

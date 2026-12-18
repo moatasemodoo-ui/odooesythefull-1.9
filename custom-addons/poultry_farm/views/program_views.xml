@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_poultry_program_list" model="ir.ui.view">
+        <field name="name">poultry.vaccination.program.list</field>
+        <field name="model">poultry.vaccination.program</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="flock_type"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_poultry_program_form" model="ir.ui.view">
+        <field name="name">poultry.vaccination.program.form</field>
+        <field name="model">poultry.vaccination.program</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="flock_type"/>
+                            <field name="company_id"
+                                   groups="base.group_multi_company"/>
+                        </group>
+                        <group>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Schedule" name="schedule">
+                            <field name="line_ids">
+                                <list editable="bottom">
+                                    <field name="age_days"/>
+                                    <field name="vaccine_name"/>
+                                    <field name="product_id"/>
+                                    <field name="route"/>
+                                    <field name="note"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_poultry_programs" model="ir.actions.act_window">
+        <field name="name">Vaccination Programs</field>
+        <field name="res_model">poultry.vaccination.program</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

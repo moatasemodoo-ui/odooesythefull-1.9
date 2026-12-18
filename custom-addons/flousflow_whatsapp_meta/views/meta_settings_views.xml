@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="res_config_settings_view_form_flousflow_meta" model="ir.ui.view">
+    <field name="name">res.config.settings.view.form.flousflow.meta</field>
+    <field name="model">res.config.settings</field>
+    <field name="inherit_id" ref="flousflow_whatsapp.res_config_settings_view_form_whatsapp"/>
+    <field name="arch" type="xml">
+      <xpath expr="//app[@name='flousflow_whatsapp']" position="inside">
+        <block title="Meta WhatsApp Cloud API">
+          <setting string="Meta App ID" help="The Meta Developer App ID used by the WhatsApp integration.">
+            <field name="whatsapp_meta_app_id"/>
+          </setting>
+          <setting string="Meta App Secret" help="Keep this secret private. It is used to verify Meta webhook signatures.">
+            <field name="whatsapp_meta_app_secret" password="True"/>
+          </setting>
+          <setting string="Webhook Verify Token" help="Create your own random string and enter the same value in Meta Webhooks configuration.">
+            <field name="whatsapp_meta_verify_token" password="True"/>
+          </setting>
+          <setting string="Embedded Signup Configuration ID" help="Required for customer self-onboarding after Meta approves the app as a Tech Provider.">
+            <field name="whatsapp_meta_configuration_id"/>
+          </setting>
+          <setting string="Graph API Version" help="Pinned Meta Graph API version. Current configured default is v26.0.">
+            <field name="whatsapp_meta_graph_version"/>
+          </setting>
+          <div class="text-muted">Webhook URL: /flousflow/whatsapp/meta/webhook</div>
+        </block>
+      </xpath>
+    </field>
+  </record>
+</odoo>

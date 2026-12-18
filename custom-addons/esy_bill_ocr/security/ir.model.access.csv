@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_esy_bill_ocr_document_invoice,esy.bill.ocr.document billing,model_esy_bill_ocr_document,account.group_account_invoice,1,1,1,0
+access_esy_bill_ocr_document_manager,esy.bill.ocr.document manager,model_esy_bill_ocr_document,account.group_account_manager,1,1,1,1
+access_esy_bill_ocr_line_invoice,esy.bill.ocr.line billing,model_esy_bill_ocr_line,account.group_account_invoice,1,1,1,1
+access_esy_bill_ocr_line_manager,esy.bill.ocr.line manager,model_esy_bill_ocr_line,account.group_account_manager,1,1,1,1

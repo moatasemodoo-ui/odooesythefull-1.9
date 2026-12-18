@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_poultry_root" name="إدارة المزرعة" sequence="35"
+              web_icon="poultry_farm,static/description/icon.png"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_dashboard" name="لوحة المؤشرات"
+              parent="menu_poultry_root" action="action_poultry_dashboard"
+              sequence="5"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_houses" name="العنابر"
+              parent="menu_poultry_root" action="action_poultry_houses"
+              sequence="10"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_flocks" name="الدفعات"
+              parent="menu_poultry_root" action="action_poultry_flocks"
+              sequence="20"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_logs" name="السجل اليومي"
+              parent="menu_poultry_root" action="action_poultry_daily_logs"
+              sequence="30"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_events_due" name="التحصينات المستحقة"
+              parent="menu_poultry_root" action="action_poultry_events_due"
+              sequence="40"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_weighings" name="الوزنات"
+              parent="menu_poultry_root" action="action_poultry_weighings"
+              sequence="50"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_forecast" name="توقّع العلف"
+              parent="menu_poultry_root" action="action_poultry_feed_forecast"
+              sequence="60"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_showroom" name="النقل إلى المعرض"
+              parent="menu_poultry_root"
+              action="action_poultry_showroom_transfers"
+              sequence="70"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_distributors" name="Distributors"
+              parent="menu_poultry_root"
+              action="action_poultry_distributors"
+              sequence="80"
+              groups="poultry_farm.group_poultry_user,base.group_system"/>
+    <menuitem id="menu_poultry_config" name="الإعدادات"
+              parent="menu_poultry_root" sequence="90"
+              groups="poultry_farm.group_poultry_manager,base.group_system"/>
+    <menuitem id="menu_poultry_settings" name="إعدادات الدواجن"
+              parent="menu_poultry_config" action="action_poultry_settings"
+              sequence="5"
+              groups="base.group_system"/>
+    <menuitem id="menu_poultry_programs" name="برامج التحصين"
+              parent="menu_poultry_config" action="action_poultry_programs"
+              sequence="10"
+              groups="poultry_farm.group_poultry_manager,base.group_system"/>
+    <menuitem id="menu_poultry_events_all" name="كل التحصينات"
+              parent="menu_poultry_config" action="action_poultry_events"
+              sequence="20"
+              groups="poultry_farm.group_poultry_manager,base.group_system"/>
+</odoo>

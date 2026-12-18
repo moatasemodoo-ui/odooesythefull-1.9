@@ -1,0 +1,43 @@
+<odoo>
+  <!-- Default time-off types. The approval / allocation behaviour is the
+       native hr.leave.type behaviour (hr_holidays); only the payroll
+       flag and code are Mohammed HR additions. -->
+  <!-- Odoo 19: requires_allocation / employee_requests are Boolean
+       fields. The old Selection strings are NOT parsed as booleans by
+       the data loader ("no" silently loaded as True, which made the
+       Unpaid type require an allocation); use eval= like the
+       mhr_deduct_from_salary fields below. -->
+  <record id="mhr_leave_type_annual" model="hr.leave.type">
+    <field name="name">إجازة سنوية</field>
+    <field name="requires_allocation" eval="True"/>
+    <field name="employee_requests" eval="True"/>
+    <field name="leave_validation_type">both</field>
+    <field name="allocation_validation_type">hr</field>
+    <field name="request_unit">day</field>
+    <field name="color">1</field>
+    <field name="mhr_payroll_code">ANNUAL</field>
+    <field name="mhr_deduct_from_salary" eval="False"/>
+  </record>
+  <record id="mhr_leave_type_sick" model="hr.leave.type">
+    <field name="name">إجازة مرضية</field>
+    <field name="requires_allocation" eval="True"/>
+    <field name="employee_requests" eval="True"/>
+    <field name="leave_validation_type">manager</field>
+    <field name="allocation_validation_type">hr</field>
+    <field name="request_unit">day</field>
+    <field name="color">2</field>
+    <field name="mhr_payroll_code">SICK</field>
+    <field name="mhr_deduct_from_salary" eval="False"/>
+  </record>
+  <record id="mhr_leave_type_unpaid" model="hr.leave.type">
+    <field name="name">إجازة بدون أجر</field>
+    <field name="requires_allocation" eval="False"/>
+    <field name="employee_requests" eval="True"/>
+    <field name="leave_validation_type">both</field>
+    <field name="allocation_validation_type">hr</field>
+    <field name="request_unit">day</field>
+    <field name="color">3</field>
+    <field name="mhr_payroll_code">UNPAID</field>
+    <field name="mhr_deduct_from_salary" eval="True"/>
+  </record>
+</odoo>

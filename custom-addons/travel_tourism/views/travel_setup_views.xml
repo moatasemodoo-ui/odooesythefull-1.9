@@ -1,0 +1,45 @@
+<odoo>
+    <record id="view_travel_service_type_list" model="ir.ui.view">
+        <field name="name">travel.service.type.list</field><field name="model">travel.service.type</field>
+        <field name="arch" type="xml"><list string="Service Types"><field name="sequence" widget="handle"/><field name="name"/><field name="code"/><field name="service_kind"/><field name="active"/></list></field>
+    </record>
+    <record id="view_travel_service_type_form" model="ir.ui.view">
+        <field name="name">travel.service.type.form</field><field name="model">travel.service.type</field>
+        <field name="arch" type="xml"><form string="Travel Service Type"><sheet><group><field name="name"/><field name="code"/><field name="service_kind"/><field name="sequence"/><field name="active"/></group><field name="description"/></sheet></form></field>
+    </record>
+    <record id="action_travel_service_type" model="ir.actions.act_window"><field name="name">Service Types</field><field name="res_model">travel.service.type</field><field name="view_mode">list,form</field></record>
+
+    <record id="view_travel_destination_list" model="ir.ui.view">
+        <field name="name">travel.destination.list</field><field name="model">travel.destination</field>
+        <field name="arch" type="xml"><list string="Destinations"><field name="name"/><field name="city"/><field name="country_id"/><field name="airport_code"/><field name="active"/></list></field>
+    </record>
+    <record id="view_travel_destination_form" model="ir.ui.view">
+        <field name="name">travel.destination.form</field><field name="model">travel.destination</field>
+        <field name="arch" type="xml"><form string="Destination"><sheet><group><group><field name="name"/><field name="city"/><field name="country_id"/></group><group><field name="airport_code"/><field name="timezone"/><field name="active"/></group></group><field name="notes"/></sheet></form></field>
+    </record>
+    <record id="action_travel_destination" model="ir.actions.act_window"><field name="name">Destinations</field><field name="res_model">travel.destination</field><field name="view_mode">list,form</field></record>
+
+    <record id="view_travel_booking_source_list" model="ir.ui.view">
+        <field name="name">travel.booking.source.list</field><field name="model">travel.booking.source</field>
+        <field name="arch" type="xml"><list string="Booking Sources"><field name="sequence" widget="handle"/><field name="name"/><field name="active"/></list></field>
+    </record>
+    <record id="view_travel_booking_source_form" model="ir.ui.view">
+        <field name="name">travel.booking.source.form</field><field name="model">travel.booking.source</field>
+        <field name="arch" type="xml"><form string="Booking Source"><sheet><group><field name="name"/><field name="sequence"/><field name="active"/><field name="company_id" groups="base.group_multi_company"/></group></sheet></form></field>
+    </record>
+    <record id="action_travel_booking_source" model="ir.actions.act_window"><field name="name">Booking Sources</field><field name="res_model">travel.booking.source</field><field name="view_mode">list,form</field></record>
+
+    <record id="view_travel_package_list" model="ir.ui.view">
+        <field name="name">travel.tour.package.list</field><field name="model">travel.tour.package</field>
+        <field name="arch" type="xml"><list string="Tour Packages" decoration-muted="state == 'closed'" decoration-success="state == 'published'"><field name="code"/><field name="name"/><field name="destination_id"/><field name="start_date"/><field name="end_date"/><field name="seats_available"/><field name="price_per_adult"/><field name="state" widget="badge"/></list></field>
+    </record>
+    <record id="view_travel_package_kanban" model="ir.ui.view">
+        <field name="name">travel.tour.package.kanban</field><field name="model">travel.tour.package</field>
+        <field name="arch" type="xml"><kanban default_group_by="state"><field name="name"/><field name="code"/><field name="destination_id"/><field name="start_date"/><field name="end_date"/><field name="price_per_adult"/><field name="currency_id"/><field name="seats_available"/><templates><t t-name="card"><div class="oe_kanban_global_click"><strong><field name="name"/></strong><div><field name="destination_id"/></div><div><field name="start_date"/> — <field name="end_date"/></div><div><field name="seats_available"/> seats available</div><div class="text-primary"><field name="price_per_adult" widget="monetary"/></div><footer><field name="code"/><field name="state" widget="badge"/></footer></div></t></templates></kanban></field>
+    </record>
+    <record id="view_travel_package_form" model="ir.ui.view">
+        <field name="name">travel.tour.package.form</field><field name="model">travel.tour.package</field>
+        <field name="arch" type="xml"><form string="Tour Package"><header><button name="action_publish" type="object" string="Publish" class="oe_highlight" invisible="state != 'draft'"/><button name="action_close" type="object" string="Close Package" invisible="state == 'closed'"/><field name="state" widget="statusbar" statusbar_visible="draft,published,full,closed"/></header><sheet><div class="oe_title"><label for="name"/><h1><field name="name"/></h1></div><group><group><field name="code"/><field name="destination_id"/><field name="supplier_id"/><field name="company_id" groups="base.group_multi_company"/></group><group><field name="start_date"/><field name="end_date"/><field name="duration_days" readonly="1"/><field name="capacity"/><field name="booked_seats" readonly="1"/><field name="seats_available" readonly="1"/></group></group><group><field name="currency_id"/><field name="price_per_adult"/><field name="price_per_child"/></group><notebook><page string="Package Details"><field name="includes"/><field name="excludes"/><field name="cancellation_terms"/></page><page string="Bookings"><field name="booking_ids" readonly="1"><list><field name="name"/><field name="partner_id"/><field name="departure_date"/><field name="state" widget="badge"/><field name="amount_untaxed"/></list></field></page><page string="Internal Notes"><field name="notes"/></page></notebook></sheet><chatter/></form></field>
+    </record>
+    <record id="action_travel_packages" model="ir.actions.act_window"><field name="name">Tour Packages</field><field name="res_model">travel.tour.package</field><field name="view_mode">kanban,list,form</field></record>
+</odoo>

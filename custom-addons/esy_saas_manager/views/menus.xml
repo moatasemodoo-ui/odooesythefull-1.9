@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_saas_root" name="SaaS Manager"
+              groups="esy_saas_manager.group_saas_admin"
+              web_icon="esy_saas_manager,static/description/icon.png"
+              sequence="95"/>
+    <menuitem id="menu_saas_tenants" name="Tenants"
+              parent="menu_saas_root" action="action_tenant"
+              groups="esy_saas_manager.group_saas_admin" sequence="10"/>
+    <menuitem id="menu_saas_sectors" name="Sector add-ons"
+              parent="menu_saas_root" action="action_sector"
+              groups="esy_saas_manager.group_saas_admin" sequence="15"/>
+    <menuitem id="menu_saas_packages" name="Packages"
+              parent="menu_saas_root" action="action_package"
+              groups="esy_saas_manager.group_saas_admin" sequence="20"/>
+    <menuitem id="menu_saas_operations" name="Operations"
+              parent="menu_saas_root" action="action_operation"
+              groups="esy_saas_manager.group_saas_admin" sequence="30"/>
+</odoo>

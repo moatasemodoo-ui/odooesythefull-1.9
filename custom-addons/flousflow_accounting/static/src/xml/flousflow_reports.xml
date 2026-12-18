@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="flousflow_accounting.FlousflowEnterpriseReports" owl="1">
+        <div class="o_flousflow_owl">
+
+            <div class="ff-report-header">
+                <div>
+                    <h2>FlousFlow Enterprise Reports</h2>
+                    <p>Financial Reporting &amp; Analysis</p>
+                </div>
+
+                <div class="ff-report-actions">
+                    <button class="btn btn-primary"
+                            t-on-click="generate"
+                            t-att-disabled="state.loading">
+                        <i class="fa fa-refresh me-1"/> Generate
+                    </button>
+
+                    <button class="btn btn-secondary"
+                            t-on-click="printReport"
+                            t-att-disabled="!state.reportId">
+                        <i class="fa fa-file-pdf-o me-1"/> PDF
+                    </button>
+
+                    <button class="btn btn-secondary"
+                            t-on-click="exportExcel"
+                            t-att-disabled="!state.reportId">
+                        <i class="fa fa-file-excel-o me-1"/> Excel
+                    </button>
+                </div>
+            </div>
+
+            <div class="ff-report-filters">
+
+                <div class="ff-filter-field">
+                    <label>Report Type</label>
+                    <select class="form-select" t-model="state.reportType">
+                        <option value="profit_loss">Profit &amp; Loss</option>
+                        <option value="balance_sheet">Balance Sheet</option>
+                        <option value="cash_flow">Cash Flow Statement</option>
+                        <option value="trial_balance">Trial Balance</option>
+                        <option value="general_ledger">General Ledger</option>
+                        <option value="journal_audit">Journal Audit</option>
+                        <option value="tax_report">Tax Report</option>
+                        <option value="partner_ledger">Partner Ledger</option>
+                        <option value="customer_statement">Customer Statement</option>
+                        <option value="vendor_statement">Vendor Statement</option>
+                        <option value="account_statement">Account Statement</option>
+                        <option value="executive_summary">Executive Summary</option>
+                        <option value="aged_receivable">Aged Receivable</option>
+                        <option value="aged_payable">Aged Payable</option>
+                    </select>
+                </div>
+
+                <div class="ff-filter-field">
+                    <label>From Date</label>
+                    <input type="date" class="form-control"
+                           t-model="state.dateFrom"/>
+                </div>
+
+                <div class="ff-filter-field">
+                    <label>To Date</label>
+                    <input type="date" class="form-control"
+                           t-model="state.dateTo"/>
+                </div>
+
+                <div class="ff-filter-field">
+                    <label>Comparison</label>
+                    <select class="form-select" t-model="state.comparisonMode">
+                        <option value="none">No Comparison</option>
+                        <option value="previous_period">Previous Period</option>
+                        <option value="previous_year">Previous Year</option>
+                    </select>
+                </div>
+
+                <div class="ff-filter-field">
+                    <label>Entries</label>
+                    <select class="form-select" t-model="state.targetMove">
+                        <option value="posted">Posted Entries</option>
+                        <option value="all">All Entries</option>
+                    </select>
+                </div>
+
+                <div class="ff-filter-field">
+                    <label>Details</label>
+                    <select class="form-select" t-model="state.displayMode">
+                        <option value="expanded">Expanded</option>
+                        <option value="collapsed">Collapsed</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div t-if="state.loading" class="ff-report-loading">
+                <i class="fa fa-spinner fa-spin me-2"/>
+                Generating financial report...
+            </div>
+
+            <div t-if="!state.loading" class="ff-report-table-wrap">
+                <table class="table ff-report-table">
+                    <thead>
+                        <tr>
+                            <th>Account / Description</th>
+                            <th>Code</th>
+                            <th>Date</th>
+                            <th>Entry</th>
+                            <th class="text-end">Debit</th>
+                            <th class="text-end">Credit</th>
+                            <th class="text-end">Balance</th>
+                            <th class="text-end">Comparison</th>
+                            <th class="text-end">Variance</th>
+                            <th class="text-center">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr t-if="!state.lines.length">
+                            <td colspan="10" class="text-center ff-empty">
+                                No report lines. Select filters and generate a report.
+                            </td>
+                        </tr>
+
+                        <tr t-foreach="state.lines" t-as="line" t-key="line.id"
+                            t-att-class="(line.is_total ? 'ff-total-row ' : '') + (line.is_section ? 'ff-section-row' : '')">
+
+                            <td>
+                                <span t-att-style="'padding-left:' + ((line.level || 0) * 16) + 'px'">
+                                    <t t-esc="line.name || ''"/>
+                                </span>
+                            </td>
+
+                            <td><t t-esc="line.code || ''"/></td>
+                            <td><t t-esc="line.date || ''"/></td>
+                            <td><t t-esc="line.move_name || ''"/></td>
+
+                            <td class="text-end">
+                                <t t-esc="formatAmount(line.debit)"/>
+                            </td>
+                            <td class="text-end">
+                                <t t-esc="formatAmount(line.credit)"/>
+                            </td>
+                            <td class="text-end">
+                                <t t-esc="formatAmount(line.balance)"/>
+                            </td>
+                            <td class="text-end">
+                                <t t-esc="formatAmount(line.comparison_balance)"/>
+                            </td>
+                            <td class="text-end">
+                                <t t-esc="formatAmount(line.variance)"/>
+                            </td>
+
+                            <td class="text-center text-nowrap">
+                                <button t-if="line.move_id"
+                                        class="btn btn-link btn-sm"
+                                        t-att-title="openMoveTitle()"
+                                        t-on-click="() => openMove(line)">
+                                    <i class="fa fa-external-link"/>
+                                </button>
+
+                                <button t-else=""
+                                        class="btn btn-link btn-sm"
+                                        t-att-title="openEntriesTitle()"
+                                        t-on-click="() => openEntries(line)">
+                                    <i class="fa fa-list"/>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="ff-report-footer">
+                <span><t t-esc="state.lines.length"/> report lines</span>
+                <span>FlousFlow Accounting</span>
+            </div>
+
+        </div>
+    </t>
+
+</templates>

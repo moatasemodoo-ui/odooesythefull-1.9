@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Stock receipt: the expiration date (core product_expiry field,
+         Arabic label «تاريخ الانتهاء») is shown and required only for
+         products flagged as having an expiry date; on an incoming
+         receipt of any other product it is hidden. The lot name is
+         likewise required for flagged products when the receipt
+         creates new lots. Server-side enforcement lives in
+         stock.picking._check_supermarket_expiry_required. -->
+
+    <!-- Detailed operations (العمليات التفصيلية) -->
+    <record id="view_move_line_detailed_receipt_expiry" model="ir.ui.view">
+        <field name="name">stock.move.line.detailed.receipt.expiry</field>
+        <field name="model">stock.move.line</field>
+        <field name="inherit_id"
+               ref="stock.view_stock_move_line_detailed_operation_tree"/>
+        <field name="priority">32</field>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='lot_name']" position="after">
+                <field name="supermarket_expiry_required"
+                       column_invisible="True"/>
+                <field name="picking_type_use_create_lots"
+                       column_invisible="True"/>
+            </xpath>
+            <xpath expr="//field[@name='lot_name']" position="attributes">
+                <attribute name="required">supermarket_expiry_required and picking_code == 'incoming' and picking_type_use_create_lots and not lot_id and state not in ('done', 'cancel')</attribute>
+            </xpath>
+            <xpath expr="//field[@name='expiration_date']"
+                   position="attributes">
+                <attribute name="required">supermarket_expiry_required and picking_code == 'incoming' and not picking_type_use_existing_lots and state not in ('done', 'cancel')</attribute>
+                <attribute name="invisible">tracking == 'none' or (picking_code == 'incoming' and not supermarket_expiry_required)</attribute>
+            </xpath>
+            <xpath expr="//field[@name='removal_date']"
+                   position="attributes">
+                <attribute name="invisible">tracking == 'none' or (picking_code == 'incoming' and not supermarket_expiry_required)</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Inline operations inside the picking form. Core already hides
+         the expiration column unless the move's product uses
+         expiration dates (column_invisible on parent), which the
+         supermarket flag now switches on; here it becomes required
+         for flagged products on incoming receipts. -->
+    <record id="view_move_line_operation_receipt_expiry" model="ir.ui.view">
+        <field name="name">stock.move.line.operation.receipt.expiry</field>
+        <field name="model">stock.move.line</field>
+        <field name="inherit_id"
+               ref="stock.view_stock_move_line_operation_tree"/>
+        <field name="priority">32</field>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='lot_name']" position="after">
+                <field name="supermarket_expiry_required"
+                       column_invisible="True"/>
+                <field name="picking_type_use_create_lots"
+                       column_invisible="True"/>
+                <field name="picking_type_use_existing_lots"
+                       column_invisible="True"/>
+            </xpath>
+            <xpath expr="//field[@name='lot_name']" position="attributes">
+                <attribute name="required">supermarket_expiry_required and picking_code == 'incoming' and picking_type_use_create_lots and not lot_id and state not in ('done', 'cancel')</attribute>
+            </xpath>
+            <xpath expr="//field[@name='expiration_date']"
+                   position="attributes">
+                <attribute name="required">supermarket_expiry_required and picking_code == 'incoming' and not picking_type_use_existing_lots and state not in ('done', 'cancel')</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,19 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_waste_user,supermarket.waste.record user,model_supermarket_waste_record,group_supermarket_user,1,1,1,0
+access_waste_manager,supermarket.waste.record manager,model_supermarket_waste_record,group_supermarket_manager,1,1,1,1
+access_waste_system,supermarket.waste.record system,model_supermarket_waste_record,base.group_system,1,1,1,1
+access_dashboard_user,supermarket.dashboard user,model_supermarket_dashboard,group_supermarket_user,1,1,1,0
+access_dashboard_manager,supermarket.dashboard manager,model_supermarket_dashboard,group_supermarket_manager,1,1,1,0
+access_dashboard_system,supermarket.dashboard system,model_supermarket_dashboard,base.group_system,1,1,1,0
+access_reminder_user,supermarket.debt.reminder user,model_supermarket_debt_reminder,group_supermarket_user,1,1,1,0
+access_reminder_manager,supermarket.debt.reminder manager,model_supermarket_debt_reminder,group_supermarket_manager,1,1,1,0
+access_reminder_system,supermarket.debt.reminder system,model_supermarket_debt_reminder,base.group_system,1,1,1,0
+access_pin_set_manager,supermarket.pin.set manager,model_supermarket_pin_set,group_supermarket_manager,1,1,1,0
+access_pin_set_system,supermarket.pin.set system,model_supermarket_pin_set,base.group_system,1,1,1,0
+access_pin_verify_user,supermarket.pin.verify user,model_supermarket_pin_verify,group_supermarket_user,1,1,1,0
+access_pin_verify_manager,supermarket.pin.verify manager,model_supermarket_pin_verify,group_supermarket_manager,1,1,1,0
+access_pin_verify_system,supermarket.pin.verify system,model_supermarket_pin_verify,base.group_system,1,1,1,0
+access_price_update_manager,supermarket.price.update manager,model_supermarket_price_update,group_supermarket_manager,1,1,1,0
+access_price_update_system,supermarket.price.update system,model_supermarket_price_update,base.group_system,1,1,1,0
+access_price_update_line_manager,supermarket.price.update.line manager,model_supermarket_price_update_line,group_supermarket_manager,1,1,1,0
+access_price_update_line_system,supermarket.price.update.line system,model_supermarket_price_update_line,base.group_system,1,1,1,0

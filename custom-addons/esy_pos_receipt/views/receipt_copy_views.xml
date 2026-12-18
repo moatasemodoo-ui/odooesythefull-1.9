@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_pos_receipt_copy_list" model="ir.ui.view">
+        <field name="name">esy.pos.receipt.copy.list</field>
+        <field name="model">esy.pos.receipt.copy</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/>
+                <field name="active" widget="boolean_toggle"/>
+                <field name="config_id"/>
+                <field name="name"/>
+                <field name="copy_type"/>
+                <field name="section_id"/>
+                <field name="design"/>
+                <field name="template_style"/>
+                <field name="paper_width"/>
+                <field name="copies"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_pos_receipt_copy_form" model="ir.ui.view">
+        <field name="name">esy.pos.receipt.copy.form</field>
+        <field name="model">esy.pos.receipt.copy</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group string="Copy">
+                        <group>
+                            <field name="config_id"/>
+                            <field name="name"/>
+                            <field name="copy_type"/>
+                            <field name="section_id" invisible="copy_type != 'section'" required="copy_type == 'section'"/>
+                        </group>
+                        <group>
+                            <field name="design"/>
+                            <field name="copies"/>
+                            <field name="sequence"/>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <group string="Receipt Design">
+                        <group>
+                            <field name="template_style" widget="radio"/>
+                            <field name="font_family"/>
+                            <field name="font_size" widget="radio"/>
+                            <field name="paper_width" widget="radio"/>
+                        </group>
+                        <group>
+                            <field name="header_color" widget="color"/>
+                            <field name="text_color" widget="color"/>
+                            <field name="accent_color" widget="color"/>
+                        </group>
+                    </group>
+                    <group string="Header and Footer">
+                        <group>
+                            <field name="show_logo"/>
+                            <field name="show_tax"/>
+                            <field name="show_payments"/>
+                        </group>
+                        <group>
+                            <field name="header_text"/>
+                            <field name="footer_text"/>
+                        </group>
+                    </group>
+                    <group string="Live Preview">
+                        <field name="design_preview" widget="esy_receipt_preview"
+                               nolabel="1" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_pos_receipt_copy" model="ir.actions.act_window">
+        <field name="name">Receipt Copies</field>
+        <field name="res_model">esy.pos.receipt.copy</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_esy_pos_receipt_copy" name="Receipt Copies"
+        parent="point_of_sale.menu_point_config_product"
+        action="action_esy_pos_receipt_copy" sequence="10"
+        groups="point_of_sale.group_pos_manager"/>
+</odoo>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_supermarket" model="ir.module.category">
+        <field name="name">Supermarket Management</field>
+        <field name="sequence">26</field>
+    </record>
+
+    <record id="privilege_supermarket" model="res.groups.privilege">
+        <field name="name">Supermarket</field>
+        <field name="category_id" ref="module_category_supermarket"/>
+    </record>
+
+    <record id="group_supermarket_user" model="res.groups">
+        <field name="name">Supermarket User</field>
+        <field name="privilege_id" ref="privilege_supermarket"/>
+        <field name="comment">Daily supermarket work: dashboard, products and shelves, expiry board, waste entry.</field>
+    </record>
+
+    <record id="group_supermarket_manager" model="res.groups">
+        <field name="name">Supermarket Manager</field>
+        <field name="privilege_id" ref="privilege_supermarket"/>
+        <field name="implied_ids" eval="[(4, ref('group_supermarket_user'))]"/>
+        <field name="comment">Full supermarket management: waste approval, replenishment and purchase suggestions, price labels.</field>
+    </record>
+
+    <!-- Full-mode group: advanced supermarket menus are restricted to
+         this group (plus system administrators). The store profile on
+         the company grants/revokes it for all supermarket users:
+         Supermarket profile = granted, Grocery (Baqala) profile =
+         revoked, so a small grocery only sees the simple menu set
+         over exactly the same data. -->
+    <record id="group_supermarket_full" model="res.groups">
+        <field name="name">Supermarket Full Mode</field>
+        <field name="privilege_id" ref="privilege_supermarket"/>
+        <field name="comment">Assigned automatically by the store profile (Supermarket mode). Revoked in Grocery (Baqala) mode.</field>
+    </record>
+</odoo>

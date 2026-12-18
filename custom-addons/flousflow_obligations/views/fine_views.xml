@@ -1,0 +1,28 @@
+<odoo>
+  <record id="view_flousflow_fine_list" model="ir.ui.view">
+    <field name="name">flousflow.obligation.fine.list</field><field name="model">flousflow.obligation.fine</field>
+    <field name="arch" type="xml"><list decoration-success="state == 'approved'" decoration-muted="state == 'rejected'">
+      <field name="name"/><field name="obligation_id"/><field name="company_id" groups="base.group_multi_company"/>
+      <field name="fine_date"/><field name="amount"/><field name="authority_reference"/><field name="state"/>
+    </list></field>
+  </record>
+  <record id="view_flousflow_fine_form" model="ir.ui.view">
+    <field name="name">flousflow.obligation.fine.form</field><field name="model">flousflow.obligation.fine</field>
+    <field name="arch" type="xml"><form>
+      <header><button name="action_approve" type="object" string="Approve Fine" class="btn-primary" groups="flousflow_obligations.group_flousflow_obligation_manager" invisible="state != 'draft'"/>
+        <button name="action_reject" type="object" string="Reject" groups="flousflow_obligations.group_flousflow_obligation_manager" invisible="state != 'draft'"/>
+        <field name="state" widget="statusbar" statusbar_visible="draft,approved,rejected"/></header>
+      <sheet><group><group><field name="name"/><field name="obligation_id"/><field name="company_id" groups="base.group_multi_company"/></group>
+        <group><field name="fine_date"/><field name="amount"/><field name="currency_id" invisible="1"/><field name="authority_reference"/></group></group>
+        <field name="reason"/><group invisible="state != 'approved'"><field name="approved_by"/><field name="approved_date"/></group>
+      </sheet><chatter/>
+    </form></field>
+  </record>
+  <record id="action_flousflow_fines" model="ir.actions.act_window"><field name="name">Fines</field>
+    <field name="res_model">flousflow.obligation.fine</field><field name="view_mode">list,form</field></record>
+  <record id="view_flousflow_payment_form" model="ir.ui.view">
+    <field name="name">flousflow.obligation.payment.form</field><field name="model">flousflow.obligation.payment</field>
+    <field name="arch" type="xml"><form><group><field name="obligation_id"/><field name="payment_date"/><field name="amount"/>
+      <field name="currency_id" invisible="1"/><field name="reference"/><field name="note"/></group></form></field>
+  </record>
+</odoo>

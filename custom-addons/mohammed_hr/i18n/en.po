@@ -1,0 +1,907 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#   * mohammed_hr
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mohammed_hr 19.0.3.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: mohammed_hr
+msgid "أرصدة الإجازات"
+msgstr "Leave Balances"
+
+#. module: mohammed_hr
+msgid "أضف بنود التقييم قبل الإرسال."
+msgstr "Add evaluation lines before submitting."
+
+#. module: mohammed_hr
+msgid "أنواع الإجازات"
+msgstr "Leave Types"
+
+#. module: mohammed_hr
+msgid "إجازة بدون أجر"
+msgstr "Unpaid Leave"
+
+#. module: mohammed_hr
+msgid "إجازة سنوية"
+msgstr "Annual Leave"
+
+#. module: mohammed_hr
+msgid "إجازة مرضية"
+msgstr "Sick Leave"
+
+#. module: mohammed_hr
+msgid "إرسال للتقييم"
+msgstr "Submit for Evaluation"
+
+#. module: mohammed_hr
+msgid "إعادة كمسودة"
+msgstr "Reset to Draft"
+
+#. module: mohammed_hr
+msgid "إلغاء"
+msgstr "Cancel"
+
+#. module: mohammed_hr
+msgid "اعتماد"
+msgstr "Validate"
+
+#. module: mohammed_hr
+msgid "الإجازات"
+msgstr "Time Off"
+
+#. module: mohammed_hr
+msgid "الإعدادات"
+msgstr "Settings"
+
+#. module: mohammed_hr
+msgid "إعدادات الحسابات"
+msgstr "Accounting Settings"
+
+#. module: mohammed_hr
+msgid "البدلات الشهرية"
+msgstr "Monthly Allowances"
+
+#. module: mohammed_hr
+msgid "التقدير"
+msgstr "Grade"
+
+#. module: mohammed_hr
+msgid "التقييم"
+msgstr "Evaluation"
+
+#. module: mohammed_hr
+msgid "التقييمات"
+msgstr "Evaluations"
+
+#. module: mohammed_hr
+msgid "التقارير"
+msgstr "Reports"
+
+#. module: mohammed_hr
+msgid "الحالة"
+msgstr "Status"
+
+#. module: mohammed_hr
+msgid "الحضور"
+msgstr "Attendance"
+
+#. module: mohammed_hr
+msgid "الحضور والإجازات والتقييم"
+msgstr "Attendance, Time Off & Evaluation"
+
+#. module: mohammed_hr
+msgid "الدرجة (0-5)"
+msgstr "Score (0-5)"
+
+#. module: mohammed_hr
+msgid "الدرجة الإجمالية (0-5)"
+msgstr "Total Score (0-5)"
+
+#. module: mohammed_hr
+msgid "الدرجة يجب أن تكون بين 0 و 5."
+msgstr "Score must be between 0 and 5."
+
+#. module: mohammed_hr
+msgid "الراتب الشهري"
+msgstr "Monthly Wage"
+
+#. module: mohammed_hr
+msgid "الرصيد المتبقي (أيام)"
+msgstr "Remaining Balance (days)"
+
+#. module: mohammed_hr
+msgid "الرواتب"
+msgstr "Payroll"
+
+#. module: mohammed_hr
+msgid "الرواتب والسلف"
+msgstr "Payroll & Advances"
+
+#. module: mohammed_hr
+msgid "الساعات المتوقعة حسب التقويم"
+msgstr "Expected Hours (Calendar)"
+
+#. module: mohammed_hr
+msgid "السلف"
+msgstr "Advances"
+
+#. module: mohammed_hr
+msgid "الشركة"
+msgstr "Company"
+
+#. module: mohammed_hr
+msgid "المقيّم"
+msgstr "Evaluator"
+
+#. module: mohammed_hr
+msgid "المكافآت والجزاءات"
+msgstr "Rewards & Penalties"
+
+#. module: mohammed_hr
+msgid "الملاحظات"
+msgstr "Notes"
+
+#. module: mohammed_hr
+msgid "الموظف"
+msgstr "Employee"
+
+#. module: mohammed_hr
+msgid "الموظفون"
+msgstr "Employees"
+
+#. module: mohammed_hr
+msgid "الهدف / المعيار"
+msgstr "Goal / Criterion"
+
+#. module: mohammed_hr
+msgid "الهدف المطلوب"
+msgstr "Target"
+
+#. module: mohammed_hr
+msgid "الوزن (%)"
+msgstr "Weight (%)"
+
+#. module: mohammed_hr
+msgid "الوزن يجب أن يكون بين 0 و 100."
+msgstr "Weight must be between 0 and 100."
+
+#. module: mohammed_hr
+msgid "بنود التقييم"
+msgstr "Evaluation Lines"
+
+#. module: mohammed_hr
+msgid "تاريخ النهاية يجب أن يكون بعد تاريخ البداية."
+msgstr "End date must be after start date."
+
+#. module: mohammed_hr
+msgid "تجميع"
+msgstr "Group By"
+
+#. module: mohammed_hr
+msgid "تخصم من الراتب"
+msgstr "Deduct from Salary"
+
+#. module: mohammed_hr
+msgid "تسجيل دخول / خروج"
+msgstr "Check In / Out"
+
+#. module: mohammed_hr
+msgid "تعليق"
+msgstr "Comment"
+
+#. module: mohammed_hr
+msgid "تقرير الرواتب"
+msgstr "Payroll Report"
+
+#. module: mohammed_hr
+msgid "تقرير السلف والأرصدة"
+msgstr "Advances & Balances Report"
+
+#. module: mohammed_hr
+msgid "تقرير المكافآت والجزاءات"
+msgstr "Rewards & Penalties Report"
+
+#. module: mohammed_hr
+msgid "تقرير تسليم الرواتب"
+msgstr "Salary Payment Report"
+
+#. module: mohammed_hr
+msgid "تقييم"
+msgstr "Evaluation"
+
+#. module: mohammed_hr
+msgid "تقييمات الموظفين"
+msgstr "Employee Evaluations"
+
+#. module: mohammed_hr
+msgid "تم تسجيل الخروج لهذا السجل مسبقاً."
+msgstr "This record was already checked out."
+
+#. module: mohammed_hr
+msgid "جديد"
+msgstr "New"
+
+#. module: mohammed_hr
+msgid "جيد"
+msgstr "Good"
+
+#. module: mohammed_hr
+msgid "جيد جداً"
+msgstr "Very Good"
+
+#. module: mohammed_hr
+msgid "حدد المقيّم قبل الإرسال."
+msgstr "Select an evaluator before submitting."
+
+#. module: mohammed_hr
+msgid "دقائق التأخير"
+msgstr "Late Minutes"
+
+#. module: mohammed_hr
+msgid "رمز الرواتب"
+msgstr "Payroll Code"
+
+#. module: mohammed_hr
+msgid "سلف الموظفين"
+msgstr "Employee Advances"
+
+#. module: mohammed_hr
+msgid "طلبات الإجازة"
+msgstr "Leave Requests"
+
+#. module: mohammed_hr
+msgid "ضعيف"
+msgstr "Weak"
+
+#. module: mohammed_hr
+msgid "كشوف الرواتب"
+msgstr "Payslips"
+
+#. module: mohammed_hr
+msgid "لا يمكن إلغاء تقييم معتمد؛ أعد فتحه كمسودة أولاً إن لزم."
+msgstr "A validated evaluation cannot be cancelled; reset it to draft first if needed."
+
+#. module: mohammed_hr
+msgid "لوحة التحكم"
+msgstr "Dashboard"
+
+#. module: mohammed_hr
+msgid "مجموع أوزان بنود التقييم لا يجوز أن يتجاوز 100."
+msgstr "Total weight of evaluation lines must not exceed 100."
+
+#. module: mohammed_hr
+msgid "مرسل للتقييم"
+msgstr "Submitted for Evaluation"
+
+#. module: mohammed_hr
+msgid "مسودة"
+msgstr "Draft"
+
+#. module: mohammed_hr
+msgid "مسير الرواتب"
+msgstr "Payroll Batch"
+
+#. module: mohammed_hr
+msgid "مسيرات الرواتب"
+msgstr "Payroll Batches"
+
+#. module: mohammed_hr
+msgid "معتمد"
+msgstr "Validated"
+
+#. module: mohammed_hr
+msgid "مقبول"
+msgstr "Acceptable"
+
+#. module: mohammed_hr
+msgid "ملاحظات"
+msgstr "Notes"
+
+#. module: mohammed_hr
+msgid "ملاحظة"
+msgstr "Note"
+
+#. module: mohammed_hr
+msgid "ملغى"
+msgstr "Cancelled"
+
+#. module: mohammed_hr
+msgid "ممتاز"
+msgstr "Excellent"
+
+#. module: mohammed_hr
+msgid "من تاريخ"
+msgstr "From Date"
+
+#. module: mohammed_hr
+msgid "إلى تاريخ"
+msgstr "To Date"
+
+#. module: mohammed_hr
+msgid "نقاط التحسين"
+msgstr "Improvement Points"
+
+#. module: mohammed_hr
+msgid "نقاط القوة"
+msgstr "Strengths"
+
+#. module: mohammed_hr
+msgid "وقت الخروج يجب أن يكون بعد وقت الدخول."
+msgstr "Check-out time must be after check-in time."
+
+#. module: mohammed_hr
+msgid "يوجد تسجيل دخول مفتوح لهذا الموظف؛ سجّل الخروج أولاً."
+msgstr "This employee already has an open check-in; check out first."
+
+#. module: mohammed_hr
+msgid "مدير الموظف المباشر افتراضياً، ويمكن تغييره."
+msgstr "The employee's direct manager by default; can be changed."
+
+#. module: mohammed_hr
+msgid "مجموع ساعات العمل في تقويم الموظف ليوم الدخول. صفر في أيام العطل الأسبوعية أو عند غياب التقويم."
+msgstr "Total working hours in the employee's calendar for the check-in day. Zero on weekends or when there is no calendar."
+
+#. module: mohammed_hr
+msgid "الفرق بين وقت الدخول الفعلي وأول وقت عمل في تقويم الموظف لذلك اليوم، بالدقائق. صفر عند الحضور في الوقت أو قبله."
+msgstr "Difference in minutes between the actual check-in time and the first working hour in the employee's calendar for that day. Zero when on time or early."
+
+#. module: mohammed_hr
+msgid "عند تفعيلها تعتبر أيام هذا النوع من الإجازات غير مدفوعة الأجر، ويُرجع إليها عند احتساب الرواتب."
+msgstr "When enabled, days of this leave type are unpaid, and payroll computation refers to this flag."
+
+#. module: mohammed_hr
+msgid "رمز مختصر لهذا النوع يستخدم عند ربط الإجازات بكشوف الرواتب، مثال: ANNUAL."
+msgstr "Short code for this type, used when linking leaves to payslips, e.g. ANNUAL."
+
+#. module: mohammed_hr
+msgid "أيام الرصيد المعتمد لهذا الموظف في هذا النوع مطروحاً منها الإجازات المعتمدة. في طلب مسودة يظهر الرصيد المتاح قبل هذا الطلب، وفي طلب معتمد يظهر الرصيد بعد خصم هذا الطلب."
+msgstr "Validated allocated days for this employee in this type, minus validated leaves. On a draft request it shows the balance available before this request; on a validated request it shows the balance after deducting it."
+
+#. module: mohammed_hr
+msgid "المتوسط المرجح لدرجات البنود حسب أوزانها. صفر عند غياب البنود أو غياب الأوزان."
+msgstr "Weighted average of line scores by their weights. Zero when there are no lines or no weights."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "<strong>الفترة:</strong>"
+msgstr "<strong>Period:</strong>"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "<strong>الموظف:</strong>"
+msgstr "<strong>Employee:</strong>"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "<strong>رقم الكشف:</strong>"
+msgstr "<strong>Payslip Number:</strong>"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أدخل عدد الأيام أو الساعات."
+msgstr "Enter the number of days or hours."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أدخل مبلغاً وعدداً صحيحاً للأقساط."
+msgstr "Enter an amount and a valid number of instalments."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أقساط السلف"
+msgstr "Loan Instalments"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أكمل إعداد حساب مصروف الرواتب، الرواتب المستحقة، السلف، ودفتر اليومية في إعدادات الشركة."
+msgstr "Complete the setup of the salary expense account, accrued salaries, advances, and journal in the company settings."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أنشئ كشوف الرواتب أولاً."
+msgstr "Create the payslips first."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أيام الإجازة بدون أجر"
+msgstr "Unpaid Leave Days"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أيام التأخير"
+msgstr "Late Days"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أيام التأخير / مجموع دقائق التأخير"
+msgstr "Late Days / Total Late Minutes"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أيام الحضور"
+msgstr "Attendance Days"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أيام العمل المتوقعة حسب تقويم الموظف خلال الفترة ناقص أيام الحضور. صفر عند غياب التقويم."
+msgstr "Expected working days per the employee calendar during the period minus attendance days. Zero when there is no calendar."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أيام الغياب (حسب الحضور)"
+msgstr "Absence Days (per Attendance)"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "أيام)"
+msgstr "day(s))"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "إجازات بدون أجر المحتسبة"
+msgstr "Counted Unpaid Leaves"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "إجمالي المستحق"
+msgstr "Total Entitlement"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "إجمالي صافي كشوف الرواتب"
+msgstr "Total Net Payslips"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "إغلاق"
+msgstr "Close"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "إنشاء كشوف الموظفين"
+msgstr "Create Employee Payslips"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "اعتماد المسير"
+msgstr "Confirm Batch"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "اعتماد وإنشاء الأقساط"
+msgstr "Confirm and Create Instalments"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "اعتماد وإنشاء القيد"
+msgstr "Confirm and Create Entry"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الإجازات المعتمدة بدون أجر التي احتُسب خصمها في هذا الكشف."
+msgstr "Approved unpaid leaves whose deduction was counted in this payslip."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الإجازات بدون أجر والحضور"
+msgstr "Unpaid Leaves and Attendance"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "البدلات"
+msgstr "Allowances"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "البيان"
+msgstr "Description"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "التسليم والقيود"
+msgstr "Delivery and Entries"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "التفاصيل"
+msgstr "Details"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الجزاءات المالية"
+msgstr "Financial Penalties"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الجزاءات والخصومات"
+msgstr "Penalties and Deductions"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الجزاءات والمكافآت"
+msgstr "Penalties and Rewards"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الراتب الأساسي"
+msgstr "Basic Salary"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الراتب الشهري / 30 × أيام الإجازة بدون أجر. يُخصم من صافي الراتب."
+msgstr "Monthly salary / 30 × unpaid leave days. Deducted from the net salary."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "عند تفعيله يُحتسب خصم الإجازة بدون أجر في هذا الكشف (الراتب الشهري / 30 × الأيام) للإجازات من الأنواع المفعّل فيها «تخصم من الراتب». عند إيقافه لا يُطبَّق أي خصم في هذا الكشف."
+msgstr "When enabled, the unpaid leave deduction is computed in this payslip (monthly salary / 30 × days) for leaves of types with “Deduct from Salary” enabled. When disabled, no deduction is applied in this payslip."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "ملاحظة: لم يُطبَّق خصم الإجازة بدون أجر في هذا الكشف باختيار المستخدم."
+msgstr "Note: the unpaid leave deduction was not applied to this payslip by user choice."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الرواتب حسب الشهر"
+msgstr "Payroll by Month"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "القسط الشهري"
+msgstr "Monthly Instalment"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "المبلغ"
+msgstr "Amount"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "المكافآت"
+msgstr "Rewards"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الموظفون النشطون"
+msgstr "Active Employees"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "الوصول السريع"
+msgstr "Quick Access"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "بانتظار التسليم"
+msgstr "Pending Delivery"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "بتاريخ"
+msgstr "on"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تأكيد تسليم الراتب"
+msgstr "Confirm Salary Delivery"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تحديث البيانات"
+msgstr "Refresh Data"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تحليل الرواتب"
+msgstr "Payroll Analysis"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تحليل السلف"
+msgstr "Advances Analysis"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تحليل المكافآت والجزاءات"
+msgstr "Rewards and Penalties Analysis"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تسليم الرواتب"
+msgstr "Salary Delivery"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تسليم راتب: %s"
+msgstr "Salary delivery: %s"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تم التسليم"
+msgstr "Delivered"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تم التسليم بواسطة:"
+msgstr "Delivered by:"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تم تسجيل تسليم الراتب بواسطة %s بتاريخ %s"
+msgstr "Salary delivery was recorded by %s on %s"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "جاري تحميل المؤشرات..."
+msgstr "Loading indicators..."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "جدول الأقساط"
+msgstr "Instalment Schedule"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حالة التسليم:"
+msgstr "Delivery Status:"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حالة الرواتب"
+msgstr "Payroll Status"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حدد الحساب الافتراضي لدفتر اليومية المستخدم في تسليم الرواتب."
+msgstr "Select the default journal account used for salary delivery."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حدد الحساب الافتراضي لدفتر اليومية."
+msgstr "Select the default journal account."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حدد حساب الجزاءات في إعدادات Mohammed HR قبل اعتماد هذا الكشف."
+msgstr "Select the penalties account in Mohammed HR settings before confirming this payslip."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حركات بانتظار الاعتماد"
+msgstr "Moves Pending Confirmation"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حساب إيراد/تسوية الجزاءات"
+msgstr "Penalties Income/Settlement Account"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حساب رواتب مستحقة"
+msgstr "Accrued Salaries Account"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حساب سلف الموظفين"
+msgstr "Employee Advances Account"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حساب مصروف الرواتب"
+msgstr "Salary Expense Account"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حساب مصروف المكافآت"
+msgstr "Rewards Expense Account"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "حسابات الرواتب"
+msgstr "Payroll Accounts"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "خصم إجازة بدون أجر ("
+msgstr "Unpaid leave deduction ("
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "خصم الإجازة بدون أجر"
+msgstr "Unpaid Leave Deduction"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "تطبيق خصم الإجازة بدون أجر"
+msgstr "Apply Unpaid Leave Deduction"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "دفتر يومية الرواتب"
+msgstr "Payroll Journal"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "دقيقة"
+msgstr "minute(s)"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "رصيد السلف القائمة"
+msgstr "Outstanding Advances Balance"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "رقم السلفة"
+msgstr "Advance Number"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "رواتب بانتظار التسليم"
+msgstr "Salaries Pending Delivery"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "سلفة مصروفة"
+msgstr "Disbursed Advances"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "صافي الراتب"
+msgstr "Net Salary"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "صرف السلفة"
+msgstr "Disburse Advance"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "عدد أيام الحضور التي تجاوز فيها وقت الدخول بداية الدوام (mhr_late_minutes أكبر من صفر)."
+msgstr "Number of attendance days on which check-in was after the start of the working day (mhr_late_minutes greater than zero)."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "عدد الأشهر"
+msgstr "Number of Months"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "عدد الأيام المميزة التي سجّل فيها الموظف دخولاً خلال فترة الكشف."
+msgstr "Number of distinct days on which the employee checked in during the payslip period."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "عدد الأيام/الساعات"
+msgstr "Number of Days/Hours"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "في السلفة المرنة، أدخل الأقساط يدوياً ويجب أن يساوي مجموعها مبلغ السلفة."
+msgstr "For a flexible advance, enter the instalments manually; their total must equal the advance amount."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "قيد استحقاق الراتب"
+msgstr "Salary Accrual Entry"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "قيد تسليم الراتب"
+msgstr "Salary Delivery Entry"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "قيد صرف السلفة"
+msgstr "Advance Disbursement Entry"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "قيمة الخصم لا يمكن أن تكون سالبة."
+msgstr "The deduction amount cannot be negative."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "قيمة خصم الغياب/التأخير"
+msgstr "Absence/Late Deduction Amount"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "كشف راتب الموظف"
+msgstr "Employee Payslip"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "لا يمكن إغلاق السلفة قبل تسوية الرصيد المتبقي."
+msgstr "The advance cannot be closed before settling the remaining balance."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "لا يمكن إلغاء سلفة لها قيد مرحل؛ اعكس القيد أولاً."
+msgstr "An advance with a posted entry cannot be cancelled; reverse the entry first."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "لا يمكن إلغاء كشف مرتبط بقيود محاسبية؛ اعكس القيود أولاً."
+msgstr "A payslip linked to accounting entries cannot be cancelled; reverse the entries first."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "لا يوجد موظفون لإنشاء المسير."
+msgstr "There are no employees to create the batch for."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "لوحة تحكم الموارد البشرية"
+msgstr "HR Dashboard"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "متابعة الموظفين والرواتب والسلف والمستحقات"
+msgstr "Follow up employees, payroll, advances, and entitlements"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "مجموع mhr_late_minutes لكل تسجيلات الحضور خلال فترة الكشف."
+msgstr "Total mhr_late_minutes for all attendance records during the payslip period."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "مجموع أيام الإجازات المعتمدة بدون أجر المتداخلة مع فترة الكشف، بعد تنسيب الإجازات المتداخلة جزئياً."
+msgstr "Total days of approved unpaid leaves overlapping the payslip period, after prorating partially overlapping leaves."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "مجموع دقائق التأخير"
+msgstr "Total Late Minutes"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "مدير شؤون الموظفين"
+msgstr "HR Manager"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "مرجع التسليم"
+msgstr "Delivery Reference"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "مسؤول شؤون الموظفين"
+msgstr "HR Officer"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "مسودات"
+msgstr "Drafts"
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "يجب إدخال مبلغ أكبر من صفر."
+msgstr "An amount greater than zero must be entered."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "يجب اعتماد كشف الراتب قبل تسجيل التسليم."
+msgstr "The payslip must be confirmed before recording the delivery."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "يرجى إعداد حساب السلف ودفتر اليومية من إعدادات الشركة."
+msgstr "Please set up the advances account and journal in the company settings."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "يوجد كشوف منشأة لهذا المسير بالفعل."
+msgstr "Payslips have already been created for this batch."
+
+#. module: mohammed_hr
+#. module: mohammed_hr
+msgid "يوم /"
+msgstr "day(s) /"

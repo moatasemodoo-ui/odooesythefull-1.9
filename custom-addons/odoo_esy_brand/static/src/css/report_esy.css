@@ -1,0 +1,140 @@
+/* UI-spec adoption (19.0.6.0.0): Noto Kufi Arabic is now bundled IN
+   this module and referenced by @font-face, so server-rendered PDFs
+   carry shaped Arabic on ANY host image (odoo2's stock image ships
+   DejaVu only — verified). Family name stays "Noto Kufi Arabic". */
+@font-face {
+    font-family: "Noto Kufi Arabic";
+    src: url("/odoo_esy_brand/static/src/fonts/NotoKufiArabic-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Noto Kufi Arabic";
+    src: url("/odoo_esy_brand/static/src/fonts/NotoKufiArabic-Bold.ttf") format("truetype");
+    font-weight: 700;
+}
+
+/* OdooESY professional report design (odoo_esy_brand 19.0.5.0.0).
+   Loaded through web.report_assets_common, so it styles every PDF the
+   system prints (core documents + flousflow reports alike).
+   Identity: Enterprise palette — mauve #714060, teal #1F8E87,
+   ink #272938. Arabic font first: "Noto Kufi Arabic" is bundled in
+   the OdooESY Docker image (docker/fonts/) so wkhtmltopdf always
+   finds it; Noto Sans Arabic / system fonts are graceful fallbacks. */
+
+.header, .article, .footer {
+    font-family: "Noto Kufi Arabic", "Noto Sans Arabic", "Segoe UI",
+        Tahoma, "DejaVu Sans", sans-serif;
+    color: #272938;
+    font-size: 13px;
+}
+
+/* ---------- header band ---------- */
+.esy_report_header {
+    border-bottom: 3px solid #714060;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+.esy_report_header .o_company_logo_small {
+    max-height: 44px;
+    max-width: 200px;
+}
+.esy_header_company {
+    text-align: end;
+}
+.esy_company_name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #714060;
+    line-height: 1.25;
+}
+.esy_company_tagline {
+    font-size: 11px;
+    color: #6b7280;
+}
+.esy_header_details {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 4px;
+    font-size: 10.5px;
+    color: #4b4b57;
+    line-height: 1.4;
+}
+.esy_header_address { max-width: 40%; }
+.esy_header_contact { text-align: center; }
+.esy_header_vat { text-align: end; white-space: nowrap; }
+.esy_vat_label { color: #714060; font-weight: bold; }
+
+/* Keep content a hair inside the paper edge: with the core layout the
+   line table spans the full article width and its last header cell
+   touches (and visually clips at) the right edge. */
+.article { padding-left: 4px; padding-right: 4px; }
+
+/* ---------- document title ---------- */
+.article h2 {
+    color: #714060;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 6px 0 10px 0;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #e3d9df;
+}
+.article h3, .article h4 { color: #272938; }
+
+/* ---------- tables ---------- */
+.article table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+.article table thead th {
+    background-color: #714060;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 6px 8px;
+    border: none;
+    vertical-align: middle;
+}
+.article table tbody td {
+    padding: 5px 8px;
+    vertical-align: top;
+    border-bottom: 1px solid #eee7ec;
+}
+.article table.table-borderless tbody td { border-bottom: none; }
+.article table tbody tr:nth-child(even) > td {
+    background-color: #faf7f9;
+}
+/* Totals block: strong top rule + mauve emphasis on the grand total */
+.article table tr.o_total td,
+.article #total table tr:last-child td {
+    border-top: 2px solid #714060;
+    font-weight: bold;
+    color: #714060;
+    font-size: 14px;
+}
+/* Section / subtotal lines inside line tables */
+.article table tbody tr.o_line_section td,
+.article table tbody tr.o_line_note td {
+    background-color: #f3edf1;
+    font-weight: bold;
+}
+/* Address / info blocks spacing */
+.article .row { margin-bottom: 6px; }
+.article address { line-height: 1.55; }
+
+/* ---------- footer ---------- */
+.esy_report_footer {
+    border-top: 1px solid #714060;
+    padding-top: 5px;
+    margin-top: 8px;
+    font-size: 10.5px;
+    color: #6b7280;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+.esy_footer_company { color: #714060; font-weight: bold; }
+.esy_footer_meta { text-align: end; white-space: nowrap; }
+.esy_footer_meta > span { margin-inline-start: 12px; }
+.esy_footer_doc { color: #4b4b57; }

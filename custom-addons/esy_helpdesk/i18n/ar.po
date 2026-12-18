@@ -1,0 +1,754 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_csat_wizard__rating__1
+msgid "1 - Poor"
+msgstr "1 - ضعيف"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_csat_wizard__rating__5
+msgid "5 - Excellent"
+msgstr "5 - ممتاز"
+
+#. module: esy_helpdesk
+#: model:ir.model.constraint,message:esy_helpdesk.constraint_esy_helpdesk_stage_name_unique
+msgid "A helpdesk stage with this name already exists."
+msgstr "توجد مرحلة مكتب مساعدة بهذا الاسم بالفعل."
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/models/ticket.py:0
+msgid "A rating request is already awaiting a reply."
+msgstr "طلب التقييم بانتظار الرد بالفعل."
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/models/ticket.py:0
+msgid "A rating was already received for this ticket."
+msgstr "تم استلام تقييم لهذه التذكرة بالفعل."
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/wizard/csat_wizard.py:0
+msgid "A rating was already recorded for this ticket."
+msgstr "تم تسجيل تقييم لهذه التذكرة بالفعل."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "تزيين استثناء النشاط"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: esy_helpdesk
+#: model:ir.model.constraint,message:esy_helpdesk.constraint_esy_helpdesk_sla_policy_name_company_unique
+msgid "An SLA policy with this name already exists for the company."
+msgstr "توجد سياسة اتفاقية خدمة بهذا الاسم لهذه الشركة بالفعل."
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_search
+msgid "Assigned to Me"
+msgstr "المُسندة إليّ"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__assigned_user_id
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_search
+msgid "Assignee"
+msgstr "المُسند إليه"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__sla_state__warning
+msgid "At Risk"
+msgstr "في خطر"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__csat_state__awaiting
+msgid "Awaiting Rating"
+msgstr "بانتظار التقييم"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__sla_state__breached
+msgid "Breached"
+msgstr "تم التجاوز"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__csat_comment
+msgid "CSAT Comment"
+msgstr "تعليق رضا العميل"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__csat_rating
+msgid "CSAT Rating (1-5)"
+msgstr "تقييم رضا العميل (1-5)"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__csat_sent_at
+msgid "CSAT Sent At"
+msgstr "تاريخ إرسال طلب التقييم"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__csat_state
+msgid "CSAT State"
+msgstr "حالة التقييم"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_csat_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__closed_at
+msgid "Closed At"
+msgstr "تاريخ الإغلاق"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__is_done
+msgid "Closing Stage"
+msgstr "مرحلة إغلاق"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__company_id
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: esy_helpdesk
+#: model:ir.ui.menu,name:esy_helpdesk.menu_helpdesk_configuration
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_conversation_form_helpdesk
+msgid "Create Ticket"
+msgstr "إنشاء تذكرة"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_form
+msgid "Created On"
+msgstr "أُنشئت في"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_csat_wizard__create_uid
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__create_uid
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__create_uid
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__create_uid
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_csat_wizard__create_date
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__create_date
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__create_date
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__create_date
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_sla_policy_line__priority__3
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__priority__3
+msgid "Critical"
+msgstr "حرج"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__partner_id
+msgid "Customer"
+msgstr "العميل"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_csat_wizard__comment
+msgid "Customer Comment"
+msgstr "تعليق العميل"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_form
+msgid "Customer Satisfaction"
+msgstr "رضا العميل"
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/models/ticket.py:0
+msgid "Customer rated this ticket %s/5 via WhatsApp."
+msgstr "قيّم العميل هذه التذكرة %s/5 عبر واتساب."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__description
+msgid "Description"
+msgstr "الوصف"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_form
+msgid "Details of the issue..."
+msgstr "تفاصيل المشكلة..."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_csat_wizard__display_name
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__display_name
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__display_name
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__display_name
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__display_name
+#: model:ir.model.fields,field_description:esy_helpdesk.field_flousflow_whatsapp_connector_event__display_name
+#: model:ir.model.fields,field_description:esy_helpdesk.field_flousflow_whatsapp_conversation__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: esy_helpdesk
+#: model:esy.helpdesk.stage,name:esy_helpdesk.stage_done
+msgid "Done"
+msgstr "تم"
+
+#. module: esy_helpdesk
+#: model:ir.model.constraint,message:esy_helpdesk.constraint_esy_helpdesk_sla_policy_line_priority_policy_unique
+msgid "Each priority can only have one target line per SLA policy."
+msgstr "يمكن أن يكون لكل أولوية سطر هدف واحد فقط في كل سياسة اتفاقية خدمة."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__first_response_hours
+msgid "First Response (hours)"
+msgstr "أول رد (ساعات)"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__first_response_at
+msgid "First Response At"
+msgstr "تاريخ أول رد"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__sla_first_response_breached
+msgid "First Response Breached"
+msgstr "تجاوز أول رد"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__first_response_deadline
+msgid "First Response Deadline"
+msgstr "الموعد النهائي لأول رد"
+
+#. module: esy_helpdesk
+#: model:ir.model,name:esy_helpdesk.model_flousflow_whatsapp_connector_event
+msgid "Flous Flow WhatsApp Connector Event"
+msgstr "حدث موصّل فلو فلو واتساب"
+
+#. module: esy_helpdesk
+#: model:ir.model,name:esy_helpdesk.model_flousflow_whatsapp_conversation
+msgid "Flous Flow WhatsApp Conversation"
+msgstr "محادثة فلو فلو واتساب"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__fold
+msgid "Folded in Kanban"
+msgstr "مطوية في كانبان"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_follower_ids
+msgid "Followers"
+msgstr "المتابِعون"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابِعون (الشركاء)"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثل fa-tasks"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: esy_helpdesk
+#: model:ir.ui.menu,name:esy_helpdesk.menu_helpdesk_root
+msgid "Helpdesk"
+msgstr "مكتب المساعدة"
+
+#. module: esy_helpdesk
+#: model:ir.model,name:esy_helpdesk.model_esy_helpdesk_sla_policy
+msgid "Helpdesk SLA Policy"
+msgstr "سياسة اتفاقية خدمة مكتب المساعدة"
+
+#. module: esy_helpdesk
+#: model:ir.model,name:esy_helpdesk.model_esy_helpdesk_sla_policy_line
+msgid "Helpdesk SLA Policy Target"
+msgstr "هدف سياسة اتفاقية خدمة مكتب المساعدة"
+
+#. module: esy_helpdesk
+#: model:ir.model,name:esy_helpdesk.model_esy_helpdesk_stage
+msgid "Helpdesk Stage"
+msgstr "مرحلة مكتب المساعدة"
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/models/conversation.py:0
+#: model:ir.model,name:esy_helpdesk.model_esy_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "تذكرة مكتب المساعدة"
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/models/conversation.py:0
+#: model:ir.model.fields,field_description:esy_helpdesk.field_flousflow_whatsapp_conversation__helpdesk_ticket_ids
+msgid "Helpdesk Tickets"
+msgstr "تذاكر مكتب المساعدة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_csat_wizard__id
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__id
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__id
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__id
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__id
+#: model:ir.model.fields,field_description:esy_helpdesk.field_flousflow_whatsapp_connector_event__id
+#: model:ir.model.fields,field_description:esy_helpdesk.field_flousflow_whatsapp_conversation__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثنائي."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديده، تتطلب الرسائل الجديدة انتباهك."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__message_has_error
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديده، توجد رسائل بها خطأ في التسليم."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_sla_policy_line__priority__1
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__priority__1
+msgid "Important"
+msgstr "مهم"
+
+#. module: esy_helpdesk
+#: model:esy.helpdesk.stage,name:esy_helpdesk.stage_in_progress
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__is_in_progress
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_is_follower
+msgid "Is Follower"
+msgstr "متابِع"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_csat_wizard__write_uid
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__write_uid
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__write_uid
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__write_uid
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_csat_wizard__write_date
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__write_date
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__write_date
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__write_date
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_sla_policy__company_id
+msgid "Leave empty for a policy shared by all companies."
+msgstr "اتركه فارغًا لسياسة مشتركة بين كل الشركات."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_stage__is_done
+msgid ""
+"Moving a ticket into a closing stage stamps its closing time and triggers "
+"the CSAT rating request."
+msgstr ""
+"نقل التذكرة إلى مرحلة إغلاق يختم وقت إغلاقها ويطلق طلب تقييم رضا العميل."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__name
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: esy_helpdesk
+#: model:esy.helpdesk.stage,name:esy_helpdesk.stage_new
+msgid "New"
+msgstr "جديدة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث تقويم النشاط التالي"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_sla_policy_line__priority__0
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__priority__0
+msgid "Normal"
+msgstr "عادي"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__csat_state__not_sent
+msgid "Not Sent"
+msgstr "لم يُرسل"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__sla_state__ok
+msgid "On Track"
+msgstr "في المسار الصحيح"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_search
+msgid "Open"
+msgstr "مفتوحة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__policy_id
+msgid "Policy"
+msgstr "السياسة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__priority
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__priority
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_search
+msgid "Priority"
+msgstr "الأولوية"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_csat_wizard__rating
+msgid "Rating"
+msgstr "التقييم"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__csat_state__received
+msgid "Rating Received"
+msgstr "تم استلام التقييم"
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/wizard/csat_wizard.py:0
+msgid "Rating recorded manually: %s/5.%s"
+msgstr "سُجّل التقييم يدويًا: %s/5.%s"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: esy_helpdesk
+#: model:ir.model,name:esy_helpdesk.model_esy_helpdesk_csat_wizard
+msgid "Record Helpdesk Rating"
+msgstr "تسجيل تقييم مكتب المساعدة"
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/models/ticket.py:0
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_csat_wizard_form
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_form
+msgid "Record Rating"
+msgstr "تسجيل التقييم"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__name
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_form
+msgid "Register First Response"
+msgstr "تسجيل أول رد"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy_line__resolution_hours
+msgid "Resolution (hours)"
+msgstr "الحل (ساعات)"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__sla_resolution_breached
+msgid "Resolution Breached"
+msgstr "تجاوز الحل"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__resolution_deadline
+msgid "Resolution Deadline"
+msgstr "الموعد النهائي للحل"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__sla_state
+msgid "SLA"
+msgstr "اتفاقية الخدمة"
+
+#. module: esy_helpdesk
+#: model:ir.actions.act_window,name:esy_helpdesk.action_helpdesk_sla_policies
+#: model:ir.ui.menu,name:esy_helpdesk.menu_helpdesk_sla
+msgid "SLA Policies"
+msgstr "سياسات اتفاقية الخدمة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__sla_policy_id
+msgid "SLA Policy"
+msgstr "سياسة اتفاقية الخدمة"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_kanban
+msgid "SLA at risk"
+msgstr "اتفاقية الخدمة في خطر"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_kanban
+msgid "SLA breached"
+msgstr "تم تجاوز اتفاقية الخدمة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل النصية"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_form
+msgid "Send Rating Request"
+msgstr "إرسال طلب التقييم"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_stage__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_form
+msgid "Service Level Agreement"
+msgstr "اتفاقية مستوى الخدمة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__stage_id
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_search
+msgid "Stage"
+msgstr "المرحلة"
+
+#. module: esy_helpdesk
+#: model:ir.actions.act_window,name:esy_helpdesk.action_helpdesk_stages
+#: model:ir.ui.menu,name:esy_helpdesk.menu_helpdesk_stages
+msgid "Stages"
+msgstr "المراحل"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تاريخ الاستحقاق مضى بالفعل\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"مخطط: أنشطة مستقبلية."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__subject
+msgid "Subject"
+msgstr "الموضوع"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_sla_policy_line__first_response_hours
+msgid "Target time for the first agent reply. 0 disables the target."
+msgstr "الوقت المستهدف لأول رد من الوكيل. 0 يعطّل الهدف."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_sla_policy_line__resolution_hours
+msgid "Target time to close the ticket. 0 disables the target."
+msgstr "الوقت المستهدف لإغلاق التذكرة. 0 يعطّل الهدف."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_sla_policy__line_ids
+msgid "Targets"
+msgstr "الأهداف"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__team_id
+msgid "Team"
+msgstr "الفريق"
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/models/ticket.py:0
+msgid ""
+"The rating request could not be queued: the ticket needs a WhatsApp "
+"conversation inside the 24-hour service window."
+msgstr ""
+"تعذّر وضع طلب التقييم في القائمة: تحتاج التذكرة إلى محادثة واتساب داخل نافذة"
+" الخدمة (24 ساعة)."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_csat_wizard__ticket_id
+msgid "Ticket"
+msgstr "تذكرة"
+
+#. module: esy_helpdesk
+#: model:ir.actions.act_window,name:esy_helpdesk.action_helpdesk_tickets
+#: model:ir.model.fields,field_description:esy_helpdesk.field_flousflow_whatsapp_conversation__helpdesk_ticket_count
+#: model:ir.ui.menu,name:esy_helpdesk.menu_helpdesk_tickets
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_conversation_form_helpdesk
+msgid "Tickets"
+msgstr "التذاكر"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_stage__is_in_progress
+msgid "Tickets in this stage count as being worked on."
+msgstr "التذاكر في هذه المرحلة تُعد قيد العمل."
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع نشاط الاستثناء في السجل."
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_search
+msgid "Unassigned"
+msgstr "غير مُسندة"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_sla_policy_line__priority__2
+#: model:ir.model.fields.selection,name:esy_helpdesk.selection__esy_helpdesk_ticket__priority__2
+msgid "Urgent"
+msgstr "عاجل"
+
+#. module: esy_helpdesk
+#: model:esy.helpdesk.stage,name:esy_helpdesk.stage_waiting
+msgid "Waiting"
+msgstr "بانتظار"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,help:esy_helpdesk.field_esy_helpdesk_ticket__website_message_ids
+msgid "Website communication history"
+msgstr "سجل مراسلات الموقع"
+
+#. module: esy_helpdesk
+#: model_terms:ir.ui.view,arch_db:esy_helpdesk.view_helpdesk_ticket_form
+msgid "What is the customer issue?"
+msgstr "ما هي مشكلة العميل؟"
+
+#. module: esy_helpdesk
+#: model:ir.model.fields,field_description:esy_helpdesk.field_esy_helpdesk_ticket__conversation_id
+msgid "WhatsApp Conversation"
+msgstr "محادثة واتساب"
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/models/conversation.py:0
+msgid "WhatsApp conversation #%s"
+msgstr "محادثة واتساب رقم %s"
+
+#. module: esy_helpdesk
+#. odoo-python
+#: code:addons/esy_helpdesk/models/conversation.py:0
+msgid "conversation_id"
+msgstr "conversation_id"

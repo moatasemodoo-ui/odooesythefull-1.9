@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_esy_documents_root" name="المستندات"
+              web_icon="esy_documents,static/description/icon.png"
+              groups="esy_documents.group_esy_document_user,base.group_system"
+              sequence="85"/>
+    <menuitem id="menu_esy_document_all" name="كل المستندات"
+              parent="menu_esy_documents_root"
+              action="action_esy_document" sequence="10"/>
+    <menuitem id="menu_esy_document_folders" name="المجلدات"
+              parent="menu_esy_documents_root"
+              action="action_esy_folder" sequence="20"/>
+    <menuitem id="menu_esy_document_tags" name="الوسوم"
+              parent="menu_esy_documents_root"
+              action="action_esy_tag" sequence="30"/>
+</odoo>

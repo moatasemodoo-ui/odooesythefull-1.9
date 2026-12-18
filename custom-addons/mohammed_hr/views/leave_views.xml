@@ -1,0 +1,74 @@
+<odoo>
+ <!-- Time off uses the native hr.leave / hr.leave.type / hr.leave.allocation
+      views and workflow (hr_holidays module). Only the Mohammed HR fields
+      are added to the native request form; the leave-type views below are
+      standalone because they only expose configuration fields. -->
+ <record id="view_hr_leave_form_mhr" model="ir.ui.view">
+  <field name="name">hr.leave.form.mhr</field>
+  <field name="model">hr.leave</field>
+  <field name="inherit_id" ref="hr_holidays.hr_leave_view_form"/>
+  <field name="arch" type="xml">
+   <xpath expr="//field[@name='holiday_status_id']" position="after">
+    <field name="mhr_remaining_days"/>
+    <field name="mhr_deduct_from_salary"/>
+    <field name="mhr_company_id"/>
+   </xpath>
+  </field>
+ </record>
+
+ <record id="view_mhr_leave_type_list" model="ir.ui.view">
+  <field name="name">hr.leave.type.list.mhr</field>
+  <field name="model">hr.leave.type</field>
+  <field name="arch" type="xml">
+   <list>
+    <field name="name"/>
+    <field name="requires_allocation"/>
+    <field name="leave_validation_type"/>
+    <field name="request_unit"/>
+    <field name="mhr_payroll_code"/>
+    <field name="mhr_deduct_from_salary"/>
+   </list>
+  </field>
+ </record>
+ <record id="view_mhr_leave_type_form" model="ir.ui.view">
+  <field name="name">hr.leave.type.form.mhr</field>
+  <field name="model">hr.leave.type</field>
+  <field name="arch" type="xml">
+   <form>
+    <sheet>
+     <div class="oe_title"><h1><field name="name"/></h1></div>
+     <group>
+      <group>
+       <field name="requires_allocation"/>
+       <field name="employee_requests"/>
+       <field name="leave_validation_type"/>
+       <field name="allocation_validation_type"/>
+      </group>
+      <group>
+       <field name="request_unit"/>
+       <field name="color"/>
+       <field name="mhr_payroll_code"/>
+       <field name="mhr_deduct_from_salary"/>
+      </group>
+     </group>
+    </sheet>
+   </form>
+  </field>
+ </record>
+
+ <record id="action_mhr_leaves" model="ir.actions.act_window">
+  <field name="name">طلبات الإجازة</field>
+  <field name="res_model">hr.leave</field>
+  <field name="view_mode">list,form,calendar</field>
+ </record>
+ <record id="action_mhr_leave_allocations" model="ir.actions.act_window">
+  <field name="name">أرصدة الإجازات</field>
+  <field name="res_model">hr.leave.allocation</field>
+  <field name="view_mode">list,form</field>
+ </record>
+ <record id="action_mhr_leave_types" model="ir.actions.act_window">
+  <field name="name">أنواع الإجازات</field>
+  <field name="res_model">hr.leave.type</field>
+  <field name="view_mode">list,form</field>
+ </record>
+</odoo>

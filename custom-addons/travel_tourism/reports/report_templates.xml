@@ -1,0 +1,34 @@
+<odoo>
+    <template id="report_travel_booking_document">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2>Travel Booking / Itinerary</h2>
+                        <div class="row mt-3">
+                            <div class="col-6"><strong>Booking:</strong> <span t-field="o.name"/></div>
+                            <div class="col-6"><strong>Date:</strong> <span t-field="o.booking_date"/></div>
+                            <div class="col-6"><strong>Customer:</strong> <span t-field="o.partner_id"/></div>
+                            <div class="col-6"><strong>Destination:</strong> <span t-field="o.destination_id"/></div>
+                            <div class="col-6"><strong>Departure:</strong> <span t-field="o.departure_date"/></div>
+                            <div class="col-6"><strong>Return:</strong> <span t-field="o.return_date"/></div>
+                            <div class="col-6"><strong>Package:</strong> <span t-field="o.package_id"/></div>
+                            <div class="col-6"><strong>Travelers:</strong> <span t-esc="o.adult_count + o.child_count + o.infant_count"/></div>
+                        </div>
+                        <h3 class="mt-4">Travelers</h3>
+                        <table class="table table-sm"><thead><tr><th>Name</th><th>Nationality</th><th>Passport Number</th><th>Passport Expiry</th></tr></thead><tbody><tr t-foreach="o.traveler_ids" t-as="traveler"><td t-field="traveler.name"/><td t-field="traveler.nationality_id"/><td t-field="traveler.passport_number"/><td t-field="traveler.passport_expiry_date"/></tr></tbody></table>
+                        <h3>Services</h3>
+                        <table class="table table-sm"><thead><tr><th>Service</th><th>Description</th><th class="text-end">Qty</th><th class="text-end">Unit Price</th><th class="text-end">Subtotal</th></tr></thead><tbody><tr t-foreach="o.line_ids" t-as="line"><td t-field="line.service_type_id"/><td t-field="line.description"/><td class="text-end" t-field="line.quantity"/><td class="text-end" t-field="line.unit_price" t-options="{'widget':'monetary','display_currency':o.currency_id}"/><td class="text-end" t-field="line.subtotal" t-options="{'widget':'monetary','display_currency':o.currency_id}"/></tr></tbody></table>
+                        <h3>Flight Schedule</h3>
+                        <table class="table table-sm"><thead><tr><th>Flight</th><th>From</th><th>To</th><th>Departure</th><th>Arrival</th><th>Reference</th></tr></thead><tbody><tr t-foreach="o.flight_segment_ids" t-as="seg"><td><span t-field="seg.airline_name"/> <span t-field="seg.flight_number"/></td><td t-field="seg.origin_id"/><td t-field="seg.destination_id"/><td t-field="seg.departure_datetime"/><td t-field="seg.arrival_datetime"/><td t-field="seg.booking_reference"/></tr></tbody></table>
+                        <div class="row mt-3"><div class="col-4"><strong>Subtotal:</strong> <span t-field="o.amount_untaxed" t-options="{'widget':'monetary','display_currency':o.currency_id}"/></div><div class="col-4"><strong>Total:</strong> <span t-field="o.amount_total" t-options="{'widget':'monetary','display_currency':o.currency_id}"/></div><div class="col-4"><strong>Paid:</strong> <span t-field="o.amount_paid" t-options="{'widget':'monetary','display_currency':o.currency_id}"/></div><div class="col-6"><strong>Balance Due:</strong> <span t-field="o.balance_due" t-options="{'widget':'monetary','display_currency':o.currency_id}"/></div></div>
+                        <div class="mt-3" t-if="o.customer_notes"><strong>Customer Notes:</strong><div t-field="o.customer_notes"/></div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+    <template id="report_travel_visa_document">
+        <t t-call="web.html_container"><t t-foreach="docs" t-as="o"><t t-call="web.external_layout"><div class="page"><h2>Visa Application Checklist</h2><div class="row"><div class="col-6"><strong>Application:</strong> <span t-field="o.name"/></div><div class="col-6"><strong>Status:</strong> <span t-field="o.state"/></div><div class="col-6"><strong>Traveler:</strong> <span t-field="o.traveler_id"/></div><div class="col-6"><strong>Booking:</strong> <span t-field="o.booking_id"/></div><div class="col-6"><strong>Country:</strong> <span t-field="o.country_id"/></div><div class="col-6"><strong>Visa Type:</strong> <span t-field="o.visa_type"/></div><div class="col-6"><strong>Appointment:</strong> <span t-field="o.appointment_date"/></div><div class="col-6"><strong>Application Number:</strong> <span t-field="o.application_number"/></div></div><h3 class="mt-4">Required Documents Checklist</h3><ul><li>Passport and copies</li><li>Photographs</li><li>Travel itinerary and accommodation</li><li>Financial evidence and insurance</li><li>Application form and appointment confirmation</li></ul><p class="text-muted">Document requirements vary by destination and visa category. Confirm the latest official requirements before submission.</p><div t-if="o.notes" t-field="o.notes"/></div></t></t></t>
+    </template>
+</odoo>

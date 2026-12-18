@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ============================================================
+         SEO landing pages (19.0.2.2.0): one Arabic page per search
+         keyword family, built with the exact v2 pattern (page_hero
+         + esy sections + esy-faq + cta_band). Copy follows the same
+         honesty rules as the rest of the site: proven features only,
+         ZATCA is «جاهز للربط» only, no invented figures or
+         testimonials, and the paired WhatsApp number is never
+         published. These pages are on-page SEO groundwork; they do
+         not promise any search ranking.
+         ============================================================ -->
+
+    <!-- ================= SEO: ACCOUNTING ================= -->
+    <template id="page_seo_accounting" name="ESY SEO Accounting (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">نظام محاسبة في اليمن — بالعربية وبواقع السوق اليمني</t>
+                    <t t-set="hero_text">إذا كنت تبحث عن نظام محاسبة في اليمن يعمل بالعربية ويفهم كيف تُدار الأموال هنا فعلًا — محافظ إلكترونية، أسعار صنعاء وعدن، وديون عملاء على الدفاتر — فهذا ما بُني عليه Odoo.ESY: محاسبة كاملة من القيد الأول حتى الميزانية، داخل نفس النظام الذي يدير مبيعاتك ومخزونك.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">محاسبة كاملة، لا دفتر إلكتروني</h2>
+                            <ul class="esy-checks">
+                                <li>قيود يومية وفواتير عملاء وموردين ومدفوعات وسندات — كل عملية بيع أو شراء تولّد قيدها تلقائيًا.</li>
+                                <li>١١ تقريرًا ماليًا جاهزًا: ميزان مراجعة، دفتر أستاذ، قائمة دخل، ميزانية عمومية، تدفقات نقدية، وأعمار ديون.</li>
+                                <li>كشف حساب عميل أو مورد بضغطة من بطاقته، وبنسخة مطبوعة بهوية نظامك.</li>
+                                <li>قراءة فواتير الموردين آليًا بالتصوير: ارفع الصورة فيستخرج النظام البنود والمجاميع، وتراجع أنت قبل أن تُنشأ مسودة الفاتورة.</li>
+                                <li>فوترة إلكترونية جاهزة للربط مع هيئة الزكاة والضريبة والجمارك عند حاجتك إليها.</li>
+                            </ul>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">اطلب عرضًا حيًا</a>
+                            <a class="btn esy-btn esy-btn-ghost" href="/packages">شاهد الباقات والأسعار</a>
+                        </div>
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/accounting.jpg" alt="لوحة المحاسبة في نظام محاسبة Odoo.ESY" loading="lazy"/>
+                            <figcaption>لوحة المحاسبة والتقارير المالية — من داخل النظام.</figcaption>
+                        </figure>
+                    </div></div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">المحافظ الإلكترونية اليمنية — داخل محاسبتك</h2>
+                        <p class="esy-section-sub">أموال عملائك لا تصل نقدًا فقط. لذلك تأتي المحافظ الإلكترونية الأكثر استعمالًا في السوق اليمني دفاترَ يومية بنكية داخل النظام، لكل منها حساب سيولة مستقل، مع تحويلات موثقة بين الدفاتر:</p>
+                        <div class="esy-cards esy-cards-3">
+                            <div class="esy-card"><div class="esy-card-body"><h3>دفتر مستقل لكل محفظة</h3><p>كل محفظة إلكترونية تتعامل معها لها دفتر يومية خاص بحساب سيولة مستقل، تصله المدفوعات وتخرج منه التحويلات كأي حساب بنكي.</p></div></div>
+                            <div class="esy-card"><div class="esy-card-body"><h3>أرصدة ظاهرة دائمًا</h3><p>حركات كل محفظة مقيدة في دفترها، وأرصدتها ظاهرة في تقاريرك المالية كبقية حساباتك.</p></div></div>
+                            <div class="esy-card"><div class="esy-card-body"><h3>كل أموالك في نظرة واحدة</h3><p>تعرف في أي لحظة كم في كل محفظة وكم في البنك وكم نقدًا — دون برامج جانبية أو جداول منفصلة.</p></div></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title">أسئلة شائعة عن نظام المحاسبة</h2>
+                        <details class="esy-faq"><summary>هل يعمل النظام بالعربية بالكامل؟</summary><p>نعم: الواجهات والتقارير والفواتير بالعربية مع اتجاه كامل من اليمين لليسار، والإنجليزية متاحة بنفس الجودة لمن يحتاجها.</p></details>
+                        <details class="esy-faq"><summary>هل أستطيع إدارة محافظي الإلكترونية من نفس النظام؟</summary><p>نعم: المحافظ الإلكترونية اليمنية دفاتر يومية داخل المحاسبة بحسابات سيولة مستقلة، تسجّل فيها القبض والصرف والتحويل بين الدفاتر دون أي برنامج جانبي.</p></details>
+                        <details class="esy-faq"><summary>هل يركّب النظام عندي محليًا أم سحابيًا؟</summary><p>الخياران متاحان: تركيب محلي على جهازك أو خادم شركتك يعمل حتى عند انقطاع الإنترنت، أو نسخة سحابية بقاعدة بيانات معزولة لشركتك وحدها. المحاسبة نفسها في الحالتين.</p></details>
+                        <p class="esy-center"><a href="/features">شاهد بقية تطبيقات النظام في صفحة المزايا</a></p>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SEO: ERP ================= -->
+    <template id="page_seo_erp" name="ESY SEO ERP (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">نظام ERP في اليمن — كل شركتك في نظام واحد عربي</t>
+                    <t t-set="hero_text">نظام ERP هو برنامج واحد يدير محاسبتك ومبيعاتك ومخزونك وموظفيك معًا بدل برامج متفرقة وجداول منفصلة. Odoo.ESY نظام ERP في اليمن مصمم للشركات المتوسطة والناشئة: عربي بالكامل، ويُركَّب سحابيًا أو محليًا على خادمك.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/dashboard.jpg" alt="لوحة مؤشرات نظام ERP في اليمن Odoo.ESY" loading="lazy"/>
+                            <figcaption>مؤشرات شركتك الأساسية في شاشة واحدة عند الدخول.</figcaption>
+                        </figure>
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">ماذا يجمع نظام ERP واحد؟</h2>
+                            <ul class="esy-checks">
+                                <li>المحاسبة والمبيعات والمشتريات والمخزون ونقطة البيع — فاتورة البيع تُحدّث المخزون والقيد المحاسبي في اللحظة نفسها.</li>
+                                <li>الموظفون والحضور والإجازات والرواتب بقيد محاسبي واحد متوازن لكل مسير.</li>
+                                <li>خدمة عملاء عبر واتساب داخل النظام نفسه، ومستندات شركتك بمجلدات وصلاحيات.</li>
+                                <li>إضافات قطاعية بسير عمل كامل: المنجرة والأثاث، مزارع الدواجن، السوبرماركت، الإنشاءات، السفر، والاستيراد.</li>
+                                <li>مساعد ذكي اختياري يجيب بالعربية من أرقام شركتك الحية — بصلاحيات كل مستخدم وقراءة فقط.</li>
+                            </ul>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">اطلب عرضًا حيًا</a>
+                            <a class="btn esy-btn esy-btn-ghost" href="/packages">قارن الباقات</a>
+                        </div>
+                    </div></div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">سحابي أو محلي — القرار لك</h2>
+                        <div class="esy-cards esy-cards-2">
+                            <div class="esy-card"><div class="esy-card-body"><h3>سحابي</h3><ul class="esy-checks"><li>قاعدة بيانات خاصة بشركتك وحدها، معزولة عن أي شركة أخرى.</li><li>تصل من أي مكان، وتجربة ١٤ يومًا بالباقة الشاملة لتبدأ دون مخاطرة.</li><li>نسخ احتياطي ومتابعة من فريقنا، وبياناتك قابلة للتصدير الكامل في أي وقت.</li></ul></div></div>
+                            <div class="esy-card"><div class="esy-card-body"><h3>محلي</h3><ul class="esy-checks"><li>على جهازك أو خادم شركتك، وبياناتك عندك.</li><li>يعمل داخل شبكتك حتى عند انقطاع الإنترنت.</li><li>مناسب لمن يفضّل بقاء البيانات داخل مقره بالكامل.</li></ul></div></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title">أسئلة شائعة عن أنظمة ERP</h2>
+                        <details class="esy-faq"><summary>ما الفرق بين نظام ERP وبرنامج محاسبة فقط؟</summary><p>برنامج المحاسبة يسجّل ما حدث ماليًا. نظام ERP يدير العمليات نفسها — بيع وشراء ومخزون ورواتب وخدمة عملاء — والمحاسبة نتيجة تلقائية لها، فلا إعادة إدخال بين الأقسام ولا أرقام متضاربة.</p></details>
+                        <details class="esy-faq"><summary>هل يناسب شركتي وهي ما زالت صغيرة؟</summary><p>النظام موجّه للشركات المتوسطة والناشئة: تبدأ بالباقة الأساسية حتى ٣ مستخدمين، والتجارية حتى ١٠، والشاملة بلا حد — وترقّي باقتك عندما يكبر فريقك دون نقل بيانات أو إعادة تركيب. التفاصيل في <a href="/packages">صفحة الباقات</a>.</p></details>
+                        <details class="esy-faq"><summary>هل النظام عربي فعلًا أم مترجم جزئيًا؟</summary><p>عربي بالكامل: الواجهة والتقارير والمطبوعات باتجاه يمين-ليسار سليم، وبُني واختُبر بالعربية — والإنجليزية متاحة كاملة لمن يحتاجها.</p></details>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SEO: SUPERMARKET POS ================= -->
+    <template id="page_seo_supermarket_pos" name="ESY SEO Supermarket POS (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">برنامج إدارة سوبرماركت — باركود ونقاط بيع وديون تحت السيطرة</t>
+                    <t t-set="hero_text">برنامج إدارة سوبرماركت مصمم لواقع السوق اليمني: بيع سريع بالباركود من الكاشير، بضاعة تُنبَّهك قبل انتهاء صلاحيتها، وديون عملاء على الدفاتر بحدود ائتمان واضحة — كل ذلك مربوط بمحاسبتك ومخزونك في نفس النظام.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">من الكاشير إلى المحاسبة بلا إعادة إدخال</h2>
+                            <ul class="esy-checks">
+                                <li>نقطة بيع سريعة بالباركود مرتبطة بالمخزون والمحاسبة مباشرة: كل عملية بيع تُحدّث الرصيد والقيد في لحظتها.</li>
+                                <li>الباركود المكرر مرفوض على مستوى الشركة، فلا صنفان برقم واحد يربكان الكاشير.</li>
+                                <li>لوحة قرب انتهاء الصلاحية تعرض الأصناف المهددة وقيمة المخزون المعرّض للخطر قبل أن يتحول إلى خسارة.</li>
+                                <li>إتلاف الهالك موثّق بسبب إلزامي وحركة مخزون رسمية — لا اختفاء صامت من الأرفف.</li>
+                                <li>ملصقات أرفف جاهزة للطباعة، وربحية محمية برقم سري لا يراها الكاشير.</li>
+                            </ul>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">اطلب عرضًا حيًا</a>
+                            <a class="btn esy-btn esy-btn-ghost" href="/packages">شاهد الباقات والأسعار</a>
+                        </div>
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/supermarket.jpg" alt="دفتر الديون في برنامج إدارة سوبرماركت Odoo.ESY" loading="lazy"/>
+                            <figcaption>دفتر الديون الحي — من داخل النظام.</figcaption>
+                        </figure>
+                    </div></div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>دفتر الديون وأسعار صنعاء وعدن</h2>
+                            <ul class="esy-checks"><li>حد ائتمان لكل عميل وأعمار ديون حية من قيود المحاسبة نفسها — لا دفتر موازٍ، مع خيار منع ترحيل فاتورة لمن تجاوز حدّه.</li><li>تذكير بالدين عبر واتساب بضغطة واحدة من سجل العميل.</li><li>من فاتورة المورد: حدّث سعر التكلفة، واحسب سعر بيع صنعاء بهامشك، وسعر عدن بمعامل تحدده أنت.</li><li>فواتير مورديك تُقرأ آليًا بالتصوير — مسودة للمراجعة بدل إدخال يدوي سطرًا سطرًا، ولوحة إعادة طلب تُنشئ أوامر شراء مسودة للأصناف الناقصة.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/expiry.jpg" alt="لوحة قرب انتهاء الصلاحية" loading="lazy"/></figure>
+                        </div>
+                    </div>
+                </section>
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title">أسئلة شائعة عن برنامج السوبرماركت</h2>
+                        <details class="esy-faq"><summary>هل يعمل البرنامج مع قارئ الباركود الذي عندي؟</summary><p>نقطة البيع تعمل مع قارئات الباركود الشائعة التي تُدخل الرقم كلوحة مفاتيح، والبيع والبحث بالباركود جزء أصيل من سير العمل اليومي في القطاع.</p></details>
+                        <details class="esy-faq"><summary>كيف يتعامل مع البيع بالدين؟</summary><p>بدفتر ديون حي مبني على قيود المحاسبة نفسها: حد ائتمان لكل عميل، وأعمار ديون ظاهرة، وخيار منع فاتورة جديدة لمن تجاوز حدّه، وتذكير واتساب بضغطة من سجل العميل.</p></details>
+                        <details class="esy-faq"><summary>هل يصلح لمحل صغير أم لسوبرماركت كبير فقط؟</summary><p>القطاع إضافة تُركَّب على أي باقة من باقات النظام، فتبدأ بما يناسب حجمك اليوم وترقّي عندما يكبر محلك — التفاصيل في <a href="/packages">صفحة الباقات</a>، وشرح أوسع في <a href="/sectors/supermarket">صفحة قطاع السوبرماركت</a>.</p></details>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SEO: POULTRY ================= -->
+    <template id="page_seo_poultry_farm" name="ESY SEO Poultry Farm (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">نظام إدارة مزارع الدواجن — ربحية كل دفعة أمامك وهي في العنبر</t>
+                    <t t-set="hero_text">نظام إدارة مزارع الدواجن يجعل كل دفعة (قطيع) مركز تكلفة حيًا: العلف واللقاح يخرجان من مخزونك بسجل يومي واحد، والنفوق والكلفة ومؤشرات الكفاءة تُحسب لحظيًا — فتعرف ربحية الدفعة قبل بيعها، لا بعده.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">عنابر ودفعات وسجل يومي واحد</h2>
+                            <ul class="esy-checks">
+                                <li>عنابر ودفعات بمؤشرات حية لكل دفعة: نسبة النفوق، معامل تحويل العلف <bdi>FCR</bdi>، كفاءة الإنتاج <bdi>EPEF</bdi>، ونسبة إنتاج البيض اليومية.</li>
+                                <li>السجل اليومي: تدخل العلف والماء والنفوق والإنتاج مرة واحدة، فيصرف النظام العلف والأدوية من المخزون إلى «استهلاك المزرعة» بحركات حقيقية.</li>
+                                <li>تكلفة العلف والعلاج والتحصين والصيصان خطوط منفصلة على بطاقة الدفعة، تجتمع في الكلفة الكلية وسعر كلفة الطير والكيلو.</li>
+                                <li>برامج تحصين بمواعيد للدفعات، وإتمام التطعيم يصرف اللقاح من المخزون تلقائيًا.</li>
+                                <li>توقّع احتياج العلف للأيام القادمة، ووزنات دورية لمتابعة نمو الدفعة.</li>
+                            </ul>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">اطلب عرضًا حيًا</a>
+                            <a class="btn esy-btn esy-btn-ghost" href="/packages">شاهد الباقات والأسعار</a>
+                        </div>
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/poultry.jpg" alt="بطاقة دفعة في نظام إدارة مزارع الدواجن Odoo.ESY" loading="lazy"/>
+                            <figcaption>بطاقة الدفعة ومؤشراتها الحية.</figcaption>
+                        </figure>
+                    </div></div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container"><div class="esy-split">
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/poultry_logs.jpg" alt="السجل اليومي لدفعة دواجن" loading="lazy"/><figcaption>السجل اليومي: علف وماء ونفوق وإنتاج — في شاشة واحدة.</figcaption></figure>
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">من الشراء إلى البيع والفاتورة</h2>
+                            <ul class="esy-checks">
+                                <li>الدفعة مرتبطة بأمر شرائها، فتكلفة الصيصان تدخل حسابها من مصدرها.</li>
+                                <li>بيع الطيور الحية بالوزن عبر معالج ينشئ أمر بيع حقيقيًا — كليًا أو جزئيًا — ثم فاتورة من نفس النظام.</li>
+                                <li>بيض المائدة بوحدة «طبق = ٣٠ بيضة» يُخزَّن ويُباع كما تتعامل به فعليًا.</li>
+                                <li>تقرير ربحية لكل دفعة بصيغة <bdi>PDF</bdi>: إيراداتها وكلفتها ونتيجتها في صفحة واحدة.</li>
+                            </ul>
+                            <p>شرح أوسع بالصور في <a href="/sectors/poultry">صفحة قطاع مزارع الدواجن</a>.</p>
+                        </div>
+                    </div></div>
+                </section>
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title">أسئلة شائعة عن نظام إدارة مزارع الدواجن</h2>
+                        <details class="esy-faq"><summary>كيف تُحسب تكلفة العلف على الدفعة؟</summary><p>كل سطر علف في السجل اليومي تُحسب كلفته من الكمية مضروبة في سعر كلفة الصنف في بطاقته، وتتراكم على بطاقة الدفعة في خط مستقل عن كلفة العلاج والتحصين والصيصان — لذلك ضع سعر كلفة كل علف ودواء في بطاقة صنفه ليظهر الرقم صحيحًا.</p></details>
+                        <details class="esy-faq"><summary>هل يتابع النظام النفوق يوميًا؟</summary><p>نعم: النفوق يُدخل في السجل اليومي، ويحدّث النظام عدد الطيور الحية ونسبة النفوق التراكمية للدفعة ومؤشراتها لحظيًا.</p></details>
+                        <details class="esy-faq"><summary>هل يصلح للمزارع اللاحم والبيّاض معًا؟</summary><p>نعم: برامج التحصين ومؤشرات الإنتاج تشمل النوعين، وبيض المائدة يُدار بوحدة الطبق (٣٠ بيضة) للبيّاض، والبيع بالوزن للّاحم.</p></details>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SEO: CARPENTRY ================= -->
+    <template id="page_seo_carpentry_sys" name="ESY SEO Carpentry (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">نظام إدارة المناجر والأثاث — من عرض السعر إلى قطعة في المعرض</t>
+                    <t t-set="hero_text">نظام إدارة المناجر والأثاث يدير ورشتك كخط إنتاج ومحاسبة معًا: عرض السعر يتحول إلى طلب إنتاج، والخامات تُستهلك من المخزون عند بدء التصنيع، والقطعة الجاهزة تدخل المعرض — ودفعات كل طلب في دفتر تختاره أنت.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">سير عمل المنجرة كاملًا</h2>
+                            <ol class="esy-steps">
+                                <li>عرض سعر للعميل يتحول عند التأكيد إلى طلب منجرة تلقائيًا — دون إعادة إدخال.</li>
+                                <li>مراحل إنتاج تضيفها بنفسك بحسب شغلك (تقطيع، تجميع، دهان…) وتتابع تقدم كل طلب عليها.</li>
+                                <li>عند بدء الإنتاج تُستهلك الخامات من مخزن الخامات بحركات مخزون حقيقية، فتظهر كلفة المواد على الطلب.</li>
+                                <li>عند الجاهزية تدخل القطعة مخزن المعرض وتصبح قابلة للبيع والتسليم للعميل.</li>
+                                <li>دفعات وعربون في دفتر يومية تختاره لكل طلب: نقدية المنجرة، أو «محفظة المنجرة»، أو أي محفظة إلكترونية يمنية.</li>
+                            </ol>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">اطلب عرضًا حيًا</a>
+                            <a class="btn esy-btn esy-btn-ghost" href="/packages">شاهد الباقات والأسعار</a>
+                        </div>
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/carpentry.jpg" alt="طلب إنتاج في نظام إدارة المناجر والأثاث Odoo.ESY" loading="lazy"/><figcaption>خطة إنتاج الطلب ومراحله داخل النظام.</figcaption></figure>
+                    </div></div>
+                </section>
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title">أسئلة شائعة عن نظام إدارة المناجر</h2>
+                        <details class="esy-faq"><summary>هل مراحل الإنتاج ثابتة أم أعرّفها بنفسي؟</summary><p>تعرّفها بنفسك: المراحل بيانات تضيفها بحسب طريقة عمل ورشتك، وكل طلب إنتاج يتحرك عليها بالترتيب الذي تحدده.</p></details>
+                        <details class="esy-faq"><summary>كيف تُحسب خامات كل طلب؟</summary><p>عند بدء الإنتاج تُصرف الخامات المستهلكة من مخزن الخامات بحركات مخزون حقيقية مرتبطة بالطلب، فتتجمع كلفة المواد عليه بدل تقديرها يدويًا في نهاية العمل.</p></details>
+                        <details class="esy-faq"><summary>أين تذهب القطعة بعد اكتمالها؟</summary><p>تدخل مخزن المعرض كمنتج جاهز في المخزون، فتُباع وتُسلَّم من هناك بفاتورة عادية من نفس النظام. شرح أوسع في <a href="/sectors/carpentry">صفحة قطاع المنجرة والأثاث</a>.</p></details>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SEO: INVENTORY ================= -->
+    <template id="page_seo_inventory" name="ESY SEO Inventory (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">نظام إدارة المخزون والمستودعات — مخزونك لحظة بلحظة</t>
+                    <t t-set="hero_text">نظام إدارة المخزون والمستودعات يربط كل حركة بضاعة بمصدرها: بيع أو شراء أو تحويل بين مستودعات أو جرد — فتعرف رصيد كل صنف في كل موقع الآن، لا عند الجرد آخر الشهر.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title">حركات مخزون حقيقية، لا أرقام تُعدَّل باليد</h2>
+                        <ul class="esy-checks esy-checks-2col">
+                            <li>كل بيع وشراء واستلام يولّد حركته المخزنية تلقائيًا، والرصيد نتيجة الحركات لا رقم يُكتب يدويًا.</li>
+                            <li>مستودعات ومواقع متعددة: مخزن رئيسي ومعرض وفروع — ولكل موقع رصيده المستقل.</li>
+                            <li>تحويلات داخلية موثقة بين المستودعات والمواقع بحركة خروج وحركة دخول.</li>
+                            <li>جرد فعلي بعدّ حقيقي: فروقات العدّ تظهر، وتُسوّى بتسوية موثقة بسببها.</li>
+                            <li>تقارير حركة مخزون لكل صنف وموقع وفترة — من أين جاءت البضاعة وإلى أين ذهبت.</li>
+                            <li>في قطاع السوبرماركت: تنبيه قرب انتهاء الصلاحية وإتلاف موثّق ولوحة إعادة طلب للأصناف الناقصة.</li>
+                        </ul>
+                        <p class="esy-center">
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">اطلب عرضًا حيًا</a>
+                            <a class="btn esy-btn esy-btn-ghost" href="/packages">شاهد الباقات والأسعار</a>
+                        </p>
+                    </div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container"><div class="esy-split">
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/expiry.jpg" alt="تنبيهات المخزون في نظام إدارة المخزون والمستودعات" loading="lazy"/><figcaption>لوحة قرب انتهاء الصلاحية — جزء من أدوات المخزون في قطاع السوبرماركت.</figcaption></figure>
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">مخزون واحد لكل شركتك</h2>
+                            <p>المخزون في Odoo.ESY ليس وحدة منفصلة: نقطة البيع تسحب منه، والمنجرة تستهلك خاماتها منه، ومزرعة الدواجن تصرف علفها منه، والمحاسبة ترى قيمته. رقم واحد للحقيقة بدل أرصدة متضاربة بين الأقسام — ولذلك تأتي إدارة المخزون جزءًا من <a href="/erp-yemen">نظام ERP الكامل</a> لا برنامجًا منفصلًا.</p>
+                            <a class="btn esy-btn esy-btn-primary" href="/features">شاهد المزايا كاملة</a>
+                        </div>
+                    </div></div>
+                </section>
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title">أسئلة شائعة عن إدارة المخزون</h2>
+                        <details class="esy-faq"><summary>هل يدعم النظام أكثر من مستودع؟</summary><p>نعم: مستودعات متعددة ومواقع داخل كل مستودع، ولكل موقع رصيد وحركات مستقلة، مع تحويلات داخلية موثقة بينها.</p></details>
+                        <details class="esy-faq"><summary>كيف يتم الجرد وتسوية الفروقات؟</summary><p>بعدّ فعلي تُدخل كمياته في النظام؛ تظهر فروقات العدّ مقابل الرصيد الدفتري، وتُسوّى بحركات تسوية موثقة — فيبقى لكل فرق أثر وسجل.</p></details>
+                        <details class="esy-faq"><summary>هل ينبّهني قبل انتهاء صلاحية البضاعة؟</summary><p>في قطاع السوبرماركت توجد لوحة قرب انتهاء صلاحية تعرض الأصناف المهددة وقيمة المخزون المعرّض للخطر، وإتلاف موثّق للهالك بسبب إلزامي.</p></details>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SEO: WHATSAPP BUSINESS ================= -->
+    <template id="page_seo_whatsapp_business" name="ESY SEO WhatsApp Business (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">إدارة خدمة العملاء عبر واتساب — داخل نظامك لا خارجه</t>
+                    <t t-set="hero_text">عملاؤك في اليمن يتواصلون عبر واتساب قبل أي قناة أخرى. إدارة خدمة العملاء عبر واتساب داخل Odoo.ESY تعني أن محادثات رقم عملك كلها في صندوق وارد موحد داخل نظامك: فريقك يرد ويُسند ويتابع، وفواتيرك وتذكيراتك تخرج من شاشات العمل نفسها.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">صندوق وارد موحد لفريقك كله</h2>
+                            <ul class="esy-checks">
+                                <li>كل محادثات العملاء في صندوق واحد داخل النظام، مرتبة في فرق، وتُسند لأعضاء الفريق وتُتابَع حالتها حتى الإغلاق.</li>
+                                <li>شارة رسائل غير مقروءة في شريط النظام تنبّه فريقك لأي محادثة جديدة.</li>
+                                <li>إرسال فاتورة العميل إلى واتسابه بضغطة من شاشة الفاتورة نفسها، وإيصال واتساب على طلبات نقطة البيع.</li>
+                                <li>تذكير ديون يُصاغ من دفتر الديون ويُرسل من نفس محادثة العميل.</li>
+                                <li>ربط رقمك بمسح رمز QR من هاتفك — كما تربط واتساب ويب — ويوجد أيضًا مسار اختياري عبر واجهة Meta الرسمية (Cloud API).</li>
+                                <li>تنبيهات أمان مدمجة: الروابط الخارجية موسومة بوضوح داخل المحادثة، والمرفقات الخطرة محجوبة ومقتصرة على التنزيل.</li>
+                            </ul>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">اطلب عرضًا حيًا</a>
+                            <a class="btn esy-btn esy-btn-ghost" href="/packages">شاهد الباقات والأسعار</a>
+                        </div>
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/whatsapp.jpg" alt="صندوق وارد واتساب الموحد داخل النظام" loading="lazy"/>
+                            <figcaption>حالة الاتصال والفرق والمحادثات — من داخل النظام.</figcaption>
+                        </figure>
+                    </div></div>
+                </section>
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title">أسئلة شائعة عن واتساب داخل النظام</h2>
+                        <details class="esy-faq"><summary>هل يحتاج كل موظف هاتفًا برقم العمل؟</summary><p>لا: الرقم واحد مربوط بالنظام، وفريقك كله يعمل من صندوق وارد موحد داخل النظام بصلاحياته — تُسند المحادثة لموظف وتُتابَع حالتها، بدل هاتف يدور بين الموظفين.</p></details>
+                        <details class="esy-faq"><summary>كيف يرتبط الرقم بالنظام؟</summary><p>بإنشاء الرقم في إعدادات واتساب داخل النظام واختيار فريقه الأساسي، ثم مسح رمز QR بهاتف الرقم من «الأجهزة المرتبطة» — فيصبح متصلًا ويبدأ الصندوق بالاستقبال والإرسال. شرح بالخطوات في <a href="/whatsapp">صفحة واتساب للأعمال</a>.</p></details>
+                        <details class="esy-faq"><summary>هل المحادثات آمنة من الروابط والمرفقات الخبيثة؟</summary><p>النظام يوسم الروابط الخارجية بوضوح داخل المحادثة، ويحجب المرفقات الخطرة فلا تُفتح إلا تنزيلًا — تنبيهات مدمجة لفريقك أثناء العمل اليومي.</p></details>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,16 @@
+/* Direction is inherited from the page (locked by odoo_auto_direction
+ * from the user's language). The previous hard-coded "direction: rtl"
+ * was wrong in BOTH languages: as written for English sessions, and
+ * flipped to ltr by rtlcss in the Arabic bundle variant. */
+.o_mhr_dashboard { direction: inherit; }
+.o_mhr_dashboard h1 { font-size: 1.65rem; font-weight: 650; }
+.o_mhr_dashboard .o_mhr_kpi { min-height: 125px; display:flex; align-items:center; gap:16px; padding:20px; background:var(--o-view-background-color, #fff); border:1px solid var(--border-color, #e5e7eb); border-radius:12px; cursor:pointer; transition:transform .15s, box-shadow .15s; }
+.o_mhr_dashboard .o_mhr_kpi:hover { }
+.o_mhr_dashboard .o_mhr_kpi_icon { width:52px; height:52px; flex:0 0 52px; display:grid; place-items:center; border-radius:12px; font-size:22px; }
+.o_mhr_dashboard .o_mhr_kpi strong { display:block; font-size:1.55rem; margin-top:4px; }
+.o_mhr_dashboard .o_mhr_kpi small { display:block; color:var(--o-muted-color); }
+.o_mhr_dashboard .o_mhr_panel { padding:22px; border:1px solid var(--border-color, #e5e7eb); border-radius:12px; background:var(--o-view-background-color, #fff); }
+.o_mhr_dashboard .o_mhr_panel h3 { font-size:1.1rem; font-weight:600; margin:0; }
+.o_mhr_dashboard .o_mhr_status { padding:18px 8px; border-radius:10px; background:var(--o-list-row-hover-bg, #f7f7f8); }
+.o_mhr_dashboard .o_mhr_status strong { display:block; font-size:1.7rem; }
+.o_mhr_dashboard .o_mhr_status span { color:var(--o-muted-color); font-size:.9rem; }

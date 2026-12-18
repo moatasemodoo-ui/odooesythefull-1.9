@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- OdooESY professional report layout (19.0.5.0.0).
+         Inherits the standard external layout so EVERY document that
+         prints through web.external_layout (invoice, quotation, sale
+         order, purchase order, delivery slip, payment receipt and the
+         flousflow_accounting reports, which call web.external_layout
+         themselves) gets the same identity: a clean company band with
+         a mauve rule, and a footer with a thin mauve rule, company
+         line, print date and Page X / Y. All styling lives in
+         static/src/css/report_esy.css (web.report_assets_common).
+
+         COMPATIBILITY: the header replacement deliberately preserves
+         the anchor nodes other modules xpath into —
+         div.d-flex.justify-content-between (account_edi_ubl_cii's
+         primary layout), the logo <img> (l10n_sa), and
+         div[@name='company_address'] > ul[@name='company_address_list']
+         (l10n_sa_edi / ZATCA). Do not remove them. -->
+    <template id="external_layout_standard_esy"
+              inherit_id="web.external_layout_standard">
+        <xpath expr="//div[contains(@t-attf-class,'header')]" position="replace">
+            <div t-attf-class="header o_company_#{company.id}_layout esy_report_header">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <img t-if="company.logo" class="o_company_logo_small"
+                         t-att-src="image_data_uri(company.logo)"
+                         alt="Logo"/>
+                    <div class="esy_header_company">
+                        <div class="esy_company_name" t-field="company.name"/>
+                        <div class="esy_company_tagline"
+                             t-if="company.report_header"
+                             t-field="company.report_header"/>
+                    </div>
+                </div>
+                <div class="esy_header_details">
+                    <div name="company_address">
+                        <ul class="list-unstyled" name="company_address_list">
+                            <li>
+                                <span t-field="company.partner_id"
+                                      t-options='{"widget": "contact", "fields": ["address"], "no_marker": true, "no_tag_br": true}'/>
+                            </li>
+                            <li t-if="not forced_vat">
+                                <t t-if="company.vat">
+                                    <t t-esc="company.country_id.vat_label or 'Tax ID'">Tax ID</t>:
+                                    <span t-esc="company.vat"/>
+                                </t>
+                            </li>
+                            <li t-else="">
+                                <t t-esc="company.country_id.vat_label or 'Tax ID'">Tax ID</t>:
+                                <span t-esc="forced_vat"/>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="esy_header_contact">
+                        <span t-if="company.phone"><t t-esc="company.phone"/></span>
+                        <span t-if="company.email"> &#183; <t t-esc="company.email"/></span>
+                        <br t-if="company.website"/>
+                        <span t-if="company.website"><t t-esc="company.website"/></span>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+        <xpath expr="//div[contains(@t-attf-class,'footer')]" position="replace">
+            <div t-attf-class="footer o_company_#{company.id}_layout esy_report_footer">
+                <div class="esy_footer_line">
+                    <span class="esy_footer_company" t-esc="company.name"/>
+                    <span t-if="company.phone"> — <t t-esc="company.phone"/></span>
+                    <span t-if="company.email"> — <t t-esc="company.email"/></span>
+                    <span t-if="company.report_footer"> — <span t-field="company.report_footer"/></span>
+                </div>
+                <div class="esy_footer_meta">
+                    <span class="esy_footer_doc"
+                          t-if="report_type == 'pdf' and display_name_in_footer"
+                          t-out="o.name"/>
+                    <span class="esy_footer_date">
+                        <t t-esc="context_timestamp(datetime.datetime.now()).strftime('%Y-%m-%d %H:%M')"/>
+                    </span>
+                    <span class="esy_footer_page" t-if="report_type == 'pdf'">
+                        Page <span class="page"/> / <span class="topage"/>
+                    </span>
+                </div>
+            </div>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="carpentry_worker_view_list" model="ir.ui.view">
+        <field name="name">carpentry.worker.list</field>
+        <field name="model">carpentry.worker</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="phone"/>
+                <field name="daily_wage"/>
+                <field name="wage_due" sum="المستحق"/>
+                <field name="wage_paid" sum="المدفوع"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="carpentry_worker_view_form" model="ir.ui.view">
+        <field name="name">carpentry.worker.form</field>
+        <field name="model">carpentry.worker</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="phone"/>
+                            <field name="daily_wage"/>
+                        </group>
+                        <group>
+                            <field name="wage_due"/>
+                            <field name="wage_paid"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="المهام" name="tasks">
+                            <field name="task_ids" readonly="1">
+                                <list>
+                                    <field name="order_id"/>
+                                    <field name="stage_id"/>
+                                    <field name="date_start"/>
+                                    <field name="date_end"/>
+                                    <field name="wage" sum="الأجر"/>
+                                    <field name="state"/>
+                                    <field name="paid"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="carpentry_worker_action" model="ir.actions.act_window">
+        <field name="name">العمال</field>
+        <field name="res_model">carpentry.worker</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

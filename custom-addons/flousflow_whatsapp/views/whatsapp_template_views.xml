@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Internal template engine (Phase 5). Templates are stored locally
+         and sent through the Baileys connector outbox; Meta submission /
+         sync stays in whatsapp_connector as reference. -->
+    <record id="view_whatsapp_template_list" model="ir.ui.view">
+        <field name="name">flousflow.whatsapp.template.list</field>
+        <field name="model">flousflow.whatsapp.template</field>
+        <field name="arch" type="xml">
+            <list string="WhatsApp Templates" create="1" delete="0">
+                <field name="name"/><field name="language"/><field name="category"/>
+                <field name="status" widget="badge"/><field name="body_text"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_whatsapp_template_form" model="ir.ui.view">
+        <field name="name">flousflow.whatsapp.template.form</field>
+        <field name="model">flousflow.whatsapp.template</field>
+        <field name="arch" type="xml">
+            <form string="WhatsApp Template" delete="0">
+                <header>
+                    <field name="status" widget="statusbar" statusbar_visible="DRAFT,PENDING,APPROVED,REJECTED"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group><field name="name"/><field name="language"/><field name="category"/></group>
+                        <group><field name="active"/></group>
+                    </group>
+                    <group string="Template Body">
+                        <field name="body_text" nolabel="1" placeholder="Write the message body. Use {{1}}, {{2}}, etc. for variables."/>
+                        <field name="body_examples" placeholder="One sample value per line, matching {{1}}, {{2}}, etc."/>
+                    </group>
+                    <group string="Document Header">
+                        <field name="header_format"/>
+                        <field name="header_pdf" filename="header_pdf_filename" invisible="header_format != 'DOCUMENT'" required="header_format == 'DOCUMENT'"/>
+                        <div class="text-muted" invisible="header_format != 'DOCUMENT'">This PDF is sent with the template when no business PDF report is selected in a Template Rule.</div>
+                        <field name="header_pdf_filename" invisible="1"/>
+                    </group>
+                    <div class="text-muted">Only approved templates can be sent, including outside the 24-hour customer-service window. Editing a template resets it to Draft.</div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_whatsapp_templates" model="ir.actions.act_window">
+        <field name="name">Message Templates</field>
+        <field name="res_model">flousflow.whatsapp.template</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="view_whatsapp_template_rule_list" model="ir.ui.view">
+        <field name="name">flousflow.whatsapp.template.rule.list</field>
+        <field name="model">flousflow.whatsapp.template.rule</field>
+        <field name="arch" type="xml">
+            <list string="WhatsApp Document Rules">
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="template_id"/>
+                <field name="report_id"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_whatsapp_template_rule_form" model="ir.ui.view">
+        <field name="name">flousflow.whatsapp.template.rule.form</field>
+        <field name="model">flousflow.whatsapp.template.rule</field>
+        <field name="arch" type="xml">
+            <form string="WhatsApp Document Rule">
+                <sheet>
+                    <group>
+                        <field name="model_id"/>
+                        <field name="template_id" options="{'no_create': True}"/>
+                        <field name="report_id" options="{'no_create': True}"/>
+                        <field name="report_record_path" placeholder="invoice_ids"/>
+                        <field name="active"/>
+                        <field name="model_name" invisible="1"/>
+                    </group>
+                    <div class="text-muted">Map each approved template variable to an Odoo field path. Examples: name, partner_id.name, amount_total, amount_residual. If your PDF report belongs to a related model, set its record path, such as invoice_ids on a sales order. The rule sends the same record Sales and Accounting use — quotation PDF, statement PDF, invoice PDF — not a copy.</div>
+                    <field name="mapping_line_ids">
+                        <list editable="bottom">
+                            <field name="variable_number"/>
+                            <field name="field_path" placeholder="amount_total"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_whatsapp_template_rules" model="ir.actions.act_window">
+        <field name="name">Template Rules</field>
+        <field name="res_model">flousflow.whatsapp.template.rule</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

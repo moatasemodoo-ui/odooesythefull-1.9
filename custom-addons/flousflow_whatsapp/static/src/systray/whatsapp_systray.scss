@@ -1,0 +1,260 @@
+/* Flous Flow WhatsApp — topbar systray item (19.0.1.9.0).
+ *
+ * The entry point follows the neighbouring monochrome systray icons:
+ * a transparent button, the WhatsApp glyph drawn in currentColor so
+ * it inherits the topbar icon colour in light and dark chrome. The
+ * only fixed colours are the ones the owner asked for explicitly:
+ * the green unread badge (the same green cue as the Discuss badge
+ * in his screenshot) and the panel's own identity — the Odoo.ESY
+ * mauve gradient header (#714B67 -> #875A7B, the adopted UI spec's
+ * launcher gradient), mauve avatars and footer accent. The panel
+ * body is light by default and re-skins under Minimalism's dark
+ * mode (body[data-min-mode="dark"]). Everything is scoped under
+ * .ff-wa-systray so nothing leaks into the rest of the backend.
+ */
+.ff-wa-systray {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.ff-wa-systray-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px 5px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ff-wa-systray-icon {
+    position: relative;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.ff-wa-systray-btn:hover .ff-wa-systray-icon {
+    background: rgba(255, 255, 255, 0.16);
+}
+.ff-wa-systray-btn.ff-wa-active .ff-wa-systray-icon {
+    background: rgba(255, 255, 255, 0.24);
+}
+.ff-wa-glyph {
+    width: 21px;
+    height: 21px;
+    display: block;
+    flex-shrink: 0;
+}
+
+/* Unread badge: green circle, white numeral, above the glyph at its
+   top end-side corner (top-left in AR RTL, matching the owner's
+   screenshot of the Discuss badge). */
+.ff-wa-badge {
+    position: absolute;
+    top: -5px;
+    inset-inline-end: -7px;
+    z-index: 2;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: #25d366;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+/* Dropdown panel: same interaction family as the AI assistant
+   panel (anchored under the topbar at the end side, no backdrop),
+   its own visual design in the brand identity. */
+.ff-wa-panel {
+    position: absolute;
+    top: calc(100% + 8px);
+    inset-inline-end: 0;
+    z-index: 1100;
+    width: 370px;
+    max-width: calc(100vw - 24px);
+    background: #ffffff;
+    color: #212529;
+    border: 1px solid rgba(113, 75, 103, 0.18);
+    border-radius: 14px;
+    box-shadow: 0 12px 40px rgba(30, 16, 28, 0.32);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.ff-wa-panel-header {
+    background: linear-gradient(135deg, #714b67, #875a7b);
+    color: #ffffff;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.ff-wa-panel-title {
+    font-size: 14px;
+    font-weight: 700;
+}
+.ff-wa-panel-count {
+    background: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    border-radius: 999px;
+    min-width: 24px;
+    height: 22px;
+    padding: 0 7px;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ff-wa-panel-list {
+    max-height: 420px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+.ff-wa-empty {
+    padding: 28px 16px;
+    text-align: center;
+    color: #8a7f88;
+    font-size: 13px;
+}
+.ff-wa-row {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(113, 75, 103, 0.09);
+    cursor: pointer;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    text-align: start;
+    color: inherit;
+}
+.ff-wa-row:last-child {
+    border-bottom: none;
+}
+.ff-wa-row:hover {
+    background: #faf5fa;
+}
+.ff-wa-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #714b67, #875a7b);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.ff-wa-row-main {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.ff-wa-row-top,
+.ff-wa-row-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.ff-wa-row-name {
+    font-size: 13.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.ff-wa-row-time {
+    font-size: 11px;
+    color: #8a7f88;
+    flex-shrink: 0;
+}
+.ff-wa-row-snippet {
+    font-size: 12.5px;
+    color: #6f6470;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.ff-wa-row-count {
+    background: #25d366;
+    color: #ffffff;
+    border-radius: 999px;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+    font-size: 11px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.ff-wa-panel-footer {
+    border: none;
+    border-top: 1px solid rgba(113, 75, 103, 0.12);
+    background: #faf6fa;
+    color: #714b67;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 12px;
+    cursor: pointer;
+    width: 100%;
+}
+.ff-wa-panel-footer:hover {
+    background: #f3eaf3;
+}
+
+/* Minimalism dark mode: the panel re-skins dark; the mauve header
+   and the green badges stay — they read on both chromes. */
+body[data-min-mode="dark"] .ff-wa-panel {
+    background: #232529;
+    color: #ececf1;
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+}
+body[data-min-mode="dark"] .ff-wa-row {
+    border-bottom-color: rgba(255, 255, 255, 0.07);
+}
+body[data-min-mode="dark"] .ff-wa-row:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+body[data-min-mode="dark"] .ff-wa-row-time {
+    color: #a7a9b3;
+}
+body[data-min-mode="dark"] .ff-wa-row-snippet {
+    color: #b9bbc4;
+}
+body[data-min-mode="dark"] .ff-wa-empty {
+    color: #a7a9b3;
+}
+body[data-min-mode="dark"] .ff-wa-panel-footer {
+    background: rgba(255, 255, 255, 0.04);
+    border-top-color: rgba(255, 255, 255, 0.09);
+    color: #d8b9d4;
+}
+body[data-min-mode="dark"] .ff-wa-panel-footer:hover {
+    background: rgba(255, 255, 255, 0.08);
+}

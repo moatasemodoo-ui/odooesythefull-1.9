@@ -1,0 +1,24 @@
+<odoo>
+  <record id="group_flousflow_obligation_manager" model="res.groups">
+    <field name="name">FlousFlow Obligations Manager</field>
+    <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+  </record>
+  <record id="rule_flousflow_obligation_company" model="ir.rule">
+    <field name="name">Obligations: allowed companies</field>
+    <field name="model_id" ref="model_flousflow_obligation"/>
+    <field name="global" eval="True"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_flousflow_obligation_payment_company" model="ir.rule">
+    <field name="name">Obligation payments: allowed companies</field>
+    <field name="model_id" ref="model_flousflow_obligation_payment"/>
+    <field name="global" eval="True"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_flousflow_obligation_fine_company" model="ir.rule">
+    <field name="name">Obligation fines: allowed companies</field>
+    <field name="model_id" ref="model_flousflow_obligation_fine"/>
+    <field name="global" eval="True"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+</odoo>

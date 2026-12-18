@@ -1,0 +1,8 @@
+<odoo>
+    <record id="res_config_settings_view_form_travel" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.travel.tourism</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml"><xpath expr="//form" position="inside"><app string="Travel &amp; Tourism" name="travel_tourism" groups="base.group_system"><block title="Booking Rules"><setting string="Default Booking Deposit" help="Suggested first deposit percentage when creating a payment from a booking."><field name="travel_default_deposit_percent"/></setting><setting string="Passport Validity Check" help="Minimum remaining passport validity checked when confirming a trip, when an expiry date is entered."><field name="travel_min_passport_validity_months"/></setting><setting string="Visa Expiry Reminder" help="Days ahead used by the visa expiry dashboard alert."><field name="travel_remind_visa_expiry_days"/></setting></block></app></xpath></field>
+    </record>
+</odoo>

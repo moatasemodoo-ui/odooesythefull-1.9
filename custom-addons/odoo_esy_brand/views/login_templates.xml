@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        No saved-user picker on the login page (owner order
+        2026-11-30, brand 19.0.5.11.0): «فس تسجيل الدخول ليش يطلع
+        اختر مستخدما لا اريدها».
+
+        Mechanism of the stock behaviour (Odoo 19, web): the login
+        template renders an OWL component `web.user_switch` next to
+        the form. After any successful login, the webclient's user
+        module (@web/core/user) appends the account to the browser's
+        localStorage key `web.lastConnectedUser` (up to 5 accounts),
+        gated by the `web.quick_login` session flag. On /web/login
+        the component reads that store: with 2+ accounts it renders
+        the «Choose a user» list and hides the form; with exactly 1
+        it still injects a «Choose a user» button beside the Email
+        label. The owner wants the plain email+password form,
+        always, for everyone.
+
+        Two mechanism-based cuts, both in this brand layer:
+
+        1. THIS template inheritance removes the `web.user_switch`
+           component from `web.login`, so the picker can never be
+           rendered — not even in a browser whose localStorage still
+           holds accounts stored before this change. The form's
+           server-side `d-none` (present whenever no login value is
+           in the template context) existed only for the switcher,
+           whose setup() was the code that un-hid the form; with the
+           component gone, the class is pinned to plain
+           `oe_login_form` so the form is always visible. Nothing
+           else in the template changes: the login field keeps its
+           prefill value, and auth_signup's own inheritances (signup
+           link, Reset Password link) target other nodes and are
+           untouched.
+
+        2. models/whitelabel.py's registry hook sets the config
+           parameter `web.quick_login` = "False" (via set_param, the
+           idempotent upsert — the parameter row may already exist
+           without an xmlid, and the key is unique). With the flag
+           off, session_info reports quick_login=False and
+           @web/core/user PURGES `web.lastConnectedUser` instead of
+           appending to it: no account is ever stored again, and a
+           store left over from before is wiped the next time the
+           webclient loads.
+    -->
+    <template id="login_no_user_switch" name="Odoo.Esy Login — No User Switch"
+              inherit_id="web.login">
+        <xpath expr="//owl-component[@name='web.user_switch']" position="replace"/>
+        <xpath expr="//form[contains(@t-attf-class,'oe_login_form')]" position="attributes">
+            <attribute name="t-attf-class">oe_login_form</attribute>
+        </xpath>
+    </template>
+
+    <!--
+        Login page styling (UI-spec adoption 19.0.6.0.0, spec §9):
+        a white card ≈400px wide, radius 8px, clear shadow, centred
+        over the identity mauve gradient; the login button is mauve
+        and spans the card. Scoped to the login page's own container
+        classes so nothing else in the frontend is touched.
+
+        Website-variant card (19.0.6.0.2, owner photo 2026-11-30
+        «ما تنشاف غير الخلفيه... يكون الخط واضح»): when the website
+        module is installed, core website's `login_layout` inherit
+        REPLACES web.login_layout wholesale — the form lands directly
+        in `.oe_website_login_container` and the `.card.o_database_list`
+        element never exists, so the white-card rule above matched
+        nothing and the form inherited ink text (#212529) straight
+        onto this same style block's mauve body gradient (measured
+        live on odoo2: labels 2.13:1, Reset-Password link 1.16:1,
+        «أو» divider 1.81:1, placeholders 3.12:1 — all below WCAG AA;
+        the mauve submit button was also invisible as a block against
+        the identical gradient). The container itself is therefore
+        given the identical card treatment (white surface, radius,
+        shadow, padding), and the login placeholders are darkened to
+        #595959 (7.0:1 on white) with a mauve focus ring, so every
+        text element on both login variants sits on the light spec
+        surface at AA contrast.
+    -->
+    <!--
+        Login field = username OR email (owner order 2026-11-30,
+        brand 19.0.6.1.0, wording amended by the owner the same day):
+        «في تسجيل الدخول ضف لها تحسينا وخليها بدل email. ادخل اسم
+        المستخدم او كلمة المرور» → «خليها اسم المستخدم أو البريد
+        الإلكتروني». The login input's label becomes «اسم المستخدم
+        أو البريد الإلكتروني» and its placeholder «أدخل اسم المستخدم
+        أو البريد الإلكتروني»; the password placeholder becomes
+        «أدخل كلمة المرور» (core's own Arabic for the stock string
+        was «أدخل كلمة المرور الخاصة بك» — the owner asked for the
+        shorter form). Presentation only: the field NAME stays
+        `login`, and Odoo's authentication accepts any login string,
+        email-shaped or not, exactly as before.
+
+        All three nodes are replaced wholesale (not just attributed)
+        so the new strings are terms of THIS module's views and are
+        translated from THIS module's ar.po. Both login variants use
+        the same web.login form — the plain page and the
+        website-wrapped .oe_website_login_container page — so one
+        inheritance covers both, and the 19.0.6.0.2 card styling is
+        untouched.
+    -->
+    <template id="login_username_or_email" name="Odoo.Esy Login — Username or Email"
+              inherit_id="web.login">
+        <xpath expr="//label[@for='login']" position="replace">
+            <label for="login" class="form-label d-flex justify-content-between">Username or email</label>
+        </xpath>
+        <xpath expr="//input[@name='login']" position="replace">
+            <input type="text" placeholder="Enter your username or email" name="login" t-att-value="login" id="login" class="form-control" required="required" autocapitalize="off" autocomplete="username"/>
+        </xpath>
+        <xpath expr="//input[@name='password']" position="replace">
+            <input type="password" placeholder="Enter your password" name="password" id="password" class="form-control" required="required" autocomplete="current-password" t-att-autofocus="'autofocus' if login else None" maxlength="4096"/>
+        </xpath>
+    </template>
+
+    <!--
+        Forced first-login password change screen (19.0.6.1.0).
+        Rendered by controllers/force_password_change.py for a
+        logged-in user whose esy_force_password_change flag is set;
+        the ir.http dispatch gate (models/ir_http.py) bounces every
+        backend URL here until the flag clears. It calls
+        web.login_layout exactly like web.login does, so it inherits
+        the spec login card on BOTH variants (plain
+        .card.o_database_list and the website-wrapped
+        .oe_website_login_container) and the .oe_login_form control
+        styling from login_spec_card below. The strings are this
+        module's terms, translated in this module's ar.po.
+    -->
+    <template id="force_password_change" name="Odoo.Esy — Force Password Change">
+        <t t-call="web.login_layout">
+            <form class="oe_login_form" role="form" method="post" action="/odoo_esy/force_password_change" onsubmit="this.action = '/odoo_esy/force_password_change' + location.hash">
+                <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                <h4 class="text-center mb-3">Change your password</h4>
+                <p class="text-muted text-center">For your protection, change the temporary password you received.</p>
+                <p class="alert alert-danger" t-if="error" role="alert">
+                    <t t-esc="error"/>
+                </p>
+                <div class="mb-3">
+                    <label for="esy_new_password" class="form-label">New password</label>
+                    <input type="password" placeholder="Enter your password" name="new_password" id="esy_new_password" class="form-control" required="required" autocomplete="new-password" maxlength="4096"/>
+                    <div class="form-text">Password: more than 8 characters</div>
+                </div>
+                <div class="mb-3">
+                    <label for="esy_confirm_password" class="form-label">Confirm new password</label>
+                    <input type="password" name="confirm_password" id="esy_confirm_password" class="form-control" required="required" autocomplete="new-password" maxlength="4096"/>
+                </div>
+                <div class="oe_login_buttons text-center d-grid mb-1 pt-3">
+                    <button type="submit" class="btn btn-primary">Save and continue</button>
+                    <a href="/odoo_esy/logout" class="btn btn-link btn-sm">Log out</a>
+                </div>
+            </form>
+        </t>
+    </template>
+
+    <template id="login_spec_card" name="Odoo.Esy Login — Spec Card"
+              inherit_id="web.login">
+        <xpath expr="//form[contains(@t-attf-class,'oe_login_form')]" position="before">
+            <style>
+                body { background: linear-gradient(180deg, #714B67, #875A7B) !important; }
+                .o_database_list, .oe_website_login_container { max-width: 400px !important; margin-left: auto; margin-right: auto; }
+                .card.o_database_list { border-radius: 8px !important; box-shadow: 0 4px 16px rgba(0,0,0,0.15) !important; background: #FFFFFF !important; }
+                .oe_website_login_container { background: #FFFFFF !important; border-radius: 8px !important; box-shadow: 0 4px 16px rgba(0,0,0,0.15) !important; padding: 24px !important; margin-top: 32px; margin-bottom: 32px; }
+                .oe_login_form .btn-primary { background: #714B67 !important; border-color: #714B67 !important; width: 100%; }
+                .oe_login_form .btn-primary:hover { background: #875A7B !important; border-color: #875A7B !important; }
+                .oe_login_form .form-control::placeholder { color: #595959 !important; opacity: 1; }
+                .oe_login_form .form-control:focus { border-color: #714B67 !important; box-shadow: 0 0 0 0.25rem rgba(113, 75, 103, 0.25) !important; }
+            </style>
+        </xpath>
+    </template>
+</odoo>

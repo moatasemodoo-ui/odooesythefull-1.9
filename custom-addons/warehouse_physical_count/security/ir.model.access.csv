@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_warehouse_physical_count_user,warehouse.physical.count user,model_warehouse_physical_count,stock.group_stock_user,1,1,1,1
+access_warehouse_physical_count_line_user,warehouse.physical.count.line user,model_warehouse_physical_count_line,stock.group_stock_user,1,1,1,1
+access_warehouse_physical_count_team_user,warehouse.physical.count.team user,model_warehouse_physical_count_team,stock.group_stock_user,1,1,1,0
+access_warehouse_physical_count_team_manager,warehouse.physical.count.team manager,model_warehouse_physical_count_team,stock.group_stock_manager,1,1,1,1

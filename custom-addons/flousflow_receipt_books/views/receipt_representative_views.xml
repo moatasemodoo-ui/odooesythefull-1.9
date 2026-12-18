@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_flousflow_receipt_representative_list" model="ir.ui.view">
+        <field name="name">flousflow.receipt.representative.list</field>
+        <field name="model">flousflow.receipt.representative</field>
+        <field name="arch" type="xml">
+            <list string="مندوبو التحصيل ودفاتر السندات">
+                <field name="name"/>
+                <field name="code"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="start_number"/>
+                <field name="end_number"/>
+                <field name="next_number"/>
+                <field name="remaining_count"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_flousflow_receipt_representative_form" model="ir.ui.view">
+        <field name="name">flousflow.receipt.representative.form</field>
+        <field name="model">flousflow.receipt.representative</field>
+        <field name="arch" type="xml">
+            <form string="مندوب التحصيل ودفتر السندات">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="code"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="active"/>
+                        </group>
+                        <group string="نطاق دفتر السندات">
+                            <field name="start_number"/>
+                            <field name="end_number"/>
+                            <field name="next_number" readonly="1"/>
+                            <field name="remaining_count" readonly="1"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="alert">
+                        لا يمكن تغيير نطاق الدفتر إلا بعد استهلاك جميع أرقامه. الأرقام الملغاة لا يعاد استخدامها.
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_flousflow_receipt_representatives" model="ir.actions.act_window">
+        <field name="name">مندوبو سندات القبض</field>
+        <field name="res_model">flousflow.receipt.representative</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem id="menu_flousflow_receipt_representatives"
+              name="مندوبو سندات القبض"
+              parent="account.menu_finance_configuration"
+              action="action_flousflow_receipt_representatives"
+              sequence="85" groups="account.group_account_user"/>
+</odoo>

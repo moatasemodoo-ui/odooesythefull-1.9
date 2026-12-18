@@ -1,0 +1,41 @@
+<odoo>
+    <record id="view_cost_report_pivot" model="ir.ui.view">
+        <field name="name">construction.cost.line.report.pivot</field><field name="model">construction.cost.line</field>
+        <field name="arch" type="xml"><pivot string="Project Cost Analysis"><field name="project_id" type="row"/><field name="category_id" type="col"/><field name="state" type="row"/><field name="total_cost" type="measure"/><field name="quantity" type="measure"/></pivot></field>
+    </record>
+    <record id="view_cost_report_graph" model="ir.ui.view">
+        <field name="name">construction.cost.line.report.graph</field><field name="model">construction.cost.line</field>
+        <field name="arch" type="xml"><graph string="Project Cost Analysis" type="bar"><field name="project_id" type="row"/><field name="total_cost" type="measure"/></graph></field>
+    </record>
+    <record id="action_construction_cost_report" model="ir.actions.act_window"><field name="name">Project Cost Analysis</field><field name="res_model">construction.cost.line</field><field name="view_mode">pivot,graph,list</field></record>
+
+    <record id="view_contract_report_pivot" model="ir.ui.view">
+        <field name="name">real.estate.contract.report.pivot</field><field name="model">real.estate.contract</field>
+        <field name="arch" type="xml"><pivot string="Contract and Revenue Analysis"><field name="date" type="col" interval="month"/><field name="project_id" type="row"/><field name="contract_type" type="row"/><field name="state" type="row"/><field name="amount" type="measure"/><field name="deposit_amount" type="measure"/></pivot></field>
+    </record>
+    <record id="view_contract_report_graph" model="ir.ui.view">
+        <field name="name">real.estate.contract.report.graph</field><field name="model">real.estate.contract</field>
+        <field name="arch" type="xml"><graph string="Contract Amounts by Month" type="line"><field name="date" interval="month" type="row"/><field name="amount" type="measure"/></graph></field>
+    </record>
+    <record id="action_contract_report" model="ir.actions.act_window"><field name="name">Contracts and Revenue</field><field name="res_model">real.estate.contract</field><field name="view_mode">pivot,graph,list</field></record>
+
+    <record id="view_unit_report_pivot" model="ir.ui.view">
+        <field name="name">real.estate.unit.report.pivot</field><field name="model">real.estate.unit</field>
+        <field name="arch" type="xml"><pivot string="Unit Inventory Analysis"><field name="project_id" type="row"/><field name="unit_type_id" type="col"/><field name="state" type="row"/><field name="area" type="measure"/><field name="sale_price" type="measure"/><field name="monthly_rent" type="measure"/></pivot></field>
+    </record>
+    <record id="view_unit_report_graph" model="ir.ui.view">
+        <field name="name">real.estate.unit.report.graph</field><field name="model">real.estate.unit</field>
+        <field name="arch" type="xml"><graph string="Units by Project and Status" type="bar"><field name="project_id" type="row"/><field name="state" type="col"/></graph></field>
+    </record>
+    <record id="action_unit_report" model="ir.actions.act_window"><field name="name">Unit Inventory</field><field name="res_model">real.estate.unit</field><field name="view_mode">pivot,graph,list</field></record>
+
+    <record id="view_maintenance_report_pivot" model="ir.ui.view">
+        <field name="name">property.maintenance.request.report.pivot</field><field name="model">property.maintenance.request</field>
+        <field name="arch" type="xml"><pivot string="Maintenance Analysis"><field name="request_date" type="col" interval="month"/><field name="project_id" type="row"/><field name="category_id" type="row"/><field name="state" type="row"/></pivot></field>
+    </record>
+    <record id="view_maintenance_report_graph" model="ir.ui.view">
+        <field name="name">property.maintenance.request.report.graph</field><field name="model">property.maintenance.request</field>
+        <field name="arch" type="xml"><graph string="Maintenance Requests by Category" type="bar"><field name="category_id" type="row"/><field name="state" type="col"/></graph></field>
+    </record>
+    <record id="action_maintenance_report" model="ir.actions.act_window"><field name="name">Maintenance Analysis</field><field name="res_model">property.maintenance.request</field><field name="view_mode">pivot,graph,list</field></record>
+</odoo>

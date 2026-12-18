@@ -1,0 +1,16 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_contract_hr_user,esy.payroll.contract hr user,model_esy_payroll_contract,hr.group_hr_user,1,0,0,0
+access_contract_hr_manager,esy.payroll.contract hr manager,model_esy_payroll_contract,hr.group_hr_manager,1,1,1,1
+access_contract_system,esy.payroll.contract system,model_esy_payroll_contract,base.group_system,1,1,1,1
+access_contract_line_hr_user,esy.payroll.contract.line hr user,model_esy_payroll_contract_line,hr.group_hr_user,1,0,0,0
+access_contract_line_hr_manager,esy.payroll.contract.line hr manager,model_esy_payroll_contract_line,hr.group_hr_manager,1,1,1,1
+access_contract_line_system,esy.payroll.contract.line system,model_esy_payroll_contract_line,base.group_system,1,1,1,1
+access_run_hr_user,esy.payroll.run hr user,model_esy_payroll_run,hr.group_hr_user,1,0,0,0
+access_run_hr_manager,esy.payroll.run hr manager,model_esy_payroll_run,hr.group_hr_manager,1,1,1,1
+access_run_system,esy.payroll.run system,model_esy_payroll_run,base.group_system,1,1,1,1
+access_payslip_hr_user,esy.payroll.payslip hr user,model_esy_payroll_payslip,hr.group_hr_user,1,0,0,0
+access_payslip_hr_manager,esy.payroll.payslip hr manager,model_esy_payroll_payslip,hr.group_hr_manager,1,1,1,1
+access_payslip_system,esy.payroll.payslip system,model_esy_payroll_payslip,base.group_system,1,1,1,1
+access_payslip_line_hr_user,esy.payroll.payslip.line hr user,model_esy_payroll_payslip_line,hr.group_hr_user,1,0,0,0
+access_payslip_line_hr_manager,esy.payroll.payslip.line hr manager,model_esy_payroll_payslip_line,hr.group_hr_manager,1,1,1,1
+access_payslip_line_system,esy.payroll.payslip.line system,model_esy_payroll_payslip_line,base.group_system,1,1,1,1

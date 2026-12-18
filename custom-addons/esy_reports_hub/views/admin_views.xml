@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Registry administration (apps owners only, via menu groups). -->
+    <record id="view_esy_report_entry_list_admin" model="ir.ui.view">
+        <field name="name">esy.report.entry.list.admin</field>
+        <field name="model">esy.report.entry</field>
+        <field name="arch" type="xml">
+            <list string="إدخالات التقارير">
+                <field name="sector_id"/>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="description" optional="show"/>
+                <field name="action_xmlid"/>
+                <field name="action_kind" optional="show"/>
+                <field name="target_model" optional="hide"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_report_entry_form_admin" model="ir.ui.view">
+        <field name="name">esy.report.entry.form.admin</field>
+        <field name="model">esy.report.entry</field>
+        <field name="arch" type="xml">
+            <form string="إدخال تقرير">
+                <sheet>
+                    <widget name="web_ribbon" title="غير نشط"
+                            bg_color="bg-danger" invisible="active"/>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="description"/>
+                            <field name="sector_id"/>
+                            <field name="sequence"/>
+                        </group>
+                        <group>
+                            <field name="action_xmlid"/>
+                            <field name="action_kind" readonly="1"/>
+                            <field name="target_model" readonly="1"/>
+                            <field name="available" readonly="1"/>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <div class="text-muted">
+                        البطاقة تظهر للمستخدم فقط إذا كان الإجراء موجودًا في
+                        قاعدة البيانات وكان المستخدم يملك حق فتحه أصلًا؛
+                        المركز لا يمنح أي صلاحية.
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_report_entries_admin" model="ir.actions.act_window">
+        <field name="name">إدخالات التقارير</field>
+        <field name="res_model">esy.report.entry</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" ref="view_esy_report_entry_list_admin"/>
+    </record>
+
+    <record id="view_esy_report_sector_list_admin" model="ir.ui.view">
+        <field name="name">esy.report.sector.list.admin</field>
+        <field name="model">esy.report.sector</field>
+        <field name="arch" type="xml">
+            <list string="قطاعات التقارير">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="icon"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_report_sector_form_admin" model="ir.ui.view">
+        <field name="name">esy.report.sector.form.admin</field>
+        <field name="model">esy.report.sector</field>
+        <field name="arch" type="xml">
+            <form string="قطاع تقارير">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="sequence"/>
+                        <field name="icon"/>
+                        <field name="active"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_report_sectors_admin" model="ir.actions.act_window">
+        <field name="name">قطاعات التقارير</field>
+        <field name="res_model">esy.report.sector</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" ref="view_esy_report_sector_list_admin"/>
+    </record>
+
+    <record id="action_esy_reports_resync" model="ir.actions.server">
+        <field name="name">مزامنة إجراء مخزون المزرعة</field>
+        <field name="model_id" ref="model_esy_report_entry"/>
+        <field name="state">code</field>
+        <field name="code">action = env['esy.report.entry'].action_resync_farm_action()</field>
+    </record>
+</odoo>

@@ -1,0 +1,130 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_saas_agent
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 17:26+0000\n"
+"PO-Revision-Date: 2026-11-26 17:26+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_saas_agent
+#: model:ir.model.fields,field_description:esy_saas_agent.field_esy_saas_guard__display_name
+#: model:ir.model.fields,field_description:esy_saas_agent.field_res_users__display_name
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: esy_saas_agent
+#: model:ir.model.fields,field_description:esy_saas_agent.field_esy_saas_guard__id
+#: model:ir.model.fields,field_description:esy_saas_agent.field_res_users__id
+msgid "ID"
+msgstr "ID"
+
+#. module: esy_saas_agent
+#: model:ir.model,name:esy_saas_agent.model_esy_saas_guard
+msgid "OdooESY SaaS tenant guard"
+msgstr "OdooESY SaaS tenant guard"
+
+#. module: esy_saas_agent
+#: model:ir.actions.server,name:esy_saas_agent.cron_saas_daily_ir_actions_server
+msgid "OdooESY SaaS: daily subscription check"
+msgstr "OdooESY SaaS: daily subscription check"
+
+#. module: esy_saas_agent
+#: model:ir.model,name:esy_saas_agent.model_res_users
+msgid "User"
+msgstr "User"
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid "اشتراك OdooESY منتهٍ — بدأت فترة السماح (اطّلاع فقط)"
+msgstr "OdooESY subscription ended — the read-only grace period has started"
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"اشتراكك منتهٍ وأنت الآن في فترة السماح (للاطّلاع فقط). جدّد اشتراكك لاستعادة"
+" إمكانية الإدخال والتعديل."
+msgstr ""
+"Your subscription has ended and you are now in the read-only grace period. "
+"Renew to restore full access."
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/readonly_guard.py:0
+msgid ""
+"النظام في وضع الاطّلاع فقط (فترة سماح بعد انتهاء الاشتراك). لا يمكن الإدخال "
+"أو التعديل حتى تجديد الاشتراك."
+msgstr ""
+"The system is in read-only mode (grace period after subscription expiry). "
+"You cannot create or edit until you renew."
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"انتهى اشتراكك في نظام OdooESY. بياناتك محفوظة ولم تُحذف. جدّد اشتراكك "
+"لاستعادة الوصول: تواصل مع المزوّد."
+msgstr ""
+"Your OdooESY subscription has ended. Your data is safe and has not been "
+"deleted. Renew your subscription to restore access: contact your provider."
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"انتهى اشتراككم بتاريخ %(date)s ودخل النظام فترة سماح مدتها %(grace)s أيام: "
+"يمكنكم الاطّلاع والطباعة والتصدير فقط، دون إدخال أو تعديل. جدّدوا الاشتراك "
+"قبل انتهاء فترة السماح حتى لا يتوقف الدخول."
+msgstr ""
+"Your subscription ended on %(date)s and the system entered a %(grace)s-day "
+"grace period: you can view, print and export only. Renew before the grace "
+"period ends to avoid losing access."
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid "تنبيه: اشتراك OdooESY ينتهي بعد %(days)s يوم"
+msgstr "Reminder: your OdooESY subscription ends in %(days)s day(s)"
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"هذا الحساب موقوف مؤقتًا من مزوّد الخدمة. للاستفسار أو إعادة التفعيل تواصل مع"
+" المزوّد."
+msgstr ""
+"This account is temporarily suspended by your service provider. Please "
+"contact the provider to reactivate it."
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"وصلت إلى الحد الأقصى لعدد المستخدمين في باقتك (%(limit)s مستخدمين). راسل "
+"المزوّد لترقية الباقة أو إضافة مستخدمين."
+msgstr ""
+"You have reached your plan's user limit (%(limit)s users). Contact your "
+"provider to upgrade the plan or add users."
+
+#. module: esy_saas_agent
+#. odoo-python
+#: code:addons/esy_saas_agent/models/saas_guard.py:0
+msgid ""
+"ينتهي اشتراككم في نظام OdooESY بتاريخ %(date)s (المتبقي %(days)s يوم). بعد "
+"الانتهاء تدخلون فترة سماح للاطّلاع فقط ثم يتوقف الدخول. بياناتكم محفوظة "
+"دائمًا. للتجديد تواصلوا مع المزوّد."
+msgstr ""
+"Your OdooESY subscription ends on %(date)s (%(days)s day(s) left). After "
+"that you enter a read-only grace period, then access stops. Your data is "
+"always safe. Contact your provider to renew."

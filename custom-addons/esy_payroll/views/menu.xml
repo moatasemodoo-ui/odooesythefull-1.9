@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Payroll lives inside the Mohammed HR app, next to its own
+         legacy payroll menus, under a clearly separate OdooESY group. -->
+    <menuitem id="menu_esy_payroll_root"
+              name="Employee Payroll"
+              parent="mohammed_hr.menu_mhr_root"
+              sequence="11"
+              groups="hr.group_hr_user"/>
+    <menuitem id="menu_esy_payroll_contracts"
+              name="Payroll Contracts"
+              parent="menu_esy_payroll_root"
+              action="action_esy_payroll_contracts"
+              sequence="10"
+              groups="hr.group_hr_user"/>
+    <menuitem id="menu_esy_payroll_runs"
+              name="Payroll Runs"
+              parent="menu_esy_payroll_root"
+              action="action_esy_payroll_runs"
+              sequence="20"
+              groups="hr.group_hr_user"/>
+    <menuitem id="menu_esy_payroll_payslips"
+              name="Payslips"
+              parent="menu_esy_payroll_root"
+              action="action_esy_payroll_payslips"
+              sequence="30"
+              groups="hr.group_hr_user"/>
+</odoo>

@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_poultry_flock_list" model="ir.ui.view">
+        <field name="name">poultry.flock.list</field>
+        <field name="model">poultry.flock</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="house_id"/>
+                <field name="warehouse_id"/>
+                <field name="flock_type"/>
+                <field name="placement_date"/>
+                <field name="age_days"/>
+                <field name="initial_count"/>
+                <field name="current_birds"/>
+                <field name="mortality_pct"/>
+                <field name="fcr" optional="hide"/>
+                <field name="total_cost" optional="hide"/>
+                <field name="profit" optional="hide"/>
+                <field name="state" widget="badge"
+                       decoration-info="state == 'growing'"
+                       decoration-warning="state == 'selling'"
+                       decoration-success="state == 'closed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_poultry_flock_form" model="ir.ui.view">
+        <field name="name">poultry.flock.form</field>
+        <field name="model">poultry.flock</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_place" type="object"
+                            string="Place Flock" class="oe_highlight"
+                            invisible="state != 'draft'"/>
+                    <button name="action_apply_program" type="object"
+                            string="Apply Vaccination Program"
+                            invisible="state == 'closed'"/>
+                    <button name="action_open_sale_wizard" type="object"
+                            string="Sell Live Birds" class="oe_highlight"
+                            invisible="state not in ('growing', 'selling')"/>
+                    <button name="action_open_showroom_transfer"
+                            type="object" string="Transfer to Showroom"
+                            invisible="state not in ('growing', 'selling')"/>
+                    <button name="action_start_selling" type="object"
+                            string="Start Selling"
+                            invisible="state != 'growing'"/>
+                    <button name="action_close" type="object"
+                            string="Close Flock"
+                            invisible="state not in ('growing', 'selling')"
+                            confirm="Close this flock? The closing report freezes its final cost and profit."/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,growing,selling,closed"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_logs" type="object"
+                                class="oe_stat_button" icon="fa-calendar">
+                            <div class="o_stat_info">
+                                <span class="o_stat_text">Daily Logs</span>
+                            </div>
+                        </button>
+                        <button name="action_view_events" type="object"
+                                class="oe_stat_button" icon="fa-medkit">
+                            <div class="o_stat_info">
+                                <field name="vacc_due_count"
+                                       class="o_stat_value"/>
+                                <span class="o_stat_text">Vacc. Due</span>
+                            </div>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Placement">
+                            <field name="house_id"/>
+                            <field name="warehouse_id"/>
+                            <field name="flock_type"/>
+                            <field name="breed"/>
+                            <field name="placement_date"/>
+                            <field name="supplier_id"/>
+                            <field name="purchase_id"/>
+                            <field name="program_id"/>
+                        </group>
+                        <group string="Chicks">
+                            <field name="initial_count"/>
+                            <field name="chick_unit_price"/>
+                            <field name="chick_cost" readonly="1"/>
+                            <field name="chick_weight_kg"/>
+                            <field name="company_id"
+                                   groups="base.group_multi_company"/>
+                            <field name="close_date" readonly="1"
+                                   invisible="state != 'closed'"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Performance">
+                            <field name="age_days" readonly="1"/>
+                            <field name="current_birds" readonly="1"/>
+                            <field name="mortality_total" readonly="1"/>
+                            <field name="mortality_pct" readonly="1"
+                                  />
+                            <field name="livability_pct" readonly="1"
+                                  />
+                            <field name="feed_total_kg" readonly="1"/>
+                            <field name="latest_avg_weight_kg" readonly="1"/>
+                            <field name="fcr" readonly="1"/>
+                            <field name="epef" readonly="1"/>
+                            <field name="hen_day_pct" readonly="1"
+                                  />
+                            <field name="egg_total" readonly="1"/>
+                        </group>
+                        <group string="Cost &amp; Profit">
+                            <field name="feed_cost" readonly="1"/>
+                            <field name="med_cost" readonly="1"/>
+                            <field name="vacc_cost" readonly="1"/>
+                            <field name="water_cost" readonly="1"/>
+                            <field name="expense_total" readonly="1"/>
+                            <field name="total_cost" readonly="1"/>
+                            <field name="revenue_total" readonly="1"/>
+                            <field name="profit" readonly="1"/>
+                            <field name="cost_per_bird" readonly="1"/>
+                            <field name="cost_per_kg" readonly="1"/>
+                            <field name="sold_count" readonly="1"/>
+                            <field name="showroom_count" readonly="1"/>
+                            <field name="sold_weight_kg" readonly="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Daily Logs" name="logs">
+                            <field name="log_ids" readonly="1">
+                                <list>
+                                    <field name="date"/>
+                                    <field name="age_days"/>
+                                    <field name="mortality"/>
+                                    <field name="culls"/>
+                                    <field name="closing_birds"/>
+                                    <field name="eggs_collected"/>
+                                </list>
+                            </field>
+                            <div class="text-muted">
+                                Enter daily logs from the Daily Logs menu —
+                                feed and treatments there move real stock.
+                            </div>
+                        </page>
+                        <page string="Weighings" name="weighings">
+                            <field name="weighing_ids">
+                                <list editable="bottom">
+                                    <field name="date"/>
+                                    <field name="sample_count"/>
+                                    <field name="total_weight_kg"/>
+                                    <field name="avg_weight_g"/>
+                                    <field name="adg_g"/>
+                                    <field name="uniformity_pct"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Vaccinations" name="vaccinations">
+                            <field name="event_ids" readonly="1">
+                                <list>
+                                    <field name="due_date"/>
+                                    <field name="vaccine_name"/>
+                                    <field name="route"/>
+                                    <field name="state"/>
+                                    <field name="done_date"/>
+                                    <field name="cost"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Expenses" name="expenses">
+                            <field name="expense_ids">
+                                <list editable="bottom">
+                                    <field name="date"/>
+                                    <field name="expense_type"/>
+                                    <field name="amount"/>
+                                    <field name="note"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Live Bird Sales" name="sales">
+                            <field name="sale_ids" readonly="1">
+                                <list>
+                                    <field name="date"/>
+                                    <field name="partner_id"/>
+                                    <field name="count"/>
+                                    <field name="weight_kg"/>
+                                    <field name="price_per_kg"/>
+                                    <field name="amount"/>
+                                    <field name="sale_order_id"/>
+                                </list>
+                            </field>
+                            <group string="Linked Sale Orders (eggs &amp; other)">
+                                <field name="sale_order_ids" nolabel="1"
+                                       readonly="state == 'closed'">
+                                    <list>
+                                        <field name="name"/>
+                                        <field name="partner_id"/>
+                                        <field name="date_order"/>
+                                        <field name="amount_total"/>
+                                        <field name="state"/>
+                                    </list>
+                                </field>
+                            </group>
+                        </page>
+                        <page string="Showroom Transfers"
+                              name="showroom">
+                            <field name="showroom_transfer_ids" readonly="1">
+                                <list>
+                                    <field name="date"/>
+                                    <field name="product_id"/>
+                                    <field name="count"/>
+                                    <field name="weight_kg"/>
+                                    <field name="showroom_location_id"/>
+                                    <field name="state"/>
+                                </list>
+                            </field>
+                            <div class="text-muted">
+                                الدجاج المنقول إلى المعرض يُباع عبر نقطة البيع، وليس هنا.
+                            </div>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_poultry_flock_search" model="ir.ui.view">
+        <field name="name">poultry.flock.search</field>
+        <field name="model">poultry.flock</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="house_id"/>
+                <field name="breed"/>
+                <filter name="active_flocks" string="Active"
+                        domain="[('state', 'in', ('growing', 'selling'))]"/>
+                <filter name="broilers" string="Broilers"
+                        domain="[('flock_type', '=', 'broiler')]"/>
+                <filter name="layers" string="Layers"
+                        domain="[('flock_type', '=', 'layer')]"/>
+                <filter name="closed" string="Closed"
+                        domain="[('state', '=', 'closed')]"/>
+                <group>
+                    <filter name="group_house" string="House"
+                            context="{'group_by': 'house_id'}"/>
+                    <filter name="group_state" string="Status"
+                            context="{'group_by': 'state'}"/>
+                    <filter name="group_type" string="Type"
+                            context="{'group_by': 'flock_type'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_poultry_flocks" model="ir.actions.act_window">
+        <field name="name">Flocks</field>
+        <field name="res_model">poultry.flock</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_poultry_flock_search"/>
+    </record>
+</odoo>

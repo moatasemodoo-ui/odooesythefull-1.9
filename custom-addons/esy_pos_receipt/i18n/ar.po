@@ -1,0 +1,482 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_pos_receipt
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 20:36+0000\n"
+"PO-Revision-Date: 2026-12-02 20:36+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__paper_width__58
+msgid "58 mm"
+msgstr "58 مم"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__paper_width__80
+msgid "80 mm"
+msgstr "80 مم"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__accent_color
+msgid "Accent Background"
+msgstr "خلفية التمييز"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__active
+msgid "Active"
+msgstr "نشطة"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__font_family__amiri
+msgid "Amiri (Arabic Serif)"
+msgstr "أميري (عربي مزخرف)"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/pos/esy_receipt.xml:0
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__font_family__arial
+msgid "Arial"
+msgstr "Arial"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,help:esy_pos_receipt.field_esy_pos_receipt_copy__accent_color
+msgid "Background color of the header band and table header."
+msgstr "لون خلفية شريط العنوان ورأس الجدول."
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__font_family__cairo
+msgid "Cairo (Arabic)"
+msgstr "القاهرة (عربي)"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/pos/esy_receipt.xml:0
+msgid "Change"
+msgstr "الباقي"
+
+#. module: esy_pos_receipt
+#. odoo-python
+#: code:addons/esy_pos_receipt/models/receipt_copy.py:0
+msgid "Choose a section (product category) for a section invoice."
+msgstr "اختر قسماً (فئة منتج) لفاتورة القسم."
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__template_style__classic
+msgid "Classic Table"
+msgstr "جدول كلاسيكي"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,help:esy_pos_receipt.field_esy_pos_receipt_copy__header_color
+msgid "Color of the copy title and the totals band."
+msgstr "لون عنوان النسخة وشريط الإجماليات."
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__design__compact
+msgid "Compact Design"
+msgstr "تصميم مختصر"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__template_style__compact
+msgid "Compact Table"
+msgstr "جدول مدمج"
+
+#. module: esy_pos_receipt
+#: model_terms:ir.ui.view,arch_db:esy_pos_receipt.view_esy_pos_receipt_copy_form
+msgid "Copy"
+msgstr "النسخة"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__name
+msgid "Copy Name"
+msgstr "اسم النسخة"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__copy_type
+msgid "Copy Type"
+msgstr "نوع النسخة"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__create_uid
+msgid "Created by"
+msgstr "أُنشئ بواسطة"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__design__customer
+msgid "Customer Design"
+msgstr "تصميم الزبون"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__copy_type__customer
+msgid "Customer Invoice"
+msgstr "فاتورة الزبون"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__font_family__sans
+msgid "Default Sans"
+msgstr "الافتراضي"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__design
+msgid "Design"
+msgstr "التصميم"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__display_name
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_pos_config__display_name
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_pos_order__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: esy_pos_receipt
+#: model_terms:ir.ui.view,arch_db:esy_pos_receipt.view_pos_config_form_esy_receipt
+msgid ""
+"Each copy prints with its own design. Click a copy to edit its design — "
+"template, font, colors, paper width, header and footer — with a live "
+"preview. A section copy prints only the lines of that product category (and "
+"its sub-categories); it is skipped automatically when the order has no lines"
+" from that section. The customer copy always prints the full order."
+msgstr "كل نسخة تُطبع بتصميمها الخاص. انقر على أي نسخة لتعديل تصميمها — القالب والخط والألوان وعرض الورق والترويسة والتذييل — مع معاينة حية. نسخة القسم تطبع فقط سطور فئة المنتج تلك (وفئاتها الفرعية)، وتُتخطى تلقائياً عندما لا يحتوي الطلب على سطور من ذلك القسم. نسخة الزبون تطبع دائماً الطلب كاملاً."
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,help:esy_pos_receipt.field_esy_pos_receipt_copy__header_text
+msgid ""
+"Extra line printed under the company name, for example a branch name or a "
+"phone number."
+msgstr "سطر إضافي يُطبع تحت اسم الشركة، مثل اسم الفرع أو رقم الهاتف."
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__font_family
+msgid "Font"
+msgstr "الخط"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__font_size
+msgid "Font Size"
+msgstr "حجم الخط"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__footer_text
+msgid "Footer Text"
+msgstr "نص التذييل"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__header_color
+msgid "Header Color"
+msgstr "لون العنوان"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__header_text
+msgid "Header Text"
+msgstr "نص الترويسة"
+
+#. module: esy_pos_receipt
+#: model_terms:ir.ui.view,arch_db:esy_pos_receipt.view_esy_pos_receipt_copy_form
+msgid "Header and Footer"
+msgstr "الترويسة والتذييل"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__id
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_pos_config__id
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_pos_order__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/pos/esy_receipt.xml:0
+msgid "Item"
+msgstr "الصنف"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__design__kitchen
+msgid "Kitchen Design"
+msgstr "تصميم المطبخ"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__font_size__large
+msgid "Large"
+msgstr "كبير"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,help:esy_pos_receipt.field_esy_pos_receipt_copy__footer_text
+msgid ""
+"Line printed at the bottom of the receipt, for example a thank-you message."
+msgstr "سطر يُطبع أسفل الإيصال، مثل رسالة شكر."
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__design_preview
+#: model_terms:ir.ui.view,arch_db:esy_pos_receipt.view_esy_pos_receipt_copy_form
+msgid "Live Preview"
+msgstr "معاينة حية"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,help:esy_pos_receipt.field_esy_pos_receipt_copy__text_color
+msgid "Main text color of the receipt."
+msgstr "لون النص الرئيسي في الإيصال."
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__template_style__modern
+msgid "Modern"
+msgstr "حديث"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__font_family__mono
+msgid "Monospace"
+msgstr "أحادي المسافة"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_pos_config__esy_receipt_enabled
+msgid "Multi-Copy Receipts"
+msgstr "إيصالات متعددة النسخ"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__font_size__normal
+msgid "Normal"
+msgstr "عادي"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__copies
+msgid "Number of Copies"
+msgstr "عدد النسخ"
+
+#. module: esy_pos_receipt
+#. odoo-python
+#: code:addons/esy_pos_receipt/models/receipt_copy.py:0
+msgid "Number of copies must be at least 1."
+msgstr "يجب أن يكون عدد النسخ 1 على الأقل."
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,help:esy_pos_receipt.field_esy_pos_receipt_copy__template_style
+msgid ""
+"Overall layout of this copy: classic bordered table, rounded frames, compact"
+" tight table, or a modern clean look."
+msgstr "التخطيط العام لهذه النسخة: جدول كلاسيكي بحدود، أو إطارات دائرية، أو جدول مدمج، أو مظهر حديث نظيف."
+
+#. module: esy_pos_receipt
+#: model:ir.model,name:esy_pos_receipt.model_esy_pos_receipt_copy
+msgid "POS Receipt Copy"
+msgstr "نسخة إيصال نقطة البيع"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__paper_width
+msgid "Paper Width"
+msgstr "عرض الورق"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__config_id
+msgid "Point of Sale"
+msgstr "نقطة البيع"
+
+#. module: esy_pos_receipt
+#: model:ir.model,name:esy_pos_receipt.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "تهيئة نقطة البيع"
+
+#. module: esy_pos_receipt
+#: model:ir.model,name:esy_pos_receipt.model_pos_order
+msgid "Point of Sale Orders"
+msgstr "طلبات نقطة البيع"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/pos/esy_receipt.xml:0
+msgid "Qty"
+msgstr "الكمية"
+
+#. module: esy_pos_receipt
+#: model:ir.actions.act_window,name:esy_pos_receipt.action_esy_pos_receipt_copy
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_pos_config__esy_receipt_copy_ids
+#: model:ir.ui.menu,name:esy_pos_receipt.menu_esy_pos_receipt_copy
+msgid "Receipt Copies"
+msgstr "نسخ الإيصالات"
+
+#. module: esy_pos_receipt
+#: model_terms:ir.ui.view,arch_db:esy_pos_receipt.view_esy_pos_receipt_copy_form
+msgid "Receipt Design"
+msgstr "تصميم الإيصال"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/pos/esy_receipt.js:0
+msgid "Receipt Printer"
+msgstr "طابعة الإيصالات"
+
+#. module: esy_pos_receipt
+#: model_terms:ir.ui.view,arch_db:esy_pos_receipt.view_pos_config_form_esy_receipt
+msgid "Receipts"
+msgstr "الإيصالات"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__template_style__rounded
+msgid "Rounded Frames"
+msgstr "إطارات دائرية"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__section_id
+msgid "Section (Product Category)"
+msgstr "القسم (فئة المنتج)"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__design__section
+msgid "Section Design"
+msgstr "تصميم القسم"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__copy_type__section
+msgid "Section Invoice"
+msgstr "فاتورة قسم"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__sequence
+msgid "Sequence"
+msgstr "الترتيب"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__show_logo
+msgid "Show Logo"
+msgstr "إظهار الشعار"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__show_payments
+msgid "Show Payments"
+msgstr "إظهار المدفوعات"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__show_tax
+msgid "Show Tax Line"
+msgstr "إظهار سطر الضريبة"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__font_size__small
+msgid "Small"
+msgstr "صغير"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/pos/esy_receipt.xml:0
+msgid "Subtotal"
+msgstr "المجموع الفرعي"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields.selection,name:esy_pos_receipt.selection__esy_pos_receipt_copy__font_family__tahoma
+msgid "Tahoma"
+msgstr "Tahoma"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/pos/esy_receipt.xml:0
+msgid "Tax"
+msgstr "الضريبة"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__template_style
+msgid "Template"
+msgstr "القالب"
+
+#. module: esy_pos_receipt
+#: model:ir.model.fields,field_description:esy_pos_receipt.field_esy_pos_receipt_copy__text_color
+msgid "Text Color"
+msgstr "لون النص"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/pos/esy_receipt.xml:0
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+#: code:addons/esy_pos_receipt/static/src/pos/esy_receipt.xml:0
+msgid "x"
+msgstr "x"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "الإجمالي"
+msgstr "الإجمالي"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "الباقي"
+msgstr "الباقي"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "الصنف"
+msgstr "الصنف"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "الضريبة"
+msgstr "الضريبة"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "الكمية"
+msgstr "الكمية"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "المبلغ"
+msgstr "المبلغ"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "المجموع الفرعي"
+msgstr "المجموع الفرعي"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "طلب 00042"
+msgstr "طلب 00042"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "نقدي"
+msgstr "نقدي"
+
+#. module: esy_pos_receipt
+#. odoo-javascript
+#: code:addons/esy_pos_receipt/static/src/backend/esy_receipt_preview.xml:0
+msgid "نقطة البيع"
+msgstr "نقطة البيع"

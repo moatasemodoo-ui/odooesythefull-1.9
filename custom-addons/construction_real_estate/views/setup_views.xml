@@ -1,0 +1,71 @@
+<odoo>
+    <record id="view_construction_cost_line_list" model="ir.ui.view">
+        <field name="name">construction.cost.line.list</field><field name="model">construction.cost.line</field>
+        <field name="arch" type="xml">
+            <list string="Cost and Material Inputs">
+                <field name="project_id"/><field name="category_id"/><field name="name"/><field name="product_id"/>
+                <field name="supplier_id"/><field name="quantity"/><field name="uom_id"/>
+                <field name="unit_cost"/><field name="total_cost" sum="Total"/><field name="state" widget="badge"/>
+                <field name="purchase_order_id"/>
+                <button name="action_create_purchase_order" type="object" string="Create PO" icon="fa-shopping-cart" invisible="purchase_order_id or not supplier_id or not product_id"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_construction_cost_line_form" model="ir.ui.view">
+        <field name="name">construction.cost.line.form</field><field name="model">construction.cost.line</field>
+        <field name="arch" type="xml">
+            <form string="Budget / Cost Input">
+                <header><button name="action_create_purchase_order" type="object" string="Create Purchase Order" class="oe_highlight" invisible="purchase_order_id or not supplier_id or not product_id"/><field name="state" widget="statusbar" statusbar_visible="planned,ordered,done"/></header>
+                <sheet>
+                    <group>
+                        <group><field name="project_id"/><field name="category_id"/><field name="name"/><field name="product_id"/></group>
+                        <group><field name="supplier_id"/><field name="quantity"/><field name="uom_id"/><field name="unit_cost"/><field name="total_cost"/><field name="purchase_order_id"/></group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_construction_cost_items" model="ir.actions.act_window">
+        <field name="name">Cost and Material Inputs</field><field name="res_model">construction.cost.line</field><field name="view_mode">list,form</field>
+    </record>
+
+    <record id="view_construction_project_type_list" model="ir.ui.view">
+        <field name="name">construction.project.type.list</field><field name="model">construction.project.type</field>
+        <field name="arch" type="xml"><list editable="bottom"><field name="sequence" widget="handle"/><field name="name"/><field name="code"/><field name="company_id" groups="base.group_multi_company"/><field name="active"/></list></field>
+    </record>
+    <record id="view_construction_project_type_form" model="ir.ui.view">
+        <field name="name">construction.project.type.form</field><field name="model">construction.project.type</field>
+        <field name="arch" type="xml"><form><sheet><group><field name="name"/><field name="code"/><field name="sequence"/><field name="company_id" groups="base.group_multi_company"/><field name="active"/></group></sheet></form></field>
+    </record>
+    <record id="action_project_types" model="ir.actions.act_window"><field name="name">Project Types</field><field name="res_model">construction.project.type</field><field name="view_mode">list,form</field></record>
+
+    <record id="view_real_estate_unit_type_list" model="ir.ui.view">
+        <field name="name">real.estate.unit.type.list</field><field name="model">real.estate.unit.type</field>
+        <field name="arch" type="xml"><list editable="bottom"><field name="sequence" widget="handle"/><field name="name"/><field name="code"/><field name="is_residential"/><field name="company_id" groups="base.group_multi_company"/><field name="active"/></list></field>
+    </record>
+    <record id="view_real_estate_unit_type_form" model="ir.ui.view">
+        <field name="name">real.estate.unit.type.form</field><field name="model">real.estate.unit.type</field>
+        <field name="arch" type="xml"><form><sheet><group><field name="name"/><field name="code"/><field name="sequence"/><field name="is_residential"/><field name="company_id" groups="base.group_multi_company"/><field name="active"/></group></sheet></form></field>
+    </record>
+    <record id="action_unit_types" model="ir.actions.act_window"><field name="name">Property Unit Types</field><field name="res_model">real.estate.unit.type</field><field name="view_mode">list,form</field></record>
+
+    <record id="view_construction_cost_category_list" model="ir.ui.view">
+        <field name="name">construction.cost.category.list</field><field name="model">construction.cost.category</field>
+        <field name="arch" type="xml"><list editable="bottom"><field name="sequence" widget="handle"/><field name="name"/><field name="code"/><field name="company_id" groups="base.group_multi_company"/><field name="active"/></list></field>
+    </record>
+    <record id="view_construction_cost_category_form" model="ir.ui.view">
+        <field name="name">construction.cost.category.form</field><field name="model">construction.cost.category</field>
+        <field name="arch" type="xml"><form><sheet><group><field name="name"/><field name="code"/><field name="sequence"/><field name="company_id" groups="base.group_multi_company"/><field name="active"/></group></sheet></form></field>
+    </record>
+    <record id="action_cost_categories" model="ir.actions.act_window"><field name="name">Cost Categories</field><field name="res_model">construction.cost.category</field><field name="view_mode">list,form</field></record>
+
+    <record id="view_property_maintenance_category_list" model="ir.ui.view">
+        <field name="name">property.maintenance.category.list</field><field name="model">property.maintenance.category</field>
+        <field name="arch" type="xml"><list editable="bottom"><field name="sequence" widget="handle"/><field name="name"/><field name="code"/><field name="company_id" groups="base.group_multi_company"/><field name="active"/></list></field>
+    </record>
+    <record id="view_property_maintenance_category_form" model="ir.ui.view">
+        <field name="name">property.maintenance.category.form</field><field name="model">property.maintenance.category</field>
+        <field name="arch" type="xml"><form><sheet><group><field name="name"/><field name="code"/><field name="sequence"/><field name="company_id" groups="base.group_multi_company"/><field name="active"/></group></sheet></form></field>
+    </record>
+    <record id="action_maintenance_categories" model="ir.actions.act_window"><field name="name">Maintenance Categories</field><field name="res_model">property.maintenance.category</field><field name="view_mode">list,form</field></record>
+</odoo>

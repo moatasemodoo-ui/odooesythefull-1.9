@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_document_list" model="ir.ui.view">
+        <field name="name">esy.document.list</field>
+        <field name="model">esy.document</field>
+        <field name="arch" type="xml">
+            <list string="المستندات">
+                <field name="name"/>
+                <field name="file_name" optional="hide"/>
+                <field name="folder_id"/>
+                <field name="tag_ids" widget="many2many_tags"/>
+                <field name="owner_id" widget="many2one_avatar_user"/>
+                <field name="mimetype" optional="show"/>
+                <field name="file_size" optional="hide"/>
+                <field name="create_date" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_document_kanban" model="ir.ui.view">
+        <field name="name">esy.document.kanban</field>
+        <field name="model">esy.document</field>
+        <field name="arch" type="xml">
+            <kanban string="المستندات" default_group_by="folder_id"
+                    quick_create="false">
+                <field name="name"/>
+                <field name="folder_id"/>
+                <field name="tag_ids"/>
+                <field name="owner_id"/>
+                <field name="mimetype"/>
+                <field name="preview_image"/>
+                <templates>
+                    <t t-name="card" class="flex-row">
+                        <div class="me-2">
+                            <img alt="" t-if="record.preview_image.raw_value"
+                                 t-att-src="record.preview_image.value"
+                                 class="rounded" style="max-width:64px;max-height:64px;"/>
+                            <span t-else="" title="ملف" class="fa fa-file-o fa-3x text-muted"/>
+                        </div>
+                        <div class="d-flex flex-column flex-grow-1">
+                            <field name="name" class="fw-bold"/>
+                            <span t-if="record.mimetype.raw_value"
+                                  class="text-muted small">
+                                <t t-out="record.mimetype.value"/>
+                            </span>
+                            <field name="tag_ids" widget="many2many_tags"/>
+                            <div class="text-muted small mt-1">
+                                <field name="owner_id"
+                                       widget="many2one_avatar_user"/>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="view_esy_document_form" model="ir.ui.view">
+        <field name="name">esy.document.form</field>
+        <field name="model">esy.document</field>
+        <field name="arch" type="xml">
+            <form string="مستند">
+                <header>
+                    <button name="action_download" type="object"
+                            string="تنزيل الملف" class="btn-primary"
+                            invisible="not attachment_id"/>
+                    <button name="action_open_related" type="object"
+                            string="فتح السجل المرتبط"
+                            invisible="not related_record"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"
+                                   placeholder="اسم المستند"/></h1>
+                    </div>
+                    <group>
+                        <group string="الملف">
+                            <field name="datas" filename="file_name"/>
+                            <field name="file_name"/>
+                            <field name="mimetype" readonly="1"
+                                   invisible="not mimetype"/>
+                            <field name="file_size" readonly="1"
+                                  
+                                   invisible="not attachment_id"/>
+                            <field name="attachment_id" invisible="1"/>
+                        </group>
+                        <group string="التصنيف">
+                            <field name="folder_id"/>
+                            <field name="tag_ids" widget="many2many_tags"
+                                   options="{'color_field': 'color'}"/>
+                            <field name="owner_id"/>
+                            <field name="company_id"
+                                   groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <group string="الوصف">
+                        <field name="description" nolabel="1"
+                               placeholder="وصف مختصر لمحتوى المستند..."/>
+                    </group>
+                    <group string="الربط بسجل (اختياري)">
+                        <field name="related_record" readonly="1"
+                               invisible="not related_record"/>
+                        <field name="res_model"
+                               placeholder="مثال: account.move"/>
+                        <field name="res_id"/>
+                    </group>
+                    <div invisible="not preview_image">
+                        <field name="preview_image" widget="image"
+                               class="img-fluid"/>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_esy_document_search" model="ir.ui.view">
+        <field name="name">esy.document.search</field>
+        <field name="model">esy.document</field>
+        <field name="arch" type="xml">
+            <search string="بحث المستندات">
+                <field name="name"/>
+                <field name="folder_id"/>
+                <field name="tag_ids"/>
+                <field name="owner_id"/>
+                <filter name="mine" string="مستنداتي"
+                        domain="[('owner_id', '=', uid)]"/>
+                <separator/>
+                <filter name="group_folder" string="المجلد"
+                        context="{'group_by': 'folder_id'}"/>
+                <filter name="group_tag" string="الوسم"
+                        context="{'group_by': 'tag_ids'}"/>
+                <filter name="group_owner" string="المالك"
+                        context="{'group_by': 'owner_id'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_esy_document" model="ir.actions.act_window">
+        <field name="name">المستندات</field>
+        <field name="res_model">esy.document</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="search_view_id" ref="view_esy_document_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">ارفع أول مستند</p>
+            <p>خزّن ملفات الشركة هنا: عقود، شهادات، مرفقات... رتّبها في
+               مجلدات ووسوم وابحث عنها فوراً. ملف واحد لكل مستند.</p>
+        </field>
+    </record>
+</odoo>

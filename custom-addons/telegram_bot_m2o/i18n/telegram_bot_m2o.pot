@@ -1,0 +1,1470 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* telegram_bot_m2o
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 17:52+0000\n"
+"PO-Revision-Date: 2026-11-24 17:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.view_partner_form_telegram_send
+msgid ""
+"<span class=\"o_stat_text\">Send</span>\n"
+"                        <span class=\"o_stat_text\">Telegram</span>"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "<strong>No commands configured.</strong>"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_needaction
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__active
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__active
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_chat__state__active
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_search
+msgid "Active"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_command__trigger_type__any
+msgid "Any Message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_attachment_count
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__audio
+msgid "Audio"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__create_leads
+msgid "Automatically create CRM leads from conversations"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_chat__state__blocked
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_search
+msgid "Blocked"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__bot_id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__bot_id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__bot_id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__bot_id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__bot_id
+msgid "Bot"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "Bot @%s is valid!"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_command_view_form
+msgid "Bot Command"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__name
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Bot Name"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__token
+msgid "Bot Token"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__username
+msgid "Bot Username"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_form
+msgid "Bot and Relations"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "Bot started and webhook configured"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "Bot stopped"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.ui.menu,name:telegram_bot_m2o.menu_telegram_bot_bots
+msgid "Bots"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_button_view_form
+msgid "Button"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__button_type
+msgid "Button Type"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_button__label
+msgid "Button text shown to user"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__button_ids
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_response_view_form
+msgid "Buttons"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__buttons_per_row
+msgid "Buttons Per Row"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "CRM Integration"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_button__button_type__callback
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__callback
+msgid "Callback"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__callback_data
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__callback_data
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__callback_data
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_command__trigger_type__callback
+msgid "Callback Data"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_command__callback_data
+msgid "Callback data pattern for button callbacks"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__caption
+msgid "Caption"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_chat__chat_type__channel
+msgid "Channel"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__chat_id
+msgid "Chat"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__telegram_chat_id
+msgid "Chat ID"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.constraint,message:telegram_bot_m2o.constraint_telegram_bot_chat_unique_chat
+msgid "Chat ID must be unique per bot"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__chat_type
+msgid "Chat Type"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+#: model:ir.actions.act_window,name:telegram_bot_m2o.telegram_bot_chat_action
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__chat_count
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__chat_ids
+#: model:ir.ui.menu,name:telegram_bot_m2o.menu_telegram_bot_chats
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_list
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_search
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Chats"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid ""
+"Click the button below to create default commands (start, price, services, "
+"contact, help)."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__name
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__command_id
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_command__trigger_type__command
+msgid "Command"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_command_view_form
+msgid "Command Settings"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__current_command_id
+msgid "Command currently being processed in conversation"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_command.py:0
+msgid "Command name should contain only letters, numbers, and underscores"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_command.py:0
+msgid "Command name should not start with /"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_command__name
+msgid "Command name without / (e.g., \"start\", \"help\")"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_response__next_command_id
+msgid "Command to execute after this response"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_button__next_command_id
+msgid "Command to execute when button is clicked"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.actions.act_window,name:telegram_bot_m2o.telegram_bot_command_action
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__command_count
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__command_ids
+#: model:ir.ui.menu,name:telegram_bot_m2o.menu_telegram_bot_commands
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_command_view_list
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Commands"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "Commands synced with Telegram"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__company_id
+msgid "Company"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.ui.menu,name:telegram_bot_m2o.menu_telegram_bot_config
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Configuration"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model,name:telegram_bot_m2o.model_res_partner
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__partner_id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__partner_id
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__contact
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_message_view_form
+msgid "Contact"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__contact_name
+msgid "Contact Name"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__contact_phone
+msgid "Contact Phone"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_response_view_form
+msgid "Content"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__context_data
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_form
+msgid "Context Data"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Create Default Commands"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__create_lead
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_form
+msgid "Create Lead"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__create_leads
+msgid "Create Leads"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_command__create_lead
+msgid "Create a CRM lead when this command is triggered"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.actions.act_window,help:telegram_bot_m2o.telegram_bot_action
+msgid "Create your first Telegram bot"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__create_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__create_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__create_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__create_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__create_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__create_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__create_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__create_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__create_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__create_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__create_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__create_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__current_command_id
+msgid "Current Command"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_button__callback_data
+msgid "Data sent when button is clicked (max 64 bytes)"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__default_lead_user_id
+msgid "Default salesperson for created leads"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__default_lead_team_id
+msgid "Default team for created leads"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__delay_seconds
+msgid "Delay (seconds)"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_response__delay_seconds
+msgid "Delay before sending this response"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__description
+msgid "Description"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_command__description
+msgid "Description shown in Telegram command menu"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__direction
+msgid "Direction"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_partner__display_name
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__display_name
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__display_name
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__display_name
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__display_name
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__display_name
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__document
+msgid "Document"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot__state__error
+msgid "Error"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Error Log"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__next_command_id
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_button__button_type__command
+msgid "Execute Command"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "Failed to connect to Telegram: %s"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/wizard/telegram_send_wizard.py:0
+msgid "Failed to send %s. See the bot log for details."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__fallback_webhook_url
+msgid "Fallback Webhook URL"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_response__input_field
+msgid "Field name to save user input (e.g., \"phone\", \"email\")"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__waiting_for_field
+msgid "Field name we are waiting user input for"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__file
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__file
+msgid "File"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__file_id
+msgid "File ID"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__file_name
+msgid "File Name"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_response__response_type__file
+msgid "File/Document"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__file_filename
+msgid "Filename"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__first_message_date
+msgid "First Message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__first_name
+msgid "First Name"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_follower_ids
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_partner_ids
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_chat__chat_type__group
+msgid "Group"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_response__parse_mode__html
+msgid "HTML"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__has_message
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_crm_lead__id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_partner__id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__message_needaction
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__message_has_error
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__message_has_sms_error
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__message_has_error
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__image
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_response__response_type__image
+msgid "Image"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__image_filename
+msgid "Image Filename"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__direction__incoming
+msgid "Incoming"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__input_prompt
+msgid "Input Prompt"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_response_view_form
+msgid "Input Request"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Integrations"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_is_follower
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__context_data
+msgid "JSON data collected during conversation"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_command__trigger_type__keyword
+msgid "Keyword"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_command__trigger_keywords
+msgid "Keywords that trigger this command (one per line)"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__label
+msgid "Label"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__language_code
+msgid "Language"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__last_error
+msgid "Last Error"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__last_message_date
+msgid "Last Message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__last_name
+msgid "Last Name"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__write_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__write_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__write_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__write_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__write_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__write_uid
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__write_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__write_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__write_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__write_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__write_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__write_date
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__latitude
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__latitude
+msgid "Latitude"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model,name:telegram_bot_m2o.model_crm_lead
+msgid "Lead"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_command_view_form
+msgid "Lead Creation"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__lead_name_template
+msgid "Lead Name Template"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_command_view_form
+msgid "Lead from {first_name}"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__lead_count
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__lead_ids
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_form
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Leads"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "Leads from Telegram"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_chat.py:0
+msgid "Link Contact"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__partner_id
+msgid "Linked Odoo contact"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__location
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_response__response_type__location
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_message_view_form
+msgid "Location"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__longitude
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__longitude
+msgid "Longitude"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_response__parse_mode__markdown
+msgid "Markdown"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_response__parse_mode__markdownv2
+msgid "MarkdownV2"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_message_view_form
+msgid "Media"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__message_text
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_message_view_form
+msgid "Message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_has_error
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__telegram_message_id
+msgid "Message ID"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__text
+msgid "Message Text"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__message_type
+msgid "Message Type"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_response__text
+msgid ""
+"Message text with variables: {first_name}, {last_name}, {user_name}, "
+"{full_name}"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_chat.py:0
+#: model:ir.actions.act_window,name:telegram_bot_m2o.telegram_bot_message_action
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_count
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_ids
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_count
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_ids
+#: model:ir.ui.menu,name:telegram_bot_m2o.menu_telegram_bot_messages
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_form
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_message_view_list
+msgid "Messages"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__display_name
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__name
+msgid "Name"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__new_row
+msgid "New Row"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_response_view_form
+msgid "Next Action"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__next_command_id
+msgid "Next Command"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/wizard/telegram_send_wizard.py:0
+msgid "No Telegram chat selected."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_needaction_counter
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_response__buttons_per_row
+msgid "Number of buttons per row in inline keyboard"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_has_error_counter
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__message_needaction_counter
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__message_has_error_counter
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_message__raw_data
+msgid "Original message JSON from Telegram"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__direction__outgoing
+msgid "Outgoing"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__parse_mode
+msgid "Parse Mode"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__phone
+msgid "Phone"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__photo
+msgid "Photo"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__attachment_ids
+msgid "Photos / Files"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_chat__chat_type__private
+msgid "Private"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__rating_ids
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__rating_ids
+msgid "Ratings"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__raw_data
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_message_view_form
+msgid "Raw Data"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_crm_lead__telegram_chat_id
+msgid "Related Telegram chat"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_button__button_type__contact
+msgid "Request Contact"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_button__button_type__location
+msgid "Request Location"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__response_id
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_response_view_form
+msgid "Response"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__response_type
+msgid "Response Type"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__response_ids
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_command_view_form
+msgid "Responses"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__username
+msgid "Retrieved from Telegram API"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot__state__running
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_search
+msgid "Running"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__message_has_sms_error
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__default_lead_team_id
+msgid "Sales Team"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__default_lead_user_id
+msgid "Salesperson"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__input_field
+msgid "Save Input As"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model,name:telegram_bot_m2o.model_telegram_send_wizard
+msgid "Send Telegram Message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_chat.py:0
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.view_telegram_send_wizard_form
+msgid "Send Telegram message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__sequence
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__sequence
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_response__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__show_in_menu
+msgid "Show in Menu"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_command__show_in_menu
+msgid "Show this command in Telegram command menu"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Start Bot"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_button__new_row
+msgid "Start a new row before this button"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__state
+msgid "State"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__state
+msgid "Status"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__sticker
+msgid "Sticker"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Stop Bot"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot__state__stopped
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_search
+msgid "Stopped"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "Success"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_chat__chat_type__supergroup
+msgid "Supergroup"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Sync Commands"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.ui.menu,name:telegram_bot_m2o.menu_telegram_bot_root
+msgid "Telegram"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "Telegram API error: %s"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model,name:telegram_bot_m2o.model_telegram_bot
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Telegram Bot"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:res.groups,name:telegram_bot_m2o.group_telegram_bot_manager
+msgid "Telegram Bot / Manager"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:res.groups,name:telegram_bot_m2o.group_telegram_bot_user
+msgid "Telegram Bot / User"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model,name:telegram_bot_m2o.model_telegram_bot_button
+msgid "Telegram Bot Button"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model,name:telegram_bot_m2o.model_telegram_bot_chat
+msgid "Telegram Bot Chat"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model,name:telegram_bot_m2o.model_telegram_bot_command
+msgid "Telegram Bot Command"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model,name:telegram_bot_m2o.model_telegram_bot_message
+msgid "Telegram Bot Message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model,name:telegram_bot_m2o.model_telegram_bot_response
+msgid "Telegram Bot Response"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.actions.act_window,name:telegram_bot_m2o.telegram_bot_action
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_list
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_search
+msgid "Telegram Bots"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_crm_lead__telegram_chat_id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__chat_id
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_form
+msgid "Telegram Chat"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_partner__telegram_chat_count
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_partner__telegram_chat_ids
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_users__telegram_chat_count
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_users__telegram_chat_ids
+msgid "Telegram Chats"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_partner__telegram_id
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_users__telegram_id
+msgid "Telegram ID"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_partner__telegram_username
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_res_users__telegram_username
+msgid "Telegram Username"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_message__file_id
+msgid "Telegram file_id for media"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_res_partner__telegram_id
+#: model:ir.model.fields,help:telegram_bot_m2o.field_res_users__telegram_id
+msgid "Telegram user ID"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_res_partner__telegram_username
+#: model:ir.model.fields,help:telegram_bot_m2o.field_res_users__telegram_username
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__user_name
+msgid "Telegram username without @"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_command__lead_name_template
+msgid ""
+"Template for lead name. Variables: {first_name}, {last_name}, {user_name}, "
+"{chat_id}"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__text
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__text
+msgid "Text"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_response__response_type__text
+msgid "Text Message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_response__input_prompt
+msgid "Text shown when waiting for input"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/wizard/telegram_send_wizard.py:0
+msgid "This chat has no bot configured."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_chat.py:0
+msgid "This contact has no linked Telegram chat."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/wizard/telegram_send_wizard.py:0
+msgid "This user has blocked the bot — the message cannot be delivered."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_message__timestamp
+msgid "Timestamp"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_send_wizard__recipient_label
+msgid "To"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__token
+msgid "Token from @BotFather"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__trigger_keywords
+msgid "Trigger Keywords"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_command__trigger_type
+msgid "Trigger Type"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/wizard/telegram_send_wizard.py:0
+msgid "Type a message or attach a photo/file."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_button__url
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_button__button_type__url
+msgid "URL"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__fallback_webhook_url
+msgid ""
+"URL to forward messages that do not match any command (e.g., n8n webhook)"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_button__url
+msgid "URL to open when button is clicked"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__telegram_user_id
+msgid "User ID"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_chat_view_form
+msgid "User Info"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__user_name
+msgid "Username"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "Validate Token"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_command_view_form
+msgid ""
+"Variables: {first_name}, {last_name}, {user_name}, {full_name}, {chat_id}, "
+"{message}"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__video
+msgid "Video"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_message__message_type__voice
+msgid "Voice"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__waiting_for_field
+msgid "Waiting for Field"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields.selection,name:telegram_bot_m2o.selection__telegram_bot_chat__state__waiting_input
+msgid "Waiting for Input"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__webhook_secret
+msgid "Webhook Secret"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__webhook_url
+msgid "Webhook URL"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot__website_message_ids
+#: model:ir.model.fields,field_description:telegram_bot_m2o.field_telegram_bot_chat__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot__website_message_ids
+#: model:ir.model.fields,help:telegram_bot_m2o.field_telegram_bot_chat__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "bot_id"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_chat.py:0
+msgid "chat_id"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_command_view_form
+msgid "command_name"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/wizard/telegram_send_wizard.py:0
+msgid "file"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_view_form
+msgid "https://n8n.example.com/webhook/xxx"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_command_view_form
+msgid ""
+"keyword1\n"
+"keyword2"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.telegram_bot_response_view_form
+msgid "phone, email, name..."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/wizard/telegram_send_wizard.py:0
+msgid "photo"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/models/telegram_bot.py:0
+msgid "telegram_chat_id.bot_id"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#. odoo-python
+#: code:addons/telegram_bot_m2o/wizard/telegram_send_wizard.py:0
+msgid "the message"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.view_telegram_send_wizard_form
+msgid "Надіслати"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.view_telegram_send_wizard_form
+msgid "Скасувати"
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.view_telegram_send_wizard_form
+msgid "Текст повідомлення для клієнта..."
+msgstr ""
+
+#. module: telegram_bot_m2o
+#: model_terms:ir.ui.view,arch_db:telegram_bot_m2o.view_telegram_send_wizard_form
+msgid "Фото / файли"
+msgstr ""

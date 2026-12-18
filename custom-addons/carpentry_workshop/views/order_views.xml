@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="carpentry_order_view_form" model="ir.ui.view">
+        <field name="name">carpentry.order.form</field>
+        <field name="model">carpentry.order</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_book" string="حجز" type="object" class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_confirm" string="تأكيد الطلب" type="object" class="btn-primary"
+                            invisible="state not in ('draft', 'booked')"/>
+                    <button name="action_generate_plan" string="توليد خطة الإنتاج" type="object"
+                            invisible="state in ('draft', 'delivered', 'cancel')"/>
+                    <button name="action_start" string="بدء الإنتاج" type="object" class="btn-primary"
+                            invisible="state != 'confirmed'"/>
+                    <button name="action_ready" string="جاهز للتسليم" type="object" class="btn-primary"
+                            invisible="state != 'in_production'"/>
+                    <button name="action_deliver" string="تم التسليم" type="object" class="btn-primary"
+                            invisible="state != 'ready'"/>
+                    <button name="%(carpentry_workshop.action_report_quotation)d" string="طباعة عرض سعر"
+                            type="action"/>
+                    <button name="%(carpentry_workshop.action_report_contract)d" string="طباعة عقد"
+                            type="action"/>
+                    <button name="action_cancel" string="إلغاء" type="object"
+                            invisible="state in ('delivered', 'cancel')"/>
+                    <button name="action_draft" string="إعادة إلى مسودة" type="object"
+                            invisible="state != 'cancel'"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,booked,confirmed,in_production,ready,delivered"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_stock_moves" type="object"
+                                class="oe_stat_button" icon="fa-exchange"
+                                invisible="stock_move_count == 0">
+                            <field name="stock_move_count" widget="statinfo"
+                                   string="حركات مخزنية"/>
+                        </button>
+                    </div>
+                    <div class="alert alert-danger" role="alert" invisible="not is_late">
+                        تنبيه: الطلب متأخر عن موعد التسليم أو خطة الإنتاج تتجاوزه.
+                    </div>
+                    <div class="alert alert-warning" role="alert" invisible="not has_conflict">
+                        تنبيه: يوجد عامل مكلّف بمهمة أخرى في نفس الفترة (راجع تبويب خطة الإنتاج).
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group string="العميل">
+                            <field name="partner_id"/>
+                            <field name="phone"/>
+                            <field name="category"/>
+                            <field name="sale_order_id"/>
+                        </group>
+                        <group string="المواعيد">
+                            <field name="booking_date"/>
+                            <field name="delivery_date"/>
+                            <field name="suggested_start"/>
+                            <field name="production_start"/>
+                            <field name="current_stage_id"/>
+                            <field name="plan_end"/>
+                            <field name="is_late" invisible="1"/>
+                            <field name="has_conflict" invisible="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="البنود" name="lines">
+                            <field name="line_ids">
+                                <list editable="bottom">
+                                    <field name="product_type"/>
+                                    <field name="product_id"/>
+                                    <field name="name"/>
+                                    <field name="width"/>
+                                    <field name="height"/>
+                                    <field name="thickness"/>
+                                    <field name="wood_type"/>
+                                    <field name="color"/>
+                                    <field name="qty"/>
+                                    <field name="unit_price"/>
+                                    <field name="subtotal" sum="الإجمالي"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="الخامات" name="materials">
+                            <field name="material_ids">
+                                <list editable="bottom">
+                                    <field name="material_id"/>
+                                    <field name="product_id"/>
+                                    <field name="qty"/>
+                                    <field name="unit"/>
+                                    <field name="cost"/>
+                                    <field name="subtotal" sum="التكلفة"/>
+                                    <field name="consumed"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="خطة الإنتاج" name="plan">
+                            <button name="action_use_suggested_start" type="object"
+                                    string="استخدام البدء المقترح" class="btn-secondary"
+                                    invisible="not suggested_start"/>
+                            <field name="task_ids">
+                                <list editable="bottom" decoration-warning="conflict">
+                                    <field name="stage_id"/>
+                                    <field name="worker_id"/>
+                                    <field name="date_start"/>
+                                    <field name="date_end"/>
+                                    <field name="days"/>
+                                    <field name="wage" sum="الأجور"/>
+                                    <field name="state"/>
+                                    <field name="conflict" column_invisible="1"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="الدفعات" name="payments">
+                            <group>
+                                <field name="deposit_required"/>
+                                <field name="journal_id"/>
+                            </group>
+                            <field name="payment_ids">
+                                <list editable="bottom">
+                                    <field name="date"/>
+                                    <field name="amount" sum="المدفوع"/>
+                                    <field name="method"/>
+                                    <field name="journal_id"/>
+                                    <field name="note"/>
+                                    <field name="account_payment_id" readonly="1"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="التكلفة" name="costs">
+                            <group>
+                                <field name="material_cost"/>
+                                <field name="labor_cost"/>
+                                <field name="profit"/>
+                            </group>
+                        </page>
+                        <page string="ملاحظات" name="notes">
+                            <field name="notes"/>
+                        </page>
+                    </notebook>
+                    <group class="oe_subtotal_footer">
+                        <field name="currency_id" invisible="1"/>
+                        <field name="amount_total"/>
+                        <field name="amount_paid"/>
+                        <field name="balance"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="carpentry_order_view_list" model="ir.ui.view">
+        <field name="name">carpentry.order.list</field>
+        <field name="model">carpentry.order</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="is_late" decoration-muted="state == 'cancel'">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="category"/>
+                <field name="booking_date"/>
+                <field name="delivery_date"/>
+                <field name="state"/>
+                <field name="amount_total" sum="الإجمالي"/>
+                <field name="balance" sum="المتبقي"/>
+                <field name="is_late" column_invisible="1"/>
+                <field name="currency_id" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="carpentry_order_view_kanban" model="ir.ui.view">
+        <field name="name">carpentry.order.kanban</field>
+        <field name="model">carpentry.order</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="state" quick_create="false">
+                <field name="currency_id"/>
+                <field name="is_late"/>
+                <templates>
+                    <t t-name="card">
+                        <div class="fw-bold"><field name="name"/></div>
+                        <div><field name="partner_id"/></div>
+                        <div class="text-muted">التسليم: <field name="delivery_date"/></div>
+                        <div>المتبقي: <field name="balance" widget="monetary"/></div>
+                        <div t-if="record.is_late.raw_value" class="text-danger">متأخر</div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="carpentry_order_view_calendar" model="ir.ui.view">
+        <field name="name">carpentry.order.calendar</field>
+        <field name="model">carpentry.order</field>
+        <field name="arch" type="xml">
+            <calendar string="مواعيد التسليم" date_start="delivery_date" color="state"
+                      mode="month" quick_create="0">
+                <field name="name"/>
+                <field name="partner_id"/>
+            </calendar>
+        </field>
+    </record>
+
+    <record id="carpentry_order_view_search" model="ir.ui.view">
+        <field name="name">carpentry.order.search</field>
+        <field name="model">carpentry.order</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="partner_id"/>
+                <filter name="late" string="المتأخرة" domain="[('is_late', '=', True)]"/>
+                <filter name="booked" string="المحجوزة" domain="[('state', '=', 'booked')]"/>
+                <filter name="in_production" string="قيد الإنتاج" domain="[('state', '=', 'in_production')]"/>
+                <filter name="unpaid" string="عليها متبقي" domain="[('balance', '>', 0)]"/>
+                <group>
+                    <filter name="group_state" string="الحالة" context="{'group_by': 'state'}"/>
+                    <filter name="group_category" string="النوع" context="{'group_by': 'category'}"/>
+                    <filter name="group_delivery" string="شهر التسليم" context="{'group_by': 'delivery_date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="carpentry_order_action" model="ir.actions.act_window">
+        <field name="name">الطلبات</field>
+        <field name="res_model">carpentry.order</field>
+        <field name="view_mode">list,kanban,calendar,form</field>
+    </record>
+
+    <record id="carpentry_booking_action" model="ir.actions.act_window">
+        <field name="name">الحجوزات</field>
+        <field name="res_model">carpentry.order</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('state', '=', 'booked')]</field>
+        <!-- Orders created from the bookings screen ARE bookings: without
+             this default they are born 'draft', fall outside the action
+             domain and vanish from the list on return — which reads to the
+             user as "saving threw my booking somewhere else". -->
+        <field name="context">{'default_state': 'booked'}</field>
+    </record>
+
+    <record id="carpentry_delivery_action" model="ir.actions.act_window">
+        <field name="name">جدول التسليم</field>
+        <field name="res_model">carpentry.order</field>
+        <field name="view_mode">calendar,list,form</field>
+        <field name="domain">[('state', 'not in', ('cancel', 'delivered'))]</field>
+    </record>
+</odoo>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Multi-company isolation for supermarket-owned records. -->
+    <record id="rule_waste_company" model="ir.rule">
+        <field name="name">Supermarket waste records: company isolation</field>
+        <field name="model_id" ref="model_supermarket_waste_record"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_supermarket_user')), (4, ref('group_supermarket_manager'))]"/>
+    </record>
+</odoo>

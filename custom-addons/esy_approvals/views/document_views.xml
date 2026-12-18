@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- account.payment: Request Approval button + approval state -->
+    <record id="view_account_payment_form_esy_approval" model="ir.ui.view">
+        <field name="name">account.payment.form.esy.approval</field>
+        <field name="model">account.payment</field>
+        <field name="inherit_id" ref="account.view_account_payment_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_request_approval" type="object"
+                        string="Request Approval" class="btn-secondary"
+                        invisible="approval_state not in ('none', 'rejected') or state != 'draft'"/>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <group string="Approval" invisible="approval_state == 'none'">
+                    <field name="approval_state" readonly="1" widget="badge"
+                           decoration-info="approval_state == 'pending'"
+                           decoration-success="approval_state == 'approved'"
+                           decoration-danger="approval_state == 'rejected'"/>
+                    <field name="approval_request_id" readonly="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- purchase.order -->
+    <record id="view_purchase_order_form_esy_approval" model="ir.ui.view">
+        <field name="name">purchase.order.form.esy.approval</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_request_approval" type="object"
+                        string="Request Approval" class="btn-secondary"
+                        invisible="approval_state not in ('none', 'rejected') or state not in ('draft', 'sent')"/>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <group string="Approval" invisible="approval_state == 'none'">
+                    <field name="approval_state" readonly="1" widget="badge"
+                           decoration-info="approval_state == 'pending'"
+                           decoration-success="approval_state == 'approved'"
+                           decoration-danger="approval_state == 'rejected'"/>
+                    <field name="approval_request_id" readonly="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- sale.order -->
+    <record id="view_sale_order_form_esy_approval" model="ir.ui.view">
+        <field name="name">sale.order.form.esy.approval</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_request_approval" type="object"
+                        string="Request Approval" class="btn-secondary"
+                        invisible="approval_state not in ('none', 'rejected') or state not in ('draft', 'sent')"/>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <group string="Approval" invisible="approval_state == 'none'">
+                    <field name="approval_state" readonly="1" widget="badge"
+                           decoration-info="approval_state == 'pending'"
+                           decoration-success="approval_state == 'approved'"
+                           decoration-danger="approval_state == 'rejected'"/>
+                    <field name="approval_request_id" readonly="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

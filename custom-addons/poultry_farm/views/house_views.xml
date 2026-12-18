@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_poultry_house_list" model="ir.ui.view">
+        <field name="name">poultry.house.list</field>
+        <field name="model">poultry.house</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="house_type"/>
+                <field name="warehouse_id"/>
+                <field name="capacity"/>
+                <field name="current_birds"/>
+                <field name="current_flock_id"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'occupied'"
+                       decoration-warning="state == 'cleaning'"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_poultry_house_form" model="ir.ui.view">
+        <field name="name">poultry.house.form</field>
+        <field name="model">poultry.house</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_set_cleaning" type="object"
+                            string="Start Cleaning"
+                            invisible="state == 'cleaning'"/>
+                    <button name="action_set_empty" type="object"
+                            string="Mark Ready (Empty)"
+                            invisible="state == 'empty'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_flocks" type="object"
+                                class="oe_stat_button" icon="fa-th">
+                            <div class="o_stat_info">
+                                <span class="o_stat_text">Flocks</span>
+                            </div>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="House name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="code"/>
+                            <field name="house_type"/>
+                            <field name="warehouse_id"/>
+                            <field name="capacity"/>
+                        </group>
+                        <group>
+                            <field name="area_m2"/>
+                            <field name="current_flock_id" readonly="1"/>
+                            <field name="current_birds" readonly="1"/>
+                            <field name="company_id"
+                                   groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Flocks" name="flocks">
+                            <field name="flock_ids" readonly="1">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="flock_type"/>
+                                    <field name="placement_date"/>
+                                    <field name="initial_count"/>
+                                    <field name="current_birds"/>
+                                    <field name="state"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_poultry_houses" model="ir.actions.act_window">
+        <field name="name">Houses</field>
+        <field name="res_model">poultry.house</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

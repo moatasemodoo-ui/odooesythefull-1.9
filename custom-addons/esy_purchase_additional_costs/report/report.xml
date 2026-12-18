@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_additional_costs" model="report.paperformat">
+        <field name="name">التكاليف الإضافية للمشتريات</field>
+        <field name="default" eval="False"/>
+        <field name="format">A4</field>
+        <field name="orientation">Landscape</field>
+        <field name="margin_top">55</field>
+        <field name="margin_bottom">20</field>
+        <field name="margin_left">7</field>
+        <field name="margin_right">7</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">45</field>
+        <field name="dpi">90</field>
+    </record>
+
+    <record id="action_report_additional_costs" model="ir.actions.report">
+        <field name="name">تقرير توزيع التكاليف الإضافية</field>
+        <field name="model">esy.purchase.additional.cost</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">esy_purchase_additional_costs.report_additional_costs</field>
+        <field name="report_file">esy_purchase_additional_costs.report_additional_costs</field>
+        <field name="paperformat_id" ref="paperformat_additional_costs"/>
+        <field name="binding_model_id" ref="model_esy_purchase_additional_cost"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_additional_costs_document">
+        <t t-call="web.external_layout">
+            <t t-set="doc" t-value="doc.with_context(lang='ar_001')"/>
+            <div class="page" dir="rtl" style="text-align:right;">
+                <h2>تقرير توزيع التكاليف الإضافية للمشتريات</h2>
+                <table class="table table-sm table-bordered mt-3">
+                    <tbody>
+                        <tr>
+                            <th>رقم عملية التوزيع</th><td><span t-esc="doc.name"/></td>
+                            <th>تاريخ العملية</th><td><span t-field="doc.date"/></td>
+                            <th>الحالة</th><td><span t-field="doc.state"/></td>
+                        </tr>
+                        <tr>
+                            <th>رقم فاتورة الشراء</th>
+                            <td><span t-esc="doc.vendor_bill_id.name or '—'"/></td>
+                            <th>المورد</th>
+                            <td><span t-esc="doc.partner_id.name or '—'"/></td>
+                            <th>أمر الشراء</th><td><span t-field="doc.purchase_order_id"/></td>
+                        </tr>
+                        <tr>
+                            <th colspan="2">
+                                <t t-if="doc.purchase_amount_source == 'bill'">إجمالي قيمة الشراء (بدون الضريبة — من فاتورة المورد)</t>
+                                <t t-else="">إجمالي قيمة الشراء (بدون الضريبة — من أمر الشراء)</t>
+                            </th>
+                            <td colspan="2"><span t-field="doc.purchase_amount_untaxed"
+                                  t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <th>إجمالي التكاليف الإضافية</th>
+                            <td><span t-field="doc.amount_total"
+                                  t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4>ملخص إجمالي كل نوع تكلفة</h4>
+                <table class="table table-sm table-bordered" style="width:50%;">
+                    <thead>
+                        <tr><th>نوع التكلفة</th><th>الإجمالي</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr t-foreach="doc.get_cost_type_totals()" t-as="type_total">
+                            <td><span t-esc="type_total['label']"/></td>
+                            <td><span t-esc="type_total['amount']"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th>إجمالي التكاليف الإضافية</th>
+                            <th><span t-field="doc.amount_total"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></th>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <h4>بنود التكلفة وطرق التوزيع</h4>
+                <table class="table table-sm table-bordered">
+                    <thead>
+                        <tr>
+                            <th>نوع التكلفة</th><th>الوصف</th><th>طريقة التوزيع</th>
+                            <th>الفاتورة المستقلة</th><th>المبلغ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr t-foreach="doc.cost_line_ids" t-as="line">
+                            <td><span t-field="line.cost_type"/></td>
+                            <td><span t-field="line.name"/></td>
+                            <td><span t-field="line.split_method"/></td>
+                            <td><span t-field="line.vendor_bill_id"/></td>
+                            <td><span t-field="line.amount_company"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4 class="mt-4">نصيب كل صنف والتكلفة النهائية</h4>
+                <table class="table table-sm table-bordered">
+                    <thead>
+                        <tr>
+                            <th>الصنف</th><th>الكمية</th><th>سعر الشراء</th>
+                            <th>قيمة الصنف</th><th>الشحن</th><th>الجمارك</th>
+                            <th>التأمين</th><th>التحميل</th><th>أخرى</th>
+                            <th>إجمالي المحمل</th><th>إضافي/وحدة</th><th>النهائي/وحدة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr t-foreach="doc.result_line_ids" t-as="result">
+                            <td><span t-field="result.product_id"/></td>
+                            <td><span t-field="result.quantity"/></td>
+                            <td><span t-field="result.unit_price"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <td><span t-field="result.line_total"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <td><span t-field="result.shipping_share"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <td><span t-field="result.customs_share"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <td><span t-field="result.insurance_share"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <td><span t-field="result.handling_share"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <td><span t-field="result.other_share"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <td><span t-field="result.total_loaded"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <td><span t-field="result.additional_unit_cost"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></td>
+                            <td><strong><span t-field="result.final_unit_cost"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></strong></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th colspan="9">الإجمالي</th>
+                            <th><span t-esc="sum(doc.result_line_ids.mapped('total_loaded'))"
+                                      t-options="{'widget': 'monetary', 'display_currency': doc.company_currency_id}"/></th>
+                            <th colspan="2"/>
+                        </tr>
+                    </tfoot>
+                </table>
+                <p class="mt-3">
+                    التكلفة المخزنية: <span t-field="doc.landed_cost_id"/>
+                    <t t-if="doc.account_move_id">
+                        | القيد المحاسبي: <span t-field="doc.account_move_id"/>
+                    </t>
+                </p>
+            </div>
+        </t>
+    </template>
+
+    <template id="report_additional_costs">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-call="esy_purchase_additional_costs.report_additional_costs_document"/>
+            </t>
+        </t>
+    </template>
+</odoo>

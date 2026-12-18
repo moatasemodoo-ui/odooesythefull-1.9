@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_supermarket_waste_tree" model="ir.ui.view">
+        <field name="name">supermarket.waste.record.tree</field>
+        <field name="model">supermarket.waste.record</field>
+        <field name="arch" type="xml">
+            <list string="Waste &amp; Shrinkage">
+                <field name="name"/>
+                <field name="date"/>
+                <field name="product_id"/>
+                <field name="lot_id" optional="hide"/>
+                <field name="qty"/>
+                <field name="uom_id"/>
+                <field name="reason"/>
+                <field name="cost_amount" sum="Total Waste Cost"/>
+                <field name="user_id" optional="hide"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'done'"
+                       decoration-info="state == 'draft'"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_supermarket_waste_form" model="ir.ui.view">
+        <field name="name">supermarket.waste.record.form</field>
+        <field name="model">supermarket.waste.record</field>
+        <field name="arch" type="xml">
+            <form string="Waste &amp; Shrinkage">
+                <header>
+                    <button name="action_validate" type="object"
+                            string="Validate (Scrap Stock)"
+                            class="btn-primary" invisible="state == 'done'"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="date"/>
+                            <field name="product_id"/>
+                            <field name="lot_id"/>
+                            <field name="qty"/>
+                            <field name="uom_id"/>
+                        </group>
+                        <group>
+                            <field name="reason"/>
+                            <field name="location_id"/>
+                            <field name="user_id"/>
+                            <field name="cost_amount" readonly="1"/>
+                            <field name="scrap_id" readonly="1"/>
+                            <field name="company_id"
+                                   groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <group string="Notes">
+                        <field name="note" nolabel="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_supermarket_waste_search" model="ir.ui.view">
+        <field name="name">supermarket.waste.record.search</field>
+        <field name="model">supermarket.waste.record</field>
+        <field name="arch" type="xml">
+            <search string="Waste &amp; Shrinkage">
+                <field name="product_id"/>
+                <field name="reason"/>
+                <filter name="this_month" string="This Month"
+                        domain="[('date', '&gt;=', (context_today()).strftime('%Y-%m-01'))]"/>
+                <filter name="validated" string="Validated"
+                        domain="[('state', '=', 'done')]"/>
+                <group>
+                    <filter name="group_reason" string="Reason"
+                            context="{'group_by': 'reason'}"/>
+                    <filter name="group_product" string="Product"
+                            context="{'group_by': 'product_id'}"/>
+                    <filter name="group_month" string="Month"
+                            context="{'group_by': 'date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_supermarket_waste" model="ir.actions.act_window">
+        <field name="name">Waste &amp; Shrinkage</field>
+        <field name="res_model">supermarket.waste.record</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

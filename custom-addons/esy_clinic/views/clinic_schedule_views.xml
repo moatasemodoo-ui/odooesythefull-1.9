@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ===== Doctor schedule (دوام الأطباء) ===== -->
+    <record id="view_esy_clinic_schedule_list" model="ir.ui.view">
+        <field name="name">esy.clinic.schedule.list</field>
+        <field name="model">esy.clinic.schedule</field>
+        <field name="arch" type="xml">
+            <list string="دوام الأطباء">
+                <field name="doctor_id" string="الطبيب"/>
+                <field name="weekday" string="اليوم"/>
+                <field name="hour_from" string="من" widget="float_time"/>
+                <field name="hour_to" string="إلى" widget="float_time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_schedule_form" model="ir.ui.view">
+        <field name="name">esy.clinic.schedule.form</field>
+        <field name="model">esy.clinic.schedule</field>
+        <field name="arch" type="xml">
+            <form string="فترة دوام">
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <field name="doctor_id"/>
+                        <field name="weekday"/>
+                        <field name="hour_from" widget="float_time"/>
+                        <field name="hour_to" widget="float_time"/>
+                    </group>
+                    <div class="oe_chatter">
+                        <p class="text-muted">
+                            يمكن إضافة أكثر من فترة لليوم الواحد (صباحية
+                            ومسائية). متى وُجدت أي فترة دوام لطبيب، تُرفض
+                            المواعيد خارج دوامه أو في أيام بلا فترات.
+                        </p>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_schedule" model="ir.actions.act_window">
+        <field name="name">دوام الأطباء</field>
+        <field name="res_model">esy.clinic.schedule</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">أضف أول فترة دوام</p>
+            <p>عرّف أيام وساعات عمل كل طبيب؛ يمنع النظام الحجز خارج الدوام.</p>
+        </field>
+    </record>
+
+    <!-- ===== Doctor leave (إجازات الأطباء) ===== -->
+    <record id="view_esy_clinic_leave_list" model="ir.ui.view">
+        <field name="name">esy.clinic.leave.list</field>
+        <field name="model">esy.clinic.leave</field>
+        <field name="arch" type="xml">
+            <list string="إجازات الأطباء">
+                <field name="doctor_id" string="الطبيب"/>
+                <field name="date_from" string="من"/>
+                <field name="date_to" string="إلى"/>
+                <field name="reason" string="السبب"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_leave_form" model="ir.ui.view">
+        <field name="name">esy.clinic.leave.form</field>
+        <field name="model">esy.clinic.leave</field>
+        <field name="arch" type="xml">
+            <form string="إجازة طبيب">
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <field name="doctor_id"/>
+                        <field name="date_from"/>
+                        <field name="date_to"/>
+                        <field name="reason"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_leave" model="ir.actions.act_window">
+        <field name="name">إجازات الأطباء</field>
+        <field name="res_model">esy.clinic.leave</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">أضف أول إجازة</p>
+            <p>سجّل إجازات الأطباء؛ يمنع النظام الحجز في أيام الإجازة.</p>
+        </field>
+    </record>
+</odoo>

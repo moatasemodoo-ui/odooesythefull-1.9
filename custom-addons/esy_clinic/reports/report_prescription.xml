@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_esy_clinic_prescription" model="report.paperformat">
+        <field name="name">وصفة طبية (A5)</field>
+        <field name="default" eval="False"/>
+        <field name="format">A5</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">10</field>
+        <field name="margin_bottom">10</field>
+        <field name="margin_left">10</field>
+        <field name="margin_right">10</field>
+        <field name="dpi">90</field>
+    </record>
+
+    <record id="action_report_esy_clinic_prescription" model="ir.actions.report">
+        <field name="name">وصفة طبية</field>
+        <field name="model">esy.clinic.prescription</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">esy_clinic.report_prescription</field>
+        <field name="report_file">esy_clinic.report_prescription</field>
+        <field name="paperformat_id" ref="paperformat_esy_clinic_prescription"/>
+        <field name="binding_model_id" ref="model_esy_clinic_prescription"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_prescription">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="rx">
+                <div class="page" style="font-family: sans-serif;">
+                    <div style="text-align: center; border-bottom: 2px solid #714B67; padding-bottom: 6px;">
+                        <h3 style="margin: 0;"><t t-esc="rx.env.company.name"/></h3>
+                        <div style="font-size: 12px;">
+                            د. <t t-esc="rx.doctor_id.name"/> — <t t-esc="rx.doctor_id.specialty"/>
+                        </div>
+                    </div>
+                    <table style="width: 100%; font-size: 13px; margin-top: 10px;">
+                        <tr>
+                            <td>المريض: <strong><t t-esc="rx.patient_id.name"/></strong></td>
+                            <td>العمر: <t t-esc="rx.patient_id.age or '—'"/></td>
+                            <td>التاريخ: <span t-field="rx.date"/></td>
+                        </tr>
+                    </table>
+                    <div t-if="rx.visit_id.diagnosis" style="font-size: 12px; margin-top: 4px;">
+                        التشخيص: <t t-esc="rx.visit_id.diagnosis"/>
+                    </div>
+                    <div style="font-size: 22px; font-weight: bold; margin-top: 10px;">℞</div>
+                    <table style="width: 100%; font-size: 13px; border-collapse: collapse;">
+                        <thead>
+                            <tr style="border-bottom: 1px solid #999;">
+                                <th style="text-align: right; padding: 4px;">الدواء</th>
+                                <th style="text-align: right; padding: 4px;">الجرعة</th>
+                                <th style="text-align: right; padding: 4px;">التكرار</th>
+                                <th style="text-align: right; padding: 4px;">المدة</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="rx.line_ids" t-as="line"
+                                style="border-bottom: 1px dotted #ccc;">
+                                <td style="padding: 4px;"><strong><t t-esc="line.medicine_id.name"/></strong>
+                                    <span t-if="line.note"> (<t t-esc="line.note"/>)</span></td>
+                                <td style="padding: 4px;"><t t-esc="line.dose or ''"/></td>
+                                <td style="padding: 4px;"><t t-esc="line.frequency or ''"/></td>
+                                <td style="padding: 4px;"><t t-esc="line.duration or ''"/></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div t-if="rx.note" style="font-size: 12px; margin-top: 8px;">
+                        تعليمات: <t t-esc="rx.note"/>
+                    </div>
+                    <div t-if="rx.visit_id.followup_date" style="font-size: 13px; margin-top: 10px;">
+                        موعد المراجعة: <span t-field="rx.visit_id.followup_date"/>
+                    </div>
+                    <div style="margin-top: 36px; font-size: 13px;">
+                        توقيع الطبيب: ………………………
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

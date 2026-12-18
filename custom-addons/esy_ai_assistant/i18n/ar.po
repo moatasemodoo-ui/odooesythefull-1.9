@@ -1,0 +1,277 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_ai_assistant
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+#. module: esy_ai_assistant
+#: model:ir.module.module,shortdesc:base.module_esy_ai_assistant
+msgid "ESY AI Assistant"
+msgstr "مساعد Odoo.Esy الذكي"
+
+#. module: esy_ai_assistant
+#: model:ir.module.module,summary:base.module_esy_ai_assistant
+msgid "In-system AI assistant (Google Gemini): answers how-to questions and live company data (sales, stock, customers, invoices) in Arabic."
+msgstr "مساعد ذكاء اصطناعي داخل النظام (Google Gemini): يجيب عن أسئلة الاستخدام وعن بيانات الشركة الحية (المبيعات والمخزون والعملاء والفواتير) بالعربية."
+
+#. module: esy_ai_assistant
+#: model:ir.ui.menu,name:esy_ai_assistant.menu_esy_ai_assistant_root
+#. odoo-python
+#: code:addons/esy_ai_assistant/models/res_config_settings.py:0
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "AI Assistant"
+msgstr "المساعد الذكي"
+
+#. module: esy_ai_assistant
+#: model:ir.actions.act_window,name:esy_ai_assistant.action_esy_ai_assistant_settings
+#: model_terms:ir.ui.view,arch_db:esy_ai_assistant.view_esy_ai_assistant_settings
+msgid "AI Assistant Settings"
+msgstr "إعدادات المساعد الذكي"
+
+#. module: esy_ai_assistant
+#: model:ir.ui.menu,name:esy_ai_assistant.menu_esy_ai_assistant_settings
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "Settings"
+msgstr "الإعدادات"
+
+#. module: esy_ai_assistant
+#: model_terms:ir.ui.view,arch_db:esy_ai_assistant.view_esy_ai_assistant_settings
+msgid "Test Connection"
+msgstr "اختبار الاتصال"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_res_config_settings__esy_ai_assistant_api_key
+msgid "Gemini API Key"
+msgstr "مفتاح Gemini API"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_res_config_settings__esy_ai_assistant_model
+msgid "Gemini Model"
+msgstr "نموذج Gemini"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,help:esy_ai_assistant.field_res_config_settings__esy_ai_assistant_api_key
+msgid "Free API key from Google AI Studio (https://aistudio.google.com). It is stored in the system parameters and is never shown in the chat."
+msgstr "مفتاح API مجاني من Google AI Studio (https://aistudio.google.com). يُحفظ في معاملات النظام ولا يظهر أبداً في المحادثة."
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,help:esy_ai_assistant.field_res_config_settings__esy_ai_assistant_model
+msgid "Gemini model name, e.g. gemini-3-flash-preview."
+msgstr "اسم نموذج Gemini، مثال: gemini-3-flash-preview."
+
+#. module: esy_ai_assistant
+#: model_terms:ir.ui.view,arch_db:esy_ai_assistant.view_esy_ai_assistant_settings
+msgid "How to get a free API key"
+msgstr "كيف تحصل على مفتاح API مجاني"
+
+#. module: esy_ai_assistant
+#: model_terms:ir.ui.view,arch_db:esy_ai_assistant.view_esy_ai_assistant_settings
+msgid "1. Open Google AI Studio and sign in with a Google account."
+msgstr "1. افتح Google AI Studio وسجّل الدخول بحساب Google."
+
+#. module: esy_ai_assistant
+#: model_terms:ir.ui.view,arch_db:esy_ai_assistant.view_esy_ai_assistant_settings
+msgid "2. Create a free API key and paste it in the field above, then save."
+msgstr "2. أنشئ مفتاح API مجانياً والصقه في الحقل أعلاه، ثم احفظ."
+
+#. module: esy_ai_assistant
+#: model_terms:ir.ui.view,arch_db:esy_ai_assistant.view_esy_ai_assistant_settings
+msgid "3. Press \"Test Connection\" to check that the key works."
+msgstr "3. اضغط «اختبار الاتصال» للتحقق من أن المفتاح يعمل."
+
+#. module: esy_ai_assistant
+#: model_terms:ir.ui.view,arch_db:esy_ai_assistant.view_esy_ai_assistant_settings
+msgid "The free plan has a daily usage limit; if the team needs more, the key can be upgraded later without changing the assistant."
+msgstr "الخطة المجانية لها حد استخدام يومي؛ وإذا احتاج الفريق استخداماً أكبر يمكن ترقية المفتاح لاحقاً دون تغيير المساعد."
+
+#. module: esy_ai_assistant
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "Ask about the system or your company data"
+msgstr "اسأل عن النظام أو عن بيانات شركتك"
+
+#. module: esy_ai_assistant
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "The Gemini API key is not set yet. Ask the administrator to set it in the AI Assistant Settings."
+msgstr "لم يتم تعيين مفتاح Gemini API بعد. اطلب من مدير النظام تعيينه في إعدادات المساعد الذكي."
+
+#. module: esy_ai_assistant
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "Hello! I am the Odoo.Esy smart assistant. Ask me how to use the system, or about your sales, stock, customers and invoices."
+msgstr "مرحباً! أنا مساعد Odoo.Esy الذكي. اسألني عن كيفية استخدام النظام، أو عن مبيعاتك ومخزونك وعملائك وفواتيرك."
+
+#. module: esy_ai_assistant
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "Send"
+msgstr "إرسال"
+
+#. module: esy_ai_assistant
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "Type your question here…"
+msgstr "اكتب سؤالك هنا…"
+
+#. module: esy_ai_assistant
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: esy_ai_assistant
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "Minimize"
+msgstr "تصغير"
+
+#. module: esy_ai_assistant
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "Maximize"
+msgstr "تكبير"
+
+#. module: esy_ai_assistant
+#. odoo-javascript
+#: code:addons/esy_ai_assistant/static/src/js/ai_assistant.js:0
+msgid "Something went wrong. Please try again."
+msgstr "حدث خطأ ما. حاول مرة أخرى."
+
+#. module: esy_ai_assistant
+#. odoo-python
+#: code:addons/esy_ai_assistant/models/res_config_settings.py:0
+msgid "Please enter the Gemini API key first."
+msgstr "يرجى إدخال مفتاح Gemini API أولاً."
+
+#. module: esy_ai_assistant
+#. odoo-python
+#: code:addons/esy_ai_assistant/models/res_config_settings.py:0
+msgid "Connection test failed: %s"
+msgstr "فشل اختبار الاتصال: %s"
+
+#. module: esy_ai_assistant
+#. odoo-python
+#: code:addons/esy_ai_assistant/models/res_config_settings.py:0
+msgid "Connection to Gemini works."
+msgstr "الاتصال بـ Gemini يعمل."
+
+#. module: esy_ai_assistant
+#. odoo-python
+#: code:addons/esy_ai_assistant/controllers/main.py:0
+msgid "Session expired. Please reload the chat page and try again."
+msgstr "انتهت الجلسة. يرجى إعادة تحميل الصفحة والمحاولة مرة أخرى."
+
+#. module: esy_ai_assistant
+#. odoo-python
+#: code:addons/esy_ai_assistant/controllers/main.py:0
+msgid "Please type a question first."
+msgstr "يرجى كتابة سؤال أولاً."
+
+#. module: esy_ai_assistant
+#. odoo-python
+#: code:addons/esy_ai_assistant/controllers/main.py:0
+msgid "The Gemini API key is not set. Ask the administrator to set it in the AI Assistant Settings."
+msgstr "لم يتم تعيين مفتاح Gemini API. اطلب من مدير النظام تعيينه في إعدادات المساعد الذكي."
+
+#. module: esy_ai_assistant
+#. odoo-python
+#: code:addons/esy_ai_assistant/controllers/main.py:0
+msgid "Something went wrong. Please try again later."
+msgstr "حدث خطأ ما. حاول مرة أخرى لاحقاً."
+
+#. module: esy_ai_assistant
+#: model:ir.ui.view,arch_db:esy_ai_assistant.view_esy_ai_assistant_settings
+msgid "Daily WhatsApp Summary"
+msgstr "الملخص اليومي عبر واتساب"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_res_config_settings__esy_ai_assistant_daily_summary_enabled
+msgid "Daily WhatsApp Summary"
+msgstr "الملخص اليومي عبر واتساب"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_res_config_settings__esy_ai_assistant_daily_summary_number
+msgid "Manager WhatsApp Number"
+msgstr "رقم واتساب المدير"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_res_config_settings__esy_ai_assistant_daily_summary_hour
+msgid "Summary Time"
+msgstr "وقت إرسال الملخص"
+
+#. module: esy_ai_assistant
+#: model:ir.ui.menu,name:esy_ai_assistant.menu_esy_ai_summary_log
+#: model:ir.actions.act_window,name:esy_ai_assistant.action_esy_ai_summary_log
+msgid "Daily Summary Log"
+msgstr "سجل الملخص اليومي"
+
+#. module: esy_ai_assistant
+#: model:ir.model,name:esy_ai_assistant.model_esy_ai_summary_log
+msgid "ESY AI Daily WhatsApp Summary Log"
+msgstr "سجل ملخص Odoo.Esy اليومي عبر واتساب"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_esy_ai_summary_log__run_date
+msgid "Run Date"
+msgstr "تاريخ التشغيل"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_esy_ai_summary_log__state
+msgid "Status"
+msgstr "الحالة"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields.selection,name:esy_ai_assistant.selection__esy_ai_summary_log__state__sent
+msgid "Sent"
+msgstr "أُرسل"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields.selection,name:esy_ai_assistant.selection__esy_ai_summary_log__state__skipped
+msgid "Skipped"
+msgstr "تُخطي"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields.selection,name:esy_ai_assistant.selection__esy_ai_summary_log__state__failed
+msgid "Failed"
+msgstr "فشل"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_esy_ai_summary_log__recipient_masked
+msgid "Recipient (masked)"
+msgstr "المستلم (مخفي جزئيًا)"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_esy_ai_summary_log__body
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_esy_ai_summary_log__note
+msgid "Note"
+msgstr "ملاحظة"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields,field_description:esy_ai_assistant.field_esy_ai_summary_log__error
+msgid "Error"
+msgstr "الخطأ"
+
+#. module: esy_ai_assistant
+#: model:ir.cron,name:esy_ai_assistant.cron_daily_summary
+msgid "ESY AI Assistant: Daily WhatsApp Summary"
+msgstr "المساعد الذكي: الملخص اليومي عبر واتساب"
+
+#. module: esy_ai_assistant
+#: model:ir.model.fields.selection,name:esy_ai_assistant.selection__esy_ai_summary_log__state__sent
+msgid "Sent (queued)"
+msgstr "أُرسل (بانتظار التسليم)"

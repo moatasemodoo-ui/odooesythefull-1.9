@@ -1,0 +1,20 @@
+<odoo noupdate="1">
+    <record id="category_goods" model="international.procurement.category"><field name="name">Goods and Materials</field><field name="code">GOODS</field></record>
+    <record id="category_equipment" model="international.procurement.category"><field name="name">Equipment and Machinery</field><field name="code">EQUIP</field></record>
+    <record id="category_spares" model="international.procurement.category"><field name="name">Spare Parts</field><field name="code">SPARES</field></record>
+    <record id="category_services" model="international.procurement.category"><field name="name">Professional Services</field><field name="code">SERV</field></record>
+    <record id="category_construction" model="international.procurement.category"><field name="name">Construction and Projects</field><field name="code">BUILD</field></record>
+    <record id="procurement_type_standard" model="international.procurement.type"><field name="name">Standard Competitive Procurement</field><field name="require_tender">True</field></record>
+    <record id="procurement_type_direct" model="international.procurement.type"><field name="name">Direct / Urgent Procurement</field></record>
+    <record id="incoterm_exw" model="international.incoterm"><field name="name">Ex Works</field><field name="code">EXW</field></record>
+    <record id="incoterm_fca" model="international.incoterm"><field name="name">Free Carrier</field><field name="code">FCA</field></record>
+    <record id="incoterm_cpt" model="international.incoterm"><field name="name">Carriage Paid To</field><field name="code">CPT</field></record>
+    <record id="incoterm_cip" model="international.incoterm"><field name="name">Carriage and Insurance Paid To</field><field name="code">CIP</field></record>
+    <record id="incoterm_dap" model="international.incoterm"><field name="name">Delivered at Place</field><field name="code">DAP</field></record>
+    <record id="incoterm_dpu" model="international.incoterm"><field name="name">Delivered at Place Unloaded</field><field name="code">DPU</field></record>
+    <record id="incoterm_ddp" model="international.incoterm"><field name="name">Delivered Duty Paid</field><field name="code">DDP</field></record>
+    <record id="incoterm_fas" model="international.incoterm"><field name="name">Free Alongside Ship</field><field name="code">FAS</field></record>
+    <record id="incoterm_fob" model="international.incoterm"><field name="name">Free on Board</field><field name="code">FOB</field></record>
+    <record id="incoterm_cfr" model="international.incoterm"><field name="name">Cost and Freight</field><field name="code">CFR</field></record>
+    <record id="incoterm_cif" model="international.incoterm"><field name="name">Cost, Insurance and Freight</field><field name="code">CIF</field></record>
+</odoo>

@@ -1,0 +1,46 @@
+<odoo>
+    <record id="action_report_sale_return" model="ir.actions.report">
+        <field name="name">Sales Return</field>
+        <field name="model">sale.return</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">sale_return_manager.report_sale_return_document</field>
+        <field name="report_file">sale_return_manager.report_sale_return_document</field>
+        <field name="binding_model_id" ref="model_sale_return"/>
+        <field name="binding_type">report</field>
+    </record>
+    <template id="report_sale_return_document">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2>Sales Return / مرتجع مبيعات</h2>
+                        <div class="row mt-3 mb-3">
+                            <div class="col-6"><strong>Reference / المرجع:</strong> <span t-field="o.name"/></div>
+                            <div class="col-6"><strong>Date / التاريخ:</strong> <span t-field="o.create_date"/></div>
+                            <div class="col-6"><strong>Customer / العميل:</strong> <span t-field="o.partner_id"/></div>
+                            <div class="col-6"><strong>Salesperson / المندوب:</strong> <span t-field="o.user_id"/></div>
+                            <div class="col-6"><strong>Sales Order / أمر البيع:</strong> <span t-field="o.sale_order_id"/></div>
+                        </div>
+                        <table class="table table-sm">
+                            <thead><tr>
+                                <th>Product / المنتج</th><th>Order / أمر البيع</th><th>Invoiced / مفوتر</th>
+                                <th>Returnable / قابل للإرجاع</th><th>Returned / مرتجع</th><th>Type / النوع</th><th>Scrap Location / موقع التوالف</th>
+                            </tr></thead>
+                            <tbody>
+                                <tr t-foreach="o.line_ids" t-as="l">
+                                    <td><span t-field="l.product_id"/></td><td><span t-field="l.sale_order_name"/></td>
+                                    <td><span t-field="l.invoiced_qty"/></td><td><span t-field="l.returnable_qty"/></td>
+                                    <td><span t-field="l.return_qty"/></td><td><span t-field="l.return_type"/></td>
+                                    <td><span t-field="l.scrap_location_id"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <h4>Related Operations / العمليات المرتبطة</h4>
+                        <p><strong>Credit Notes / الإشعارات الدائنة:</strong> <span t-esc="', '.join(o.credit_note_ids.mapped('name'))"/></p>
+                        <p><strong>Stock Transfers / الحركات المخزنية:</strong> <span t-esc="', '.join(o.picking_ids.mapped('name'))"/></p>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

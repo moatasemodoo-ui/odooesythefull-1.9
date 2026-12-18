@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Executive Viewer read-only menu access. The root menu used to
+         require the Agent group, so an executive could not even see the
+         WhatsApp menus although the group already had read ACL and
+         read-only record rules on team / number / conversation /
+         message / presence. Minimal change: the executive is added to
+         the root menu, to All Conversations and to Reporting
+         (Availability). Configuration stays Administrator-only, and
+         Partner Statement stays Supervisor-only because its wizard has
+         no executive access. Sending stays impossible for executives:
+         the inbox composer needs an owned write lock (Agent-only
+         claim), queue_outbound requires the assigned agent + lock, and
+         the conversation write ACL for the group is read-only. -->
+    <!-- Root app menu. NOTE (Odoo 19, live-verified 2026-11-24): the web
+         client's computeAppsAndMenuItems() drops every menu without an
+         actionID (menu_helpers.js: "if (!menuItem.id || !menuItem.actionID)
+         return;"), so a root menu without action= never appears as an app
+         tile and is invisible to Ctrl+K — even though the server-side
+         _visible_menu_ids() considers it visible. Every Odoo app root
+         therefore needs action=; here the Inbox (the app's home screen).
+         Without this, the WhatsApp app was missing from the home screen
+         although the menu (id 521), its groups and the admin's
+         group_whatsapp_admin membership were all verified in the DB. -->
+    <menuitem id="menu_whatsapp_root" name="WhatsApp" sequence="35" action="action_whatsapp_inbox" web_icon="flousflow_whatsapp,static/description/icon.png" groups="flousflow_whatsapp.group_whatsapp_agent,flousflow_whatsapp.group_whatsapp_executive"/>
+    <menuitem id="menu_whatsapp_conversations" name="Inbox" parent="menu_whatsapp_root" action="action_whatsapp_inbox" sequence="10"/>
+    <menuitem id="menu_whatsapp_all_conversations" name="All Conversations" parent="menu_whatsapp_root" action="action_whatsapp_conversations" sequence="20" groups="flousflow_whatsapp.group_whatsapp_supervisor,flousflow_whatsapp.group_whatsapp_executive"/>
+    <menuitem id="menu_whatsapp_campaigns" name="Campaigns" parent="menu_whatsapp_root" action="action_whatsapp_campaigns" sequence="25" groups="flousflow_whatsapp.group_whatsapp_supervisor"/>
+    <menuitem id="menu_whatsapp_reporting" name="Reporting" parent="menu_whatsapp_root" sequence="70" groups="flousflow_whatsapp.group_whatsapp_supervisor,flousflow_whatsapp.group_whatsapp_executive"/>
+    <menuitem id="menu_whatsapp_presence" name="Availability" parent="menu_whatsapp_reporting" action="action_whatsapp_presence" sequence="10"/>
+    <menuitem id="menu_whatsapp_statement" name="Partner Statement" parent="menu_whatsapp_reporting" action="action_flousflow_partner_statement" sequence="20" groups="flousflow_whatsapp.group_whatsapp_supervisor"/>
+    <menuitem id="menu_whatsapp_configuration" name="Configuration" parent="menu_whatsapp_root" sequence="90" groups="flousflow_whatsapp.group_whatsapp_admin"/>
+    <menuitem id="menu_whatsapp_numbers" name="Numbers" parent="menu_whatsapp_configuration" action="action_whatsapp_numbers" sequence="10"/>
+    <menuitem id="menu_whatsapp_teams" name="Teams" parent="menu_whatsapp_configuration" action="action_whatsapp_teams" sequence="20"/>
+    <menuitem id="menu_whatsapp_templates" name="Message Templates" parent="menu_whatsapp_configuration" action="action_whatsapp_templates" sequence="30"/>
+    <menuitem id="menu_whatsapp_template_rules" name="Template Rules" parent="menu_whatsapp_configuration" action="action_whatsapp_template_rules" sequence="40"/>
+</odoo>

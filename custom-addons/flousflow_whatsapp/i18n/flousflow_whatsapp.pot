@@ -1,0 +1,4092 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flousflow_whatsapp
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 17:52+0000\n"
+"PO-Revision-Date: 2026-11-24 17:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+#: code:addons/flousflow_whatsapp/models/sale_order.py:0
+msgid "%(label)s: %(phone)s"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+msgid "%(product)s x %(qty)s — %(amount)s %(currency)s"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation_lock.py:0
+msgid "%(user)s is already handling this conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation_lock.py:0
+msgid "%(user)s is assigned to this conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.report,print_report_name:flousflow_whatsapp.action_report_flousflow_partner_statement
+msgid ""
+"'Statement-%s-%s' % (object.partner_id.display_name or 'Partner', "
+"object.date_to)"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "(before"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid ". You have read-only access."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.res_config_settings_view_form_whatsapp
+msgid "<span class=\"ms-1\">MB</span>"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_employee_form_whatsapp
+msgid "<span class=\"o_stat_text\">Hand Over</span>"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "<strong>Closing Balance</strong>"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "<strong>Currency</strong>:"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "<strong>Entries</strong>: All"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "<strong>Entries</strong>: Posted"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "<strong>Opening Balance</strong>"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "<strong>Payable</strong>: opening"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "<strong>Period</strong>:"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "<strong>Receivable</strong>: opening"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "<strong>Totals</strong>"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid "A campaign that is sending cannot return to draft."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "A contact name is required."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "A conversation summary is required."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid "A finished campaign cannot be cancelled."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid ""
+"A reply was sent from the WhatsApp phone. Review it before continuing. Your "
+"draft was preserved."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid ""
+"A reply was sent from the WhatsApp phone. Review it before continuing; your "
+"draft was preserved."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_template_name_language_unique
+msgid "A template with this name and language already exists."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_number_member_number_user_unique
+msgid "A user can have only one direct rule per WhatsApp number."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/connector_event.py:0
+msgid "A valid customer phone number is required."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/connector_event.py:0
+msgid "A valid number and external message ID are required."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_transfer__state__accepted
+msgid "Accepted"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__accepted_at
+msgid "Accepted At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__access_mode
+msgid "Access Mode"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__account_type
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__account_type
+msgid "Account Type"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__account_count
+msgid "Accounts"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__acquired_at
+msgid "Acquired At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_needaction
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_needaction
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__active
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__active
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__active
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__active
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__active
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__active
+msgid "Active"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__active_conversation_key
+msgid "Active Conversation Key"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_exception_decoration
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_state
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_type_icon
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__actor_user_id
+msgid "Actor User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+#: code:addons/flousflow_whatsapp/models/sale_order.py:0
+msgid "Add a valid mobile or phone number to this customer first."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "Add one sample value for every numbered variable."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__allowed_team_ids
+msgid "Additional Allowed Teams"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:res.groups,name:flousflow_whatsapp.group_whatsapp_admin
+msgid "Administrator"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:res.groups,name:flousflow_whatsapp.group_whatsapp_agent
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_search
+msgid "Agent"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation_lock__release_reason__offline
+msgid "Agent Offline"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "Agent notes"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_lead_wizard_form
+msgid "Agent notes and agreed next steps..."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_team_form
+msgid "Agents"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "All"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_all_conversations
+msgid "All Conversations"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_partner_statement_wizard__target_move__all
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_statement_document_wizard__target_move__all
+msgid "All Entries"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+msgid "All WhatsApp teams must belong to the number company."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number_member__access_mode__allow
+msgid "Allow"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__allow_inbound
+msgid "Allow Inbound"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__allow_outbound
+msgid "Allow Outbound"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__allowed_number_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__allowed_number_ids
+msgid "Allowed Number"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__allowed_user_ids
+msgid "Allowed User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "An outbound idempotency key is required."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__approved
+msgid "Approved"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__template_id
+msgid "Approved Template"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__template_id
+msgid "Approved WhatsApp Template"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__archived
+msgid "Archived"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Assign the conversation to yourself first"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid "Assign this conversation to yourself before creating a CRM lead."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Assign to me"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__assigned_at
+msgid "Assigned At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__assigned_user_id
+msgid "Assigned User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Assigned to"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__assignment_mode
+msgid "Assignment Mode"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__assignment_release_at
+msgid "Assignment Release At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "Attach a PDF file to this document-header template."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Attach file"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__attachment_id
+msgid "Attachment"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_attachment_count
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_attachment_count
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__attachment_limit_mb
+msgid "Attachment Limit Mb"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Attachment unavailable"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__attempt_count
+msgid "Attempt Count"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_campaign_form
+msgid "Audience"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid ""
+"Audience built: %s contact(s), %s eligible, %s excluded (opt-in / phone "
+"guardrails)."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__message_type__audio
+msgid "Audio"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Audio recording is not supported by this browser."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__category__authentication
+msgid "Authentication"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__author_user_id
+msgid "Author User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__mapping_line_ids
+msgid "Automatic Values"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.act_window,name:flousflow_whatsapp.action_whatsapp_presence
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_presence
+msgid "Availability"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_presence_interval__status__away
+msgid "Away"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_campaign_form
+msgid "Back to Draft"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__balance
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "Balance"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__blocked
+msgid "Blocked"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__body
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__body
+msgid "Body"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__body_examples
+msgid "Body Examples"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__body_text
+msgid "Body Text"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__sla_state__breached
+msgid "Breached"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_campaign_form
+msgid "Build Audience"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid "Build the audience before scheduling the campaign."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__model_id
+msgid "Business Model"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "CRM Lead"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid "CRM lead %s was created automatically from this conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "CRM lead %s was created from this conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__campaign_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__campaign_id
+msgid "Campaign"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.act_window,name:flousflow_whatsapp.action_whatsapp_campaign_recipients
+msgid "Campaign Recipients"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid ""
+"Campaign finished: %s sent, %s delivered, %s read, %s failed, %s excluded."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.act_window,name:flousflow_whatsapp.action_whatsapp_campaigns
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_campaigns
+msgid "Campaigns"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_campaign_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_handover_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_lead_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_pos_order_send_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_sale_document_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_sale_order_send_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_statement_document_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_takeover_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_transfer_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign__state__cancelled
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_transfer__state__cancelled
+msgid "Cancelled"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__caption
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__caption
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__caption
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__caption
+msgid "Caption"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__category
+msgid "Category"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid ""
+"Choose a WhatsApp template with a PDF document header when a PDF report is "
+"configured."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/transfer.py:0
+msgid "Choose either one target user or one target team."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__client_idempotency_key
+msgid "Client Idempotency Key"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_flousflow_partner_statement_wizard_form
+msgid "Close"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__closed
+msgid "Closed"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__closing_balance
+msgid "Closing Balance"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__commercial_partner_id
+msgid "Commercial Entity"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__company_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__company_id
+msgid "Company"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation_lock__release_reason__close
+msgid "Composer Closed"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_configuration
+msgid "Configuration"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number__state__connected
+msgid "Connected"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number__state__connecting
+msgid "Connecting"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_number_form
+msgid "Connector"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__connector_session_key
+msgid "Connector Session Key"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.res_config_settings_view_form_whatsapp
+msgid "Connector and File Limits"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__field_path
+msgid "Contact Field Path"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__contact_name
+msgid "Contact Name"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__conversation_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__conversation_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__conversation_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__conversation_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__conversation_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__conversation_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__conversation_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_takeover_wizard__conversation_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__conversation_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__conversation_id
+msgid "Conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation_lock__release_reason__transfer
+msgid "Conversation Transferred"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid "Conversation, number, and team must belong to one company."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.act_window,name:flousflow_whatsapp.action_whatsapp_conversations
+msgid "Conversations"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid "Conversations with history cannot be deleted."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__correlation_id
+msgid "Correlation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Could not load WhatsApp conversations."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Could not load more conversations."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Could not load older messages."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Could not open this WhatsApp conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/pos/receipt_whatsapp.js:0
+msgid "Could not send the receipt by WhatsApp."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_lead_wizard_form
+msgid "Create & Open"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_lead_wizard_form
+msgid "Create CRM Lead"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_lead_wizard
+msgid "Create CRM Lead from WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Create Lead"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__create_lead_automatically
+msgid "Create Lead Automatically"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid "Create the CRM lead and contact before sending customer documents."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_nonce__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_handover_wizard__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_takeover_wizard__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__create_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_nonce__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_handover_wizard__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_takeover_wizard__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__create_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__credit
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "Credit"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__currency_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__partner_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__partner_id
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__source__customer
+msgid "Customer"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_partner_statement_wizard__account_type__both
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_statement_document_wizard__account_type__both
+msgid "Customer & Vendor"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_partner_statement_wizard__account_type__receivable
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_statement_document_wizard__account_type__receivable
+msgid "Customer / Receivable"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__customer_phone_normalized
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__phone
+msgid "Customer Phone Normalized"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/document_provider.py:0
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "Customer Statement"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__customer_phone
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__customer_phone
+msgid "Customer WhatsApp Number"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__date
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "Date"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__date_from
+msgid "Date From"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__date_to
+msgid "Date To"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+msgid "Date: %(date)s"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__debit
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "Debit"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__deleted
+msgid "Deleted"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__count_delivered
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign_recipient__state__delivered
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__state__delivered
+msgid "Delivered"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__delivered_at
+msgid "Delivered At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_campaign_form
+msgid "Delivery"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__delivery_rate
+msgid "Delivery Rate (%)"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__denied_user_ids
+msgid "Denied User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number_member__access_mode__deny
+msgid "Deny"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__name
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "Description"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_number_form
+msgid "Direct Access"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__member_line_ids
+msgid "Direct User Rules"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__direction
+msgid "Direction"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number__state__disabled
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__disabled
+msgid "Disabled"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_nonce__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_document_provider__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_handover_wizard__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_media_policy__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_takeover_wizard__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_mail_presence__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_pos_order__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_partner__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_users__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_sale_order__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_presence_interval__status__busy
+msgid "Do Not Disturb"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__message_type__document
+msgid "Document"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_form
+msgid "Document Header"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__partner_domain
+msgid ""
+"Domain on Contacts, e.g. [('customer_rank', '>', 0)]. Combined with the tags"
+" below."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign__state__done
+msgid "Done"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Download"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign__state__draft
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number__state__draft
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__draft
+msgid "Draft"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__duration_seconds
+msgid "Duration Seconds"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_campaign_variable_variable_campaign_unique
+msgid "Each template variable can only be mapped once per campaign."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_template_rule_line_variable_rule_unique
+msgid "Each template variable can only be mapped once."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__effective_work_calendar_id
+msgid "Effective Working Hours"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__email
+msgid "Email"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_hr_employee
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_handover_wizard__employee_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__employee_id
+msgid "Employee"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__date_to
+msgid "End Date"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__ended_at
+msgid "Ended At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+msgid "Enter a valid WhatsApp phone number."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/res_partner.py:0
+msgid "Enter one valid customer email address."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number__state__error
+msgid "Error"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__error_code
+msgid "Error Code"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__error_summary
+msgid "Error Summary"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__escalated
+msgid "Escalated"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__escalation_minutes
+msgid "Escalation Minutes"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__event_type
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__event_type
+msgid "Event Type"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__count_excluded
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__excluded
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign_recipient__state__excluded
+msgid "Excluded"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__exclusion_reason
+msgid "Exclusion Reason"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:res.groups,name:flousflow_whatsapp.group_whatsapp_executive
+msgid "Executive Viewer"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_nonce__expires_at
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__expires_at
+msgid "Expires At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__external_event_id
+msgid "External Event"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__external_message_id
+msgid "External Message"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__count_failed
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign_recipient__state__failed
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__state__failed
+msgid "Failed"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__attachment_size
+msgid "File Size"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__first_customer_message_at
+msgid "First Customer Message At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__first_response_at
+msgid "First Response At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__first_response_minutes
+msgid "First Response Minutes"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_audit_event
+msgid "Flous Flow WhatsApp Audit Event"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_canned_reply
+msgid "Flous Flow WhatsApp Canned Reply"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_connector_event
+msgid "Flous Flow WhatsApp Connector Event"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_connector_nonce
+msgid "Flous Flow WhatsApp Connector Nonce"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_conversation
+msgid "Flous Flow WhatsApp Conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_conversation_lock
+msgid "Flous Flow WhatsApp Conversation Lock"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_media_policy
+msgid "Flous Flow WhatsApp Media Policy"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_message
+msgid "Flous Flow WhatsApp Message"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_number
+msgid "Flous Flow WhatsApp Number"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_number_member
+msgid "Flous Flow WhatsApp Number User Rule"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_presence_interval
+msgid "Flous Flow WhatsApp Presence Interval"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_team
+msgid "Flous Flow WhatsApp Team"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_transfer
+msgid "Flous Flow WhatsApp Transfer"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_campaign
+msgid "FlousFlow WhatsApp Campaign"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_campaign_recipient
+msgid "FlousFlow WhatsApp Campaign Recipient"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_campaign_variable
+msgid "FlousFlow WhatsApp Campaign Variable"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_template
+msgid "FlousFlow WhatsApp Message Template"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_template_rule
+msgid "FlousFlow WhatsApp Template Rule"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_template_rule_line
+msgid "FlousFlow WhatsApp Template Variable Mapping"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_follower_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_follower_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_partner_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_partner_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_type_icon
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__field_path
+msgid "For example: name, city, ref, parent_id.name."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__field_path
+msgid "For example: name, partner_id.name, amount_total, or amount_residual."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__number_id
+msgid "From Number"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "Generated on"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.res_config_settings_view_form_whatsapp
+msgid "Global Attachment Cap"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_handover_wizard_form
+msgid "Hand Over"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_handover_wizard_form
+msgid "Hand Over Conversations"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_handover_wizard
+msgid "Hand Over Employee WhatsApp Conversations"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__has_message
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__has_message
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__header_format
+msgid "Header Format"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__heartbeat_at
+msgid "Heartbeat At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_crm_lead__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_nonce__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_document_provider__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_handover_wizard__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_media_policy__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_takeover_wizard__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_hr_employee__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_mail_presence__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_pos_order__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_config_settings__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_partner__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_users__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_sale_order__id
+msgid "ID"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_exception_icon
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_exception_icon
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_needaction
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_needaction
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_has_error
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_has_sms_error
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_has_error
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_has_sms_error
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__message_has_error
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__message_type__image
+msgid "Image"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__priority__1
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_lead_wizard__priority__1
+msgid "Important"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__in_appeal
+msgid "In Appeal"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__direction__inbound
+msgid "Inbound"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/connector_event.py:0
+msgid "Inbound attachment content is not valid base64."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_conversations
+msgid "Inbox"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__include_reconciled
+msgid "Include Reconciled"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__include_reconciled
+msgid "Include Reconciled Entries"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation_lock.py:0
+msgid "Invalid conversation lock release reason."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_is_follower
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_is_follower
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__language
+msgid "Language"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__last_assigned_user_id
+msgid "Last Assigned Agent"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__last_connected_at
+msgid "Last Connected At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__last_error_summary
+msgid "Last Error Summary"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__last_inbound_at
+msgid "Last Inbound At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__last_message_at
+msgid "Last Message At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_nonce__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_handover_wizard__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_takeover_wizard__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__write_uid
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_nonce__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_handover_wizard__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_takeover_wizard__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__write_date
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_crm_lead
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__lead_id
+msgid "Lead"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation_lock__release_reason__timeout
+msgid "Lease Timeout"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number__assignment_mode__least_open_round_robin
+msgid "Least Open, then Round Robin"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__limit_exceeded
+msgid "Limit Exceeded"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Load more conversations"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Load older messages"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Loading conversations"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number__assignment_mode__manual
+msgid "Manual Claim"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_presence_interval__source__manual
+msgid "Manual Profile Status"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_rule_form
+msgid ""
+"Map each approved template variable to an Odoo field path. Examples: name, "
+"partner_id.name, amount_total, amount_residual. If your PDF report belongs "
+"to a related model, set its record path, such as invoice_ids on a sales "
+"order. The rule sends the same record Sales and Accounting use — quotation "
+"PDF, statement PDF, invoice PDF — not a copy."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "Map every template variable in the WhatsApp Template Rules setup."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__category__marketing
+msgid "Marketing"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__member_ids
+msgid "Members"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__message_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__message_id
+msgid "Message"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_has_error
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_has_error
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.act_window,name:flousflow_whatsapp.action_whatsapp_templates
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_templates
+msgid "Message Templates"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__message_type
+msgid "Message Type"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Message was not queued. Your draft was preserved."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__rate_per_minute
+msgid "Messages per Minute"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__metadata_json
+msgid "Metadata Json"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Microphone permission was denied."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__attachment_mimetype
+msgid "Mime Type"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+#: code:addons/flousflow_whatsapp/models/sale_order.py:0
+msgid "Mobile"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__model_name
+msgid "Model"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/res_partner.py:0
+msgid ""
+"More than one contact in this company uses the same %s. Merge or correct the"
+" contacts first."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/res_partner.py:0
+msgid ""
+"More than one shared contact uses the same %s. Merge or correct the contacts"
+" first."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+msgid ""
+"Multiple WhatsApp numbers or customer numbers are available. Send the "
+"receipt from the POS order form instead."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__my_activity_date_deadline
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_search
+msgid "My Conversations"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__attachment_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__name
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__name
+msgid "Name"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__new
+msgid "New"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_calendar_event_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_date_deadline
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_summary
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_type_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__next_attempt_at
+msgid "Next Attempt At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid "No WhatsApp opt-in"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid "No WhatsApp phone number"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "No conversations in this view."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__header_format__none
+msgid "No header"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "No messages yet."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/statement.py:0
+msgid "No reconcilable %(type)s accounts were found for this company."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "No supported audio recording format is available."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_nonce__nonce
+msgid "Nonce"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__priority__0
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_lead_wizard__priority__0
+msgid "Normal"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "Not delivered to the connector within %s minutes."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__notes
+msgid "Notes"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__number_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__number_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__number_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__number_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__number_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__number_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__number_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__number_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__number_id
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_search
+msgid "Number"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__manager_user_id
+msgid "Number Manager"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_needaction_counter
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_needaction_counter
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_has_error_counter
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_has_error_counter
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_needaction_counter
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_needaction_counter
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_has_error_counter
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_has_error_counter
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.act_window,name:flousflow_whatsapp.action_whatsapp_numbers
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_numbers
+msgid "Numbers"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__occurred_at
+msgid "Occurred At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__source__odoo
+msgid "Odoo"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__field_path
+msgid "Odoo Field Path"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_presence_interval__source__presence
+msgid "Odoo Presence"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_presence_interval__status__offline
+msgid "Offline"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__sla_state__ok
+msgid "On Time"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_template__body_examples
+msgid "One sample value per line for each numbered variable, in order."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_form
+msgid "One sample value per line, matching {{1}}, {{2}}, etc."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_presence_interval__status__online
+msgid "Online"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__online_seconds
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_employee_form_whatsapp
+msgid "Online Seconds"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation_lock.py:0
+msgid "Only WhatsApp agents can claim conversations."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/handover.py:0
+msgid "Only a WhatsApp supervisor can hand over employee conversations."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/takeover.py:0
+msgid "Only a WhatsApp supervisor can take over a conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid "Only a draft campaign can be scheduled."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "Only an approved WhatsApp template can be sent."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_form
+msgid ""
+"Only approved templates can be sent, including outside the 24-hour customer-"
+"service window. Editing a template resets it to Draft."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/sale_order.py:0
+msgid "Only authorized WhatsApp agents can send quotations."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+msgid "Only authorized WhatsApp agents can send receipts."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_template_rule_model_rule_unique
+msgid "Only one WhatsApp template rule is allowed per business model."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+msgid "Only paid or posted POS orders can be sent by WhatsApp."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "Only the assigned agent can create a lead from this conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation_lock.py:0
+msgid "Only the assigned agent can reply to this conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid "Only the assigned agent can send documents in this conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "Only the assigned agent can send in this conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/sale_document_wizard.py:0
+msgid "Only the assigned agent can send this quotation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/statement_document_wizard.py:0
+msgid "Only the assigned agent can send this statement."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/transfer.py:0
+msgid "Only the assignee or a supervisor can transfer this conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation_lock.py:0
+msgid "Only the lock owner or a supervisor can release it."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "Only valid PDF files can be attached to a template."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__open
+msgid "Open"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Open Lead"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "Open the composer and acquire the conversation lock before sending."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Open the linked CRM lead (read-only)"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__opening_balance
+msgid "Opening Balance"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_sale_document_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_statement_document_wizard_form
+msgid "Optional message accompanying the PDF..."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_sale_order_send_wizard_form
+msgid "Optional message accompanying the quotation PDF..."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_pos_order_send_wizard_form
+msgid "Optional message accompanying the receipt..."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__report_record_path
+msgid ""
+"Optional relation path when the report uses another model. Example on a "
+"sales order: invoice_ids."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__direction__outbound
+msgid "Outbound"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "Outbound WhatsApp messages are disabled for this number."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__outside_working_hours
+msgid "Outside Working Hours"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__owner_user_id
+msgid "Owner User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__header_pdf
+msgid "PDF Attachment"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__header_pdf_filename
+msgid "PDF Filename"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__report_id
+msgid "PDF Report"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__header_format__document
+msgid "PDF document"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_pos_order_send_wizard__pos_order_id
+msgid "POS Order"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__partner_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__partner_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__partner_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__partner_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__partner_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__partner_id
+msgid "Partner"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__partner_domain
+msgid "Partner Filter"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.act_window,name:flousflow_whatsapp.action_flousflow_partner_statement
+#: model:ir.actions.report,name:flousflow_whatsapp.action_report_flousflow_partner_statement
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_partner_statement_wizard
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_statement
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_flousflow_partner_statement_wizard_form
+msgid "Partner Statement"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_partner_statement_line
+msgid "Partner Statement Line"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__tag_ids
+msgid "Partner Tags"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__sla_state__paused
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__paused
+msgid "Paused"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__closing_payable
+msgid "Payable Closing"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__opening_payable
+msgid "Payable Opening"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__payload_digest
+msgid "Payload Digest"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__count_pending
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign_recipient__state__pending
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__pending
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_transfer__state__pending
+msgid "Pending"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__pending_deletion
+msgid "Pending Deletion"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+#: code:addons/flousflow_whatsapp/models/sale_order.py:0
+msgid "Phone"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__phone_normalized
+msgid "Phone Normalized"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__phone_number
+msgid "Phone Number"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/statement_document_wizard.py:0
+msgid "Please find your account statement attached."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/sale_document_wizard.py:0
+#: code:addons/flousflow_whatsapp/wizards/sale_order_send_wizard.py:0
+msgid "Please find your quotation attached."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/pos_order_send_wizard.py:0
+msgid "Please find your receipt attached."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_pos_order
+msgid "Point of Sale Orders"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_partner_statement_wizard__target_move__posted
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_statement_document_wizard__target_move__posted
+msgid "Posted Entries"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_flousflow_partner_statement_wizard_form
+msgid "Preview"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__primary_team_id
+msgid "Primary Team"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_flousflow_partner_statement_wizard_form
+msgid "Print (PDF)"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__priority
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__priority
+msgid "Priority"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__processed_at
+msgid "Processed At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__customer_display_name
+msgid "Profile name reported by WhatsApp. This does not create a contact."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/qr/auto_refresh_qr.xml:0
+msgid "QR refreshes automatically. Scan the currently displayed code."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__qr_image
+msgid "Qr Image"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__count_queued
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign_recipient__state__queued
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__state__queued
+msgid "Queued"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/document_provider.py:0
+msgid "Quotation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/sale_order_send_wizard.py:0
+msgid "Quotation queued for delivery to %(phone)s."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__rate_per_minute
+msgid ""
+"Rate control: at most this many new messages are handed to the outbox per "
+"minute."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__rating_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__rating_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__rating_ids
+msgid "Ratings"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__count_read
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign_recipient__state__read
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__state__read
+msgid "Read"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__read_at
+msgid "Read At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__read_rate
+msgid "Read Rate (%)"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_audit_event__reason
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_handover_wizard__reason
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_takeover_wizard__reason
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__reason
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__reason
+msgid "Reason"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+msgid "Receipt %(ref)s"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#. odoo-python
+#: code:addons/flousflow_whatsapp/static/src/pos/receipt_whatsapp.js:0
+#: code:addons/flousflow_whatsapp/wizards/pos_order_send_wizard.py:0
+msgid "Receipt queued for delivery to %(phone)s."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__closing_receivable
+msgid "Receivable Closing"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__opening_receivable
+msgid "Receivable Opening"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__state__received
+msgid "Received"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_connector_event__received_at
+msgid "Received At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__recipient_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__recipient_total
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_campaign_form
+msgid "Recipients"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_presence_interval__source__reconcile
+msgid "Reconciliation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number__state__reconnect
+msgid "Reconnect Required"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_hr_employee__whatsapp_online_seconds
+msgid "Recorded WhatsApp Online Seconds"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Recording"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__move_name
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "Reference"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Refresh"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__rejected
+msgid "Rejected"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__release_reason
+msgid "Release Reason"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__released_at
+msgid "Released At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Remove"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__reply_response_minutes
+msgid "Reply Response Minutes"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation_lock__release_reason__external_reply
+msgid "Reply Sent from WhatsApp Phone"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule__report_record_path
+msgid "Report Record Path"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_reporting
+msgid "Reporting"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__requested_at
+msgid "Requested At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_handover_wizard_form
+msgid "Required handover reason..."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_lead_wizard_form
+msgid "Required summary of the customer's request and conversation..."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_takeover_wizard_form
+msgid "Required takeover reason..."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_transfer_wizard_form
+msgid "Required transfer reason..."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__resolved
+msgid "Resolved"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__response_due_at
+msgid "Response Due At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_user_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Reviewed — Continue"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__rule_id
+msgid "Rule"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_form
+msgid "SLA"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_number_form
+msgid "SLA & Files"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_number_positive_sla
+msgid "SLA durations must be greater than zero."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__message_has_sms_error
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__message_has_sms_error
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_document_wizard__sale_order_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_sale_order_send_wizard__sale_order_id
+msgid "Sale Order"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_campaign_form
+msgid "Schedule"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign__state__scheduled
+msgid "Scheduled"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Search name, phone or message…"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/pos_order_send_wizard.py:0
+#: code:addons/flousflow_whatsapp/wizards/sale_order_send_wizard.py:0
+msgid "Select a WhatsApp number registered on this customer."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/pos_order_send_wizard.py:0
+#: code:addons/flousflow_whatsapp/wizards/sale_order_send_wizard.py:0
+msgid "Select a connected WhatsApp number available to you."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Select a conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/sale_document_wizard.py:0
+msgid "Select a quotation for this WhatsApp customer."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_sale_document_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_statement_document_wizard_form
+msgid "Send"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__scheduled_at
+msgid "Send At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/document_provider.py:0
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_statement_document_wizard
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_statement_document_wizard_form
+msgid "Send Customer Statement by WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Send Document"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__send_error
+msgid "Send Error"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__send_failed
+msgid "Send Failed"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_pos_order_send_wizard
+msgid "Send POS Receipt by WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/document_provider.py:0
+#: code:addons/flousflow_whatsapp/models/sale_order.py:0
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_sale_document_wizard
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_sale_document_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_sale_order_send_wizard_form
+msgid "Send Quotation by WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_pos_order_send_wizard_form
+msgid "Send Receipt by WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/pos/receipt_whatsapp.js:0
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_pos_order_form_whatsapp
+msgid "Send Receipt via WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_sale_order_send_wizard
+msgid "Send Sale Quotation by WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_order_form_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_pos_order_send_wizard_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_sale_order_send_wizard_form
+msgid "Send via WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign__state__sending
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__state__sending
+msgid "Sending"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__count_sent
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_campaign_recipient__state__sent
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__state__sent
+msgid "Sent"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__sent_at
+msgid "Sent At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Sent from WhatsApp phone"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "Set a report record path when the PDF report uses a different model."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Shared team inbox"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__sla_state
+msgid "Sla State"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__source
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__source
+msgid "Source"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__source_user_id
+msgid "Source User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__spam
+msgid "Spam"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__date_from
+msgid "Start Date"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/statement.py:0
+#: code:addons/flousflow_whatsapp/wizards/statement_document_wizard.py:0
+msgid "Start date must be before or equal to end date."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__started_at
+msgid "Started At"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__state
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__state
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__state
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__state
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__state
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__state
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_search
+msgid "State"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__line_ids
+msgid "Statement Lines"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__status
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template__status
+msgid "Status"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_state
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__summary
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_flousflow_partner_statement_wizard_form
+msgid "Summary"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:res.groups,name:flousflow_whatsapp.group_whatsapp_supervisor
+msgid "Supervisor"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation_lock__release_reason__takeover
+msgid "Supervisor Takeover"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__supervisor_ids
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_team_form
+msgid "Supervisors"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__message_type__system
+msgid "System"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_takeover_wizard_form
+msgid "Take Over"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_takeover_wizard_form
+msgid "Take Over Conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_takeover_wizard
+msgid "Take Over WhatsApp Conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__takeover_by_id
+msgid "Takeover By"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation_lock__takeover_reason
+msgid "Takeover Reason"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_statement_document_wizard__target_move
+msgid "Target Move"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__target_move
+msgid "Target Moves"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__target_team_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__target_team_id
+msgid "Target Team"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_handover_wizard__target_user_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer__target_user_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_transfer_wizard__target_user_id
+msgid "Target User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_canned_reply__team_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__team_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__team_id
+msgid "Team"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.act_window,name:flousflow_whatsapp.action_whatsapp_teams
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_teams
+msgid "Teams"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__message_type__template
+msgid "Template"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_form
+msgid "Template Body"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.act_window,name:flousflow_whatsapp.action_whatsapp_template_rules
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_template_rules
+msgid "Template Rules"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_variable__variable_number
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_template_rule_line__variable_number
+msgid "Template Variable"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__variable_ids
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_campaign_form
+msgid "Template Variables"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "Template variables must be numbered consecutively from {{1}}."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__message_type__text
+msgid "Text"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid ""
+"The 24-hour customer-service window is closed. Send an approved WhatsApp "
+"template instead of a free-form message."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "The CRM lead could not be opened."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/media_policy.py:0
+msgid "The MP4 file is not a valid audio-only recording."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "The PDF file cannot exceed 100 MB."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "The PDF report record could not be resolved."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/media_policy.py:0
+msgid "The WebM file is not a valid audio-only recording."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "The WhatsApp conversation no longer exists."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/connector_event.py:0
+msgid "The WhatsApp message direction is invalid."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_team_name_company_unique
+msgid "The WhatsApp team name must be unique per company."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "The attached PDF file could not be read."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+msgid "The attachment limit cannot exceed the global cap of %s MB."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_number_positive_attachment_limit
+msgid "The attachment limit must be greater than zero."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid ""
+"The audience can only be rebuilt while the campaign is in Draft or Scheduled"
+" state."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__effective_work_calendar_id
+msgid ""
+"The calendar routing actually uses: this number's own working hours, or the "
+"primary team's when the number has none."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__scheduled_at
+msgid "The campaign starts sending at this time (server time)."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid "The campaign variable path is invalid: %s"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_number_session_company_unique
+msgid "The connector session key must be unique per company."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid ""
+"The conversation contact conflicts with the entered phone or email. Correct "
+"the customer data before creating the lead."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "The conversation could not be reopened for replies."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "The document could not be prepared for WhatsApp."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/handover.py:0
+msgid "The employee is not linked to an Odoo user."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.res_config_settings_view_form_whatsapp
+msgid ""
+"The external connector calls Odoo; Odoo never calls the connector. Configure"
+" the Odoo address on the connector side (from Odoo's base URL)."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "The file exceeds the 10 MB limit."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/media_policy.py:0
+msgid "The file exceeds the allowed WhatsApp attachment size."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "The mapped field path is invalid: %s"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "The microphone could not be started."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/campaign.py:0
+msgid "The partner filter must be a domain list."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/res_partner.py:0
+msgid ""
+"The phone number and email address belong to different contacts. Correct the"
+" customer data before creating the lead."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/sale_document_wizard.py:0
+msgid "The quotation and WhatsApp conversation must belong to one company."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "The recording exceeds the 10 MB limit."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/document_provider.py:0
+msgid "The selected WhatsApp document provider is unavailable."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/transfer.py:0
+msgid "The target user cannot access this WhatsApp number."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "The voice recording was empty."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_conversation_open_conversation_unique
+msgid ""
+"There is already an open conversation for this customer on this WhatsApp "
+"number."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_form
+msgid ""
+"This PDF is sent with the template when no business PDF report is selected "
+"in a Template Rule."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "This WhatsApp conversation is closed."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_number_phone_company_unique
+msgid "This WhatsApp number already exists for the company."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "This WhatsApp rule is configured for a different business model."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_connector_event_event_unique
+msgid "This connector event was already received."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_connector_nonce_nonce_unique
+msgid "This connector request nonce was already consumed."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_res_partner__whatsapp_opt_in
+#: model:ir.model.fields,help:flousflow_whatsapp.field_res_users__whatsapp_opt_in
+msgid ""
+"This contact agreed to receive WhatsApp marketing campaigns. Campaign "
+"audiences skip contacts without opt-in."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_campaign_recipient_partner_campaign_unique
+msgid "This contact is already a recipient of the campaign."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__outside_working_hours
+msgid ""
+"This conversation arrived outside the team's working hours and is waiting in"
+" the queue."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid ""
+"This conversation arrived outside the team's working hours and is waiting in"
+" the queue. It will be assigned automatically when working hours resume."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "This conversation could not be assigned to you."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid "This conversation has no linked CRM lead to view."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation_lock.py:0
+msgid "This conversation is no longer available for replies."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "This conversation is unassigned."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_message_external_message_unique
+msgid "This external WhatsApp message was already processed."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/media_policy.py:0
+msgid "This file type is not allowed in WhatsApp conversations."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.constraint,message:flousflow_whatsapp.constraint_flousflow_whatsapp_message_client_key_unique
+msgid "This outbound WhatsApp request was already queued."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/whatsapp_template.py:0
+msgid "This template needs %s value(s), got %s."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__total_credit
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_flousflow_partner_statement_wizard_form
+msgid "Total Credit"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_wizard__total_debit
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_flousflow_partner_statement_wizard_form
+msgid "Total Debit"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+msgid "Total: %(amount)s %(currency)s"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_transfer_wizard_form
+msgid "Transfer"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_transfer_wizard_form
+msgid "Transfer Conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_transfer_wizard
+msgid "Transfer WhatsApp Conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__activity_exception_decoration
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__unassigned
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_search
+msgid "Unassigned"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__status__unknown
+msgid "Unknown"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__priority__2
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_lead_wizard__priority__3
+msgid "Urgent"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_res_users
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_lead_wizard__user_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number_member__user_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_presence_interval__user_id
+msgid "User"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_mail_presence
+msgid "User/Guest Presence"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_template__category__utility
+msgid "Utility"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "VAT:"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__variable_ids
+msgid ""
+"Value source for each numbered template variable, as a field path on the "
+"contact (e.g. name, city, ref). Variable {{1}} defaults to the contact name "
+"when unmapped."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_partner_statement_wizard__account_type__payable
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_statement_document_wizard__account_type__payable
+msgid "Vendor / Payable"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "Vendor Statement"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_lead_wizard__priority__2
+msgid "Very Important"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__message_type__video_metadata
+msgid "Video Metadata"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/media_policy.py:0
+msgid "Video files are not allowed in WhatsApp conversations."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "Video or unsupported files cannot be sent."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.js:0
+msgid "View Lead"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__waiting_since
+msgid "Waiting Since"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__waiting_customer
+msgid "Waiting for Customer"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__state__waiting_internal
+msgid "Waiting for Internal Action"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_number__state__qr
+msgid "Waiting for QR Scan"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/qr/auto_refresh_qr.xml:0
+msgid "Waiting for the connector to generate a QR code."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_conversation__sla_state__warning
+msgid "Warning"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign__website_message_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__website_message_ids
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_campaign__website_message_ids
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_conversation__website_message_ids
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#. odoo-python
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+#: code:addons/flousflow_whatsapp/wizards/pos_order_send_wizard.py:0
+#: code:addons/flousflow_whatsapp/wizards/sale_order_send_wizard.py:0
+#: model:ir.ui.menu,name:flousflow_whatsapp.menu_whatsapp_root
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_crm_lead_form_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_employee_form_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_partner_form_whatsapp
+msgid "WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "WhatsApp - %s"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_presence_pivot
+msgid "WhatsApp Availability"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.module.category,name:flousflow_whatsapp.module_category_whatsapp_crm
+#: model:res.groups.privilege,name:flousflow_whatsapp.privilege_whatsapp_crm
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.res_config_settings_view_form_whatsapp
+msgid "WhatsApp CRM"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_form
+msgid "WhatsApp Conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_crm_lead__whatsapp_conversation_ids
+msgid "WhatsApp Conversations"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields.selection,name:flousflow_whatsapp.selection__flousflow_whatsapp_message__source__whatsapp_device
+msgid "WhatsApp Device"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__customer_display_name
+msgid "WhatsApp Display Name"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_document_provider
+msgid "WhatsApp Document Provider"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_rule_form
+msgid "WhatsApp Document Rule"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_rule_list
+msgid "WhatsApp Document Rules"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_config_settings__whatsapp_attachment_global_cap_mb
+msgid "WhatsApp Global Attachment Cap (MB)"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.client,name:flousflow_whatsapp.action_whatsapp_inbox
+msgid "WhatsApp Inbox"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_partner__whatsapp_opt_in
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_users__whatsapp_opt_in
+msgid "WhatsApp Marketing Opt-In"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__whatsapp_message_ids
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_form
+msgid "WhatsApp Messages"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_number_form
+msgid "WhatsApp Number"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_presence_graph
+msgid "WhatsApp Online Time"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_campaign_recipient__phone
+msgid "WhatsApp Phone"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/qr/auto_refresh_qr.xml:0
+msgid "WhatsApp QR code"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_team_form
+msgid "WhatsApp Team"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_message__template_id
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_form
+msgid "WhatsApp Template"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_list
+msgid "WhatsApp Templates"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/audit_event.py:0
+msgid "WhatsApp audit events are immutable."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/audit_event.py:0
+msgid "WhatsApp audit events cannot be deleted."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "WhatsApp conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "WhatsApp conversation summary"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/qr/auto_refresh_qr.xml:0
+msgid "WhatsApp is connected."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "WhatsApp message history cannot be deleted."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/connector_event.py:0
+msgid "WhatsApp status stories are not customer messages."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.server,name:flousflow_whatsapp.cron_whatsapp_assign_queued_ir_actions_server
+msgid "WhatsApp: Assign Queued Conversations"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.server,name:flousflow_whatsapp.cron_whatsapp_fail_stale_outbound_ir_actions_server
+msgid "WhatsApp: Fail Stale Outbound Messages"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.server,name:flousflow_whatsapp.cron_whatsapp_campaigns_ir_actions_server
+msgid "WhatsApp: Process Campaigns"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.server,name:flousflow_whatsapp.cron_whatsapp_presence_reconcile_ir_actions_server
+msgid "WhatsApp: Reconcile Presence and Assignments"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.server,name:flousflow_whatsapp.cron_whatsapp_nonce_gc_ir_actions_server
+msgid "WhatsApp: Remove Expired Connector Nonces"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.server,name:flousflow_whatsapp.cron_whatsapp_update_sla_ir_actions_server
+msgid "WhatsApp: Update SLA Status"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_crm_lead__whatsapp_conversation_count
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_hr_employee__whatsapp_conversation_count
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_partner__whatsapp_conversation_count
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_users__whatsapp_conversation_count
+msgid "Whatsapp Conversation Count"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_partner__whatsapp_phone_normalized
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_res_users__whatsapp_phone_normalized
+msgid "Whatsapp Phone Normalized"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_hr_employee__whatsapp_presence_interval_count
+msgid "Whatsapp Presence Interval Count"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_partner_statement_line__wizard_id
+msgid "Wizard"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_number__work_calendar_id
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_team__work_calendar_id
+msgid "Working Hours"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_number__work_calendar_id
+msgid ""
+"Working hours for this number. Empty means the primary team's working hours "
+"are used. No calendar anywhere means routing is always active."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,help:flousflow_whatsapp.field_flousflow_whatsapp_team__work_calendar_id
+msgid ""
+"Working hours for this team. Outside these hours new conversations wait in "
+"the queue instead of being assigned. Empty means the team is always on duty."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__lock_ids
+msgid "Write Locks"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "Write a reply..."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_form
+msgid "Write the message body. Use {{1}}, {{2}}, etc. for variables."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+#: code:addons/flousflow_whatsapp/models/message.py:0
+#: code:addons/flousflow_whatsapp/wizards/pos_order_send_wizard.py:0
+#: code:addons/flousflow_whatsapp/wizards/sale_order_send_wizard.py:0
+msgid "You are not allowed to use this WhatsApp number."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/lead_wizard.py:0
+msgid "You cannot create a lead in this company."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+#: code:addons/flousflow_whatsapp/models/sale_order.py:0
+msgid ""
+"You do not have access to a connected WhatsApp number for this company."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation_lock.py:0
+msgid "You no longer own the conversation write lock."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_rule_form
+msgid "amount_total"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "by Flous Flow WhatsApp."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_campaign_form
+msgid "e.g. Eid promotion"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/res_partner.py:0
+msgid "email address"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_template_rule_form
+msgid "invoice_ids"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/inbox/inbox.xml:0
+msgid "is handling this conversation. You have read-only access."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/pos_order.py:0
+#: code:addons/flousflow_whatsapp/models/sale_order.py:0
+msgid "phone"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/res_partner.py:0
+msgid "phone number"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "to"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.report_flousflow_partner_statement
+msgid "— closing"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "External link — do not open it unless you trust the sender"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "Potentially dangerous file"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "Contains External Link"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/message.py:0
+msgid "Potentially Dangerous Attachment"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.actions.server,name:flousflow_whatsapp.action_whatsapp_conversation_purge_server
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_conversation_form
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_purge_wizard_form
+msgid "Permanent Delete"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_purge_wizard_form
+msgid "Permanently Delete Conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model,name:flousflow_whatsapp.model_flousflow_whatsapp_purge_wizard
+msgid "Permanently Delete WhatsApp Conversation"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid "Only a WhatsApp administrator can permanently delete a conversation."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/conversation.py:0
+msgid ""
+"Conversation %(ref)s (customer %(customer)s, phone %(phone)s) was "
+"permanently deleted with its %(count)s message(s) by a WhatsApp "
+"administrator."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/purge_wizard.py:0
+msgid ""
+"%(ref)s — customer %(customer)s (%(phone)s) — %(count)s message(s) will be "
+"permanently deleted."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/wizards/purge_wizard.py:0
+msgid ""
+"Tick the confirmation box to permanently delete the selected "
+"conversation(s)."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_purge_wizard__confirm
+msgid "I understand this deletion is permanent and cannot be undone"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_purge_wizard__summary
+msgid "What Will Be Deleted"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_purge_wizard_form
+msgid ""
+"Warning: this deletion is permanent and cannot be undone. The conversation, "
+"all its messages and their attachments will be erased. An audit event "
+"recording what was deleted will be kept."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model:ir.model.fields,field_description:flousflow_whatsapp.field_flousflow_whatsapp_conversation__unread_count
+msgid "Unread Messages"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/systray/whatsapp_systray.js:0
+msgid "Unread WhatsApp messages"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/systray/whatsapp_systray.js:0
+msgid "No unread messages"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/systray/whatsapp_systray.js:0
+msgid "Open WhatsApp inbox"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/systray/whatsapp_systray.js:0
+msgid "Video"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/systray/whatsapp_systray.js:0
+msgid "Voice message"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/systray/whatsapp_systray.js:0
+msgid "Location"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp/static/src/systray/whatsapp_systray.js:0
+msgid "Sticker"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp.view_whatsapp_number_form
+msgid "Create QR Code"
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+msgid "Only WhatsApp administrators can request a QR code."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+msgid "This number is already connected."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+msgid "Set the connector session key first."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+msgid "Connector authentication is not configured."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+msgid "Could not reach the WhatsApp connector. Check that the connector service is running."
+msgstr ""
+
+#. module: flousflow_whatsapp
+#. odoo-python
+#: code:addons/flousflow_whatsapp/models/number.py:0
+msgid "Generating QR code — it will appear below in a few seconds."
+msgstr ""

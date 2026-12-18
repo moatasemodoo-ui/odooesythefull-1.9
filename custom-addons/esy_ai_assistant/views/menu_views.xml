@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- The chat itself is a popup widget opened from the topbar
+         systray icon (OWL component in the systray registry), so the
+         app menu opens the Settings page where the administrator sets
+         the Gemini API key. The menu is visible to administrators
+         only; every user chats through the systray icon, which is
+         always present in the backend topbar. -->
+    <record id="action_esy_ai_assistant_settings" model="ir.actions.act_window">
+        <field name="name">AI Assistant Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_esy_ai_assistant_settings"/>
+        <field name="target">current</field>
+    </record>
+
+    <menuitem id="menu_esy_ai_assistant_root" name="AI Assistant"
+              action="action_esy_ai_assistant_settings" sequence="40"
+              groups="base.group_system"
+              web_icon="esy_ai_assistant,static/description/icon.png"/>
+    <menuitem id="menu_esy_ai_assistant_settings" name="Settings"
+              parent="menu_esy_ai_assistant_root"
+              action="action_esy_ai_assistant_settings" sequence="10"
+              groups="base.group_system"/>
+    <menuitem id="menu_esy_ai_summary_log" name="Daily Summary Log"
+              parent="menu_esy_ai_assistant_root"
+              action="action_esy_ai_summary_log" sequence="20"
+              groups="base.group_system"/>
+</odoo>

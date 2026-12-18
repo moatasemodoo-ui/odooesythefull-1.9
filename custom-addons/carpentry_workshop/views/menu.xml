@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_carpentry_root" name="المنجرة" sequence="30"
+              web_icon="carpentry_workshop,static/description/icon.png"/>
+    <menuitem id="menu_carpentry_orders" name="الطلبات" parent="menu_carpentry_root"
+              action="carpentry_order_action" sequence="10"/>
+    <menuitem id="menu_carpentry_bookings" name="الحجوزات" parent="menu_carpentry_root"
+              action="carpentry_booking_action" sequence="20"/>
+    <menuitem id="menu_carpentry_delivery" name="جدول التسليم" parent="menu_carpentry_root"
+              action="carpentry_delivery_action" sequence="30"/>
+    <menuitem id="menu_carpentry_plan" name="خطة الإنتاج" parent="menu_carpentry_root"
+              action="carpentry_task_action" sequence="40"/>
+    <menuitem id="menu_carpentry_stock" name="المخزون" parent="menu_carpentry_root"
+              action="carpentry_material_action" sequence="50"/>
+    <menuitem id="menu_carpentry_workers" name="العمال" parent="menu_carpentry_root" sequence="60"/>
+    <menuitem id="menu_carpentry_worker_list" name="العمال" parent="menu_carpentry_workers"
+              action="carpentry_worker_action" sequence="10"/>
+    <menuitem id="menu_carpentry_wages" name="الأجور" parent="menu_carpentry_workers"
+              action="carpentry_wage_action" sequence="20"/>
+    <menuitem id="menu_carpentry_transfer" name="تحويل بين اليوميات" parent="menu_carpentry_root"
+              action="carpentry_journal_transfer_action" sequence="70"/>
+    <menuitem id="menu_carpentry_config" name="الإعدادات" parent="menu_carpentry_root" sequence="90"/>
+    <menuitem id="menu_carpentry_stages" name="مراحل الإنتاج" parent="menu_carpentry_config"
+              action="carpentry_stage_action" sequence="10"/>
+    <menuitem id="menu_carpentry_off_days" name="أيام العطلة الأسبوعية" parent="menu_carpentry_config"
+              action="carpentry_off_day_action" sequence="20"/>
+    <menuitem id="menu_carpentry_holidays" name="العطل والإجازات" parent="menu_carpentry_config"
+              action="carpentry_holiday_action" sequence="30"/>
+</odoo>

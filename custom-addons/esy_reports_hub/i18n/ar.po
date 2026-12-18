@@ -1,0 +1,1078 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_reports_hub
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 13:56+0000\n"
+"PO-Revision-Date: 2026-12-01 13:56+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_reports_hub
+#: model_terms:ir.ui.view,arch_db:esy_reports_hub.view_esy_report_entry_kanban
+msgid "<i class=\"fa fa-external-link me-1\"/>فتح التقرير"
+msgstr ""
+
+#. module: esy_reports_hub
+#. odoo-python
+#: code:addons/esy_reports_hub/models/report_entry.py:0
+msgid ""
+"<p class=\"o_view_nocontent_smiling_face\">اختر سجلًا ثم اطبعه من قائمة "
+"«طباعة» في الأعلى للحصول على التقرير بصيغة PDF.</p>"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_trial_balance
+msgid "Account balances, debit and credit"
+msgstr "أرصدة الحسابات مدينًا ودائنًا"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_accounting
+msgid "Accounting & Finance"
+msgstr "المحاسبة والمالية"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__action_kind
+msgid "Action Kind"
+msgstr "نوع الإجراء"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__action_xmlid
+msgid "Action XML ID"
+msgstr "معرّف XML للإجراء"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__active
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_aged_pay
+msgid "Aged Payables"
+msgstr "الذمم الدائنة المُعمّرة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_aged_rec
+msgid "Aged Receivables"
+msgstr "الذمم المدينة المُعمّرة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_docs_register
+msgid "All company documents, folders and tags"
+msgstr "كل مستندات الشركة ومجلداتها ووسومها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_proc_lc
+msgid "All letters of credit, amounts and status"
+msgstr "كل الاعتمادات المستندية ومبالغها وحالتها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_assets
+msgid "Asset Depreciation Schedule"
+msgstr "جدول إهلاك الأصول"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_assets
+msgid "Asset depreciation across periods"
+msgstr "إهلاك الأصول عبر الفترات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_balance
+msgid "Assets, liabilities and equity"
+msgstr "الأصول والخصوم وحقوق الملكية"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_pay_attendance
+msgid "Attendance"
+msgstr "الحضور والانصراف"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__available
+msgid "Available for Current User"
+msgstr "متاح للمستخدم الحالي"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_balance
+msgid "Balance Sheet"
+msgstr "الميزانية العمومية"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_proc_guarantees
+msgid "Bank guarantees exposure"
+msgstr "التعرض للضمانات البنكية"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_saas_periods
+msgid "Billing Periods"
+msgstr "فترات الفوترة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_weighings
+msgid "Bird weight samples and growth tracking"
+msgstr "عينات أوزان الطيور ومتابعة النمو"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_showroom
+msgid "Birds moved from the farm to the showroom"
+msgstr "الطيور المنقولة من المزرعة إلى المعرض"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_carp_bookings
+msgid "Booked orders waiting for production"
+msgstr "الطلبات المحجوزة بانتظار الإنتاج"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_travel_booking_pdf
+msgid "Booking Report (PDF)"
+msgstr "تقرير الحجز (PDF)"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_travel_booking_pdf
+msgid "Booking document and trip program in printed form"
+msgstr "مستند الحجز وبرنامج الرحلة بصيغة مطبوعة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_carp_bookings
+msgid "Bookings"
+msgstr "الحجوزات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_travel_sales
+msgid "Bookings & Sales Report"
+msgstr "تقرير الحجوزات والمبيعات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_travel_dashboard
+msgid "Bookings and visas overview"
+msgstr "نظرة عامة على الحجوزات والتأشيرات"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_carpentry
+msgid "Carpentry"
+msgstr "المنجرة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_cash_bank
+msgid "Cash & Bank Book"
+msgstr "دفتر النقد والبنوك"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_cashflow
+msgid "Cash Flow Statement"
+msgstr "قائمة التدفقات النقدية"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_cashflow
+msgid "Cash in and out"
+msgstr "حركة النقد الداخل والخارج"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_cash_bank
+msgid "Cash, bank and wallet journal movements"
+msgstr "حركات اليوميات النقدية والبنكية والمحافظ"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_followup
+msgid "Collection Follow-up"
+msgstr "تقرير المتابعة (التحصيل)"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_carp_wages
+msgid "Completed tasks and the wages due"
+msgstr "المهام المنجزة والأجور المستحقة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_re_dashboard
+msgid "Construction Dashboard"
+msgstr "لوحة معلومات الإنشاءات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_re_costs
+msgid "Construction project costs line by line"
+msgstr "تكاليف مشاريع الإنشاء بندًا بندًا"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_re_contracts
+msgid "Contracts & Revenue Report"
+msgstr "تقرير العقود والإيرادات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_flock_pl
+msgid "Cost and profit of each flock in a printed report"
+msgstr "تكلفة وربح كل دفعة في تقرير مطبوع"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_mfg_scrap
+msgid "Cost of scrapped materials"
+msgstr "تكلفة المواد الخردة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_mfg_unbuild
+msgid "Cost of unbuild orders"
+msgstr "تكلفة أوامر التفكيك"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__create_uid
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__create_date
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_sm_stock
+msgid "Current quantities in internal locations"
+msgstr "الكميات الحالية في المواقع الداخلية"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_stock_valuation
+msgid "Current stock value by product"
+msgstr "قيمة المخزون الحالية بحسب المنتجات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_customer_statement
+#: model:esy.report.entry,name:esy_reports_hub.entry_sm_statement
+msgid "Customer Statement"
+msgstr "كشف حساب العميل"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_aged_rec
+msgid "Customer dues by age"
+msgstr "مستحقات العملاء بحسب أعمارها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_customer_statement
+msgid ""
+"Customer invoices, payments and running balance — print and send on WhatsApp"
+msgstr "فواتير العميل ومدفوعاته ورصيده الجاري — يُطبع ويُرسل واتساب"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_saas_subscriptions
+msgid "Customer subscriptions and packages"
+msgstr "اشتراكات العملاء وباقاتهم"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_sm_debt
+msgid "Customers' deferred debts and their ages"
+msgstr "ديون العملاء الآجلة وأعمارها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_daily_logs
+msgid "Daily Logs"
+msgstr "السجل اليومي"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_proc_deals
+msgid "Deals Analysis"
+msgstr "تحليل الصفقات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_proc_dashboard
+msgid "Deals, shipments and guarantees overview"
+msgstr "نظرة عامة على الصفقات والشحنات والضمانات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_sm_debt
+msgid "Debt Book"
+msgstr "دفتر الديون"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_carp_delivery
+msgid "Delivery Schedule"
+msgstr "جدول التسليم"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__description
+msgid "Description"
+msgstr "الوصف"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_partner_ledger
+msgid "Detailed partner journal items"
+msgstr "قيود الشركاء المفصّلة"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__display_name
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_documents
+msgid "Documents"
+msgstr "المستندات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_docs_register
+msgid "Documents Register"
+msgstr "سجلّ المستندات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_pay_payslip_pdf
+msgid "Each employee's payslip in printed form"
+msgstr "قسيمة راتب كل موظف بصيغة مطبوعة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_pay_attendance
+msgid "Employee check-in and check-out records"
+msgstr "سجل حضور الموظفين وانصرافهم"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_gl
+msgid "Every journal item by account"
+msgstr "قيود كل حساب بالتفصيل"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_stock_moves
+msgid "Every stock move line"
+msgstr "سجلّ كل حركات المخزون (سطور الحركة)"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_executive
+msgid "Executive Summary"
+msgstr "الملخص التنفيذي"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_feed_forecast
+msgid "Expected feed needs for active flocks"
+msgstr "احتياج العلف المتوقع للدفعات القائمة"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_farm
+msgid "Farm (Poultry)"
+msgstr "المزرعة (الدواجن)"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_stock_moves
+msgid "Farm Stock Movement"
+msgstr "حركة مخزون المزرعة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_feed_forecast
+msgid "Feed Forecast"
+msgstr "توقع احتياج العلف"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_stock_moves
+msgid "Feed, medicine, vaccine and egg moves between warehouse and farm"
+msgstr "حركات العلف والأدوية واللقاحات والبيض بين المستودع والمزرعة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_flock_pl
+msgid "Flock Profit & Loss (PDF)"
+msgstr "أرباح وخسائر الدفعة (PDF)"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_flocks
+msgid "Flocks & Closing Report"
+msgstr "الدفعات وتقرير الإغلاق"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,help:esy_reports_hub.field_esy_report_sector__icon
+msgid "Font Awesome class shown on the hub cards of this sector."
+msgstr "صنف أيقونة Font Awesome الذي يظهر على بطاقات هذا القطاع في المركز."
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_stock_forecast
+msgid "Forecasted product quantities"
+msgstr "الكميات المتوقعة للمنتجات"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,help:esy_reports_hub.field_esy_report_entry__action_xmlid
+msgid ""
+"Full XML ID of the original action this card opens, e.g. "
+"sale.action_order_report_all. If the module that owns the action is not "
+"installed, the card never appears."
+msgstr ""
+"معرّف XML الكامل للإجراء الأصلي الذي تفتحه هذه البطاقة، مثال: "
+"sale.action_order_report_all. إذا لم تكن الوحدة المالكة للإجراء مثبّتة، لا "
+"تظهر البطاقة أبدًا."
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_gl
+msgid "General Ledger"
+msgstr "الأستاذ العام"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_proc_guarantees
+msgid "Guarantee Exposure"
+msgstr "تحليل التعرض للضمانات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_dashboard
+msgid "Houses and flocks at a glance"
+msgstr "مؤشرات العنابر والدفعات في نظرة واحدة"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__id
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_procurement
+msgid "International Procurement"
+msgstr "المشتريات الدولية"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_proc_deals
+msgid "International purchase deals analysis"
+msgstr "تحليل صفقات الشراء الدولية"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_inventory
+msgid "Inventory & Warehouses"
+msgstr "المخزون والمستودعات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_sm_expiry
+msgid "Items approaching their expiration date"
+msgstr "أصناف شارفت صلاحيتها على الانتهاء"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_mfg_workorders
+msgid "Labor cost per work order"
+msgstr "تكلفة العمالة لكل أمر عمل"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__write_uid
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__write_date
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_pay_leaves
+msgid "Leave requests and their status"
+msgstr "طلبات الإجازة والمغادرة وحالتها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_pay_leaves
+msgid "Leaves & Absences"
+msgstr "الإجازات والمغادرات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_proc_lc
+msgid "Letters of Credit"
+msgstr "كشف الاعتمادات المستندية"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_re_maintenance
+msgid "Maintenance Analysis"
+msgstr "تحليل الصيانة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_re_maintenance
+msgid "Maintenance requests and their costs"
+msgstr "طلبات الصيانة وتكاليفها"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_manufacturing
+msgid "Manufacturing"
+msgstr "التصنيع"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_mfg_production
+msgid "Manufacturing order costs"
+msgstr "تكاليف أوامر التصنيع"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_carp_materials
+msgid "Material Consumption Log"
+msgstr "سجل استهلاك المواد"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_pay_monthly
+msgid "Monthly Payroll"
+msgstr "كشف الرواتب الشهري"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_daily_logs
+msgid "Mortality, feed, water, temperature and eggs per flock"
+msgstr "نافق وعلف وماء وحرارة وبيض لكل دفعة"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__name
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_sm_expiry
+msgid "Near-Expiry Items"
+msgstr "الأصناف القريبة من الانتهاء"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_flocks
+msgid "Open a flock to print its closing report"
+msgstr "افتح دفعة لطباعة تقرير إغلاقها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_sm_price_update
+msgid "Open a vendor bill and press the update-prices button in it"
+msgstr "افتح فاتورة مورّد واضغط زر تحديث الأسعار فيها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_saas_operations
+msgid "Operations Log"
+msgstr "سجلّ العمليات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_carp_orders
+msgid "Order Status Report"
+msgstr "تقرير حالة الطلب"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_followup
+msgid "Overdue customers and follow-up levels"
+msgstr "العملاء المتأخرون ومستويات المتابعة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_pos_analysis
+msgid "POS Order Analysis"
+msgstr "تحليل طلبات نقطة البيع"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_partner_ledger
+msgid "Partner Ledger"
+msgstr "دفتر الشريك"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_payroll
+msgid "Payroll & Human Resources"
+msgstr "الرواتب والموارد البشرية"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_pay_summary
+msgid "Payroll Summary"
+msgstr "ملخص الرواتب"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_pay_payslip_pdf
+msgid "Payslip (PDF)"
+msgstr "قسيمة الراتب (PDF)"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_tax
+msgid "Period taxes by type"
+msgstr "ضرائب الفترة بحسب النوع"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_stock_physical_count
+msgid "Physical Count"
+msgstr "الجرد الفعلي"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_stock_physical_count
+msgid "Physical count records and differences"
+msgstr "محاضر جرد المخزون الفعلي وفروقاته"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_dashboard
+msgid "Poultry Dashboard"
+msgstr "لوحة مؤشرات المزرعة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_proc_dashboard
+msgid "Procurement Dashboard"
+msgstr "لوحة المعلومات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_mfg_production
+msgid "Production Cost Analysis"
+msgstr "تحليل تكاليف التصنيع"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_sm_replenishment
+msgid "Products at or below their minimum quantity"
+msgstr "المنتجات عند الحد الأدنى أو دونه"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_pnl
+msgid "Profit & Loss"
+msgstr "قائمة الأرباح والخسائر"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_re_costs
+msgid "Project Cost Analysis"
+msgstr "تحليل تكاليف المشاريع"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_re_dashboard
+msgid "Projects, units and contracts overview"
+msgstr "نظرة عامة على المشاريع والوحدات والعقود"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_saas_operations
+msgid "Provisioning and sync operations on tenants"
+msgstr "عمليات التوفير والمزامنة على المستأجرين"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_purchase_analysis
+msgid "Purchase Analysis"
+msgstr "تحليل المشتريات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_purchase_analysis
+msgid "Purchases by product and vendor"
+msgstr "المشتريات بحسب المنتج والمورّد"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_realestate
+msgid "Real Estate & Construction"
+msgstr "العقارات والإنشاءات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_re_contracts
+msgid "Real estate contracts and their revenue"
+msgstr "عقود العقارات وإيراداتها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_sm_waste
+msgid "Recorded waste and spoilage"
+msgstr "التلف والهالك المسجل"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_sm_replenishment
+msgid "Replenishment"
+msgstr "إعادة التموين"
+
+#. module: esy_reports_hub
+#: model:ir.model,name:esy_reports_hub.model_esy_report_entry
+msgid "Reports Hub Entry"
+msgstr "إدخال مركز التقارير"
+
+#. module: esy_reports_hub
+#: model:ir.model,name:esy_reports_hub.model_esy_report_sector
+msgid "Reports Hub Sector"
+msgstr "قطاع مركز التقارير"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_pnl
+msgid "Revenue and expenses for a defined period"
+msgstr "إيرادات ومصروفات فترة محددة"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_saas
+msgid "SaaS Management"
+msgstr "إدارة SaaS"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_pay_summary
+msgid "Salary delivery report and what was paid"
+msgstr "تقرير تسليم الرواتب وما صُرف منها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_sales_analysis
+msgid "Sales Analysis"
+msgstr "تحليل المبيعات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_sales_analysis
+msgid "Sales by product, customer and period"
+msgstr "المبيعات بحسب المنتج والعميل والفترة"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_sales
+msgid "Sales, Purchases & POS"
+msgstr "المبيعات والمشتريات ونقطة البيع"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_sm_dashboard
+msgid "Sales, stock and debt indicators"
+msgstr "مؤشرات المبيعات والمخزون والديون"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_vaccination
+msgid "Scheduled vaccination programs for flocks"
+msgstr "برامج التحصين المجدولة للدفعات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_mfg_scrap
+msgid "Scrap Costs"
+msgstr "تحليل تكاليف الخردة"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__sector_id
+msgid "Sector"
+msgstr "القطاع"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__sequence
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_sector__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_pos_analysis
+msgid "Session sales, items and payments"
+msgstr "مبيعات الجلسات والأصناف والدفع"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_showroom
+msgid "Showroom Transfers"
+msgstr "النقل إلى المعرض"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_stock_forecast
+msgid "Stock Forecast"
+msgstr "التنبؤ بالمخزون"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_stock_moves
+msgid "Stock Moves"
+msgstr "حركة المخزون"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_stock_valuation
+msgid "Stock Valuation"
+msgstr "تقييم المخزون"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_sm_stock
+msgid "Stock on Hand"
+msgstr "المخزون"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_saas_periods
+msgid "Subscription billing periods and their status"
+msgstr "فترات فوترة الاشتراكات وحالتها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_saas_subscriptions
+msgid "Subscriptions"
+msgstr "الاشتراكات"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_supermarket
+msgid "Supermarket"
+msgstr "السوبر ماركت"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_sm_dashboard
+msgid "Supermarket Dashboard"
+msgstr "لوحة المتابعة"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,field_description:esy_reports_hub.field_esy_report_entry__target_model
+msgid "Target Model"
+msgstr "النموذج الهدف"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_tax
+msgid "Tax Report"
+msgstr "تقرير الضرائب"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_saas_tenants
+msgid "Tenants Status"
+msgstr "حالة العملاء (المستأجرون)"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_saas_tenants
+msgid "Tenants, their packages and subscription status"
+msgstr "المستأجرون وباقاتهم وحالة اشتراكاتهم"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_pay_monthly
+msgid "The month's salaries for all employees"
+msgstr "رواتب الشهر لكل الموظفين"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_sm_statement
+msgid "The unified statement for store customers"
+msgstr "كشف الحساب الموحّد لعملاء المتجر"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_carp_statement
+msgid "The unified statement for workshop customers"
+msgstr "كشف الحساب الموحّد لعملاء الورشة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_executive
+msgid "Top financial indicators on one page"
+msgstr "مؤشرات مالية عليا في صفحة واحدة"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_travel
+msgid "Travel & Tourism"
+msgstr "السفر والسياحة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_travel_dashboard
+msgid "Travel Dashboard"
+msgstr "لوحة المعلومات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_travel_sales
+msgid "Travel bookings and sales analysis"
+msgstr "تحليل حجوزات ومبيعات السفر"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_trial_balance
+msgid "Trial Balance"
+msgstr "ميزان المراجعة"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,help:esy_reports_hub.field_esy_report_entry__available
+msgid ""
+"True when the current user can actually open the target action: it exists in"
+" this database, its groups (if any) include the user, and the user can read "
+"its model."
+msgstr ""
+"قيمة صحيحة عندما يستطيع المستخدم الحالي فتح الإجراء الهدف فعليًا: الإجراء "
+"موجود في قاعدة البيانات هذه، ومجموعاته (إن وُجدت) تشمل المستخدم، ويستطيع "
+"المستخدم قراءة نموذجه."
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_mfg_unbuild
+msgid "Unbuild Costs"
+msgstr "تحليل تكاليف التفكيك"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_re_units
+msgid "Units Stock"
+msgstr "مخزون الوحدات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_re_units
+msgid "Units by type and status"
+msgstr "الوحدات حسب النوع والحالة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_carp_delivery
+msgid "Upcoming deliveries on a calendar"
+msgstr "التسليمات القادمة على التقويم"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_sm_price_update
+msgid "Update Prices from Vendor Bill"
+msgstr "تحديث الأسعار من فاتورة مورد"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_vaccination
+msgid "Vaccination Programs"
+msgstr "برنامج التحصينات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_farm_vaccinations_due
+msgid "Vaccination events that are due or overdue"
+msgstr "التحصينات المستحقة والمتأخرة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_vaccinations_due
+msgid "Vaccinations Due"
+msgstr "التحصينات المستحقة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_acc_vendor_statement
+msgid "Vendor Statement"
+msgstr "كشف حساب المورّد"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_aged_pay
+msgid "Vendor dues by age"
+msgstr "مستحقات الموردين بحسب أعمارها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_acc_vendor_statement
+msgid "Vendor invoices, payments and running balance"
+msgstr "فواتير المورّد ومدفوعاته ورصيده الجاري"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_travel_visas
+msgid "Visa Analysis"
+msgstr "تحليل التأشيرات"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_travel_visas
+msgid "Visa applications by status"
+msgstr "طلبات التأشيرات حسب الحالة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_sm_waste
+msgid "Waste & Spoilage"
+msgstr "التلف والهالك"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_farm_weighings
+msgid "Weighings"
+msgstr "الوزنات"
+
+#. module: esy_reports_hub
+#: model:esy.report.sector,name:esy_reports_hub.sector_whatsapp
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_wa_conversations
+msgid "WhatsApp Conversations"
+msgstr "محادثات واتساب"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_wa_conversations
+msgid "WhatsApp conversation records and status"
+msgstr "سجلّ محادثات واتساب وحالتها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_mfg_workorders
+msgid "Work Order Costs"
+msgstr "تحليل تكاليف أوامر العمل"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_carp_wages
+msgid "Worker Wages"
+msgstr "أجور العمال"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_carp_statement
+msgid "Workshop Customer Statement"
+msgstr "كشف حساب عميل الورشة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,name:esy_reports_hub.entry_carp_production
+msgid "Workshop Production Report"
+msgstr "تقرير إنتاج الورشة"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_carp_materials
+msgid "Workshop materials, moves and consumption"
+msgstr "خامات الورشة وحركاتها واستهلاكها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_carp_orders
+msgid "Workshop orders and their stages"
+msgstr "طلبات الورشة ومراحل تنفيذها"
+
+#. module: esy_reports_hub
+#: model:esy.report.entry,description:esy_reports_hub.entry_carp_production
+msgid "Workshop production plan and tasks"
+msgstr "خطة إنتاج الورشة ومهامها"
+
+#. module: esy_reports_hub
+#: model:ir.model.fields,help:esy_reports_hub.field_esy_report_entry__action_kind
+msgid "window / report / client, from the resolved action record."
+msgstr "نافذة / تقرير / عميل، مستمد من سجل الإجراء المرتبط."
+
+#. module: esy_reports_hub
+#: model:ir.ui.menu,name:esy_reports_hub.menu_esy_reports_admin
+msgid "إدارة المركز"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model_terms:ir.ui.view,arch_db:esy_reports_hub.view_esy_report_entry_form_admin
+msgid "إدخال تقرير"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model:ir.actions.act_window,name:esy_reports_hub.action_esy_report_entries_admin
+#: model:ir.ui.menu,name:esy_reports_hub.menu_esy_reports_entries
+#: model_terms:ir.ui.view,arch_db:esy_reports_hub.view_esy_report_entry_list_admin
+msgid "إدخالات التقارير"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model_terms:ir.ui.view,arch_db:esy_reports_hub.view_esy_report_entry_form_admin
+msgid ""
+"البطاقة تظهر للمستخدم فقط إذا كان الإجراء موجودًا في\n"
+"                        قاعدة البيانات وكان المستخدم يملك حق فتحه أصلًا؛\n"
+"                        المركز لا يمنح أي صلاحية."
+msgstr ""
+
+#. module: esy_reports_hub
+#: model:ir.actions.act_window,name:esy_reports_hub.action_esy_reports_hub
+#: model:ir.ui.menu,name:esy_reports_hub.menu_esy_reports_root
+msgid "التقارير"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model_terms:ir.ui.view,arch_db:esy_reports_hub.view_esy_report_entry_search
+msgid "القطاع"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model:ir.ui.menu,name:esy_reports_hub.menu_esy_reports_sectors
+msgid "القطاعات"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model_terms:ir.actions.act_window,help:esy_reports_hub.action_esy_reports_hub
+msgid "تظهر هنا فقط التقارير التي تملك صلاحية الوصول إليها في النظام."
+msgstr ""
+
+#. module: esy_reports_hub
+#: model:ir.actions.act_window,name:esy_reports_hub.action_farm_stock_moves
+msgid "حركة مخزون المزرعة"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model_terms:ir.ui.view,arch_db:esy_reports_hub.view_esy_report_entry_form_admin
+msgid "غير نشط"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model_terms:ir.ui.view,arch_db:esy_reports_hub.view_esy_report_sector_form_admin
+msgid "قطاع تقارير"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model:ir.actions.act_window,name:esy_reports_hub.action_esy_report_sectors_admin
+#: model_terms:ir.ui.view,arch_db:esy_reports_hub.view_esy_report_sector_list_admin
+msgid "قطاعات التقارير"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model:ir.ui.menu,name:esy_reports_hub.menu_esy_reports_all
+msgid "كل التقارير"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model_terms:ir.actions.act_window,help:esy_reports_hub.action_esy_reports_hub
+msgid "لا تقارير متاحة لحسابك بعد"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model_terms:ir.actions.act_window,help:esy_reports_hub.action_farm_stock_moves
+msgid ""
+"لا حركات مخزون للمزرعة بعد — ستظهر هنا حركات السجل اليومي (علف وأدوية "
+"ولقاحات وبيض) فور تسجيلها."
+msgstr ""
+
+#. module: esy_reports_hub
+#: model:ir.actions.server,name:esy_reports_hub.action_esy_reports_resync
+#: model:ir.ui.menu,name:esy_reports_hub.menu_esy_reports_resync_item
+msgid "مزامنة إجراء مخزون المزرعة"
+msgstr ""
+
+#. module: esy_reports_hub
+#: model_terms:ir.ui.view,arch_db:esy_reports_hub.view_esy_report_entry_kanban
+msgid "نوع التقرير"
+msgstr ""
+
+#. module: esy_reports_hub
+#. odoo-python
+#: code:addons/esy_reports_hub/models/report_entry.py:0
+msgid "هذا التقرير غير متاح لحسابك."
+msgstr ""

@@ -1,0 +1,22 @@
+.o_construction_dashboard { min-height:100%; padding:28px; background:#f3f5f7; color:#182b3a;
+    .o_construction_dashboard_header { display:flex; align-items:center; justify-content:space-between; margin-bottom:24px; }
+    h1 { margin:4px 0; font-size:26px; font-weight:700; } p { color:#667785; margin:0; }
+    .o_construction_eyebrow { color:#008f88; font-size:13px; font-weight:600; }
+    .o_construction_kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+    .o_construction_kpi { position:relative; min-height:112px; padding:18px 20px; border:1px solid #d8e0e5; border-right:4px solid; border-radius:10px; background:#fff; text-align:start; color:#263b4a; }
+    .o_construction_kpi span { display:block; font-size:14px; } .o_construction_kpi strong { display:block; margin-top:12px; font-size:28px; }
+    .o_construction_kpi > i { position:absolute; top:19px; left:20px; font-size:18px; opacity:.8; }
+    .teal { border-right-color:#25b79d; } .blue { border-right-color:#4d9eef; } .purple { border-right-color:#a27be4; } .orange { border-right-color:#e5a048; }
+    .o_construction_panels { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px; }
+    .o_construction_panel,.o_construction_progress_panel { padding:20px; border:1px solid #d8e0e5; border-radius:10px; background:#fff; }
+    .o_construction_panel_heading { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; color:#068f87; }
+    h2 { margin:0; font-size:18px; font-weight:700; color:#213847; }
+    .o_construction_queue { display:flex; justify-content:space-between; width:100%; margin-top:8px; padding:12px 14px; border:0; border-radius:7px; background:#f4f6f8; text-align:start; }
+    .o_construction_queue b { color:#007f78; } .o_construction_shortcuts { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+    .o_construction_shortcuts button { padding:12px; border:1px solid #e0e6ea; border-radius:7px; background:#fff; text-align:start; }
+    .o_construction_shortcuts i { width:22px; color:#168b85; }
+    .o_construction_progress_panel { display:flex; justify-content:space-between; align-items:center; margin-top:18px; }
+    .o_construction_loading { padding:50px; text-align:center; color:#647582; }
+    @media (max-width:1000px) { .o_construction_kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } .o_construction_panels { grid-template-columns:1fr; } }
+    @media (max-width:600px) { padding:16px; .o_construction_dashboard_header,.o_construction_progress_panel { align-items:flex-start; gap:14px; flex-direction:column; } .o_construction_kpis { grid-template-columns:1fr; } }
+}

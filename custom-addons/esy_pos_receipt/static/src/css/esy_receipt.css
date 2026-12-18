@@ -1,0 +1,244 @@
+/* Odoo.Esy — POS multi-copy receipts with per-copy design editor.
+   Layout lives here; per-copy colors, font, size and paper width are
+   applied as inline styles from the copy's design settings, so the
+   backend live preview and the printed receipt match. */
+.esy-receipt-batch {
+    direction: inherit;
+}
+.esy-receipt-copy {
+    border-bottom: 2px dashed #0e7c66;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    page-break-after: always;
+    box-sizing: border-box;
+}
+.esy-receipt-copy:last-child {
+    border-bottom: none;
+    page-break-after: auto;
+}
+.esy-logo {
+    text-align: center;
+    margin-bottom: 6px;
+}
+.esy-logo img {
+    max-width: 55%;
+    max-height: 64px;
+    object-fit: contain;
+}
+.esy-copy-title {
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.15em;
+    color: #0e7c66;
+    border: 1px solid #e9a426;
+    border-radius: 4px;
+    padding: 4px 8px;
+    margin-bottom: 8px;
+}
+.esy-receipt-head {
+    text-align: center;
+    margin-bottom: 8px;
+}
+.esy-receipt-head .esy-company {
+    font-weight: 700;
+    font-size: 1.1em;
+}
+.esy-receipt-head .esy-header-text {
+    font-size: 0.9em;
+}
+.esy-receipt-head .esy-config,
+.esy-receipt-head .esy-order-ref,
+.esy-receipt-head .esy-order-date {
+    font-size: 0.85em;
+    opacity: 0.75;
+}
+.esy-lines {
+    margin: 8px 0;
+}
+.esy-lines-head,
+.esy-line {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+}
+.esy-lines-head {
+    font-weight: 700;
+    padding: 3px 6px;
+    margin-bottom: 4px;
+}
+.esy-line-name {
+    flex: 1;
+}
+.esy-line-qty {
+    white-space: nowrap;
+}
+.esy-line-amount {
+    white-space: nowrap;
+    font-family: monospace;
+}
+.esy-line-note {
+    font-size: 0.85em;
+    font-style: italic;
+    opacity: 0.75;
+    padding-inline-start: 8px;
+}
+.esy-totals {
+    border-top: 1px solid #dee7e2;
+    padding-top: 6px;
+    margin-top: 8px;
+}
+.esy-total-row {
+    display: flex;
+    justify-content: space-between;
+}
+.esy-total-row.esy-grand-total {
+    font-weight: 700;
+    font-size: 1.1em;
+    margin-top: 4px;
+    padding: 4px 6px;
+}
+.esy-payments {
+    border-top: 1px dashed #dee7e2;
+    padding-top: 6px;
+    margin-top: 8px;
+}
+.esy-pay-row {
+    display: flex;
+    justify-content: space-between;
+}
+.esy-footer-text {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+.esy-copy-separator {
+    text-align: center;
+    color: #0e7c66;
+    margin-top: 8px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Template: classic table — bordered box, ruled rows                  */
+/* ------------------------------------------------------------------ */
+.esy-tpl-classic .esy-lines {
+    border: 1px solid currentColor;
+    padding: 4px 6px;
+}
+.esy-tpl-classic .esy-line {
+    border-bottom: 1px dotted #dee7e2;
+    padding: 2px 0;
+}
+.esy-tpl-classic .esy-line:last-child {
+    border-bottom: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Template: rounded frames — soft corners everywhere                  */
+/* ------------------------------------------------------------------ */
+.esy-tpl-rounded .esy-copy-title {
+    border-radius: 14px;
+}
+.esy-tpl-rounded .esy-lines {
+    border: 1px solid currentColor;
+    border-radius: 12px;
+    padding: 6px 8px;
+}
+.esy-tpl-rounded .esy-lines-head {
+    border-radius: 8px;
+}
+.esy-tpl-rounded .esy-total-row.esy-grand-total {
+    border-radius: 10px;
+}
+.esy-tpl-rounded .esy-totals,
+.esy-tpl-rounded .esy-payments {
+    border-radius: 10px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Template: compact table — tight spacing                             */
+/* ------------------------------------------------------------------ */
+.esy-tpl-compact .esy-copy-title {
+    padding: 2px 6px;
+    margin-bottom: 4px;
+}
+.esy-tpl-compact .esy-receipt-head {
+    margin-bottom: 4px;
+}
+.esy-tpl-compact .esy-lines {
+    margin: 4px 0;
+}
+.esy-tpl-compact .esy-line {
+    gap: 4px;
+    line-height: 1.25;
+}
+.esy-tpl-compact .esy-totals,
+.esy-tpl-compact .esy-payments {
+    margin-top: 4px;
+    padding-top: 3px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Template: modern — clean, airy, strong total band                   */
+/* ------------------------------------------------------------------ */
+.esy-tpl-modern .esy-copy-title {
+    border: none;
+    padding: 8px;
+}
+.esy-tpl-modern .esy-lines-head {
+    padding: 5px 8px;
+}
+.esy-tpl-modern .esy-line {
+    padding: 3px 8px;
+}
+.esy-tpl-modern .esy-totals {
+    border-top: none;
+}
+.esy-tpl-modern .esy-total-row.esy-grand-total {
+    padding: 7px 8px;
+    font-size: 1.2em;
+}
+
+/* Kitchen design: bigger item names for the kitchen */
+.esy-receipt-copy[data-design="kitchen"] .esy-line-name {
+    font-size: 1.15em;
+    font-weight: 600;
+}
+.esy-receipt-copy[data-design="kitchen"] .esy-line-qty {
+    font-size: 1.15em;
+    font-weight: 700;
+}
+/* Compact design: tighter spacing */
+.esy-receipt-copy[data-design="compact"] {
+    font-size: 0.9em;
+}
+
+/* ------------------------------------------------------------------ */
+/* Backend live preview frame (copy form). Not used at the POS.        */
+/* ------------------------------------------------------------------ */
+.esy-preview-frame {
+    border: 1px solid #dee7e2;
+    border-radius: 8px;
+    background: #f6f8f7;
+    padding: 12px;
+}
+.esy-preview-caption {
+    font-weight: 700;
+    color: #0e7c66;
+    margin-bottom: 8px;
+    text-align: center;
+}
+.esy-preview-paper {
+    background: #ffffff;
+    border: 1px solid #dee7e2;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(15, 42, 67, 0.08);
+    padding: 12px 8px;
+    max-width: 340px;
+    margin-inline: auto;
+}
+.esy-preview-paper .esy-receipt-copy {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    page-break-after: auto;
+}

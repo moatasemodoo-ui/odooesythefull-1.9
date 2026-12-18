@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Simple stock list (Grocery-mode surface) -->
+    <record id="action_supermarket_stock_simple" model="ir.actions.act_window">
+        <field name="name">Stock</field>
+        <field name="res_model">stock.quant</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('location_id.usage', '=', 'internal')]</field>
+    </record>
+
+    <!-- Grocery (Baqala) surface: dashboard, POS, products, debt book,
+         simple stock. Everything else additionally requires the
+         full-mode group, which the store profile grants or revokes. -->
+    <menuitem id="menu_supermarket_root" name="إدارة السوبر ماركت" sequence="36"
+              web_icon="supermarket_management,static/description/icon.png"
+              groups="supermarket_management.group_supermarket_user,base.group_system"/>
+    <menuitem id="menu_supermarket_dashboard" name="لوحة المتابعة"
+              parent="menu_supermarket_root"
+              action="action_supermarket_dashboard" sequence="5"
+              groups="supermarket_management.group_supermarket_user,base.group_system"/>
+    <menuitem id="menu_supermarket_pos" name="طلبات نقطة البيع"
+              parent="menu_supermarket_root"
+              action="point_of_sale.action_pos_pos_form" sequence="10"
+              groups="supermarket_management.group_supermarket_user,base.group_system"/>
+    <menuitem id="menu_supermarket_products" name="المنتجات"
+              parent="menu_supermarket_root"
+              action="product.product_template_action_all" sequence="20"
+              groups="supermarket_management.group_supermarket_user,base.group_system"/>
+    <menuitem id="menu_supermarket_debt" name="دفتر الديون"
+              parent="menu_supermarket_root"
+              action="action_supermarket_debt_book" sequence="30"
+              groups="supermarket_management.group_supermarket_user,base.group_system"/>
+    <menuitem id="menu_supermarket_stock" name="المخزون"
+              parent="menu_supermarket_root"
+              action="action_supermarket_stock_simple" sequence="40"
+              groups="supermarket_management.group_supermarket_user,base.group_system"/>
+
+    <!-- Full Supermarket surface -->
+    <menuitem id="menu_supermarket_expiry" name="الصلاحية وقرب الانتهاء"
+              parent="menu_supermarket_root"
+              action="action_supermarket_expiry_board" sequence="50"
+              groups="supermarket_management.group_supermarket_full,base.group_system"/>
+    <menuitem id="menu_supermarket_waste" name="التلف والهالك"
+              parent="menu_supermarket_root"
+              action="action_supermarket_waste" sequence="60"
+              groups="supermarket_management.group_supermarket_full,base.group_system"/>
+    <menuitem id="menu_supermarket_replenish" name="اقتراحات الشراء"
+              parent="menu_supermarket_root"
+              action="action_supermarket_replenishment" sequence="70"
+              groups="supermarket_management.group_supermarket_full,base.group_system"/>
+    <menuitem id="menu_supermarket_labels" name="ملصقات الأسعار"
+              parent="menu_supermarket_root"
+              action="product.product_template_action_all" sequence="80"
+              groups="supermarket_management.group_supermarket_full,base.group_system"/>
+    <menuitem id="menu_supermarket_config" name="الإعدادات"
+              parent="menu_supermarket_root" sequence="90"
+              groups="supermarket_management.group_supermarket_manager,base.group_system"/>
+    <menuitem id="menu_supermarket_settings" name="إعدادات المتجر"
+              parent="menu_supermarket_config"
+              action="action_supermarket_store_settings" sequence="10"
+              groups="supermarket_management.group_supermarket_manager,base.group_system"/>
+</odoo>

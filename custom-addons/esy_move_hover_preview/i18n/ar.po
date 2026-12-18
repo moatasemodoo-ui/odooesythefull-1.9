@@ -1,0 +1,105 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_move_hover_preview
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Language-Team: Arabic\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: model_terms:ir.ui.view,arch_db:esy_move_hover_preview.view_move_form_esy_preview
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Preview"
+msgstr "معاينة"
+
+#. module: esy_move_hover_preview
+#: model:ir.model.fields,field_description:esy_move_hover_preview.field_account_move_line__esy_entry_preview
+msgid "Entry Preview"
+msgstr "معاينة القيد"
+
+#. module: esy_move_hover_preview
+#: model:ir.model.fields,help:esy_move_hover_preview.field_account_move_line__esy_entry_preview
+msgid "Hover to preview the full journal entry without leaving the entry screen."
+msgstr "مرّر الماوس لمعاينة صفحة القيد كاملة دون مغادرة شاشة الإدخال."
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Hover to preview the entry"
+msgstr "مرّر الماوس لمعاينة القيد"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Entry Preview on Hover"
+msgstr "معاينة القيد عند التمرير"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Draft Entry"
+msgstr "مسودة قيد"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Reference"
+msgstr "الرقم المرجعي"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Accounting Date"
+msgstr "تاريخ المحاسبة"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Journal"
+msgstr "دفتر اليومية"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Account"
+msgstr "الحساب"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Partner"
+msgstr "الشريك"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Label"
+msgstr "بطاقة عنوان"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Debit"
+msgstr "المدين"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Credit"
+msgstr "الدائن"
+
+#. module: esy_move_hover_preview
+#. odoo-javascript
+#: code:addons/esy_move_hover_preview/static/src/js/move_preview.js:0
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: esy_move_hover_preview
+#: model:ir.module.module,summary:esy_move_hover_preview.module_esy_move_hover_preview
+msgid "Hover preview of the journal entry beside the Credit column"
+msgstr "معاينة قيد اليومية عند تمرير الماوس بجانب عمود الدائن"

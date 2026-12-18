@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- ================================================================
+         Reports Hub registry seed — completed 2026-12-01: added the
+         Manufacturing sector and the reports this system was
+         missing (poultry weighings / vaccinations due / showroom
+         transfers / flocks, carpentry delivery / wages / bookings,
+         supermarket dashboard / replenishment / waste / stock,
+         real-estate dashboard / units / maintenance, procurement
+         dashboard / guarantees, travel dashboard / visas).
+         Names are English source strings; Arabic lives in i18n/ar.po
+         (fields are translatable). Each entry only POINTS at the
+         original action by XML ID.
+         ================================================================ -->
+
+    <!-- Sectors -->
+    <record id="sector_accounting" model="esy.report.sector">
+        <field name="name">Accounting &amp; Finance</field>
+        <field name="sequence">10</field>
+        <field name="icon">fa fa-book</field>
+    </record>
+    <record id="sector_sales" model="esy.report.sector">
+        <field name="name">Sales, Purchases &amp; POS</field>
+        <field name="sequence">20</field>
+        <field name="icon">fa fa-shopping-cart</field>
+    </record>
+    <record id="sector_inventory" model="esy.report.sector">
+        <field name="name">Inventory &amp; Warehouses</field>
+        <field name="sequence">30</field>
+        <field name="icon">fa fa-cubes</field>
+    </record>
+    <record id="sector_farm" model="esy.report.sector">
+        <field name="name">Farm (Poultry)</field>
+        <field name="sequence">40</field>
+        <field name="icon">fa fa-leaf</field>
+    </record>
+    <record id="sector_carpentry" model="esy.report.sector">
+        <field name="name">Carpentry</field>
+        <field name="sequence">50</field>
+        <field name="icon">fa fa-wrench</field>
+    </record>
+    <record id="sector_supermarket" model="esy.report.sector">
+        <field name="name">Supermarket</field>
+        <field name="sequence">60</field>
+        <field name="icon">fa fa-shopping-basket</field>
+    </record>
+    <record id="sector_payroll" model="esy.report.sector">
+        <field name="name">Payroll &amp; Human Resources</field>
+        <field name="sequence">70</field>
+        <field name="icon">fa fa-money</field>
+    </record>
+    <record id="sector_whatsapp" model="esy.report.sector">
+        <field name="name">WhatsApp</field>
+        <field name="sequence">80</field>
+        <field name="icon">fa fa-whatsapp</field>
+    </record>
+    <record id="sector_documents" model="esy.report.sector">
+        <field name="name">Documents</field>
+        <field name="sequence">90</field>
+        <field name="icon">fa fa-folder-open</field>
+    </record>
+    <record id="sector_travel" model="esy.report.sector">
+        <field name="name">Travel &amp; Tourism</field>
+        <field name="sequence">100</field>
+        <field name="icon">fa fa-plane</field>
+    </record>
+    <record id="sector_procurement" model="esy.report.sector">
+        <field name="name">International Procurement</field>
+        <field name="sequence">110</field>
+        <field name="icon">fa fa-globe</field>
+    </record>
+    <record id="sector_realestate" model="esy.report.sector">
+        <field name="name">Real Estate &amp; Construction</field>
+        <field name="sequence">120</field>
+        <field name="icon">fa fa-building</field>
+    </record>
+    <record id="sector_saas" model="esy.report.sector">
+        <field name="name">SaaS Management</field>
+        <field name="sequence">130</field>
+        <field name="icon">fa fa-cloud</field>
+    </record>
+    <record id="sector_manufacturing" model="esy.report.sector">
+        <field name="name">Manufacturing</field>
+        <field name="sequence">140</field>
+        <field name="icon">fa fa-industry</field>
+    </record>
+
+    <!-- ================= Accounting & Finance (15) ================= -->
+    <record id="entry_acc_pnl" model="esy.report.entry">
+        <field name="name">Profit &amp; Loss</field>
+        <field name="description">Revenue and expenses for a defined period</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_pnl_action</field>
+    </record>
+    <record id="entry_acc_balance" model="esy.report.entry">
+        <field name="name">Balance Sheet</field>
+        <field name="description">Assets, liabilities and equity</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_balance_action</field>
+    </record>
+    <record id="entry_acc_cashflow" model="esy.report.entry">
+        <field name="name">Cash Flow Statement</field>
+        <field name="description">Cash in and out</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_cash_flow_action</field>
+    </record>
+    <record id="entry_acc_trial_balance" model="esy.report.entry">
+        <field name="name">Trial Balance</field>
+        <field name="description">Account balances, debit and credit</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_trial_balance_action</field>
+    </record>
+    <record id="entry_acc_gl" model="esy.report.entry">
+        <field name="name">General Ledger</field>
+        <field name="description">Every journal item by account</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">50</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_gl_action</field>
+    </record>
+    <record id="entry_acc_cash_bank" model="esy.report.entry">
+        <field name="name">Cash &amp; Bank Book</field>
+        <field name="description">Cash, bank and wallet journal movements</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">60</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_cash_bank_book_action</field>
+    </record>
+    <record id="entry_acc_partner_ledger" model="esy.report.entry">
+        <field name="name">Partner Ledger</field>
+        <field name="description">Detailed partner journal items</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">70</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_partner_ledger_action</field>
+    </record>
+    <record id="entry_acc_customer_statement" model="esy.report.entry">
+        <field name="name">Customer Statement</field>
+        <field name="description">Customer invoices, payments and running balance — print and send on WhatsApp</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">80</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_customer_statement_action</field>
+    </record>
+    <record id="entry_acc_vendor_statement" model="esy.report.entry">
+        <field name="name">Vendor Statement</field>
+        <field name="description">Vendor invoices, payments and running balance</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">90</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_vendor_statement_action</field>
+    </record>
+    <record id="entry_acc_aged_rec" model="esy.report.entry">
+        <field name="name">Aged Receivables</field>
+        <field name="description">Customer dues by age</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">100</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_aged_rec_action</field>
+    </record>
+    <record id="entry_acc_aged_pay" model="esy.report.entry">
+        <field name="name">Aged Payables</field>
+        <field name="description">Vendor dues by age</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">110</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_aged_pay_action</field>
+    </record>
+    <record id="entry_acc_tax" model="esy.report.entry">
+        <field name="name">Tax Report</field>
+        <field name="description">Period taxes by type</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">120</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_tax_action</field>
+    </record>
+    <record id="entry_acc_executive" model="esy.report.entry">
+        <field name="name">Executive Summary</field>
+        <field name="description">Top financial indicators on one page</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">130</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_executive_action</field>
+    </record>
+    <record id="entry_acc_followup" model="esy.report.entry">
+        <field name="name">Collection Follow-up</field>
+        <field name="description">Overdue customers and follow-up levels</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">140</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_followup_partner_action</field>
+    </record>
+    <record id="entry_acc_assets" model="esy.report.entry">
+        <field name="name">Asset Depreciation Schedule</field>
+        <field name="description">Asset depreciation across periods</field>
+        <field name="sector_id" ref="sector_accounting"/>
+        <field name="sequence">150</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_asset_dep_line_action</field>
+    </record>
+
+    <!-- ================= Sales, Purchases & POS (3) ================= -->
+    <record id="entry_sales_analysis" model="esy.report.entry">
+        <field name="name">Sales Analysis</field>
+        <field name="description">Sales by product, customer and period</field>
+        <field name="sector_id" ref="sector_sales"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">sale.action_order_report_all</field>
+    </record>
+    <record id="entry_purchase_analysis" model="esy.report.entry">
+        <field name="name">Purchase Analysis</field>
+        <field name="description">Purchases by product and vendor</field>
+        <field name="sector_id" ref="sector_sales"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">purchase.action_purchase_order_report_all</field>
+    </record>
+    <record id="entry_pos_analysis" model="esy.report.entry">
+        <field name="name">POS Order Analysis</field>
+        <field name="description">Session sales, items and payments</field>
+        <field name="sector_id" ref="sector_sales"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">point_of_sale.action_report_pos_order_all</field>
+    </record>
+
+    <!-- ================= Inventory & Warehouses (4) ================= -->
+    <record id="entry_stock_moves" model="esy.report.entry">
+        <field name="name">Stock Moves</field>
+        <field name="description">Every stock move line</field>
+        <field name="sector_id" ref="sector_inventory"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">stock.stock_move_line_action</field>
+    </record>
+    <record id="entry_stock_forecast" model="esy.report.entry">
+        <field name="name">Stock Forecast</field>
+        <field name="description">Forecasted product quantities</field>
+        <field name="sector_id" ref="sector_inventory"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">stock.stock_forecasted_product_template_action</field>
+    </record>
+    <record id="entry_stock_physical_count" model="esy.report.entry">
+        <field name="name">Physical Count</field>
+        <field name="description">Physical count records and differences</field>
+        <field name="sector_id" ref="sector_inventory"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">warehouse_physical_count.action_warehouse_physical_count</field>
+    </record>
+    <record id="entry_stock_valuation" model="esy.report.entry">
+        <field name="name">Stock Valuation</field>
+        <field name="description">Current stock value by product</field>
+        <field name="sector_id" ref="sector_inventory"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">stock_account.action_report_stock_valuation</field>
+    </record>
+
+    <!-- ================= Farm (Poultry) (10) ================= -->
+    <record id="entry_farm_dashboard" model="esy.report.entry">
+        <field name="name">Poultry Dashboard</field>
+        <field name="description">Houses and flocks at a glance</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">poultry_farm.action_poultry_dashboard</field>
+    </record>
+    <record id="entry_farm_daily_logs" model="esy.report.entry">
+        <field name="name">Daily Logs</field>
+        <field name="description">Mortality, feed, water, temperature and eggs per flock</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">poultry_farm.action_poultry_daily_logs</field>
+    </record>
+    <record id="entry_farm_stock_moves" model="esy.report.entry">
+        <field name="name">Farm Stock Movement</field>
+        <field name="description">Feed, medicine, vaccine and egg moves between warehouse and farm</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">esy_reports_hub.action_farm_stock_moves</field>
+    </record>
+    <record id="entry_farm_flock_pl" model="esy.report.entry">
+        <field name="name">Flock Profit &amp; Loss (PDF)</field>
+        <field name="description">Cost and profit of each flock in a printed report</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">poultry_farm.action_report_flock</field>
+    </record>
+    <record id="entry_farm_vaccination" model="esy.report.entry">
+        <field name="name">Vaccination Programs</field>
+        <field name="description">Scheduled vaccination programs for flocks</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">50</field>
+        <field name="action_xmlid">poultry_farm.action_poultry_programs</field>
+    </record>
+    <record id="entry_farm_feed_forecast" model="esy.report.entry">
+        <field name="name">Feed Forecast</field>
+        <field name="description">Expected feed needs for active flocks</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">60</field>
+        <field name="action_xmlid">poultry_farm.action_poultry_feed_forecast</field>
+    </record>
+    <record id="entry_farm_flocks" model="esy.report.entry">
+        <field name="name">Flocks &amp; Closing Report</field>
+        <field name="description">Open a flock to print its closing report</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">70</field>
+        <field name="action_xmlid">poultry_farm.action_poultry_flocks</field>
+    </record>
+    <record id="entry_farm_vaccinations_due" model="esy.report.entry">
+        <field name="name">Vaccinations Due</field>
+        <field name="description">Vaccination events that are due or overdue</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">80</field>
+        <field name="action_xmlid">poultry_farm.action_poultry_events_due</field>
+    </record>
+    <record id="entry_farm_weighings" model="esy.report.entry">
+        <field name="name">Weighings</field>
+        <field name="description">Bird weight samples and growth tracking</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">90</field>
+        <field name="action_xmlid">poultry_farm.action_poultry_weighings</field>
+    </record>
+    <record id="entry_farm_showroom" model="esy.report.entry">
+        <field name="name">Showroom Transfers</field>
+        <field name="description">Birds moved from the farm to the showroom</field>
+        <field name="sector_id" ref="sector_farm"/>
+        <field name="sequence">100</field>
+        <field name="action_xmlid">poultry_farm.action_poultry_showroom_transfers</field>
+    </record>
+
+    <!-- ================= Carpentry (7) ================= -->
+    <record id="entry_carp_orders" model="esy.report.entry">
+        <field name="name">Order Status Report</field>
+        <field name="description">Workshop orders and their stages</field>
+        <field name="sector_id" ref="sector_carpentry"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">carpentry_workshop.carpentry_order_action</field>
+    </record>
+    <record id="entry_carp_materials" model="esy.report.entry">
+        <field name="name">Material Consumption Log</field>
+        <field name="description">Workshop materials, moves and consumption</field>
+        <field name="sector_id" ref="sector_carpentry"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">carpentry_workshop.carpentry_material_action</field>
+    </record>
+    <record id="entry_carp_statement" model="esy.report.entry">
+        <field name="name">Workshop Customer Statement</field>
+        <field name="description">The unified statement for workshop customers</field>
+        <field name="sector_id" ref="sector_carpentry"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_customer_statement_action</field>
+    </record>
+    <record id="entry_carp_production" model="esy.report.entry">
+        <field name="name">Workshop Production Report</field>
+        <field name="description">Workshop production plan and tasks</field>
+        <field name="sector_id" ref="sector_carpentry"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">carpentry_workshop.carpentry_task_action</field>
+    </record>
+    <record id="entry_carp_delivery" model="esy.report.entry">
+        <field name="name">Delivery Schedule</field>
+        <field name="description">Upcoming deliveries on a calendar</field>
+        <field name="sector_id" ref="sector_carpentry"/>
+        <field name="sequence">50</field>
+        <field name="action_xmlid">carpentry_workshop.carpentry_delivery_action</field>
+    </record>
+    <record id="entry_carp_wages" model="esy.report.entry">
+        <field name="name">Worker Wages</field>
+        <field name="description">Completed tasks and the wages due</field>
+        <field name="sector_id" ref="sector_carpentry"/>
+        <field name="sequence">60</field>
+        <field name="action_xmlid">carpentry_workshop.carpentry_wage_action</field>
+    </record>
+    <record id="entry_carp_bookings" model="esy.report.entry">
+        <field name="name">Bookings</field>
+        <field name="description">Booked orders waiting for production</field>
+        <field name="sector_id" ref="sector_carpentry"/>
+        <field name="sequence">70</field>
+        <field name="action_xmlid">carpentry_workshop.carpentry_booking_action</field>
+    </record>
+
+    <!-- ================= Supermarket (8) ================= -->
+    <record id="entry_sm_expiry" model="esy.report.entry">
+        <field name="name">Near-Expiry Items</field>
+        <field name="description">Items approaching their expiration date</field>
+        <field name="sector_id" ref="sector_supermarket"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">supermarket_management.action_supermarket_expiry_board</field>
+    </record>
+    <record id="entry_sm_debt" model="esy.report.entry">
+        <field name="name">Debt Book</field>
+        <field name="description">Customers' deferred debts and their ages</field>
+        <field name="sector_id" ref="sector_supermarket"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">supermarket_management.action_supermarket_debt_book</field>
+    </record>
+    <record id="entry_sm_price_update" model="esy.report.entry">
+        <field name="name">Update Prices from Vendor Bill</field>
+        <field name="description">Open a vendor bill and press the update-prices button in it</field>
+        <field name="sector_id" ref="sector_supermarket"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">account.action_move_in_invoice_type</field>
+    </record>
+    <record id="entry_sm_statement" model="esy.report.entry">
+        <field name="name">Customer Statement</field>
+        <field name="description">The unified statement for store customers</field>
+        <field name="sector_id" ref="sector_supermarket"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">flousflow_accounting.flousflow_account_report_customer_statement_action</field>
+    </record>
+    <record id="entry_sm_dashboard" model="esy.report.entry">
+        <field name="name">Supermarket Dashboard</field>
+        <field name="description">Sales, stock and debt indicators</field>
+        <field name="sector_id" ref="sector_supermarket"/>
+        <field name="sequence">50</field>
+        <field name="action_xmlid">supermarket_management.action_supermarket_dashboard</field>
+    </record>
+    <record id="entry_sm_replenishment" model="esy.report.entry">
+        <field name="name">Replenishment</field>
+        <field name="description">Products at or below their minimum quantity</field>
+        <field name="sector_id" ref="sector_supermarket"/>
+        <field name="sequence">60</field>
+        <field name="action_xmlid">supermarket_management.action_supermarket_replenishment</field>
+    </record>
+    <record id="entry_sm_waste" model="esy.report.entry">
+        <field name="name">Waste &amp; Spoilage</field>
+        <field name="description">Recorded waste and spoilage</field>
+        <field name="sector_id" ref="sector_supermarket"/>
+        <field name="sequence">70</field>
+        <field name="action_xmlid">supermarket_management.action_supermarket_waste</field>
+    </record>
+    <record id="entry_sm_stock" model="esy.report.entry">
+        <field name="name">Stock on Hand</field>
+        <field name="description">Current quantities in internal locations</field>
+        <field name="sector_id" ref="sector_supermarket"/>
+        <field name="sequence">80</field>
+        <field name="action_xmlid">supermarket_management.action_supermarket_stock_simple</field>
+    </record>
+
+    <!-- ================= Payroll & Human Resources (5) ================= -->
+    <record id="entry_pay_monthly" model="esy.report.entry">
+        <field name="name">Monthly Payroll</field>
+        <field name="description">The month's salaries for all employees</field>
+        <field name="sector_id" ref="sector_payroll"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">mohammed_hr.action_mhr_report_payslips</field>
+    </record>
+    <record id="entry_pay_summary" model="esy.report.entry">
+        <field name="name">Payroll Summary</field>
+        <field name="description">Salary delivery report and what was paid</field>
+        <field name="sector_id" ref="sector_payroll"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">mohammed_hr.action_mhr_report_payments</field>
+    </record>
+    <record id="entry_pay_payslip_pdf" model="esy.report.entry">
+        <field name="name">Payslip (PDF)</field>
+        <field name="description">Each employee's payslip in printed form</field>
+        <field name="sector_id" ref="sector_payroll"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">mohammed_hr.action_report_mhr_payslip</field>
+    </record>
+    <record id="entry_pay_attendance" model="esy.report.entry">
+        <field name="name">Attendance</field>
+        <field name="description">Employee check-in and check-out records</field>
+        <field name="sector_id" ref="sector_payroll"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">mohammed_hr.action_mhr_attendances</field>
+    </record>
+    <record id="entry_pay_leaves" model="esy.report.entry">
+        <field name="name">Leaves &amp; Absences</field>
+        <field name="description">Leave requests and their status</field>
+        <field name="sector_id" ref="sector_payroll"/>
+        <field name="sequence">50</field>
+        <field name="action_xmlid">mohammed_hr.action_mhr_leaves</field>
+    </record>
+
+    <!-- ================= WhatsApp (1) ================= -->
+    <record id="entry_wa_conversations" model="esy.report.entry">
+        <field name="name">WhatsApp Conversations</field>
+        <field name="description">WhatsApp conversation records and status</field>
+        <field name="sector_id" ref="sector_whatsapp"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">flousflow_whatsapp.action_whatsapp_conversations</field>
+    </record>
+
+    <!-- ================= Documents (1) ================= -->
+    <record id="entry_docs_register" model="esy.report.entry">
+        <field name="name">Documents Register</field>
+        <field name="description">All company documents, folders and tags</field>
+        <field name="sector_id" ref="sector_documents"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">esy_documents.action_esy_document</field>
+    </record>
+
+    <!-- ================= Travel & Tourism (4) ================= -->
+    <record id="entry_travel_sales" model="esy.report.entry">
+        <field name="name">Bookings &amp; Sales Report</field>
+        <field name="description">Travel bookings and sales analysis</field>
+        <field name="sector_id" ref="sector_travel"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">travel_tourism.action_travel_booking_report</field>
+    </record>
+    <record id="entry_travel_booking_pdf" model="esy.report.entry">
+        <field name="name">Booking Report (PDF)</field>
+        <field name="description">Booking document and trip program in printed form</field>
+        <field name="sector_id" ref="sector_travel"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">travel_tourism.action_report_travel_booking</field>
+    </record>
+    <record id="entry_travel_dashboard" model="esy.report.entry">
+        <field name="name">Travel Dashboard</field>
+        <field name="description">Bookings and visas overview</field>
+        <field name="sector_id" ref="sector_travel"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">travel_tourism.action_travel_dashboard</field>
+    </record>
+    <record id="entry_travel_visas" model="esy.report.entry">
+        <field name="name">Visa Analysis</field>
+        <field name="description">Visa applications by status</field>
+        <field name="sector_id" ref="sector_travel"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">travel_tourism.action_travel_visa_report</field>
+    </record>
+
+    <!-- ================= International Procurement (4) ================= -->
+    <record id="entry_proc_deals" model="esy.report.entry">
+        <field name="name">Deals Analysis</field>
+        <field name="description">International purchase deals analysis</field>
+        <field name="sector_id" ref="sector_procurement"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">international_procurement.action_international_deal_reports</field>
+    </record>
+    <record id="entry_proc_lc" model="esy.report.entry">
+        <field name="name">Letters of Credit</field>
+        <field name="description">All letters of credit, amounts and status</field>
+        <field name="sector_id" ref="sector_procurement"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">international_procurement.action_international_lc</field>
+    </record>
+    <record id="entry_proc_dashboard" model="esy.report.entry">
+        <field name="name">Procurement Dashboard</field>
+        <field name="description">Deals, shipments and guarantees overview</field>
+        <field name="sector_id" ref="sector_procurement"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">international_procurement.action_international_dashboard</field>
+    </record>
+    <record id="entry_proc_guarantees" model="esy.report.entry">
+        <field name="name">Guarantee Exposure</field>
+        <field name="description">Bank guarantees exposure</field>
+        <field name="sector_id" ref="sector_procurement"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">international_procurement.action_international_guarantee_report</field>
+    </record>
+
+    <!-- ================= Real Estate & Construction (5) ================= -->
+    <record id="entry_re_costs" model="esy.report.entry">
+        <field name="name">Project Cost Analysis</field>
+        <field name="description">Construction project costs line by line</field>
+        <field name="sector_id" ref="sector_realestate"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">construction_real_estate.action_construction_cost_report</field>
+    </record>
+    <record id="entry_re_contracts" model="esy.report.entry">
+        <field name="name">Contracts &amp; Revenue Report</field>
+        <field name="description">Real estate contracts and their revenue</field>
+        <field name="sector_id" ref="sector_realestate"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">construction_real_estate.action_contract_report</field>
+    </record>
+    <record id="entry_re_dashboard" model="esy.report.entry">
+        <field name="name">Construction Dashboard</field>
+        <field name="description">Projects, units and contracts overview</field>
+        <field name="sector_id" ref="sector_realestate"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">construction_real_estate.action_construction_dashboard</field>
+    </record>
+    <record id="entry_re_units" model="esy.report.entry">
+        <field name="name">Units Stock</field>
+        <field name="description">Units by type and status</field>
+        <field name="sector_id" ref="sector_realestate"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">construction_real_estate.action_unit_report</field>
+    </record>
+    <record id="entry_re_maintenance" model="esy.report.entry">
+        <field name="name">Maintenance Analysis</field>
+        <field name="description">Maintenance requests and their costs</field>
+        <field name="sector_id" ref="sector_realestate"/>
+        <field name="sequence">50</field>
+        <field name="action_xmlid">construction_real_estate.action_maintenance_report</field>
+    </record>
+
+    <!-- ================= SaaS Management (4) ================= -->
+    <record id="entry_saas_operations" model="esy.report.entry">
+        <field name="name">Operations Log</field>
+        <field name="description">Provisioning and sync operations on tenants</field>
+        <field name="sector_id" ref="sector_saas"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">esy_saas_manager.action_operation</field>
+    </record>
+    <record id="entry_saas_tenants" model="esy.report.entry">
+        <field name="name">Tenants Status</field>
+        <field name="description">Tenants, their packages and subscription status</field>
+        <field name="sector_id" ref="sector_saas"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">esy_saas_manager.action_tenant</field>
+    </record>
+    <record id="entry_saas_subscriptions" model="esy.report.entry">
+        <field name="name">Subscriptions</field>
+        <field name="description">Customer subscriptions and packages</field>
+        <field name="sector_id" ref="sector_saas"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">esy_saas_billing.action_subscription</field>
+    </record>
+    <record id="entry_saas_periods" model="esy.report.entry">
+        <field name="name">Billing Periods</field>
+        <field name="description">Subscription billing periods and their status</field>
+        <field name="sector_id" ref="sector_saas"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">esy_saas_billing.action_period</field>
+    </record>
+
+    <!-- ================= Manufacturing (4) ================= -->
+    <record id="entry_mfg_production" model="esy.report.entry">
+        <field name="name">Production Cost Analysis</field>
+        <field name="description">Manufacturing order costs</field>
+        <field name="sector_id" ref="sector_manufacturing"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">manufacturing_cost_control.action_mcc_production</field>
+    </record>
+    <record id="entry_mfg_workorders" model="esy.report.entry">
+        <field name="name">Work Order Costs</field>
+        <field name="description">Labor cost per work order</field>
+        <field name="sector_id" ref="sector_manufacturing"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">manufacturing_cost_control.action_mcc_workorders</field>
+    </record>
+    <record id="entry_mfg_scrap" model="esy.report.entry">
+        <field name="name">Scrap Costs</field>
+        <field name="description">Cost of scrapped materials</field>
+        <field name="sector_id" ref="sector_manufacturing"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">manufacturing_cost_control.action_mcc_scrap</field>
+    </record>
+    <record id="entry_mfg_unbuild" model="esy.report.entry">
+        <field name="name">Unbuild Costs</field>
+        <field name="description">Cost of unbuild orders</field>
+        <field name="sector_id" ref="sector_manufacturing"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">manufacturing_cost_control.action_mcc_unbuild</field>
+    </record>
+</odoo>

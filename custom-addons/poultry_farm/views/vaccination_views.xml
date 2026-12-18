@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_poultry_event_list" model="ir.ui.view">
+        <field name="name">poultry.vaccination.event.list</field>
+        <field name="model">poultry.vaccination.event</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="is_overdue"
+                  decoration-muted="state != 'pending'">
+                <field name="due_date"/>
+                <field name="flock_id"/>
+                <field name="house_id"/>
+                <field name="age_days"/>
+                <field name="vaccine_name"/>
+                <field name="route"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'done'"
+                       decoration-info="state == 'pending'"/>
+                <field name="is_overdue" column_invisible="1"/>
+                <field name="done_date"/>
+                <field name="dose_qty"/>
+                <field name="cost"/>
+                <button name="action_mark_done" type="object"
+                        string="Mark Done" icon="fa-check"
+                        invisible="state != 'pending'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_poultry_event_form" model="ir.ui.view">
+        <field name="name">poultry.vaccination.event.form</field>
+        <field name="model">poultry.vaccination.event</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_mark_done" type="object"
+                            string="Mark Done" class="oe_highlight"
+                            invisible="state != 'pending'"/>
+                    <button name="action_skip" type="object"
+                            string="Skip"
+                            invisible="state != 'pending'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="flock_id"/>
+                            <field name="vaccine_name"/>
+                            <field name="age_days"/>
+                            <field name="route"/>
+                            <field name="program_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="due_date"/>
+                            <field name="done_date"/>
+                            <field name="product_id"/>
+                            <field name="dose_qty"/>
+                            <field name="uom_id"/>
+                            <field name="cost" readonly="1"/>
+                            <field name="move_id" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Notes">
+                        <field name="note" nolabel="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_poultry_event_search" model="ir.ui.view">
+        <field name="name">poultry.vaccination.event.search</field>
+        <field name="model">poultry.vaccination.event</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="flock_id"/>
+                <field name="vaccine_name"/>
+                <filter name="pending" string="Pending"
+                        domain="[('state', '=', 'pending')]"/>
+                <filter name="done" string="Done"
+                        domain="[('state', '=', 'done')]"/>
+                <group>
+                    <filter name="group_flock" string="Flock"
+                            context="{'group_by': 'flock_id'}"/>
+                    <filter name="group_state" string="Status"
+                            context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_poultry_events" model="ir.actions.act_window">
+        <field name="name">Vaccination Events</field>
+        <field name="res_model">poultry.vaccination.event</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_poultry_event_search"/>
+        <field name="context">{'search_default_pending': 1}</field>
+    </record>
+
+    <record id="action_poultry_events_due" model="ir.actions.act_window">
+        <field name="name">Vaccinations Due</field>
+        <field name="res_model">poultry.vaccination.event</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('state', '=', 'pending')]</field>
+        <field name="context">{'search_default_pending': 1}</field>
+    </record>
+</odoo>

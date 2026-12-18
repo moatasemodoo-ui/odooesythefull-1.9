@@ -1,0 +1,59 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "Clearance and reporting seem to have been mixed up. "
+msgstr "يبدو أنه قد حدث لبس بين إجراءات التخليص وإعداد التقارير."
+
+#. module: flousflow_zatca
+#: model:ir.model.fields,field_description:flousflow_zatca.field_account_journal__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: flousflow_zatca
+#: model:ir.model.fields,field_description:flousflow_zatca.field_account_journal__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "Invoice submission to ZATCA returned errors"
+msgstr "حدثت أخطاء عند إرسال الفواتير إلى زاتكا"
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "JSON response from ZATCA could not be decoded"
+msgstr "تعذر فك تشفير رد JSON من زاتكا"
+
+#. module: flousflow_zatca
+#: model:ir.model,name:flousflow_zatca.model_account_journal
+msgid "Journal"
+msgstr "الدفتر"
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "No response was received from ZATCA."
+msgstr "لم يصل أي رد من هيئة الزكاة والضريبة والجمارك (ZATCA)."
+
+#. module: flousflow_zatca
+#. odoo-python
+#: code:addons/flousflow_zatca/models/account_journal.py:0
+msgid "Server returned an unexpected error: %(error)s"
+msgstr "حدث خطأ غير متوقع في الخادم: %(error)s "

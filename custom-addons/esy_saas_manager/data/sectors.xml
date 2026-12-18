@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Sector add-on catalogue: optional, activity-specific
+             add-ons the provider activates per tenant ON TOP of any
+             package. None of these modules belongs to a package (the
+             model enforces the disjointness). The first four are in
+             the standard install set of a local deployment; the rest
+             are tree add-ons installed only where activated.
+             esy_payroll pulls its dependency mohammed_hr into the
+             tenant; esy_signature pulls esy_sale_contract — package
+             downgrades protect sector dependencies (see tenant.py). -->
+        <record id="sector_carpentry" model="esy.saas.sector">
+            <field name="name">المنجرة والأثاث — Carpentry &amp; Furniture</field>
+            <field name="module_name">carpentry_workshop</field>
+            <field name="sequence">10</field>
+            <field name="description">Carpentry workshop: orders from quotations, production stages, material consumption, showroom stock and its own journals/wallet.</field>
+        </record>
+        <record id="sector_construction" model="esy.saas.sector">
+            <field name="name">الإنشاءات والعقارات — Construction &amp; Real Estate</field>
+            <field name="module_name">construction_real_estate</field>
+            <field name="sequence">20</field>
+            <field name="description">Construction and real-estate companies: projects, contracts and progress billing.</field>
+        </record>
+        <record id="sector_travel" model="esy.saas.sector">
+            <field name="name">السفر والسياحة — Travel &amp; Tourism</field>
+            <field name="module_name">travel_tourism</field>
+            <field name="sequence">30</field>
+            <field name="description">Travel and tourism offices: bookings, trips and agency sales.</field>
+        </record>
+        <record id="sector_procurement" model="esy.saas.sector">
+            <field name="name">المشتريات الدولية — International Procurement</field>
+            <field name="module_name">international_procurement</field>
+            <field name="sequence">40</field>
+            <field name="description">Importers: international purchasing with landed costs across borders.</field>
+        </record>
+        <record id="sector_poultry" model="esy.saas.sector">
+            <field name="name">مزارع الدواجن — Poultry Farms</field>
+            <field name="module_name">poultry_farm</field>
+            <field name="sequence">50</field>
+            <field name="description">Poultry farms: houses and flocks as cost centres, daily logs, feed conversion, vaccinations and live-bird sales.</field>
+        </record>
+        <record id="sector_supermarket" model="esy.saas.sector">
+            <field name="name">السوبرماركت والبقالات — Supermarkets &amp; Grocery</field>
+            <field name="module_name">supermarket_management</field>
+            <field name="sequence">60</field>
+            <field name="description">Supermarkets and grocery stores: simple grocery mode, debt book, expiry and waste control, dual-region price updates.</field>
+        </record>
+        <record id="sector_payroll" model="esy.saas.sector">
+            <field name="name">الرواتب — Payroll</field>
+            <field name="module_name">esy_payroll</field>
+            <field name="sequence">70</field>
+            <field name="description">Standalone payroll runs and payslips. Installs its dependency mohammed_hr (HR) into the tenant as well.</field>
+        </record>
+        <record id="sector_signature" model="esy.saas.sector">
+            <field name="name">التوقيع المرسوم — Drawn Signature</field>
+            <field name="module_name">esy_signature</field>
+            <field name="sequence">80</field>
+            <field name="description">Drawn customer signature captured on sale orders and sales contracts. Installs its dependency esy_sale_contract into the tenant as well.</field>
+        </record>
+        <record id="sector_ai_assistant" model="esy.saas.sector">
+            <field name="name">المساعد الذكي — AI Assistant</field>
+            <field name="module_name">esy_ai_assistant</field>
+            <field name="sequence">90</field>
+            <field name="description">The AI assistant that answers in Arabic from the company's live numbers. Offered per tenant here instead of inside any package.</field>
+        </record>
+    </data>
+</odoo>

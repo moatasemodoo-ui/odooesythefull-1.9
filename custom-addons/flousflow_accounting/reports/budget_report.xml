@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of FlousFlow Accounting -->
+<odoo>
+    <record id="action_report_budget_vs_actual" model="ir.actions.report">
+        <field name="name">Budget vs Actual</field>
+        <field name="model">flousflow.account.budget</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">flousflow_accounting.report_budget_vs_actual</field>
+        <field name="report_file">flousflow_accounting.report_budget_vs_actual</field>
+        <field name="paperformat_id" ref="paperformat_financial_statement"/>
+    </record>
+
+    <template id="report_budget_vs_actual">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="doc">
+                <t t-call="web.external_layout">
+                    <!-- RTL print fix: see report_financial_statement —
+                         force direction on the page container for RTL
+                         printing languages; LTR output is unchanged. -->
+                    <t t-set="ff_dir" t-value="env['res.lang']._get_data(code=lang or env.user.lang).direction or 'ltr'"/>
+                    <div class="page" t-att-dir="ff_dir if ff_dir == 'rtl' else False" t-att-style="'direction: rtl;' if ff_dir == 'rtl' else False">
+                        <h2 class="text-center">Budget vs Actual</h2>
+                        <p class="text-center">
+                            <span t-field="doc.name"/>
+                            — <span t-field="doc.company_id"/>
+                            — <span t-field="doc.date_from"/> to <span t-field="doc.date_to"/>
+                        </p>
+                        <t t-set="rows" t-value="doc._get_report_rows()"/>
+                        <t t-set="totals" t-value="doc._get_report_totals(rows)"/>
+                        <table class="table table-sm table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Budget Line</th>
+                                    <th>Accounts</th>
+                                    <th>Analytic Accounts</th>
+                                    <th class="text-end">Planned</th>
+                                    <th class="text-end">Actual</th>
+                                    <th class="text-end">Theoretical</th>
+                                    <th class="text-end">Variance</th>
+                                    <th class="text-end">Variance %</th>
+                                    <th class="text-end">Achievement %</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="rows" t-as="row">
+                                    <td><span t-esc="row['label']"/></td>
+                                    <td><span t-esc="row['accounts']"/></td>
+                                    <td><span t-esc="row['analytic']"/></td>
+                                    <td class="text-end"><span t-esc="'%.2f' % row['planned']"/></td>
+                                    <td class="text-end"><span t-esc="'%.2f' % row['actual']"/></td>
+                                    <td class="text-end"><span t-esc="'%.2f' % row['theoretical']"/></td>
+                                    <td class="text-end"><span t-esc="'%.2f' % row['variance']"/></td>
+                                    <td class="text-end"><span t-esc="'%.2f' % row['variance_percent'] + '%'"/></td>
+                                    <td class="text-end"><span t-esc="'%.2f' % row['achievement'] + '%'"/></td>
+                                </tr>
+                                <tr class="fw-bold">
+                                    <td colspan="3">Total</td>
+                                    <td class="text-end"><span t-esc="'%.2f' % totals['planned']"/></td>
+                                    <td class="text-end"><span t-esc="'%.2f' % totals['actual']"/></td>
+                                    <td class="text-end"><span t-esc="'%.2f' % totals['theoretical']"/></td>
+                                    <td class="text-end"><span t-esc="'%.2f' % totals['variance']"/></td>
+                                    <td colspan="2"/>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="text-muted">
+                            Variance = Actual − Planned. Achievement compares
+                            the actual amount with the time-prorated
+                            (theoretical) amount for today.
+                        </p>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Odoo.Esy Design System — appearance settings live in the user's
+         own Preferences dialog (avatar menu -> Preferences), inside the
+         "other_preferences" group core reserves for overrides. The same
+         five fields are also offered in the systray appearance menu for
+         one-click changes; both write the same res.users fields, so a
+         choice made in either place is the user's single saved truth
+         and is restored at every login via session_info. -->
+    <record id="view_users_form_simple_modif_appearance" model="ir.ui.view">
+        <field name="name">res.users.preferences.form.appearance</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form_simple_modif"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='other_preferences']" position="inside">
+                <separator string="Appearance — App Launcher"/>
+                <field name="esy_icon_size"/>
+                <field name="esy_tile_size"/>
+                <field name="esy_name_size"/>
+                <field name="esy_spacing"/>
+                <field name="esy_launcher_columns"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Login security (19.0.6.1.0): the force-password-change flag
+         on the ADMIN user forms (simplified + full), visible only to
+         administration-group members. It defaults to ticked for a
+         new user (the field default), so the owner's flow — create
+         the account, hand over a temporary password — flags the
+         account without any extra step; untick it for e.g. a
+         service account. The Preferences form is deliberately NOT
+         touched: a user must not unset their own flag. -->
+    <record id="view_users_simple_form_force_password" model="ir.ui.view">
+        <field name="name">res.users.simplified.form.force.password</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_simple_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='access_groups']" position="before">
+                <group string="Login Security" groups="base.group_erp_manager">
+                    <field name="esy_force_password_change"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_users_form_force_password" model="ir.ui.view">
+        <field name="name">res.users.form.force.password</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="before">
+                <group string="Login Security" groups="base.group_erp_manager">
+                    <field name="esy_force_password_change"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Password rule helper text (19.0.6.1.0): the «more than 8
+         characters» minimum is enforced server-side in
+         models/res_users.py (_set_password); these two muted lines
+         state it where passwords are typed — the self-service
+         Change Password form and the admin Change Password wizard. -->
+    <record id="change_password_own_form_policy_hint" model="ir.ui.view">
+        <field name="name">change.password.own.form.policy.hint</field>
+        <field name="model">change.password.own</field>
+        <field name="inherit_id" ref="base.change_password_own_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='confirm_password']" position="after">
+                <div class="text-muted">Password: more than 8 characters</div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="change_password_wizard_form_policy_hint" model="ir.ui.view">
+        <field name="name">change.password.wizard.form.policy.hint</field>
+        <field name="model">change.password.wizard</field>
+        <field name="inherit_id" ref="base.change_password_wizard_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_ids']" position="before">
+                <div class="text-muted mb-2">Password: more than 8 characters</div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

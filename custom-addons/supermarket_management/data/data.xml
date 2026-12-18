@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Waste record sequence -->
+    <record id="seq_waste_record" model="ir.sequence">
+        <field name="name">Supermarket Waste Record</field>
+        <field name="code">supermarket.waste.record</field>
+        <field name="prefix">WST/%(year)s/</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+
+    <!-- Dual-zone pricelists (Yemen's two exchange-rate zones).
+         Sanaa follows the product list price, which the price-update
+         wizard maintains; Aden carries per-product fixed prices that
+         the same wizard writes from the configurable factor. -->
+    <record id="pricelist_sanaa" model="product.pricelist">
+        <field name="name">أسعار صنعاء</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="pricelist_aden" model="product.pricelist">
+        <field name="name">أسعار عدن</field>
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

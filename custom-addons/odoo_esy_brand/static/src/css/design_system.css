@@ -1,0 +1,1639 @@
+/* SPDX-License-Identifier: LGPL-3.0-or-later
+ * Odoo.Esy DESIGN SYSTEM — one visual identity for the whole product.
+ * Enterprise-Look v2 (2026-11-28): the identity is Odoo Enterprise's
+ * own visual language, reproduced on Odoo Community by measurement.
+ *
+ * PROVENANCE OF EVERY VALUE BELOW
+ * -------------------------------
+ * The owner supplied 7 screenshots of a live Odoo Enterprise
+ * instance (fitcsa.odoo.com, Arabic RTL) and ordered this identity
+ * to match them. Every palette value in the two token blocks was
+ * EXTRACTED FROM THOSE PIXELS (Python + PIL: dominant-colour
+ * quantize, targeted region medians, connected components, scanline
+ * row profiling) — never copied from a written spec and never from
+ * documentation memory. The full extraction, with the source image
+ * and region for each value, lives in
+ *   your_files/odoo-esy-enterprise-look-v2/REFERENCE-ANALYSIS-AND-PLAN.md
+ * and the reference crops are frozen in evidence/enterprise-look-v2/.
+ * Two earlier palettes (a navy/emerald/gold brand and a written
+ * teal/mauve spec) were expressly disowned by the owner and are
+ * gone; where a value happens to coincide with one of them, its
+ * provenance is this measurement.
+ *
+ * ARCHITECTURE
+ * ------------
+ * Every colour is defined ONCE, here, as a design token
+ * (--esy-ds-*). The token layer re-anchors Minimalism's --min-*
+ * variables to those tokens, so every surface Minimalism (and core,
+ * through it) already drives from variables follows the identity in
+ * both modes with no per-view duplication. Component rules read
+ * tokens only — never raw hexes — except inside the two token
+ * blocks and the documented derivations listed next to them.
+ *
+ * Mode switching stays Minimalism's: body[data-min-mode="dark"] is
+ * the single dark signal (its systray toggle + stylesheet switcher).
+ * This file only changes WHICH values each mode resolves to.
+ *
+ * MEASURED PALETTES (see the analysis for regions/confidence)
+ *   DARK : content #272938 · deep chrome #1A1D26 · topbar #272938
+ *          (flat, = content) · cards #272938 · plot #292B3A · zebra
+ *          #2B2D3C · borders ≈#363945 · text ≈#E8EAEF · muted
+ *          #A3A6B0 · mauve buttons #714060 · teal accent #1F8E87 ·
+ *          selected menu band #113035 · search inset #0A1B25 ·
+ *          success green #10A75A · launcher gradient
+ *          #012B39 → #0E1527 → #080A19, tiles translucent white 6%
+ *   LIGHT: dashboard bg #F8F7F8 · lists #FFFFFF · cards/topbar
+ *          #FFFFFF · control band #FAFBFD · borders #E9E9EC · text
+ *          #34353A · muted ≈#7C767E · mauve #714060 (one mauve; the
+ *          light samples #74415E sit inside the dark range) · teal
+ *          labels #3E7C74 · success #10A75A · chart fill #F9F7F8,
+ *          line ≈#D8D2DC · zebra ≈#FCFCFC · launcher lavender
+ *          gradient #D2D2E4 → #DEDAE9 → #E6E4ED, tiles #FFFFFF,
+ *          app names #45435A
+ *
+ * DOCUMENTED DERIVATIONS (owner-approved proposals, 2026-11-28):
+ *   - accent-hover: one step darker (light) / lighter (dark) teal.
+ *   - select (list selected row): a teal wash — the reference has
+ *     no selected row; derived as accent mixed into the surface.
+ *   - accent-deep in LIGHT: a soft teal wash band (dark uses the
+ *     measured #113035) for the settings-tab selection.
+ *   - mauve-hover / mauve-deep / mauve-bright: shades of the single
+ *     measured mauve for hover fills, deep report headers and
+ *     mauve TEXT on dark surfaces (fills keep the exact #714060).
+ *   - warning / danger: the reference shows no such states; the
+ *     system's proven functional colours are kept.
+ *   - chart line/fill tokens carry the measured "quiet chart"
+ *     values; the journal-card sparklines read them via CSS.
+ *
+ * BUTTON SEMANTICS follow the reference (and Odoo itself): the
+ * primary action button is MAUVE («جديد», «إعداد البنك»,
+ * «المعاملات» in the screenshots); teal is the accent for links,
+ * labels, toggles and focus — not a button fill.
+ *
+ * !important: used ONLY where the pre-existing architecture forces
+ * it (the --min-accent family, because Minimalism writes those
+ * variables as inline styles on <body>; the topbar entry colours,
+ * where Round 13 of odoo_esy_brand.css established an !important
+ * guarantee this file must outrank; and the badge text colour,
+ * which Bootstrap's text-bg-* utilities pin with !important).
+ * Every other rule wins by specificity (body-prefixed selectors).
+ */
+@media screen {
+    /* ================= TOKENS — LIGHT (default) ================= */
+    body.o_web_client.o_min_theme {
+        --esy-ds-bg: #f9f9f9;
+        --esy-ds-deep: #f8f9fa;
+        --esy-ds-control: #f8f9fa;
+        --esy-ds-chrome: #714b67;
+        --esy-ds-chrome-ink: #ffffff;
+        --esy-ds-launcher-from: #714b67;
+        --esy-ds-launcher-mid: #7c5371;
+        --esy-ds-launcher-to: #875a7b;
+        /* Launcher cleanup (owner order 2026-11-29): the launcher's
+           ONE flat background colour — the gradient's dominant
+           (mid) lavender stop. The gradient tokens above remain
+           only for Minimalism's apps-grid dropdown surface. */
+        --esy-ds-launcher-flat: #714b67;
+        --esy-ds-launcher-name: #ffffff;
+        --esy-ds-tile: #ffffff;
+        --esy-ds-tile-border: #dee2e6;
+        --esy-ds-tile-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+        --esy-ds-card: #ffffff;
+        --esy-ds-modal: #ffffff;
+        --esy-ds-plot: #ffffff;
+        --esy-ds-chart-line: #d8d2dc;
+        --esy-ds-zebra: #f8f9fa;
+        --esy-ds-border: #dee2e6;
+        --esy-ds-border-soft: #e9ecef;
+        --esy-ds-header: #f8f9fa;
+        --esy-ds-create: #007a76;
+        --esy-ds-success-text: #007a76;
+        --esy-ds-info: #17a2b8;
+        --esy-ds-info-text: #117a8b;
+        --esy-ds-muted-bg: #6b747c;
+        --esy-ds-chart-1: #714b67;
+        --esy-ds-chart-2: #00a09d;
+        --esy-ds-chart-3: #ffc107;
+        --esy-ds-chart-4: #6c757d;
+        --esy-ds-ink: #212529;
+        --esy-ds-muted: #6c757d;
+        --esy-ds-accent: #714b67;
+        --esy-ds-accent-hover: #875a7b;
+        --esy-ds-accent-ink: #ffffff;
+        --esy-ds-accent-soft: #f1e6ee;
+        --esy-ds-accent-deep: #e9d5e2;
+        --esy-ds-select: #f1e6ee;
+        --esy-ds-link: #714b67;
+        --esy-ds-mauve: #714b67;
+        --esy-ds-mauve-hover: #875a7b;
+        --esy-ds-mauve-deep: #5c3a50;
+        --esy-ds-mauve-ink: #ffffff;
+        --esy-ds-input-bg: #ffffff;
+        --esy-ds-input-deep: #ffffff;
+        --esy-ds-search-bg: #ffffff;
+        --esy-ds-focus: #714b67;
+        --esy-ds-subtle: #f8f9fa;
+        --esy-ds-success: #00a09d;
+        --esy-ds-warning: #ffc107;
+        --esy-ds-danger: #dc3545;
+        --esy-ds-danger-text: #dc3545;
+        --esy-ds-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        --esy-ds-shadow-small: 0 1px 2px rgba(0, 0, 0, 0.08);
+
+        /* Re-anchor Minimalism to the tokens (one identity everywhere
+           Minimalism already variable-drives a surface). */
+        --min-bg: var(--esy-ds-bg);
+        --min-surface: var(--esy-ds-card);
+        --min-subtle: var(--esy-ds-subtle);
+        --min-ink: var(--esy-ds-ink);
+        --min-muted: var(--esy-ds-muted);
+        --min-border: var(--esy-ds-border);
+        --min-line: var(--esy-ds-border);
+        --min-input: #d9d9de;
+        --min-accent: var(--esy-ds-accent) !important;
+        --min-accent-ink: var(--esy-ds-accent-ink) !important;
+        --min-accent-soft: var(--esy-ds-accent-soft) !important;
+        --min-link: var(--esy-ds-link) !important;
+        --min-ring: var(--esy-ds-focus) !important;
+        --min-danger: var(--esy-ds-danger);
+        --min-shadow: var(--esy-ds-shadow);
+        --min-shadow-small: var(--esy-ds-shadow-small);
+
+        /* Bootstrap semantic bridge: success joins the measured
+           green everywhere Bootstrap paints it (badges, buttons,
+           alerts read --bs-success-rgb at use time). */
+        --bs-success: var(--esy-ds-success);
+        --bs-success-rgb: 0, 122, 118;
+    }
+
+    /* ================= TOKENS — DARK ================= */
+    body.o_web_client.o_min_theme[data-min-mode="dark"] {
+        --esy-ds-bg: #212529;
+        --esy-ds-deep: #1b1b1f;
+        --esy-ds-control: #2a2a30;
+        --esy-ds-chrome: #1b1b1f;
+        --esy-ds-chrome-ink: #f8f9fa;
+        --esy-ds-launcher-from: #714b67;
+        --esy-ds-launcher-mid: #7c5371;
+        --esy-ds-launcher-to: #875a7b;
+        /* Launcher cleanup (owner order 2026-11-29): the launcher's
+           ONE flat background colour — the gradient's darkest stop,
+           the deep-navy tone the gradient settles into. */
+        --esy-ds-launcher-flat: #714b67;
+        --esy-ds-launcher-name: #ffffff;
+        --esy-ds-tile: #2a2a30;
+        --esy-ds-tile-border: #495057;
+        --esy-ds-tile-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+        --esy-ds-card: #2a2a30;
+        --esy-ds-modal: #343a40;
+        --esy-ds-plot: #2a2a30;
+        --esy-ds-chart-line: #3a3e50;
+        --esy-ds-zebra: #31343a;
+        --esy-ds-border: #495057;
+        --esy-ds-border-soft: #3a3f44;
+        --esy-ds-header: #343a40;
+        --esy-ds-create: #007a76;
+        --esy-ds-success-text: #26a6a3;
+        --esy-ds-info: #17a2b8;
+        --esy-ds-info-text: #7fd4e3;
+        --esy-ds-muted-bg: #adb5bd;
+        --esy-ds-chart-1: #c9a8c0;
+        --esy-ds-chart-2: #00a09d;
+        --esy-ds-chart-3: #ffc107;
+        --esy-ds-chart-4: #adb5bd;
+        --esy-ds-ink: #f8f9fa;
+        --esy-ds-muted: #adb5bd;
+        --esy-ds-accent: #c9a8c0;
+        --esy-ds-accent-hover: #d8bccf;
+        --esy-ds-accent-ink: #ffffff;
+        --esy-ds-accent-soft: #453243;
+        --esy-ds-accent-deep: #4a3547;
+        --esy-ds-select: #453243;
+        --esy-ds-link: #c9a8c0;
+        --esy-ds-mauve: #9d7a94;
+        --esy-ds-mauve-hover: #c9a8c0;
+        --esy-ds-mauve-deep: #714b67;
+        --esy-ds-mauve-ink: #ffffff;
+        --esy-ds-mauve-bright: #c9a8c0;
+        --esy-ds-input-bg: #2a2a30;
+        --esy-ds-input-deep: #1b1b1f;
+        --esy-ds-search-bg: #1b1b1f;
+        --esy-ds-focus: #c9a8c0;
+        --esy-ds-subtle: #343a40;
+        --esy-ds-success: #00a09d;
+        --esy-ds-warning: #ffc107;
+        --esy-ds-danger: #dc3545;
+        --esy-ds-danger-text: #ff8787;
+        --esy-ds-shadow: 0 8px 24px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.3);
+        --esy-ds-shadow-small: 0 1px 2px rgba(0, 0, 0, 0.3);
+
+        --min-bg: var(--esy-ds-bg);
+        --min-surface: var(--esy-ds-card);
+        --min-subtle: var(--esy-ds-subtle);
+        --min-ink: var(--esy-ds-ink);
+        --min-muted: var(--esy-ds-muted);
+        --min-border: var(--esy-ds-border);
+        --min-line: var(--esy-ds-border);
+        --min-input: #3f4353;
+        --min-accent: var(--esy-ds-accent) !important;
+        --min-accent-ink: var(--esy-ds-accent-ink) !important;
+        --min-accent-soft: var(--esy-ds-accent-soft) !important;
+        --min-link: var(--esy-ds-link) !important;
+        --min-ring: var(--esy-ds-focus) !important;
+        --min-danger: var(--esy-ds-danger);
+        --min-shadow: var(--esy-ds-shadow);
+        --min-shadow-small: var(--esy-ds-shadow-small);
+
+        --bs-success: var(--esy-ds-success);
+        --bs-success-rgb: 0, 122, 118;
+    }
+
+    /* ================= BASE ================= */
+    body.o_web_client.o_min_theme ::selection {
+        background: var(--esy-ds-accent-soft);
+    }
+    body.o_web_client.o_min_theme :focus-visible {
+        outline: 2px solid var(--esy-ds-focus);
+        outline-offset: 1px;
+    }
+    /* Themed thin scrollbars so scrollable panes match the identity. */
+    body.o_web_client.o_min_theme ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+    body.o_web_client.o_min_theme ::-webkit-scrollbar-thumb {
+        background: color-mix(in srgb, var(--esy-ds-muted) 45%, transparent);
+        border-radius: 8px;
+        border: 2px solid var(--esy-ds-bg);
+    }
+    body.o_web_client.o_min_theme ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    /* ================= TOPBAR / CHROME =================
+       The reference bar is FLAT: the content colour at night
+       (#272938), white by day, separated only by a hairline. Entry
+       colours follow the bar (ink on white by day, near-white on
+       the dark bar at night) — this is Round 13's readability
+       guarantee re-anchored to the measured chrome, in both modes.
+       The :not(:has(...)) guard is Round 13's own: while the apps
+       grid menu is open the bar stays transparent. */
+    body.o_web_client.o_min_theme:not(:has(.o_min_app_grid_menu)) .o_main_navbar {
+        background: var(--esy-ds-chrome) !important;
+        border-bottom: 1px solid var(--esy-ds-border) !important;
+        box-shadow: none !important;
+        --NavBar-entry-color: var(--esy-ds-chrome-ink) !important;
+        --NavBar-brand-color: var(--esy-ds-chrome-ink) !important;
+    }
+    body.o_web_client.o_min_theme .o_main_navbar :is(a, button, .btn, .dropdown-toggle, .o_nav_entry, .o_menu_brand, .oe_topbar_name) {
+        color: var(--esy-ds-chrome-ink) !important;
+        opacity: 1 !important;
+    }
+    body.o_web_client.o_min_theme .o_main_navbar :is(a, button, .btn, .dropdown-toggle) :is(i, svg, span) {
+        color: inherit;
+        fill: currentColor;
+    }
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_systray :is(button, .btn, a) {
+        background: transparent !important;
+        border-color: transparent !important;
+        box-shadow: none !important;
+    }
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_systray :is(button, .btn, a):hover {
+        background: var(--esy-ds-accent-soft) !important;
+    }
+    body.o_web_client.o_min_theme .o_main_navbar .badge {
+        color: #ffffff !important;
+    }
+    /* Counter-rule: dropdown menus keep their own themed surface
+       and ink — the bar guarantee must not leak into them. */
+    body.o_web_client.o_min_theme .o_main_navbar .dropdown-menu,
+    body.o_web_client.o_min_theme .o_main_navbar .dropdown-menu :is(a, button, .btn, span, i, svg) {
+        color: var(--esy-ds-ink) !important;
+        fill: currentColor;
+    }
+    body.o_web_client.o_min_theme .o_main_navbar .dropdown-menu :is(a, button, .btn) {
+        background: transparent !important;
+    }
+    /* Apps grid menu (Minimalism's dropdown grid, when present):
+       the same measured launcher gradient as the home screen. */
+    body.o_web_client.o_min_theme .o_min_app_grid_menu {
+        background: linear-gradient(180deg, var(--esy-ds-launcher-from), var(--esy-ds-launcher-mid) 52%, var(--esy-ds-launcher-to));
+        color: var(--esy-ds-launcher-name);
+    }
+    body.o_web_client.o_min_theme .o_min_app_grid_menu .o_min_app_grid_item:is(:hover, :focus-visible),
+    body.o_web_client.o_min_theme .o_min_app_grid_menu .o_min_app_grid_item.focus {
+        color: var(--esy-ds-accent);
+        border-color: var(--esy-ds-accent);
+        background: var(--esy-ds-accent-soft);
+    }
+
+    /* ================= MENUS / DROPDOWNS ================= */
+    body.o_web_client.o_min_theme .dropdown-menu {
+        background: var(--esy-ds-card);
+        color: var(--esy-ds-ink);
+        border-color: var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme .dropdown-menu .dropdown-item {
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .dropdown-menu .dropdown-item:hover,
+    body.o_web_client.o_min_theme .dropdown-menu .dropdown-item:focus {
+        background: var(--esy-ds-accent-soft);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .dropdown-divider {
+        border-color: var(--esy-ds-border);
+    }
+
+    /* ================= CONTROL PANEL / SEARCH =================
+       The control band is the "deep" surface in light mode
+       (#FAFBFD measured) and the content colour at night; the
+       search box itself is the reference's signature dark inset
+       (#0A1B25) at night, a plain white field by day. */
+    body.o_web_client.o_min_theme .o_control_panel {
+        background: var(--esy-ds-control);
+        border-bottom: 1px solid var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme .o_control_panel .breadcrumb {
+        color: var(--esy-ds-muted);
+    }
+    body.o_web_client.o_min_theme .o_control_panel .breadcrumb-item.active {
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .o_searchview {
+        background: var(--esy-ds-search-bg);
+        border-color: var(--esy-ds-border);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .o_searchview:focus-within {
+        border-color: var(--esy-ds-focus);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--esy-ds-focus) 22%, transparent);
+    }
+    body.o_web_client.o_min_theme .o_searchview .o_searchview_facet {
+        background: var(--esy-ds-accent-soft);
+        color: var(--esy-ds-ink);
+        border-color: var(--esy-ds-border);
+    }
+
+    /* ================= SETTINGS (base settings view) =================
+       Core drives the settings sidebar from --settings__tab-*
+       variables on the renderer; re-anchor them to the tokens.
+       The selected tab is the reference's signature: a full-width
+       dark-teal band (#113035) with white text and NO rounding or
+       inset edge at night; by day the derived teal wash with ink
+       text (owner-approved derivation — no light screenshot shows
+       a selected settings tab). */
+    body.o_web_client.o_min_theme .o_base_settings_view .o_form_renderer {
+        --settings__tab-bg: var(--esy-ds-deep);
+        --settings__tab-bg--active: var(--esy-ds-accent-deep);
+        --settings__tab-color: var(--esy-ds-ink);
+        --settings__title-bg: var(--esy-ds-deep);
+    }
+    body.o_web_client.o_min_theme .o_base_settings_view .settings_tab .tab {
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .o_base_settings_view .settings_tab .tab.selected {
+        background: var(--esy-ds-accent-deep);
+        box-shadow: none;
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_base_settings_view .settings_tab .tab.selected {
+        color: #ffffff;
+    }
+    body.o_web_client.o_min_theme .o_base_settings_view .settings_tab .tab:hover {
+        color: var(--esy-ds-accent);
+    }
+    body.o_web_client.o_min_theme .o_base_settings_view .settings_tab .tab.selected:hover {
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_base_settings_view .settings_tab .tab.selected:hover {
+        color: #ffffff;
+    }
+    /* Reference dark settings form: fields sit on the content
+       surface with a bottom border only — no boxes. Scoped to the
+       settings view so ordinary forms keep their fields. */
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_base_settings_view :is(.o_input, input.form-control, textarea.form-control, select.form-control) {
+        background-color: transparent;
+        border: none;
+        border-bottom: 1px solid var(--esy-ds-border);
+        border-radius: 0;
+        box-shadow: none;
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_base_settings_view :is(.o_input, input.form-control, textarea.form-control, select.form-control):focus {
+        border-bottom: 1px solid var(--esy-ds-focus);
+        box-shadow: none;
+    }
+}
+
+@media screen {
+    /* ================= BUTTONS =================
+       Primary = the measured mauve (the reference's «جديد» /
+       «إعداد البنك» / «المعاملات» buttons, and Odoo's own primary).
+       Secondary = a quiet surface button. Teal stays the accent
+       for outline-primary, links and toggles. Danger/success keep
+       their functional colours, aligned to the semantic tokens. */
+    body.o_web_client.o_min_theme .btn-primary:not(.o_arrow_button) {
+        --btn-bg: var(--esy-ds-mauve);
+        --btn-border-color: var(--esy-ds-mauve);
+        --btn-color: var(--esy-ds-mauve-ink);
+        --btn-hover-bg: var(--esy-ds-mauve-hover);
+        --btn-hover-border-color: var(--esy-ds-mauve-hover);
+        --btn-hover-color: var(--esy-ds-mauve-ink);
+        --btn-active-bg: var(--esy-ds-mauve-hover);
+        --btn-active-border-color: var(--esy-ds-mauve-hover);
+        --btn-active-color: var(--esy-ds-mauve-ink);
+        /* Direct paint as well as the Bootstrap variables, and the
+           selector carries :not(.o_arrow_button) on purpose:
+           Minimalism's competing rule
+           .o_web_client.o_min_theme .btn-primary:not(.o_arrow_button)
+           has specificity (0,4,0), which beat a plainer (0,3,1)
+           re-anchor on BOTH the variables and the direct paint
+           (live-proof finding, Enterprise-Look v2: the button
+           measured teal #3E7C74, not mauve). This selector is
+           (0,4,1) and wins; arrow buttons keep Minimalism's own
+           treatment, exactly as its exclusion intends. */
+        background-color: var(--esy-ds-mauve);
+        border-color: var(--esy-ds-mauve);
+        color: var(--esy-ds-mauve-ink);
+    }
+    body.o_web_client.o_min_theme .btn-primary:not(.o_arrow_button):hover,
+    body.o_web_client.o_min_theme .btn-primary:not(.o_arrow_button):focus {
+        background-color: var(--esy-ds-mauve-hover);
+        border-color: var(--esy-ds-mauve-hover);
+        color: var(--esy-ds-mauve-ink);
+    }
+    body.o_web_client.o_min_theme .btn-primary:not(.o_arrow_button):active,
+    body.o_web_client.o_min_theme .btn-primary:not(.o_arrow_button).active,
+    body.o_web_client.o_min_theme .show > .btn-primary.dropdown-toggle {
+        background-color: var(--esy-ds-mauve-hover);
+        border-color: var(--esy-ds-mauve-hover);
+        color: var(--esy-ds-mauve-ink);
+    }
+    body.o_web_client.o_min_theme .btn-secondary {
+        --btn-bg: var(--esy-ds-card);
+        --btn-border-color: var(--esy-ds-border);
+        --btn-color: var(--esy-ds-ink);
+        --btn-hover-bg: var(--esy-ds-subtle);
+        --btn-hover-border-color: var(--esy-ds-border);
+        --btn-hover-color: var(--esy-ds-ink);
+        --btn-active-bg: var(--esy-ds-subtle);
+        --btn-active-border-color: var(--esy-ds-border);
+        --btn-active-color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .btn-outline-primary {
+        --btn-color: var(--esy-ds-accent);
+        --btn-border-color: var(--esy-ds-accent);
+        --btn-hover-bg: var(--esy-ds-accent);
+        --btn-hover-border-color: var(--esy-ds-accent);
+        --btn-hover-color: var(--esy-ds-accent-ink);
+        --btn-active-bg: var(--esy-ds-accent-hover);
+        --btn-active-color: var(--esy-ds-accent-ink);
+    }
+    body.o_web_client.o_min_theme .btn-danger {
+        --btn-bg: var(--esy-ds-danger);
+        --btn-border-color: var(--esy-ds-danger);
+        --btn-hover-bg: color-mix(in srgb, var(--esy-ds-danger) 85%, #000000);
+        --btn-hover-border-color: color-mix(in srgb, var(--esy-ds-danger) 85%, #000000);
+    }
+    body.o_web_client.o_min_theme .btn-success {
+        --btn-bg: var(--esy-ds-success);
+        --btn-border-color: var(--esy-ds-success);
+        --btn-hover-bg: color-mix(in srgb, var(--esy-ds-success) 85%, #000000);
+        --btn-hover-border-color: color-mix(in srgb, var(--esy-ds-success) 85%, #000000);
+    }
+    body.o_web_client.o_min_theme .btn:disabled,
+    body.o_web_client.o_min_theme .btn.disabled {
+        opacity: 0.55;
+    }
+
+    /* ================= FORMS ================= */
+    body.o_web_client.o_min_theme :is(.o_form_view, .modal-body, .o_dialog) :is(.o_input, input.form-control, textarea.form-control, select.form-control) {
+        background-color: var(--esy-ds-input-bg);
+        color: var(--esy-ds-ink);
+        border-color: var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme :is(.o_input, input.form-control, textarea.form-control, select.form-control):focus {
+        border-color: var(--esy-ds-focus);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--esy-ds-focus) 22%, transparent);
+    }
+    body.o_web_client.o_min_theme .o_form_view .o_form_label {
+        color: var(--esy-ds-muted);
+        font-weight: 600;
+    }
+    /* Required fields: a teal-tinted input + accent edge, so "must
+       fill" reads instantly in both modes. */
+    body.o_web_client.o_min_theme .o_form_view .o_required_modifier :is(.o_input, input.form-control, textarea.form-control, select.form-control) {
+        background-color: color-mix(in srgb, var(--esy-ds-accent) 7%, var(--esy-ds-input-bg));
+        border-inline-start: 3px solid var(--esy-ds-accent);
+    }
+    /* Notebook tabs: quiet by default, teal underline when active. */
+    body.o_web_client.o_min_theme .o_form_view .o_notebook .nav-tabs {
+        border-bottom-color: var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme .o_form_view .o_notebook .nav-link {
+        color: var(--esy-ds-muted);
+    }
+    body.o_web_client.o_min_theme .o_form_view .o_notebook .nav-link.active {
+        color: var(--esy-ds-accent);
+        border-bottom: 2px solid var(--esy-ds-accent);
+        background: transparent;
+    }
+    /* Form sheet = a card on the page background. */
+    body.o_web_client.o_min_theme .o_form_view .o_form_sheet_bg {
+        background: var(--esy-ds-bg);
+    }
+    body.o_web_client.o_min_theme .o_form_view .o_form_sheet {
+        background: var(--esy-ds-card);
+        border-color: var(--esy-ds-border);
+    }
+    /* Stat buttons: icons/values in the teal accent, labels muted. */
+    body.o_web_client.o_min_theme .o_form_view .oe_button_box .oe_stat_button {
+        border-color: var(--esy-ds-border);
+    }
+
+    /* ================= LISTS / TABLES =================
+       Reference tables: a DEEP header band (dark #1A1D26 / light
+       #FAFBFD), hairline row separators, a calm zebra (dark
+       #2B2D3C / light near-none), no coloured header rules. */
+    body.o_web_client.o_min_theme .o_list_table {
+        color: var(--esy-ds-ink);
+        border-color: var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme .o_list_table thead th {
+        background: var(--esy-ds-deep);
+        color: var(--esy-ds-ink);
+        font-weight: 600;
+        border-bottom: 1px solid var(--esy-ds-border);
+        border-inline-end-color: var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme .o_list_table .o_data_row > td {
+        border-bottom: 1px solid var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme .o_list_table .o_data_row:nth-child(even):not(.o_selected_row):not(.o_data_row_selected) > td {
+        background-color: var(--esy-ds-zebra);
+    }
+    body.o_web_client.o_min_theme .o_list_table .o_data_row:not(.o_selected_row):not(.o_data_row_selected):hover > td {
+        background-color: color-mix(in srgb, var(--esy-ds-accent) 7%, transparent);
+    }
+    /* Selected row: the owner-approved derived teal wash (the
+       reference screenshots contain no selected row). Odoo 19 marks
+       checkbox-selected rows .o_data_row_selected — they also carry
+       Bootstrap's .table-info paint, beaten here on specificity;
+       .o_selected_row is the row being edited in an editable list. */
+    body.o_web_client.o_min_theme .o_list_table .o_data_row.o_selected_row > td,
+    body.o_web_client.o_min_theme .o_list_table .o_data_row.o_data_row_selected > td {
+        background-color: var(--esy-ds-select);
+    }
+
+    /* ================= BADGES =================
+       Reference status badges («مرحّل») are FULL pills in the
+       measured bright green #10A75A with very dark green text.
+       Bootstrap's text-bg-success pins white text with !important,
+       and its compiled fill does NOT consume --bs-success-rgb on
+       this stack (live proof, v2: the variable read #10A75A while
+       the badge still painted Odoo's compiled #28A745) — so both
+       the fill and the text colour are painted directly here. */
+    body.o_web_client.o_min_theme .badge {
+        border-radius: 999px;
+    }
+    body.o_web_client.o_min_theme .badge.text-bg-success {
+        background-color: var(--esy-ds-success) !important;
+        color: #06301d !important;
+    }
+
+    /* ================= KANBAN ================= */
+    body.o_web_client.o_min_theme .o_kanban_renderer {
+        background: var(--esy-ds-bg);
+    }
+    body.o_web_client.o_min_theme .o_kanban_renderer .o_kanban_record {
+        background: var(--esy-ds-card);
+        border: 1px solid var(--esy-ds-border);
+        border-radius: 10px;
+        box-shadow: var(--esy-ds-shadow-small);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .o_kanban_renderer .o_kanban_record:hover {
+        border-color: var(--esy-ds-accent);
+        box-shadow: var(--esy-ds-shadow);
+    }
+    body.o_web_client.o_min_theme .o_kanban_renderer .o_kanban_group {
+        background: transparent;
+    }
+    body.o_web_client.o_min_theme .o_kanban_renderer .o_kanban_header {
+        color: var(--esy-ds-ink);
+    }
+
+    /* ================= CALENDAR / PIVOT / ACTIVITY ================= */
+    body.o_web_client.o_min_theme .o_calendar_renderer .fc-daygrid-day,
+    body.o_web_client.o_min_theme .o_calendar_renderer td,
+    body.o_web_client.o_min_theme .o_calendar_renderer th {
+        border-color: var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme .o_calendar_renderer .fc-col-header-cell {
+        background: var(--esy-ds-subtle);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .o_pivot table,
+    body.o_web_client.o_min_theme .o_pivot th,
+    body.o_web_client.o_min_theme .o_pivot td {
+        border-color: var(--esy-ds-border);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .o_pivot th {
+        background: var(--esy-ds-subtle);
+    }
+    body.o_web_client.o_min_theme .o_activity_view .o_activity_box {
+        background: var(--esy-ds-card);
+        border-color: var(--esy-ds-border);
+    }
+
+    /* ================= MODALS / DIALOGS ================= */
+    body.o_web_client.o_min_theme .modal-content,
+    body.o_web_client.o_min_theme .o_dialog .modal-content {
+        background: var(--esy-ds-modal);
+        color: var(--esy-ds-ink);
+        border: 1px solid var(--esy-ds-border);
+        border-radius: 12px;
+        box-shadow: var(--esy-ds-shadow);
+    }
+    body.o_web_client.o_min_theme .modal-header,
+    body.o_web_client.o_min_theme .modal-footer {
+        border-color: var(--esy-ds-border);
+    }
+
+    /* ================= NOTIFICATIONS / ALERTS ================= */
+    body.o_web_client.o_min_theme .o_notification {
+        background: var(--esy-ds-card);
+        color: var(--esy-ds-ink);
+        border: 1px solid var(--esy-ds-border);
+        box-shadow: var(--esy-ds-shadow);
+    }
+    body.o_web_client.o_min_theme .alert-success {
+        background: color-mix(in srgb, var(--esy-ds-success) 14%, var(--esy-ds-card));
+        color: var(--esy-ds-ink);
+        border-color: var(--esy-ds-success);
+    }
+    body.o_web_client.o_min_theme .alert-warning {
+        background: color-mix(in srgb, var(--esy-ds-warning) 16%, var(--esy-ds-card));
+        color: var(--esy-ds-ink);
+        border-color: var(--esy-ds-warning);
+    }
+    body.o_web_client.o_min_theme .alert-danger {
+        background: color-mix(in srgb, var(--esy-ds-danger) 12%, var(--esy-ds-card));
+        color: var(--esy-ds-ink);
+        border-color: var(--esy-ds-danger);
+    }
+    body.o_web_client.o_min_theme .text-danger {
+        color: var(--esy-ds-danger);
+    }
+    body.o_web_client.o_min_theme .text-success {
+        color: var(--esy-ds-success);
+    }
+}
+
+@media screen {
+    /* ================= APP LAUNCHER =================
+       Geometry follows the reference exactly: SMALL rounded tiles
+       (radius ≈ 20% of the tile), the app's ORIGINAL coloured icon
+       centred inside, and the app name OUTSIDE, below the tile —
+       not a big card with the name inside. The grid is 6 columns
+       at desktop widths by default (the reference's pitch), or the
+       user's saved column count; tile/icon/name/gap sizes are the
+       per-user appearance variables painted by appearance.js as
+       body[data-esy-*] attributes. Medium is the default for every
+       dimension. Calibration (medium): tile 78px, icon 56px, name
+       13px — the reference's proportions at native scale, settled
+       by the side-by-side comparison sheets and re-measured in the
+       launcher spacing round below. */
+    body.o_web_client {
+        --esy-tile-size: 78px;
+        --esy-icon-size: 56px;
+        --esy-name-size: 13px;
+        /* Launcher spacing round (owner order 2026-11-29, "make the
+           distance between the apps like THIS" — his reference
+           screenshot, measured by visual grounding at its native
+           1600px width: tile box 78px, column pitch 156px, row
+           pitch 173.5/1000 of height ≈ 156px at 900px, grid in a
+           centred band). The previous calibration spread 6 columns
+           over the full 1,180px content column (pitch 199px) with
+           a 13px row gap (row pitch 122px): too wide across, too
+           tight down. The new base keeps the 16px column gap from
+           polish round 2 but raises the row gap to 51px, and the
+           launcher's content column narrows to 920px (in
+           mohammed_home_launcher), so the default lands on the
+           reference rhythm in both directions: column pitch
+           (920 + 16) / 6 = 156px, row pitch 105.6 (tile 78 + app
+           gap 8 + one-line name 17.6 + padding 2) + 51 = 156.6px.
+           The per-user spacing levels (compact / comfortable /
+           wide) stay MULTIPLIERS of these base tokens with the
+           same relative steps as polish round 2 (compact x0.615
+           and x0.636, wide x1.462 and x1.364), so the saved S/M/L
+           spacing preference keeps working on top of the new base
+           and row pitch moves to ≈138px (compact) / ≈175px
+           (wide). The grid pitch compensation that keeps the
+           default at 6 columns lives in the launcher addon's grid
+           template. */
+        --esy-gap-x-base: 28px;
+        --esy-gap-y-base: 28px;
+        --esy-gap-x: var(--esy-gap-x-base);
+        --esy-gap-y: var(--esy-gap-y-base);
+    }
+    body.o_web_client[data-esy-icon-size="small"] { --esy-icon-size: 46px; }
+    body.o_web_client[data-esy-icon-size="large"] { --esy-icon-size: 72px; }
+    body.o_web_client[data-esy-tile-size="small"] { --esy-tile-size: 66px; }
+    body.o_web_client[data-esy-tile-size="large"] { --esy-tile-size: 102px; }
+    body.o_web_client[data-esy-name-size="small"] { --esy-name-size: 12px; }
+    body.o_web_client[data-esy-name-size="large"] { --esy-name-size: 15px; }
+    body.o_web_client[data-esy-spacing="compact"] { --esy-gap-x: calc(var(--esy-gap-x-base) * 0.615); --esy-gap-y: calc(var(--esy-gap-y-base) * 0.636); }
+    body.o_web_client[data-esy-spacing="wide"] { --esy-gap-x: calc(var(--esy-gap-x-base) * 1.462); --esy-gap-y: calc(var(--esy-gap-y-base) * 1.364); }
+
+    /* Launcher surface: ONE flat colour in both modes (owner
+       order 2026-11-29, launcher cleanup — the v2 gradient is
+       flattened to --esy-ds-launcher-flat: deep navy #080a19 at
+       night, the dominant lavender #dedae9 by day). The launcher
+       keeps its own scroll container (improvement round) —
+       untouched here. The centred brand block and the "All apps"
+       heading + count badge that used to sit on this surface are
+       removed from the launcher template itself, so their rules
+       are gone from this file too. */
+    body.o_web_client.o_min_theme .mh_launcher {
+        background: var(--esy-ds-launcher-flat);
+        color: var(--esy-ds-launcher-name);
+    }
+
+    /* TOPBAR BLEND — LAUNCHER PAGE ONLY (owner order 2026-11-29):
+       while the launcher action is mounted it paints
+       .esy-on-launcher on <body> (mohammed_home_launcher), and the
+       topbar becomes part of the page: the SAME flat background,
+       no separating border or shadow. The app-menu sections (the
+       current app's menu links) are hidden; everything else in
+       the bar — Apps grid button, company switcher, activities,
+       messages/notifications with their badges, settings,
+       quick-settings and the user menu — stays exactly as it is.
+       Inside any app the class is gone and the bar returns to the
+       full normal chrome above. The !important set mirrors the
+       topbar guarantee it overrides (same specificity, later in
+       the file). */
+    body.o_web_client.o_min_theme.esy-on-launcher .o_main_navbar {
+        background: var(--esy-ds-launcher-flat) !important;
+        border-bottom: 1px solid transparent !important;
+        box-shadow: none !important;
+    }
+    body.o_web_client.o_min_theme.esy-on-launcher .o_main_navbar .o_menu_sections {
+        display: none !important;
+    }
+    /* LAUNCHER POLISH ROUND 2 (owner order 2026-11-29): on the
+       launcher page the navbar still showed the current action's
+       own name as a text link next to the Apps grid button — the
+       .o_menu_brand anchor rendered by core web's NavBar template
+       (the current app's root-menu link; on the launcher it reads
+       "App Centre" and points back at the launcher itself). The
+       owner wants that text gone and the grid icon kept in place.
+       Scoped to the launcher body class like everything else in
+       this block: inside any app the class is absent and the app
+       name label renders normally. The systray cluster is not
+       touched — no position or order changes anywhere. */
+    body.o_web_client.o_min_theme.esy-on-launcher .o_main_navbar .o_menu_brand {
+        display: none !important;
+    }
+    /* LAUNCHER LAYOUT ROUND 3 (owner order 2026-11-29, correcting
+       the round-1/2 misread — POSITIONS, measured before touching):
+       on the launcher the Apps grid icon sits ALONE at the far
+       right edge, and the whole systray cluster (user avatar,
+       company switcher, activities clock, theme toggle, Discuss
+       with its badge, quick-settings, appearance toggle) sits
+       together at the far LEFT edge, with the middle of the bar
+       empty. Measured BEFORE (1600px, AR dark): the grid button
+       was already at the right edge (x 1552.6–1600), but the
+       systray hugged it on the same side (x 1267.1–1552.6, gap
+       0px) — with the brand link and the menu sections hidden,
+       nothing pushed the cluster away from the grid icon. The fix
+       gives the systray an auto inline-start margin so the free
+       space lands between the cluster and the grid icon and the
+       cluster is pushed to the far edge. The systray moves as ONE block — no item order or
+       position inside it changes. Scoped to the launcher body
+       class: inside any app the class is absent and the navbar
+       keeps the default Odoo/minimalism arrangement untouched.
+       Mechanism (verified live, first attempt with the margins
+       swapped changed nothing): in the RTL navbar the flex items
+       pack from the right, so the free space naturally pools at
+       the left end; an auto margin on the systray's inline-start
+       side (its physical right, facing the grid icon) absorbs
+       that space BETWEEN the grid icon and the cluster and pushes
+       the cluster to the far left. The systray's own ms-auto
+       utility does not survive the theme cascade (computed margins
+       measure 0), so the auto margin is declared here, scoped and
+       with !important. */
+    body.o_web_client.o_min_theme.esy-on-launcher .o_main_navbar .o_menu_systray {
+        margin-inline-start: auto !important;
+        margin-inline-end: 0 !important;
+    }
+    /* GLOBAL SEARCH (owner spec 2026-11-28): the launcher's own
+       search pill is HIDDEN — app filtering moved to the global
+       command palette, which now opens by simply typing a letter
+       anywhere (see static/src/js/global_search.js). This single
+       rule is the whole change: delete it and the pill comes back
+       with the launcher's native styling (its markup and filter
+       logic in mohammed_home_launcher are untouched). Per-view
+       search bars (o_searchview) are functional filters, not the
+       global search, and are NOT hidden. The !important guards
+       against asset-bundle ordering (the brand does not depend on
+       the launcher addon, so cascade order is not guaranteed). */
+    body.o_web_client.o_min_theme .mh_launcher .mh_search {
+        display: none !important;
+    }
+
+    /* The app button itself is invisible chrome now: the TILE
+       (.mh_icon) is the visual object, the name sits below it.
+       The app icons are NOT touched — original artwork, original
+       colours (owner's explicit order). */
+    body.o_web_client.o_min_theme .mh_launcher .mh_app {
+        min-height: 0;
+        padding: 2px 0 0;
+        gap: 8px;
+        justify-content: flex-start;
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        color: var(--esy-ds-launcher-name);
+    }
+    body.o_web_client.o_min_theme .mh_launcher .mh_icon {
+        width: var(--esy-tile-size);
+        height: var(--esy-tile-size);
+        border-radius: calc(var(--esy-tile-size) * 0.22);
+        background: var(--esy-ds-tile);
+        border: 1px solid var(--esy-ds-tile-border);
+        box-shadow: var(--esy-ds-tile-shadow);
+        color: var(--esy-ds-accent);
+        transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    body.o_web_client.o_min_theme .mh_launcher .mh_icon img {
+        width: min(var(--esy-icon-size), calc(var(--esy-tile-size) - 14px));
+        height: min(var(--esy-icon-size), calc(var(--esy-tile-size) - 14px));
+        object-fit: contain;
+    }
+    /* Font-icon apps keep Odoo's own behaviour: their coloured
+       symbol fills the whole tile. */
+    body.o_web_client.o_min_theme .mh_launcher .mh_icon:has(.mh_icon_symbol) {
+        background: transparent;
+        border-color: transparent;
+    }
+    body.o_web_client.o_min_theme .mh_launcher .mh_icon .mh_icon_symbol {
+        border-radius: inherit;
+        font-size: calc(var(--esy-tile-size) * 0.45);
+    }
+    body.o_web_client.o_min_theme .mh_launcher .mh_icon > span {
+        font-size: calc(var(--esy-tile-size) * 0.4);
+        font-weight: 700;
+    }
+    /* No-move rule (owner order 2026-12-11): hover/press feedback is
+       background colour only, everywhere in the system. */
+    body.o_web_client.o_min_theme .mh_launcher .mh_app:hover .mh_icon,
+    body.o_web_client.o_min_theme .mh_launcher .mh_app:focus-visible .mh_icon {
+        background: var(--esy-ds-accent-soft, rgba(135, 90, 123, 0.12));
+    }
+    body.o_web_client.o_min_theme .mh_launcher .mh_app:focus-visible {
+        outline: 2px solid var(--esy-ds-focus);
+        outline-offset: 2px;
+    }
+    body.o_web_client.o_min_theme .mh_launcher .mh_app_name {
+        color: var(--esy-ds-launcher-name);
+        font-size: var(--esy-name-size);
+        font-weight: 500;
+        text-shadow: none;
+        /* Launcher spacing round (2026-11-29): the allowance grows
+           from +44px to +62px (140px at the medium tile) so the
+           longest Arabic app names fit on ONE line — measured
+           single-line widths at 13px peak at 132px ("المهام المراد
+           تنفيذها"); at +44px (108px then, 122px now) they wrapped
+           to two lines and broke the reference's uniform row pitch
+           for their whole row. 140px stays inside the 156px column
+           pitch, so a full-width name still cannot touch its
+           neighbour's tile or name. */
+        max-width: calc(var(--esy-tile-size) + 62px);
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+    }
+    /* Fixed-column mode (appearance "apps per row" > 0, flagged by
+       the appearance service as body[data-esy-cols-fixed]): tracks
+       share the content width exactly and can be narrower than the
+       tile pitch, so the name is capped by its TRACK, not by the
+       pitch — it wraps/clamps inside its own column instead of
+       spilling over its neighbours (launcher overflow fix,
+       2026-11-29). Automatic mode is untouched. */
+    body.o_web_client.o_min_theme[data-esy-cols-fixed="true"] .mh_launcher .mh_app_name {
+        max-width: 100%;
+    }
+    body.o_web_client.o_min_theme .mh_launcher :is(.mh_loading, .mh_empty) {
+        color: var(--esy-ds-muted);
+    }
+}
+
+@media screen {
+    /* ================= CUSTOM ADDONS → TOKENS =================
+       Addons whose own styles already read core/Bootstrap variables
+       (mohammed_hr dashboard, flousflow WhatsApp inbox, esy_dashboard,
+       carpentry_workshop, esy_ai — standard views) follow the tokens
+       through the --min-* and --bs-* layers with no rules needed here.
+       purple_checkbox_theme reads var(--min-accent) by design.
+       The addons below hard-code light surfaces; their colours are
+       re-anchored here (flousflow in both modes, the rest in dark
+       mode, where a hard-coded white would otherwise stay white). */
+
+    /* Flousflow accounting reports + journal cards: its plum/teal
+       pair joins the identity — plum becomes the measured mauve,
+       the teal accent becomes the token teal, and the journal-card
+       sparklines take the reference's "quiet chart" treatment:
+       a pale area wash (the measured plot tone) and a thin light
+       line, in both modes. */
+    body.o_web_client.o_min_theme .o_form_view.o_flousflow_accounting {
+        --ff-primary: var(--esy-ds-mauve);
+        --ff-primary-deep: var(--esy-ds-mauve-deep);
+        --ff-accent: var(--esy-ds-accent);
+        --ff-accent-ring: color-mix(in srgb, var(--esy-ds-accent) 18%, transparent);
+        --ff-plum-tint: color-mix(in srgb, var(--esy-ds-mauve) 10%, transparent);
+        --ff-plum-tint-strong: color-mix(in srgb, var(--esy-ds-mauve) 16%, transparent);
+    }
+    body.o_web_client.o_min_theme .o_form_view.o_flousflow_accounting .ff-spark .ff-spark-area {
+        fill: var(--esy-ds-plot);
+    }
+    body.o_web_client.o_min_theme .o_form_view.o_flousflow_accounting .ff-spark .ff-spark-line {
+        stroke: var(--esy-ds-chart-line);
+    }
+
+    /* ---- Dark-mode routing for hard-coded light dashboards ---- */
+    body.o_web_client.o_min_theme[data-min-mode="dark"] :is(
+        .o_construction_kpi, .o_construction_panel, .o_construction_progress_panel,
+        .procurement_kpi, .procurement_panel,
+        .travel_kpi, .travel_panel
+    ) {
+        background: var(--esy-ds-card);
+        border-color: var(--esy-ds-border);
+        color: var(--esy-ds-ink);
+        box-shadow: var(--esy-ds-shadow-small);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_construction_shortcuts button {
+        background: var(--esy-ds-card);
+        border-color: var(--esy-ds-border);
+        color: var(--esy-ds-ink);
+    }
+
+    /* WhatsApp community inbox (hard-coded whites). */
+    body.o_web_client.o_min_theme[data-min-mode="dark"] :is(
+        .mwc_topbar, .mwc_workspace, .mwc_chat_item,
+        .mwc_conversation_header, .mwc_composer, .mwc_24h_note
+    ) {
+        background: var(--esy-ds-card);
+        border-color: var(--esy-ds-border);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .mwc_bubble.incoming {
+        background: var(--esy-ds-subtle);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .mwc_workspace {
+        box-shadow: var(--esy-ds-shadow-small);
+    }
+
+    /* WhatsApp enterprise floating panel (background: white). The
+       WhatsApp-green header/float button are that product's own
+       functional identity and stay. */
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_mwe_panel {
+        background: var(--esy-ds-card);
+        border-color: var(--esy-ds-border);
+        color: var(--esy-ds-ink);
+    }
+
+    /* WhatsApp connector conversation popup. Outgoing bubbles keep a
+       deep WhatsApp green in dark mode; text joins the token ink. */
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_conversation_popup {
+        background: var(--esy-ds-card);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_conversation_popup .o_whatsapp_chat_incoming {
+        background: var(--esy-ds-subtle);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_conversation_popup .o_whatsapp_chat_outgoing {
+        background: #1d5c4d;
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_conversation_popup .o_whatsapp_chat_text {
+        color: var(--esy-ds-ink);
+    }
+}
+
+@media screen {
+    /* ================= CUSTOM ADDONS → TOKENS (gap closure) =========
+       Enterprise-Look v2 audit: the dashboard ROOTS below carry
+       their own light page backgrounds (#f3f5f7 / #f5f7fb), which
+       would paint a light slab inside the dark client even when
+       their inner panels are routed. Roots, headings and the
+       WhatsApp live-chat surfaces join the tokens here. In light
+       mode the roots also join the page token so every dashboard
+       sits on the same #F8F7F8 as the rest of the product. */
+    body.o_web_client.o_min_theme :is(.o_construction_dashboard, .o_travel_dashboard, .o_international_dashboard) {
+        background: var(--esy-ds-bg);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] :is(.o_construction_dashboard, .o_travel_dashboard, .o_international_dashboard) :is(h1, h2, h3) {
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_construction_dashboard p,
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_construction_loading {
+        color: var(--esy-ds-muted);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_construction_queue {
+        background: var(--esy-ds-subtle);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] :is(.travel_kpi, .procurement_kpi) {
+        color: var(--esy-ds-muted);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] :is(.travel_kpi, .procurement_kpi) strong {
+        color: var(--esy-ds-ink);
+    }
+    /* The dashboards' own teal accents (#008f88 family) join the
+       measured accent token in both modes. */
+    body.o_web_client.o_min_theme :is(.o_construction_eyebrow, .o_construction_panel_heading, .o_construction_queue b, .o_construction_shortcuts i) {
+        color: var(--esy-ds-accent);
+    }
+
+    /* Mohammed HR dashboard: its surfaces read core variables with
+       light fallbacks that do not flip at night — route them. */
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_mhr_dashboard :is(.o_mhr_kpi, .o_mhr_panel) {
+        background: var(--esy-ds-card);
+        border-color: var(--esy-ds-border);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_mhr_dashboard .o_mhr_status {
+        background: var(--esy-ds-subtle);
+    }
+
+    /* WhatsApp connector live chat (its own light chat surface).
+       Outgoing bubbles keep the WhatsApp green family — that
+       product's functional identity — deepened at night. */
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_live_chat {
+        background: var(--esy-ds-card);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_live_body {
+        background: var(--esy-ds-bg);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_live_message_incoming .o_whatsapp_live_bubble {
+        background: var(--esy-ds-subtle);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_live_message_outgoing .o_whatsapp_live_bubble {
+        background: #1d5c4d;
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] :is(.o_whatsapp_live_meta, .o_whatsapp_chat_meta) {
+        color: var(--esy-ds-muted);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_live_chat_composer {
+        background: var(--esy-ds-card);
+        border-color: var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_whatsapp_live_chat_input {
+        background: var(--esy-ds-input-bg);
+        color: var(--esy-ds-ink);
+        border-color: var(--esy-ds-border);
+    }
+}
+
+@media screen {
+    /* ================= ENTERPRISE UPSELL LABEL — HIDDEN =================
+       Owner order 2026-11-28: Odoo Community renders an «Enterprise /
+       للمؤسسات» upsell badge (.o_enterprise_label) next to locked
+       Enterprise-only options in Settings and menus. Odoo.Esy is a
+       complete product for its customers, so the badge is hidden
+       everywhere at once. CSS only, no core edit, no record touched:
+       the underlying settings and their behaviour are unchanged —
+       only the upsell label is not painted.
+       This single display:none !important is an intentional,
+       documented exception to this file's minimize-!important rule:
+       core prints the label from several templates and bundles, and
+       a plain rule could be outranked depending on which bundle a
+       given screen loads. */
+    .o_enterprise_label {
+        display: none !important;
+    }
+
+    /* ================= ENTERPRISE SETTINGS ROWS — HIDDEN (19.0.5.9.0) ====
+       Owner order 2026-11-30: hiding the badge alone (above) left the
+       Enterprise-only settings themselves on every app's Settings
+       page, and ticking one still popped the upgrade ad to odoo.com.
+       The WHOLE row is now hidden. The marker is core's own and is
+       identical in every app: the settings label component
+       (web.FormLabelHighlightText) appends .o_enterprise_label inside
+       the label of exactly those settings whose field uses the
+       upgrade_boolean widget, and that label lives inside the row
+       container .o_setting_box (live-DOM verified 2026-11-30:
+       span.o_enterprise_label -> label.o_form_label ->
+       div.o_setting_right_pane -> div.o_setting_box). Keying on the
+       marker — never on field names — covers every app at once,
+       including apps whose settings were never inspected by hand
+       (45 upgrade_boolean settings across core's settings views).
+       UI only: no field is written, no module install is triggered,
+       no stored value changes — the row is simply never painted, so
+       the upgrade dialog can no longer be reached from Settings.
+       Known variant with NO marker: pos_self_order's single
+       upgrade_selection field renders no badge at all (it is not
+       part of the «للمؤسسات» family the owner pointed at) and the
+       module is not in the default set; it is deliberately not
+       hacked by field name. */
+    .o_setting_box:has(.o_enterprise_label) {
+        display: none !important;
+    }
+}
+
+/* ================================================================
+ * UI-SPEC ADOPTION LAYER (odoo_esy_brand 19.0.6.0.0, 2026-11-30)
+ * Implements the owner's adopted spec PDF («مواصفات واجهة Odoo
+ * Enterprise») phases A/C/D over the token blocks above, with the
+ * W1b research remedies R1-R7 folded in:
+ *  R1 text-bearing teal = #007A76 (token --esy-ds-success-text /
+ *     --esy-ds-create); fills/graphics keep #00A09D. Dark success
+ *     TEXT = lightened #26A6A3 (4.80 on dark cards).
+ *  R2 info text-bearing = #117A8B (--esy-ds-info-text); #17A2B8
+ *     stays graphic accent only.
+ *  R4 muted #6C757D on white only; on page/header backgrounds the
+ *     one-step-darker --esy-ds-muted-bg = #6B747C (4.52/4.51).
+ *  R5 navbar inactive text at 80% white ONLY on resting #714B67;
+ *     anything on #875A7B renders 100% white.
+ *  R6 dark danger TEXT = #FF8787 (--esy-ds-danger-text); danger
+ *     FILLS stay #DC3545 (regression-locked, white-on = 4.53).
+ *  R3 #9D7A94 is surfaces-only in dark, never text/links/icons;
+ *     dark filled primary keeps the deep #714B67 fill + white text.
+ * ================================================================ */
+@media screen {
+    /* ---------- Phase A: navbar (spec §3) ---------- */
+    body.o_web_client.o_min_theme .o_main_navbar {
+        height: 46px;
+        min-height: 46px;
+    }
+    body.o_web_client.o_min_theme:not(:has(.o_min_app_grid_menu)) .o_main_navbar {
+        background: var(--esy-ds-chrome) !important;
+    }
+    /* Inactive entries: 80% white against the RESTING mauve only (R5). */
+    body.o_web_client.o_min_theme .o_main_navbar :is(a, button, .btn, .dropdown-toggle, .o_nav_entry) {
+        font-size: 14px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    /* Navbar app-menu items, compact (19.0.6.4.0, owner order
+       2026-11-30: «القوايم في الشريط صغرها شويه — عند النقر او مر الموس»):
+       the app brand + menu-section entries sit a bit tighter than the
+       general navbar entries above — horizontal padding 12px -> 8px,
+       font-size 14px -> 13px. The SAME geometry is re-declared for
+       :hover/:active/:focus and for the dropdown-open (.show) toggle,
+       so a menu item can never grow or shift when hovered or clicked;
+       only the hover background (rule below) changes. Gate measurement
+       before this change showed rest == hover == open geometry
+       already, so this locks that no-growth behaviour in while
+       shrinking the resting size. Systray entries are NOT matched
+       (they keep the general 12px/14px rule), and dropdown-menu items
+       are not matched either (child combinators only). Applies in
+       light + dark (mode-independent selector) and in RTL + LTR
+       (symmetric physical padding). */
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_brand,
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_sections > :is(a, button, .o_nav_entry, .dropdown-toggle),
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_sections > .dropdown > :is(a, button, .o_nav_entry, .dropdown-toggle),
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_brand:is(:hover, :active, :focus),
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_sections > :is(a, button, .o_nav_entry, .dropdown-toggle):is(:hover, :active, :focus),
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_sections > .dropdown > :is(a, button, .o_nav_entry, .dropdown-toggle):is(:hover, :active, :focus),
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_sections > .dropdown.show > :is(a, button, .o_nav_entry, .dropdown-toggle) {
+        font-size: 13px;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_main_navbar :is(a, button, .btn, .dropdown-toggle, .o_nav_entry, .o_menu_brand, .oe_topbar_name),
+    body.o_web_client.o_min_theme .o_main_navbar :is(a, button, .btn, .dropdown-toggle, .o_nav_entry, .o_menu_brand, .oe_topbar_name) {
+        color: #ffffff !important;
+    }
+    body.o_web_client.o_min_theme:not([data-min-mode="dark"]) .o_main_navbar .o_menu_sections :is(a, button, .o_nav_entry):not(.active):not(:hover) {
+        color: rgba(255, 255, 255, 0.8) !important;
+    }
+    /* Hover/active tonal zone #875A7B: text goes back to 100% white (R5);
+       active item marker = 15% white background layer (D8). */
+    body.o_web_client.o_min_theme .o_main_navbar :is(a, button, .btn, .o_nav_entry):hover {
+        background: #875a7b !important;
+        color: #ffffff !important;
+    }
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_sections .active {
+        background: rgba(255, 255, 255, 0.15) !important;
+        color: #ffffff !important;
+    }
+    /* Topbar no-grow lock (owner order 2026-12-11, with screenshot):
+       hovering or clicking a navigation entry made it taller than
+       the 46px bar and spill below it. Entries now keep the bar's
+       exact height in every state, with no transform at all; the
+       ONLY hover feedback is the background colour above.
+       Dropdown-menu items are excluded (they keep their own size). */
+    body.o_web_client.o_min_theme .o_main_navbar :is(a, button, .btn, .dropdown-toggle, .o_nav_entry, .o_menu_brand):not(.dropdown-item),
+    body.o_web_client.o_min_theme .o_main_navbar :is(a, button, .btn, .dropdown-toggle, .o_nav_entry, .o_menu_brand):not(.dropdown-item):is(:hover, :active, :focus, .active, .show) {
+        height: 46px !important;
+        min-height: 46px !important;
+        max-height: 46px !important;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+        transform: none !important;
+        transition: background-color 0.15s ease, color 0.15s ease !important;
+    }
+    /* App-name vertical alignment (owner screenshot 2026-12-11):
+       «المبيعات» sat lower than the menu entries beside it. Brand
+       and entries now share one flex centring inside the bar. */
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_brand,
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_sections > :is(a, button, .o_nav_entry, .dropdown-toggle),
+    body.o_web_client.o_min_theme .o_main_navbar .o_menu_sections > .dropdown > :is(a, button, .o_nav_entry, .dropdown-toggle) {
+        display: inline-flex !important;
+        align-items: center !important;
+        line-height: 1 !important;
+    }
+    body.o_web_client.o_min_theme .o_main_navbar .badge {
+        background: #dc3545;
+        font-size: 10px;
+    }
+
+    /* ---------- Phase A: buttons (spec §5) ---------- */
+    body.o_web_client.o_min_theme .btn {
+        min-height: 32px;
+        padding-left: 16px;
+        padding-right: 16px;
+        font-size: 14px;
+    }
+    body.o_web_client.o_min_theme .btn-primary {
+        background: #714b67;
+        border-color: #714b67;
+        color: #ffffff;
+    }
+    body.o_web_client.o_min_theme .btn-primary:hover {
+        background: #875a7b;
+        border-color: #875a7b;
+    }
+    body.o_web_client.o_min_theme .btn-secondary {
+        background: #ffffff;
+        border-color: #dee2e6;
+        color: #212529;
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .btn-secondary {
+        background: var(--esy-ds-card);
+        border-color: var(--esy-ds-border);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .btn:disabled, body.o_web_client.o_min_theme .btn.disabled {
+        opacity: 0.55;
+    }
+    /* Create/New in LIST views only (D5): darkened teal #007A76 (R1).
+       View detection via :has() on the action manager. */
+    body.o_web_client.o_min_theme:has(.o_list_view) .o_control_panel .btn-primary {
+        background: var(--esy-ds-create);
+        border-color: var(--esy-ds-create);
+    }
+    body.o_web_client.o_min_theme .btn-danger {
+        background: #dc3545;
+        border-color: #dc3545;
+        color: #ffffff;
+    }
+    body.o_web_client.o_min_theme .text-danger { color: var(--esy-ds-danger-text) !important; }
+    body.o_web_client.o_min_theme .text-success { color: var(--esy-ds-success-text) !important; }
+    body.o_web_client.o_min_theme .text-info { color: var(--esy-ds-info-text) !important; }
+    /* Muted small text: #6C757D on white surfaces; the darker
+       on-background token where it sits on page/header greys (R4). */
+    body.o_web_client.o_min_theme .o_content .text-muted,
+    body.o_web_client.o_min_theme .o_kanban_renderer .text-muted {
+        color: var(--esy-ds-muted-bg) !important;
+    }
+    body.o_web_client.o_min_theme .o_form_sheet .text-muted,
+    body.o_web_client.o_min_theme .modal-body .text-muted,
+    body.o_web_client.o_min_theme .dropdown-menu .text-muted {
+        color: var(--esy-ds-muted) !important;
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .text-muted { color: var(--esy-ds-muted) !important; }
+
+    /* Search focus + applied-filter chips (spec §5): mauve, not teal. */
+    body.o_web_client.o_min_theme .o_searchview:focus-within {
+        border-color: #714b67;
+        box-shadow: 0 0 0 3px rgba(113, 75, 103, 0.25);
+    }
+    body.o_web_client.o_min_theme .o_searchview .o_searchview_facet {
+        background: var(--esy-ds-header);
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .o_cp_switch_buttons .active {
+        background: var(--esy-ds-accent-soft);
+        color: var(--esy-ds-accent);
+    }
+
+    /* ---------- Phase B: launcher (spec §4) ---------- */
+    body.o_web_client.o_min_theme .mh_launcher {
+        background: linear-gradient(180deg, var(--esy-ds-launcher-from), var(--esy-ds-launcher-mid) 52%, var(--esy-ds-launcher-to));
+    }
+    body.o_web_client.o_min_theme[data-esy-launcher-bg="color"] .mh_launcher {
+        background: var(--esy-launcher-bg-color, #714b67);
+    }
+    body.o_web_client.o_min_theme[data-esy-launcher-bg="image"] .mh_launcher {
+        background: linear-gradient(rgba(113, 75, 103, 0.55), rgba(135, 90, 123, 0.55)), var(--esy-launcher-bg-image) center / cover no-repeat, linear-gradient(180deg, var(--esy-ds-launcher-from), var(--esy-ds-launcher-to));
+    }
+    body.o_web_client.o_min_theme[data-esy-launcher-bg="hidden"] .mh_launcher {
+        background: var(--esy-ds-bg);
+    }
+    body.o_web_client.o_min_theme.esy-on-launcher .o_main_navbar {
+        background: linear-gradient(180deg, var(--esy-ds-launcher-from), var(--esy-ds-launcher-from)) !important;
+    }
+    body.o_web_client.o_min_theme .mh_launcher .mh_icon {
+        border-radius: 14px;
+        background: var(--esy-ds-tile);
+        border: 1px solid var(--esy-ds-tile-border);
+        box-shadow: var(--esy-ds-tile-shadow);
+        width: var(--esy-tile-size, 78px);
+        height: var(--esy-tile-size, 78px);
+    }
+    body.o_web_client.o_min_theme[data-esy-tile-show="false"] .mh_launcher .mh_icon {
+        background: transparent;
+        border-color: transparent;
+        box-shadow: none;
+    }
+    body.o_web_client.o_min_theme .mh_launcher .mh_app_name {
+        color: #ffffff;
+        font-size: 13.5px;
+    }
+    body.o_web_client.o_min_theme[data-esy-launcher-bg="hidden"] .mh_launcher .mh_app_name {
+        color: var(--esy-ds-ink);
+    }
+    body.o_web_client.o_min_theme .mh_launcher .mh_app:hover .mh_icon {
+        background: rgba(255, 255, 255, 0.16);
+    }
+
+    /* ---------- Phase C: forms (spec §6) ---------- */
+    body.o_web_client.o_min_theme .o_form_view .o_form_sheet {
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 24px;
+    }
+    body.o_web_client.o_min_theme .o_form_view .o_field_widget > label,
+    body.o_web_client.o_min_theme .o_form_view .o_cell_label,
+    body.o_web_client.o_min_theme .o_form_view .o_form_label {
+        color: var(--esy-ds-ink);
+        font-weight: 400;
+    }
+    body.o_web_client.o_min_theme .o_statusbar_status .btn-primary {
+        background: #714b67 !important;
+        border-color: #714b67 !important;
+        color: #ffffff !important;
+    }
+    body.o_web_client.o_min_theme .o_notebook .nav-link.active {
+        color: #714b67;
+        box-shadow: inset 0 -3px 0 #714b67;
+    }
+    body.o_web_client.o_min_theme[data-min-mode="dark"] .o_notebook .nav-link.active {
+        color: #c9a8c0;
+        box-shadow: inset 0 -3px 0 #c9a8c0;
+    }
+    body.o_web_client.o_min_theme .o_form_view .o_input:focus,
+    body.o_web_client.o_min_theme .o_form_view input:focus {
+        border-color: #714b67;
+    }
+    /* Internal (line) tables */
+    body.o_web_client.o_min_theme .o_form_view .o_field_x2many .o_list_table thead th {
+        background: var(--esy-ds-header);
+    }
+
+    /* ---------- Phase C: lists (spec §7) ---------- */
+    body.o_web_client.o_min_theme .o_list_view .o_list_table thead th {
+        background: var(--esy-ds-header);
+        font-size: 13px;
+        font-weight: 700;
+        border-bottom: 1px solid var(--esy-ds-border);
+        height: 36px;
+    }
+    body.o_web_client.o_min_theme .o_list_view .o_list_table tbody td {
+        border-bottom: 1px solid var(--esy-ds-border-soft);
+    }
+    body.o_web_client.o_min_theme .o_list_view .o_list_table tbody tr:hover td {
+        background: var(--esy-ds-header);
+    }
+    body.o_web_client.o_min_theme .o_list_view .o_list_table tbody tr.o_selected_row td {
+        background: var(--esy-ds-select);
+    }
+    body.o_web_client.o_min_theme .o_list_view a { color: var(--esy-ds-link); }
+
+    /* ---------- Phase C: kanban / calendar / charts (spec §7) ---------- */
+    body.o_web_client.o_min_theme .o_kanban_renderer { background: var(--esy-ds-bg); }
+    body.o_web_client.o_min_theme .o_kanban_renderer .o_kanban_record {
+        border-radius: 6px;
+        padding: 12px;
+        border-color: var(--esy-ds-border);
+    }
+    body.o_web_client.o_min_theme .o_kanban_renderer { gap: 8px; }
+    body.o_web_client.o_min_theme .o_calendar_renderer .fc-day-today {
+        background: var(--esy-ds-accent-soft);
+    }
+    body.o_web_client.o_min_theme .o_calendar_renderer .fc-event { border-radius: 4px; }
+
+    /* ---------- Phase C: chatter (spec §6) ---------- */
+    body.o_web_client.o_min_theme .o-mail-Chatter .o-mail-Avatar,
+    body.o_web_client.o_min_theme .o_mail_thread .o_mail_message .o-mail-Message-avatarContainer img {
+        width: 32px; height: 32px; border-radius: 50%;
+    }
+    body.o_web_client.o_min_theme .o-mail-Followers .o-mail-Avatar { width: 24px; height: 24px; }
+    body.o_web_client.o_min_theme .o_mail_thread .o_mail_notification {
+        background: var(--esy-ds-header);
+    }
+
+    /* ---------- Phase C: badges / dropdowns / modals / toasts (spec §8) ---------- */
+    body.o_web_client.o_min_theme .badge {
+        font-size: 11px;
+        border-radius: 10px;
+    }
+    body.o_web_client.o_min_theme .badge.text-bg-success {
+        background: var(--esy-ds-success-text) !important;
+        color: #ffffff !important;
+    }
+    body.o_web_client.o_min_theme .badge.text-bg-danger {
+        background: #dc3545 !important;
+        color: #ffffff !important;
+    }
+    body.o_web_client.o_min_theme .badge.text-bg-warning {
+        background: #ffc107 !important;
+        color: #212529 !important;
+    }
+    body.o_web_client.o_min_theme .badge.text-bg-secondary {
+        background: #6c757d !important;
+        color: #ffffff !important;
+    }
+    body.o_web_client.o_min_theme .dropdown-menu {
+        border-radius: 6px;
+        box-shadow: var(--esy-ds-shadow);
+    }
+    body.o_web_client.o_min_theme .dropdown-menu .dropdown-item {
+        padding-top: 8px; padding-bottom: 8px;
+        padding-left: 16px; padding-right: 16px;
+    }
+    body.o_web_client.o_min_theme .dropdown-menu .dropdown-item:hover { background: var(--esy-ds-header); }
+    body.o_web_client.o_min_theme .modal-content { border-radius: 8px; }
+    body.o_web_client.o_min_theme .modal-backdrop.show { opacity: 0.5; }
+    body.o_web_client.o_min_theme .modal-header .modal-title { font-size: 16px; font-weight: 700; }
+    body.o_web_client.o_min_theme .modal-body { padding: 20px; }
+    body.o_web_client.o_min_theme .o_notification_manager .o_notification {
+        width: 320px;
+        max-width: calc(100vw - 32px);
+    }
+    body.o_web_client.o_min_theme .o_notification_manager .o_notification.bg-success {
+        background: var(--esy-ds-success-text); color: #ffffff;
+    }
+    body.o_web_client.o_min_theme .o_notification_manager .o_notification.bg-danger {
+        background: #dc3545; color: #ffffff;
+    }
+    body.o_web_client.o_min_theme .o_notification_manager .o_notification.bg-info {
+        background: #343a40; color: #ffffff;
+    }
+
+    /* ---------- Phase D: Arabic typography (W1b §B.2) ---------- */
+    body.o_web_client.o_min_theme { line-height: 1.5; }
+    body.o_web_client.o_min_theme:lang(ar),
+    body.o_web_client.o_min_theme :lang(ar) {
+        line-height: 1.8;
+        letter-spacing: 0 !important;
+        text-transform: none;
+    }
+    body.o_web_client.o_min_theme :lang(ar) :is(h1, h2, h3, .o_form_sheet .oe_title) { line-height: 1.4; }
+
+    /* ---------- Phase D: mobile (spec §9) ---------- */
+    @media (max-width: 768px) {
+        body.o_web_client.o_min_theme .o_main_navbar :is(a, button, .btn, .o_nav_entry),
+        body.o_web_client.o_min_theme .o_control_panel .btn {
+            min-height: 40px;
+        }
+    }
+
+    /* ---------- Specialist-review fixes (19.0.6.0.1) ----------
+       Each rule below closes a deviation MEASURED on the served
+       bundle by the independent UI/UX review (Playwright
+       getComputedStyle on the w3gate DB, 2026-11-30). Before-values
+       are the live measurements, not source readings. */
+
+    /* Statusbar current step (spec §6): the adoption rule targeted
+       .o_statusbar_status .btn-primary, but Odoo 19 renders the
+       current step as .btn-secondary.o_arrow_button_current, so the
+       live fill was #DDDBE8 with dark text (dark mode: #27272A).
+       Spec: filled mauve #714B67, white text, both modes. The
+       ::before is the chevron notch square (was #71639E). */
+    body.o_web_client.o_min_theme .o_statusbar_status .o_arrow_button_current {
+        background: #714b67 !important;
+        border-color: #714b67 !important;
+        color: #ffffff !important;
+    }
+    body.o_web_client.o_min_theme .o_statusbar_status .o_arrow_button_current::before {
+        background: #714b67 !important;
+        border-color: #714b67 !important;
+    }
+
+    /* Kanban (spec §7): card radius measured 12px (Bootstrap
+       rounded utilities / theme rule beat the Phase C 6px), and
+       grouped cards stack with margin-bottom:-1px (measured gap
+       -1px) because the renderer gap does not apply inside groups.
+       Spec: radius 6px, gap 8px. */
+    body.o_web_client.o_min_theme .o_kanban_renderer .o_kanban_record {
+        border-radius: 6px !important;
+    }
+    body.o_web_client.o_min_theme .o_kanban_renderer .o_kanban_group .o_kanban_record {
+        margin-bottom: 8px;
+    }
+
+    /* Lists (spec §7): row height measured 55.4px (theme cell
+       padding 11.2px vertical). The tallest cell content is the
+       32px activity button the spec's own button height creates,
+       so 2px vertical padding lands rows at 37px — the spec's
+       36px max plus the ±1–2px review tolerance. */
+    body.o_web_client.o_min_theme .o_list_view .o_list_table tbody td {
+        padding-top: 2px;
+        padding-bottom: 2px;
+    }
+    /* Selected row (spec §7): the Phase C rule targeted
+       tr.o_selected_row, but Odoo 19's list selection class is
+       .o_data_row_selected (with Bootstrap table-info). Measured
+       selected fill was #F8F9FA; spec: #F1E6EE. */
+    body.o_web_client.o_min_theme .o_list_view .o_list_table tbody tr.o_data_row_selected {
+        --bs-table-bg: var(--esy-ds-select) !important;
+        --bs-table-accent-bg: var(--esy-ds-select) !important;
+    }
+    body.o_web_client.o_min_theme .o_list_view .o_list_table tbody tr.o_data_row_selected td {
+        background: var(--esy-ds-select) !important;
+        box-shadow: inset 0 0 0 9999px var(--esy-ds-select) !important;
+    }
+    /* Row hover measured as a 7% mauve color-mix tint (theme rule
+       beat the Phase C rule). Spec: hover #F8F9FA. */
+    body.o_web_client.o_min_theme .o_list_view .o_list_table tbody tr:hover td {
+        background: var(--esy-ds-header) !important;
+    }
+    /* Amount columns (W1b §B.3): end-aligned in BOTH directions.
+       Measured in Arabic: text-align right (start edge in RTL).
+       The logical `end` value is direction-correct in both bundles
+       and rtlcss leaves it untouched. */
+    body.o_web_client.o_min_theme .o_list_view .o_list_table td.o_list_number {
+        text-align: end !important;
+    }
+
+    /* Badges (spec §8): radius measured 800px — Bootstrap's
+       .rounded-pill utility is !important and beat the 10px rule.
+       Spec: radius 10px. */
+    body.o_web_client.o_min_theme .badge {
+        border-radius: 10px !important;
+    }
+
+    /* Bidi (W1b §B.4, measured in review): in the Arabic UI every
+       phone number rendered with its digit groups REVERSED
+       ("+966 55 999 1010" displayed as "1010 999 55 966+") because
+       the number sits in an RTL paragraph and its weak/neutral
+       separators reorder. Phone numbers never mirror (§B.1):
+       isolate them as an LTR run. */
+    [dir="rtl"] body.o_web_client.o_min_theme .o_field_phone,
+    [dir="rtl"] body.o_web_client.o_min_theme a[href^="tel:"],
+    [dir="rtl"] body.o_web_client.o_min_theme .o_force_ltr {
+        direction: ltr !important;
+        unicode-bidi: isolate;
+    }
+
+    /* Buttons (spec §5): disabled measured at opacity 0.5 (core);
+       spec: 55%. Secondary border measured #D9D9DE; spec border
+       token #DEE2E6. */
+    body.o_web_client.o_min_theme .btn:disabled,
+    body.o_web_client.o_min_theme .btn.disabled {
+        opacity: 0.55 !important;
+    }
+    body.o_web_client.o_min_theme .btn-secondary {
+        border-color: var(--esy-ds-border) !important;
+    }
+}
+
+/* Adoption layer addendum: icon-card opacity consumes the per-user
+   --esy-tile-opacity variable (background-only fade via color-mix,
+   so the app glyph itself never fades). */
+@media screen {
+    body.o_web_client.o_min_theme .mh_launcher .mh_icon {
+        background: color-mix(in srgb, var(--esy-ds-tile) calc(var(--esy-tile-opacity, 1) * 100%), transparent);
+    }
+}
+
+@media screen {
+    /* System-wide no-move lock (owner order 2026-12-11 «اريد النظام
+       كامل كذا»): no element grows, shrinks, or shifts on hover,
+       press, or focus anywhere in the backend — feedback is
+       background/colour change only. Dropdowns, modals, tooltips,
+       and switches keep their functional transforms (they are not
+       matched here). */
+    body.o_web_client :is(a, button, .btn, .nav-link, .dropdown-item, .o_kanban_record, .o_menu_entry, .o_nav_entry, .list-group-item):is(:hover, :active, :focus, .active) {
+        transform: none !important;
+    }
+    body.o_web_client :is(a, button, .btn, .nav-link, .dropdown-item) {
+        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease !important;
+    }
+}

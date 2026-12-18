@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="mrp_workorder_form_actual_cost_extension" model="ir.ui.view">
+        <field name="name">mrp.workorder.form.actual.cost.extension</field>
+        <field name="model">mrp.workorder</field>
+        <field name="inherit_id" ref="mrp.mrp_production_workorder_form_view_inherit"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='time_tracking']//div/field[@name='duration']" position="after">
+                <field name="x_actual_duration_hours" readonly="1"/>
+                <field name="x_actual_labor_cost" readonly="1"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

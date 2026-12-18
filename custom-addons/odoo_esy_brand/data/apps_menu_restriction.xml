@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Apps (module manager) menus: owner only (owner order 2026-11-30).
+
+         Every menu that opens the module manager is restricted to
+         odoo_esy_brand.group_apps_owner by FULL REPLACEMENT of its
+         group_ids: even base.group_system (Administration) holders lose
+         the Apps app unless the owner adds them to the group. This file
+         is a normal (non-noupdate) data file, so it is re-applied on
+         every install AND every -u odoo_esy_brand — existing databases
+         are enforced on upgrade, no migration script needed.
+
+         Menu inventory (located empirically in Odoo 19 core):
+         - base.menu_management  : the root «Apps» menu (the launcher
+           tile source), parent of the whole subtree; stock groups were
+           base.group_system.
+         - base.menu_apps        : container under the root.
+         - base.menu_module_tree : «Main Apps», action
+           base.open_module_tree (ir.module.module kanban/list) — the
+           actual install/uninstall surface.
+         - base.theme_store + base.menu_theme_store : Theme Store
+           (installs themes = modules).
+         - base.menu_third_party : Third-Party Apps store link.
+
+         The Settings app (base.menu_administration) and every other
+         app are untouched.
+
+         LOAD ORDER: core's base_install_request (auto-installed)
+         clears base.menu_management's groups in its own data file.
+         The manifest therefore depends on base_install_request, which
+         forces this module to load AFTER it, so the restriction below
+         is the last word on these menus. Do not remove that
+         dependency. -->
+    <record model="ir.ui.menu" id="base.menu_management">
+        <field name="group_ids" eval="[(6, 0, [ref('group_apps_owner')])]"/>
+    </record>
+    <record model="ir.ui.menu" id="base.menu_apps">
+        <field name="group_ids" eval="[(6, 0, [ref('group_apps_owner')])]"/>
+    </record>
+    <record model="ir.ui.menu" id="base.menu_module_tree">
+        <field name="group_ids" eval="[(6, 0, [ref('group_apps_owner')])]"/>
+    </record>
+    <record model="ir.ui.menu" id="base.theme_store">
+        <field name="group_ids" eval="[(6, 0, [ref('group_apps_owner')])]"/>
+    </record>
+    <record model="ir.ui.menu" id="base.menu_theme_store">
+        <field name="group_ids" eval="[(6, 0, [ref('group_apps_owner')])]"/>
+    </record>
+    <record model="ir.ui.menu" id="base.menu_third_party">
+        <field name="group_ids" eval="[(6, 0, [ref('group_apps_owner')])]"/>
+    </record>
+</odoo>

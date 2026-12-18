@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_approval_request_search" model="ir.ui.view">
+        <field name="name">esy.approval.request.search</field>
+        <field name="model">esy.approval.request</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="document_name"/>
+                <field name="requester_id"/>
+                <filter name="my_pending" string="Waiting For Me"
+                        domain="[('state', '=', 'pending'), ('can_approve', '=', True)]"/>
+                <filter name="pending" string="Pending" domain="[('state', '=', 'pending')]"/>
+                <filter name="approved" string="Approved" domain="[('state', '=', 'approved')]"/>
+                <filter name="rejected" string="Rejected" domain="[('state', '=', 'rejected')]"/>
+                <group>
+                    <filter name="group_scope" string="Scope" context="{'group_by': 'scope'}"/>
+                    <filter name="group_state" string="State" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_esy_approval_request_list" model="ir.ui.view">
+        <field name="name">esy.approval.request.list</field>
+        <field name="model">esy.approval.request</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="create_date" string="Requested On"/>
+                <field name="document_name"/>
+                <field name="scope"/>
+                <field name="requester_id"/>
+                <field name="amount"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="current_line_id" string="Current Step"/>
+                <field name="state" widget="badge"
+                       decoration-info="state == 'pending'"
+                       decoration-success="state == 'approved'"
+                       decoration-danger="state == 'rejected'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_approval_request_form" model="ir.ui.view">
+        <field name="name">esy.approval.request.form</field>
+        <field name="model">esy.approval.request</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_submit" type="object" string="Submit"
+                            class="btn-primary"
+                            invisible="state not in ('draft', 'rejected')"/>
+                    <button name="action_approve" type="object" string="Approve"
+                            class="btn-primary"
+                            invisible="state != 'pending' or not can_approve"/>
+                    <button name="action_open_reject_wizard" type="object" string="Reject"
+                            invisible="state != 'pending' or not can_approve"/>
+                    <button name="action_cancel" type="object" string="Cancel"
+                            invisible="state not in ('draft', 'pending')"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,pending,approved,rejected"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="document_name" readonly="1"/>
+                            <field name="category_id" readonly="1"/>
+                            <field name="scope" readonly="1"/>
+                            <field name="partner_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="requester_id" readonly="1"/>
+                            <field name="amount" readonly="1"/>
+                            <field name="currency_id" readonly="1"/>
+                            <field name="date_decision" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Approver Chain">
+                        <field name="line_ids" nolabel="1" readonly="1">
+                            <list>
+                                <field name="sequence"/>
+                                <field name="name"/>
+                                <field name="user_id"/>
+                                <field name="group_id"/>
+                                <field name="state" widget="badge"
+                                       decoration-info="state == 'pending'"
+                                       decoration-success="state == 'approved'"
+                                       decoration-danger="state == 'rejected'"/>
+                                <field name="decided_by_id"/>
+                                <field name="decided_at"/>
+                                <field name="comment"/>
+                            </list>
+                        </field>
+                    </group>
+                    <group string="Rejection" invisible="state != 'rejected'">
+                        <field name="rejection_reason" nolabel="1" readonly="1"/>
+                    </group>
+                    <group string="Notes">
+                        <field name="notes" nolabel="1"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_approval_request" model="ir.actions.act_window">
+        <field name="name">Approval Requests</field>
+        <field name="res_model">esy.approval.request</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_esy_approval_request_mine" model="ir.actions.act_window">
+        <field name="name">Waiting For Me</field>
+        <field name="res_model">esy.approval.request</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('state', '=', 'pending'), ('can_approve', '=', True)]</field>
+    </record>
+</odoo>

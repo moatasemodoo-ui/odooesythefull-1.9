@@ -1,0 +1,216 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__cash_bank_balance
+msgid "Cash & Bank"
+msgstr "النقد والبنوك"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__whatsapp_today
+msgid "Conversations Today"
+msgstr "محادثات اليوم"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: esy_dashboard
+#: model:ir.actions.act_window,name:esy_dashboard.action_esy_dashboard
+#: model:ir.ui.menu,name:esy_dashboard.menu_esy_dashboard_root
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Dashboard"
+msgstr "لوحة المعلومات"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: esy_dashboard
+#: model:ir.model,name:esy_dashboard.model_esy_dashboard
+msgid "ESY Executive Dashboard"
+msgstr "لوحة معلومات ESY التنفيذية"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__hr_employees
+msgid "Employees"
+msgstr "الموظفون"
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Finance"
+msgstr "المالية"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_crm
+msgid "Has Crm"
+msgstr "إدارة علاقات العملاء متاحة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_finance
+msgid "Has Finance"
+msgstr "المحاسبة متاحة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_hr
+msgid "Has Hr"
+msgstr "الموارد البشرية متاحة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_sales
+msgid "Has Sales"
+msgstr "المبيعات متاحة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_stock
+msgid "Has Stock"
+msgstr "المخزون متاح"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_whatsapp
+msgid "Has Whatsapp"
+msgstr "واتساب متاح"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Inventory & CRM"
+msgstr "المخزون وعلاقات العملاء"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__refreshed_at
+msgid "Last Refresh"
+msgstr "آخر تحديث"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Last refresh:"
+msgstr "آخر تحديث:"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: esy_dashboard
+#: model:ir.actions.server,name:esy_dashboard.action_dashboard_server
+msgid "Open Executive Dashboard"
+msgstr "فتح لوحة المعلومات التنفيذية"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__crm_open_count
+msgid "Open Opportunities"
+msgstr "الفرص المفتوحة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__crm_open_value
+msgid "Open Pipeline"
+msgstr "قيمة الفرص المفتوحة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__sales_orders_today
+msgid "Orders Today"
+msgstr "طلبات اليوم"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__invoices_overdue_count
+msgid "Overdue Invoices"
+msgstr "الفواتير المتأخرة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__payables_overdue
+msgid "Overdue Payables"
+msgstr "المستحقات المتأخرة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__receivables_overdue
+msgid "Overdue Receivables"
+msgstr "المقبوضات المتأخرة"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__hr_present
+msgid "Present Now"
+msgstr "الحاضرون الآن"
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Refresh"
+msgstr "تحديث"
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Sales"
+msgstr "المبيعات"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__sales_month
+msgid "Sales Month"
+msgstr "مبيعات الشهر"
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Sales This Month"
+msgstr "مبيعات هذا الشهر"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__sales_today
+msgid "Sales Today"
+msgstr "مبيعات اليوم"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__stock_value
+msgid "Stock Value"
+msgstr "قيمة المخزون"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__whatsapp_unassigned
+msgid "Unassigned Queue"
+msgstr "قائمة غير المُسندة"
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "WhatsApp & Team"
+msgstr "واتساب والفريق"

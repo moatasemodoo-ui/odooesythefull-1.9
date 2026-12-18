@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_folder_list" model="ir.ui.view">
+        <field name="name">esy.document.folder.list</field>
+        <field name="model">esy.document.folder</field>
+        <field name="arch" type="xml">
+            <list string="المجلدات">
+                <field name="complete_name"/>
+                <field name="parent_id"/>
+                <field name="document_count"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_folder_form" model="ir.ui.view">
+        <field name="name">esy.document.folder.form</field>
+        <field name="model">esy.document.folder</field>
+        <field name="arch" type="xml">
+            <form string="مجلد">
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="اسم المجلد"/></h1>
+                    </div>
+                    <group>
+                        <field name="parent_id"/>
+                        <field name="complete_name" readonly="1"/>
+                        <field name="company_id"
+                               groups="base.group_multi_company"/>
+                        <field name="document_count" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_folder" model="ir.actions.act_window">
+        <field name="name">المجلدات</field>
+        <field name="res_model">esy.document.folder</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

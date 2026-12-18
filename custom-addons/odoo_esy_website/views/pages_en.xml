@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ============================================================
+         English mirror pages (LTR) for the main pages. Arabic is
+         the primary site; these pages set esy_lang='en' so the
+         shared header/footer render in English.
+         ============================================================ -->
+
+    <!-- ================= EN HOME ================= -->
+    <template id="page_home_en" name="ESY Home (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <section class="esy-hero">
+                    <div class="container"><div class="esy-hero-grid">
+                        <div class="esy-hero-copy">
+                            <span class="esy-eyebrow">Business management, fully in Arabic</span>
+                            <h1>Your whole company in one system — fully in Arabic</h1>
+                            <p class="esy-custom-line">We customize your system to <span class="esy-custom-hl">your requests and your company</span> — not a ready-made mold you must fit into.</p>
+                            <p class="esy-hero-sub">Accounting, sales, purchases, inventory, point of sale, people and payroll — with a shared WhatsApp inbox, an AI assistant that reads your numbers, and automatic reading of vendor bills. Installed locally on your server, or delivered as a managed cloud service.</p>
+                            <div class="esy-hero-actions">
+                                <a class="btn esy-btn esy-btn-primary esy-btn-lg" href="/demo">Request a Live Demo</a>
+                                <t t-call="odoo_esy_website.wa_button"><t t-set="wa_key" t-value="'general_en'"/><t t-set="wa_label" t-value="'Message us on WhatsApp'"/><t t-set="wa_class" t-value="'esy-btn-wa esy-btn-lg'"/><t t-set="wa_fallback" t-value="'/contact'"/></t>
+                            </div>
+                            <ul class="esy-micro-trust">
+                                <li>Full Arabic RTL interface</li>
+                                <li>Built-in WhatsApp for your team</li>
+                                <li>Customized to your company and sector</li>
+                                <li>Your data stays yours, in your database</li>
+                            </ul>
+                        </div>
+                        <div class="esy-hero-visual">
+                            <figure class="esy-browser-frame">
+                                <img src="/odoo_esy_website/static/img/launcher.jpg" alt="The Odoo.ESY app launcher in Arabic" loading="eager"/>
+                                <figcaption>The real app launcher — exactly what your team opens every morning.</figcaption>
+                            </figure>
+                            <figure class="esy-float-card">
+                                <img src="/odoo_esy_website/static/img/whatsapp.jpg" alt="The shared WhatsApp inbox inside the system" loading="eager"/>
+                                <figcaption>The shared WhatsApp inbox — inside the system itself.</figcaption>
+                            </figure>
+                        </div>
+                    </div></div>
+                </section>
+                <section class="esy-strip">
+                    <div class="container">
+                        <h2 class="esy-strip-title">Working today — not promised for tomorrow</h2>
+                        <div class="esy-strip-grid">
+                            <div class="esy-strip-item"><span class="esy-badge-live">Tested live</span><p>WhatsApp connected to a real number: receiving and sending verified.</p></div>
+                            <div class="esy-strip-item"><span class="esy-badge-live">Tested live</span><p>An AI assistant answering from your company's live numbers.</p></div>
+                            <div class="esy-strip-item"><span class="esy-badge-live">Tested live</span><p>Full company isolation in cloud mode — verified with two separate tenants.</p></div>
+                            <div class="esy-strip-item"><span class="esy-badge-live">Tested live</span><p>Scheduled automatic backups protecting your data.</p></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="esy-section">
+                    <div class="container esy-narrow esy-center">
+                        <h2 class="esy-section-title">Sound familiar?</h2>
+                        <div class="esy-problem">
+                            <p class="esy-problem-row">Scattered papers, an Excel file only one person understands, invoices on paper, and customer chats lost across personal phones.</p>
+                            <p class="esy-problem-arrow" aria-hidden="true">↓</p>
+                            <p class="esy-problem-fix">One system: an invoice updates stock and accounting the moment it posts, your customers' chats live in a shared inbox for the whole team, and you see your numbers from anywhere.</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">What actually changes in your work?</h2>
+                        <div class="esy-cards esy-cards-2">
+                            <div class="esy-card"><div class="esy-card-body">
+                                <span class="esy-outcome">Accounting you can read any moment</span>
+                                <p>Sales, purchases, payments and 11 financial reports from one database — no end-of-month surprises.</p>
+                                <p class="esy-for-whom">For whom: owners and accountants.</p>
+                                <a class="esy-card-link" href="/english/features#accounting">Accounting details →</a>
+                            </div></div>
+                            <div class="esy-card"><div class="esy-card-body">
+                                <span class="esy-outcome">A team inbox, not personal phones</span>
+                                <p>Customer chats in one shared inbox, invoices sent from the invoice screen, and debt reminders written from the debt book itself.</p>
+                                <p class="esy-for-whom">For whom: sales and support teams.</p>
+                                <a class="esy-card-link" href="/english/whatsapp">WhatsApp details →</a>
+                            </div></div>
+                            <div class="esy-card"><div class="esy-card-body">
+                                <span class="esy-outcome">Vendor bills read themselves</span>
+                                <p>Photograph a vendor bill and the system extracts its lines into a reviewed draft — you confirm, it never guesses.</p>
+                                <p class="esy-for-whom">For whom: purchasing and storekeepers.</p>
+                                <a class="esy-card-link" href="/english/features#ocr">Bill-reading details →</a>
+                            </div></div>
+                            <div class="esy-card"><div class="esy-card-body">
+                                <span class="esy-outcome">Sectors that know your trade</span>
+                                <p>Carpentry, poultry, supermarkets, construction, travel and import — full workflows inside the same system.</p>
+                                <p class="esy-for-whom">For whom: specialized businesses.</p>
+                                <a class="esy-card-link" href="/english/sectors">Browse the sectors →</a>
+                            </div></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="esy-section">
+                    <div class="container esy-narrow esy-center">
+                        <h2 class="esy-section-title">Why us?</h2>
+                        <p class="esy-why-lead">Ready-made systems force their way on you — <strong>we flip the equation.</strong></p>
+                        <div class="esy-cards esy-cards-3 esy-why-cards">
+                            <div class="esy-card"><div class="esy-card-body"><h3>Built around your company</h3><p>Your journals, your wallets, your prices and your approvals — configured to how your company actually works.</p></div></div>
+                            <div class="esy-card"><div class="esy-card-body"><h3>Built around your requests</h3><p>Ask for a report, a workflow step or a sector feature, and it is built and tested inside your own system.</p></div></div>
+                            <div class="esy-card"><div class="esy-card-body"><h3>Grows with you</h3><p>Start with one package and add sectors and users as you grow — your data and history stay exactly where they are.</p></div></div>
+                        </div>
+                        <div class="esy-why-actions">
+                            <a class="btn esy-btn esy-btn-primary esy-btn-lg" href="/demo">Request your custom system</a>
+                        </div>
+                    </div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">Real screenshots from the system — no stock imagery</h2>
+                        <div class="esy-gallery">
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/accounting.jpg" alt="Accounting dashboard" loading="lazy"/><figcaption>Accounting dashboard</figcaption></figure>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/sales.jpg" alt="Sales screens" loading="lazy"/><figcaption>Sales and invoicing</figcaption></figure>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/saas.jpg" alt="SaaS management panel in Arabic" loading="lazy"/><figcaption>Cloud management panel — in Arabic</figcaption></figure>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/login.jpg" alt="The Odoo.ESY login page" loading="lazy"/><figcaption>Your copy's login page</figcaption></figure>
+                        </div>
+                    </div>
+                </section>
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title">How do you start?</h2>
+                        <div class="esy-cards esy-cards-3">
+                            <div class="esy-card esy-how-step"><div class="esy-card-body"><span class="esy-step-num">1</span><h3>Submit your request</h3><p>Tell us about your company and what you want to fix, through the demo form.</p></div></div>
+                            <div class="esy-card esy-how-step"><div class="esy-card-body"><span class="esy-step-num">2</span><h3>We review and prepare your workspace</h3><p>We review your request, prepare your space and configure it to your company — then walk you through it live.</p></div></div>
+                            <div class="esy-card esy-how-step"><div class="esy-card-body"><span class="esy-step-num">3</span><h3>Start working</h3><p>Your team logs in and works from day one, with support on the channel your market actually uses: WhatsApp.</p></div></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">Honest answers</h2>
+                        <div class="esy-faq">
+                            <div class="esy-faq-item"><h3>Where does my data live, and how do I export it?</h3><p>In a local installation, your database sits on your own server and never leaves it. In the cloud, your company gets its own fully isolated database. In both cases you can export your full data (invoices, partners, products, entries) in standard formats at any time — your data is your property, with no lock-in.</p></div>
+                            <div class="esy-faq-item"><h3>How do I cancel?</h3><p>By a simple request — no penalties and no retention tricks. Before any shutdown we hand you a complete copy of your database and files so you can keep working or move elsewhere. The goal is a system you stay with because it serves you, not because leaving is hard.</p></div>
+                            <div class="esy-faq-item"><h3>How long does setup take?</h3><p>A standard package on ready infrastructure is prepared and configured within days, depending on your data volume and requested customizations. Sector activations and custom work are scheduled transparently after we review your request — we promise no date we cannot keep.</p></div>
+                            <div class="esy-faq-item"><h3>What if I need more users?</h3><p>Packages carry user limits (Basic 3, Commercial 10, Full unlimited). When you outgrow your limit you move to the next package or add users by arrangement — your data, history and configuration carry over untouched.</p></div>
+                            <div class="esy-faq-item"><h3>How do I pay?</h3><p>By bank transfer or the local Yemeni e-wallets — the channels actually used in our market, agreed in writing before work starts. We claim no payment channels we do not operate.</p></div>
+                            <div class="esy-faq-item"><h3>Does it fit my sector?</h3><p>Six sectors ship with complete workflows: carpentry &amp; furniture, poultry farms, supermarkets &amp; retail, construction &amp; real estate, travel &amp; tourism, and import &amp; procurement. If your sector is not among them, the core system (accounting, sales, stock, people) covers most businesses, and customizations are built to your requests — tell us your trade in the demo request and we will answer honestly whether it fits.</p></div>
+                        </div>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN FEATURES ================= -->
+    <template id="page_features_en" name="ESY Features (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Features &amp; Apps</t>
+                    <t t-set="hero_text">Every app below is a real part of the system, working on one shared database — an invoice updates stock and accounting the moment it is posted.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>Accounting</h2>
+                            <ul class="esy-checks"><li>Customer and vendor invoices, payments and journal entries.</li><li>11 financial reports: trial balance, general ledger, income statement, balance sheet, cash flow, partner aging and more.</li><li>Yemeni e-wallets as journals with their own liquidity accounts.</li><li>An e-invoicing module ready to connect with the Zakat, Tax and Customs Authority (ZATCA).</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/accounting.jpg" alt="Accounting dashboard" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature" id="ocr">
+                            <div class="esy-feature-body"><h2>Automatic vendor-bill reading</h2>
+                            <ul class="esy-checks"><li>Upload a photo or PDF of a vendor bill and the system extracts the vendor, number, date, lines, quantities, prices and totals.</li><li>A review screen shows the extracted data beside the original image and flags unclear lines and mismatched totals.</li><li>Nothing is created before your confirmation: the result is an ordinary draft vendor bill, matched exactly (tax number, name or barcode) or by your explicit choice — never guessed.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/ocr.jpg" alt="Vendor bill reading review screen" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>Sales, Stock &amp; Point of Sale</h2>
+                            <ul class="esy-checks"><li>Quotations become sales orders, then invoices — no re-typing.</li><li>Warehouses, physical inventory counts and sales returns.</li><li>A point of sale connected live to stock and accounting, with WhatsApp receipts.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/sales.jpg" alt="Sales screen" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>People, Approvals &amp; Support</h2>
+                            <ul class="esy-checks"><li>Employees, attendance, leaves and monthly payroll runs posted as one balanced journal entry.</li><li>Manager approvals above limits you set, with a full audit log.</li><li>Documents, a helpdesk, and a management dashboard.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/dashboard.jpg" alt="Management dashboard" loading="lazy"/></figure>
+                        </div>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN PACKAGES ================= -->
+    <template id="page_packages_en" name="ESY Packages (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Packages</t>
+                    <t t-set="hero_text">Three cumulative packages — each includes everything before it. A package is simply the list of modules installed in your company's database: what is not in your package does not exist in your system.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <div class="esy-cards esy-cards-3">
+                            <div class="esy-card esy-price-card"><div class="esy-card-body">
+                                <h3>Basic</h3>
+                                <p class="esy-price-line">Price: <t t-call="odoo_esy_website.price_slot"><t t-set="slot_key" t-value="'price_basic'"/></t></p>
+                                <ul class="esy-checks"><li>Full accounting and financial reports</li><li>Sales, purchases and inventory</li><li>Point of sale</li><li>Physical counts and sales returns</li><li>Documents: folders, tags and attachments with preview</li><li>Up to 3 users</li><li>The Odoo.ESY identity and full Arabic interface</li></ul>
+                            </div></div>
+                            <div class="esy-card esy-price-card esy-price-featured"><div class="esy-card-body">
+                                <h3>Commercial</h3>
+                                <p class="esy-price-line">Price: <t t-call="odoo_esy_website.price_slot"><t t-set="slot_key" t-value="'price_commercial'"/></t></p>
+                                <ul class="esy-checks"><li>Everything in Basic</li><li>WhatsApp for Business: shared inbox and invoice sending</li><li>WhatsApp templates via Meta's official Cloud API</li><li>E-invoicing ready to connect (ZATCA)</li><li>Sales contracts and receipt books</li><li>Sales by warehouse</li><li>Up to 10 users</li></ul>
+                            </div></div>
+                            <div class="esy-card esy-price-card"><div class="esy-card-body">
+                                <h3>Full</h3>
+                                <p class="esy-price-line">Price: <t t-call="odoo_esy_website.price_slot"><t t-set="slot_key" t-value="'price_full'"/></t></p>
+                                <ul class="esy-checks"><li>Everything in Commercial</li><li>Employees, attendance and payroll</li><li>Financial approvals and audit log</li><li>Management dashboard</li><li>Helpdesk</li><li>Admin tools, automatic backups and a Telegram bot</li><li>Unlimited users</li></ul>
+                            </div></div>
+                        </div>
+                        <div class="esy-compare-wrap">
+                            <table class="esy-compare">
+                                <thead><tr><th>Feature</th><th>Basic</th><th>Commercial</th><th>Full</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Accounting &amp; financial reports</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>Sales, purchases, inventory &amp; POS</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>Documents &amp; attachments</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>WhatsApp shared inbox</td><td class="esy-no">—</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>E-invoicing ready to connect (ZATCA)</td><td class="esy-no">—</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>Employees, payroll &amp; approvals</td><td class="esy-no">—</td><td class="esy-no">—</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>Dashboard, helpdesk &amp; auto-backups</td><td class="esy-no">—</td><td class="esy-no">—</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>User limit</td><td class="esy-limit">3</td><td class="esy-limit">10</td><td class="esy-limit">Unlimited</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="esy-note">
+                            <h3>Sector add-ons on any package</h3>
+                            <p>Carpentry &amp; furniture · Poultry farms · Supermarkets &amp; retail · Construction &amp; real estate · Travel &amp; tourism · Import &amp; procurement — activated from the management panel according to your business; their pricing is set on request.</p>
+                            <h3>Two premium add-ons on request</h3>
+                            <p>The AI assistant that answers from your live numbers, and automatic reading of vendor bills from a photo — two independent add-ons, enabled on any package on request.</p>
+                            <p>Final pricing depends on your company size and deployment type. <a href="/demo">Request a live demo</a> and we will recommend the right package honestly, or <t t-call="odoo_esy_website.wa_button"><t t-set="wa_key" t-value="'packages_en'"/><t t-set="wa_label" t-value="'Ask us about packages on WhatsApp'"/><t t-set="wa_class" t-value="'esy-btn-primary'"/><t t-set="wa_fallback" t-value="'/contact'"/></t></p>
+                        </div>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN CONTACT ================= -->
+    <template id="page_contact_en" name="ESY Contact (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Contact Us</t>
+                    <t t-set="hero_text">Send us a message and it lands directly in our CRM — or request a live demo to see the system working.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">Ways to reach us</h2>
+                            <t t-set="esy_slots" t-value="request.env['odoo_esy.website.public'].get_slots()"/>
+                            <ul class="esy-contact-list">
+                                <li t-if="esy_slots.get('public_number')"><strong>Contact number:</strong> <t t-call="odoo_esy_website.contact_number_slot"/></li>
+                                <li t-else=""><strong>Write to us:</strong> send a message from the form on this page and it reaches us right away, or <a href="/demo">request a live demo</a> to see the system working.</li>
+                                <li><strong>Live demo:</strong> <a href="/demo">The 20-minute demo request form</a></li>
+                                <li><strong>Existing customers:</strong> <a href="/web/login">Customer login</a></li>
+                            </ul>
+                            <p>The form beside this list is the fastest way to reach us — we reply to every message.</p>
+                        </div>
+                        <div class="esy-form-card">
+                            <h3>Send a message</h3>
+                            <section class="s_website_form" data-vcss="001" data-snippet="s_website_form">
+                                <form id="esy_contact_form_en" action="/website/form/" method="post" enctype="multipart/form-data"
+                                      class="o_mark_required" data-mark="*" data-model_name="crm.lead"
+                                      data-success-mode="redirect" data-success-page="/demo-thank-you" data-pre-fill="true">
+                                    <input type="hidden" name="esy_website_request" value="1"/>
+                                    <div class="s_website_form_rows row s_col_no_bgcolor">
+                                        <div class="mb-3 col-lg-6 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_contact_name_en"><span class="s_website_form_label_content">Your name</span><span class="s_website_form_mark"> *</span></label>
+                                            <input id="esy_contact_name_en" type="text" class="form-control s_website_form_input" name="contact_name" required="required"/>
+                                        </div>
+                                        <div class="mb-3 col-lg-6 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_contact_phone_en"><span class="s_website_form_label_content">Phone / WhatsApp</span><span class="s_website_form_mark"> *</span></label>
+                                            <input id="esy_contact_phone_en" type="tel" class="form-control s_website_form_input" name="phone" required="required"/>
+                                        </div>
+                                        <div class="mb-3 col-12 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_contact_subject_en"><span class="s_website_form_label_content">Subject</span><span class="s_website_form_mark"> *</span></label>
+                                            <input id="esy_contact_subject_en" type="text" class="form-control s_website_form_input" name="name" required="required"/>
+                                        </div>
+                                        <div class="mb-3 col-12 s_website_form_field s_website_form_custom" data-type="text" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_contact_desc_en"><span class="s_website_form_label_content">Your message</span></label>
+                                            <textarea id="esy_contact_desc_en" class="form-control s_website_form_input" name="description" rows="5"></textarea>
+                                        </div>
+                                        <div class="mb-0 py-2 col-12 s_website_form_submit s_website_form_no_submit_label text-end" data-name="Submit Button">
+                                            <a href="#" role="button" class="btn esy-btn esy-btn-primary s_website_form_send">Send</a>
+                                            <span id="s_website_form_result"></span>
+                                        </div>
+                                    </div>
+                                </form>
+                            </section>
+                        </div>
+                    </div></div>
+                </section>
+            </div>
+        </t>
+    </template>
+
+    <!-- ============================================================
+         English mirror completion (19.0.2.5.0): faithful English
+         versions of the WhatsApp, AI, Sectors hub, the six sector
+         pages and About — translated from the current Arabic pages
+         (cloud available today, generic Yemeni e-wallets, no phone
+         number, ZATCA ready-to-connect only). With these in place
+         the English header/footer no longer need "(AR)" labels.
+         ============================================================ -->
+
+    <!-- ================= EN WHATSAPP ================= -->
+    <template id="page_whatsapp_en" name="ESY WhatsApp (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">WhatsApp for Business — inside your system</t>
+                    <t t-set="hero_text">Your company's WhatsApp number connected directly to your system: a shared inbox for your team, and invoices and reminders sent from the very screens you work in.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">A shared inbox — not one phone passed around the staff</h2>
+                            <ul class="esy-checks">
+                                <li>Every customer conversation in one inbox inside the system, assigned to team members and tracked by status.</li>
+                                <li>Optional linking of your number by scanning a QR code from your phone — just like linking WhatsApp Web.</li>
+                                <li>Send a customer's invoice to their WhatsApp in one click, from the invoice screen itself.</li>
+                                <li>A debt reminder drafted from the debt book and sent from the same conversation.</li>
+                                <li>Built-in safety notices: external links clearly marked, and dangerous attachments blocked from running.</li>
+                                <li>An optional path through Meta's official Cloud API for those who prefer it.</li>
+                            </ul>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">See it working in a live demo</a>
+                        </div>
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/whatsapp.jpg" alt="The shared WhatsApp inbox" loading="lazy"/>
+                            <figcaption>Connection status, teams and conversations — from inside the system.</figcaption>
+                        </figure>
+                    </div></div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">How do you connect your number?</h2>
+                        <ol class="esy-steps esy-steps-horizontal">
+                            <li>From the WhatsApp settings in the system, create a number and choose its primary team.</li>
+                            <li>Scan the QR code shown, from "Linked devices" on your phone.</li>
+                            <li>The number becomes "Connected" and the inbox starts receiving and sending conversations.</li>
+                        </ol>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN AI ================= -->
+    <template id="page_ai_en" name="ESY AI Assistant (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">The AI Assistant — a premium add-on</t>
+                    <t t-set="hero_text">An assistant inside the system that answers in Arabic from your company's live numbers, and explains how to carry out your tasks step by step. It is presented here as a premium add-on, separate from the packages, until the owner decides to include it in them.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/ai.jpg" alt="A conversation with the AI assistant" loading="lazy"/>
+                            <figcaption>The assistant in the system's top bar — a question and an answer from your data.</figcaption>
+                        </figure>
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">What does it actually do?</h2>
+                            <ul class="esy-checks">
+                                <li>Answers number questions: today's sales, your best customers, invoice status, low-stock items.</li>
+                                <li>Explains how to use the system: creating a sales order, issuing an invoice, using the WhatsApp inbox, changing your password.</li>
+                                <li>Always works with the user's own permissions: it sees only what they are allowed to see, and never modifies any data — read-only.</li>
+                                <li>Quick insights with no external key; free-form answers run through an external AI model with a key you place in your own system settings.</li>
+                                <li>A daily manager summary delivered on WhatsApp: yesterday's sales, journal balances, the largest overdue debts and stock alerts.</li>
+                            </ul>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">Try it in a live demo</a>
+                        </div>
+                    </div></div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN SECTORS HUB ================= -->
+    <template id="page_sectors_en" name="ESY Sectors (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Sectors that know your trade</t>
+                    <t t-set="hero_text">Sector add-ons installed on any package, each one a complete workflow inside the same accounting, stock and sales — no side programs.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <div class="esy-cards esy-cards-3">
+                            <a class="esy-card" href="/english/sectors/carpentry"><img src="/odoo_esy_website/static/img/carpentry.jpg" alt="The carpentry sector" loading="lazy"/><div class="esy-card-body"><h3>Carpentry &amp; Furniture</h3><p>From quotation to a finished piece in the showroom, with real raw-material consumption from stock and payments in a journal you choose for each order.</p></div></a>
+                            <a class="esy-card" href="/english/sectors/poultry"><img src="/odoo_esy_website/static/img/poultry.jpg" alt="The poultry sector" loading="lazy"/><div class="esy-card-body"><h3>Poultry Farms</h3><p>Flocks and daily logs that issue feed and vaccines from stock, efficiency indicators, and live-bird sales by weight.</p></div></a>
+                            <a class="esy-card" href="/english/sectors/supermarket"><img src="/odoo_esy_website/static/img/supermarket.jpg" alt="The supermarket sector" loading="lazy"/><div class="esy-card-body"><h3>Supermarkets &amp; Retail</h3><p>A live debt book, expiry alerts, and price updates from the vendor bill at your margin and your Sana'a and Aden prices.</p></div></a>
+                            <a class="esy-card" href="/english/sectors/construction"><img src="/odoo_esy_website/static/img/construction.jpg" alt="The construction sector" loading="lazy"/><div class="esy-card-body"><h3>Construction &amp; Real Estate</h3><p>Projects, contracts, stages and subcontracting linked to purchasing and accounting.</p></div></a>
+                            <a class="esy-card" href="/english/sectors/travel"><div class="esy-card-body"><h3>Travel &amp; Tourism</h3><p>Bookings, programmes, customers and agencies — a full cycle from booking to collection.</p></div></a>
+                            <a class="esy-card" href="/english/sectors/procurement"><div class="esy-card-body"><h3>Import &amp; Foreign Procurement</h3><p>Foreign orders, shipments and landed costs allocated across the goods until they reach your warehouse at their true cost.</p></div></a>
+                        </div>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN SECTOR: CARPENTRY ================= -->
+    <template id="page_sector_carpentry_en" name="ESY Sector Carpentry (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Carpentry &amp; Furniture Sector</t>
+                    <t t-set="hero_text">A workshop run as a production line and accounting together: production orders and stages you create yourself, materials consumed from stock, and a finished piece entering the showroom.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">The complete workflow</h2>
+                            <ol class="esy-steps">
+                                <li>A customer quotation becomes a carpentry order automatically when it is confirmed.</li>
+                                <li>Production stages you add yourself, to fit your work (cutting, assembly, painting…).</li>
+                                <li>When production starts, raw materials are consumed from the materials warehouse with real stock moves.</li>
+                                <li>When ready, the piece enters the showroom warehouse and becomes available for sale and delivery.</li>
+                                <li>Payments and deposits in a journal you choose for each order (the workshop's cash journal, its wallet, or any Yemeni wallet).</li>
+                            </ol>
+                        </div>
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/carpentry.jpg" alt="A carpentry order in a production stage" loading="lazy"/><figcaption>The order's production plan and stages inside the system.</figcaption></figure>
+                    </div></div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN SECTOR: POULTRY ================= -->
+    <template id="page_sector_poultry_en" name="ESY Sector Poultry (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Poultry Farms Sector</t>
+                    <t t-set="hero_text">The flock is a live cost centre: every sack of feed, every dose of vaccine and every tray of eggs moves in your stock and accounting, and the efficiency indicators are computed for you — not by you.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">What does the sector manage?</h2>
+                            <ul class="esy-checks">
+                                <li>Houses and flocks with live indicators: mortality rate, feed conversion ratio (FCR), production efficiency factor (EPEF), and egg-laying percentage.</li>
+                                <li>One daily log that issues feed and medicines from stock to a "Farm consumption" location.</li>
+                                <li>Table eggs in a "tray = 30 eggs" unit, sold and stocked the way you actually handle them.</li>
+                                <li>Ready vaccination programmes (broiler and layer) with scheduled dates; completing one issues the vaccine from stock.</li>
+                                <li>Live-bird sales by weight at the farm gate through a wizard that creates a real sales order — partial sales included.</li>
+                                <li>Feed-need forecasting and a per-flock profitability report in PDF.</li>
+                            </ul>
+                        </div>
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/poultry.jpg" alt="A poultry flock record" loading="lazy"/><figcaption>The flock card and its live indicators.</figcaption></figure>
+                    </div></div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container"><div class="esy-split">
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/poultry_logs.jpg" alt="The flock daily log" loading="lazy"/><figcaption>The daily log: feed, water, mortality and production — on one screen.</figcaption></figure>
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">The daily log — the heart of the farm</h2>
+                            <p>Every day you enter the flock's numbers once: feed consumed, water, mortality, bird count and weight, and egg production. The system issues the feed and treatments from your stock automatically, and updates the flock's indicators and cost in real time — so you know the flock's profitability while it is still in the house, not after it is sold.</p>
+                        </div>
+                    </div></div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN SECTOR: SUPERMARKET ================= -->
+    <template id="page_sector_supermarket_en" name="ESY Sector Supermarket (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Supermarkets &amp; Retail Sector</t>
+                    <t t-set="hero_text">Tools made for the reality of the Yemeni market: debts kept on the books, prices that change between Sana'a and Aden, and goods that expire if you don't notice.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>The live debt book</h2>
+                            <ul class="esy-checks"><li>A credit limit per customer and live debt aging from the accounting entries themselves — no parallel ledger.</li><li>An option to block posting an invoice for anyone who has passed their limit.</li><li>A one-tap WhatsApp reminder from the customer's record.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/supermarket.jpg" alt="The debt book" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>Near expiry and waste</h2>
+                            <ul class="esy-checks"><li>A near-expiry board showing the stock value at risk.</li><li>Documented write-offs with a mandatory reason and a cost snapshot — leaving stock through an official move.</li><li>Duplicate barcodes are rejected by the system outright, at company level.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/expiry.jpg" alt="The near-expiry board" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>Prices from the vendor bill</h2>
+                            <ul class="esy-checks"><li>From a purchase bill: update the cost price, compute the Sana'a selling price at your margin, and the Aden price at the exchange factor you set.</li><li>Your vendor bills are also read automatically from a photo — a draft ready for review instead of line-by-line manual entry.</li><li>A reorder board that creates draft purchase orders for items running low.</li><li>Print-ready shelf labels, and profitability protected by a PIN the cashier never sees.</li></ul></div>
+                        </div>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN SECTOR: CONSTRUCTION ================= -->
+    <template id="page_sector_construction_en" name="ESY Sector Construction (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Construction &amp; Real Estate Sector</t>
+                    <t t-set="hero_text">Your projects, contracts and execution stages in the same system as your accounting and purchasing — you know every project's cost while it is being built, not after it ends.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">What does the sector manage?</h2>
+                            <ul class="esy-checks">
+                                <li>Projects with unique codes per company and sequential execution stages.</li>
+                                <li>Contracts and subcontracting linked to customers and vendors.</li>
+                                <li>Material purchases recorded on the project, so its real cost shows up as you go.</li>
+                                <li>Customer and contractor payments from the same accounting journals.</li>
+                            </ul>
+                        </div>
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/construction.jpg" alt="Construction projects inside the system" loading="lazy"/><figcaption>The sector's screen inside the system, in Arabic.</figcaption></figure>
+                    </div></div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN SECTOR: TRAVEL ================= -->
+    <template id="page_sector_travel_en" name="ESY Sector Travel (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Travel &amp; Tourism Sector</t>
+                    <t t-set="hero_text">Bookings, travel programmes and customers for travel offices — from the first enquiry to collecting the last payment, inside your own accounting.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title esy-align-start">What does the sector manage?</h2>
+                        <ul class="esy-checks esy-checks-2col">
+                            <li>Bookings with a unique reference per company and a clear tracking status.</li>
+                            <li>Travel programmes and packages with defined prices and components.</li>
+                            <li>Customers, agencies and partial payments on a booking.</li>
+                            <li>Invoices and payments straight from the system's accounting.</li>
+                        </ul>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN SECTOR: PROCUREMENT ================= -->
+    <template id="page_sector_procurement_en" name="ESY Sector Procurement (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">Import &amp; Foreign Procurement Sector</t>
+                    <t t-set="hero_text">For the importer: a complete cycle from the foreign purchase order until the goods reach your warehouse — at their true cost after freight and customs.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title esy-align-start">What does the sector manage?</h2>
+                        <ul class="esy-checks esy-checks-2col">
+                            <li>Import orders with a unique number per company and shipment tracking stages.</li>
+                            <li>Foreign vendors, purchase currencies and the exchange rate on the order.</li>
+                            <li>Landed costs (freight, customs and clearance) allocated across the goods' lines.</li>
+                            <li>Final receipt into stock, feeding sales and accounting directly.</li>
+                        </ul>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= EN ABOUT ================= -->
+    <template id="page_about_en" name="ESY About (EN)">
+        <t t-set="esy_lang" t-value="'en'"/>
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="ltr" lang="en">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">About Us</t>
+                    <t t-set="hero_text">Odoo.ESY is a business management system built and developed locally on top of the global open-source Odoo platform — for medium and growing companies in Yemen and the region.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title esy-align-start">Our story, briefly and honestly</h2>
+                        <p>We started from a simple observation: companies here run their money, stock and customers across paper notebooks, Excel sheets and scattered WhatsApp messages, while global systems are either expensive or do not speak their language or know their market. So we built, on top of a proven global platform, a complete layer of identity, apps and sectors made here: accounting that knows Yemeni e-wallets, a supermarket that knows the debt book and the Sana'a and Aden prices, and carpentry and poultry with real workflows — all with an interface designed for Arabic from the ground up.</p>
+                        <h2 class="esy-section-title esy-align-start">How we work</h2>
+                        <ul class="esy-checks">
+                            <li>We develop the system gradually, together with its customers: whatever is built is tested and documented before it is sold.</li>
+                            <li>We don't sell what hasn't been built and tested: if a feature is not ready, we say so plainly.</li>
+                            <li>The customer's data is their own: their database sits with them, or isolated for them, and is fully exportable.</li>
+                            <li>We customise to each company's requests and its sector — no single mold imposed on everyone.</li>
+                            <li>Support through the market's real channel: WhatsApp.</li>
+                        </ul>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Direct bank-reconciliation lines screen (opened by the dashboard
+         «Transactions» button for bank/cash/credit journals). -->
+    <record id="view_flousflow_bank_statement_line_list" model="ir.ui.view">
+        <field name="name">flousflow.account.bank.statement.line.list</field>
+        <field name="model">account.bank.statement.line</field>
+        <field name="arch" type="xml">
+            <list string="Bank Reconciliation" create="false" decoration-success="is_reconciled">
+                <header>
+                    <button name="action_flousflow_open_statements" type="object" string="Statements" class="btn-secondary"/>
+                    <button name="action_flousflow_open_models" type="object" string="Reconcile Models" class="btn-secondary"/>
+                </header>
+                <field name="date"/>
+                <field name="payment_ref"/>
+                <field name="partner_id"/>
+                <field name="amount" sum="Total"/>
+                <field name="amount_residual" optional="hide"/>
+                <field name="flousflow_setup_status" widget="badge"
+                       decoration-warning="flousflow_setup_status == 'needs_partner'"
+                       decoration-info="flousflow_setup_status == 'needs_account'"
+                       decoration-success="flousflow_setup_status == 'reconciled'"/>
+                <field name="statement_id" optional="hide"/>
+                <field name="journal_id" column_invisible="True"/>
+                <field name="is_reconciled" column_invisible="True"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_flousflow_bank_statement_line_form" model="ir.ui.view">
+        <field name="name">flousflow.account.bank.statement.line.form</field>
+        <field name="model">account.bank.statement.line</field>
+        <field name="arch" type="xml">
+            <form string="Bank Transaction">
+                <header>
+                    <button name="action_open_flousflow_reconciliation" type="object" string="Reconcile" class="btn-primary" invisible="is_reconciled"/>
+                    <button name="action_flousflow_open_setup" type="object" string="Set Partner / Account" class="btn-secondary" invisible="is_reconciled"/>
+                    <button name="action_flousflow_upload_vendor_bill" type="object" string="Upload Vendor Bill" class="btn-secondary" invisible="is_reconciled or amount &gt; 0"/>
+                    <button name="action_flousflow_open_models" type="object" string="Reconcile Models" class="btn-secondary"/>
+                    <button name="action_flousflow_undo_reconciliation" type="object" string="Undo Reconciliation" class="btn-secondary" invisible="not is_reconciled"/>
+                    <button name="action_flousflow_open_statements" type="object" string="Statements" class="btn-secondary"/>
+                    <field name="flousflow_setup_status" widget="statusbar" statusbar_visible="needs_partner,needs_account,ready,reconciled"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="date"/>
+                            <field name="payment_ref"/>
+                            <field name="partner_id"/>
+                            <field name="journal_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="amount"/>
+                            <field name="amount_residual"/>
+                            <field name="statement_id" readonly="1"/>
+                            <field name="name" readonly="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Journal Items">
+                            <field name="line_ids" readonly="1" nolabel="1">
+                                <list create="false" delete="false">
+                                    <field name="account_id"/>
+                                    <field name="partner_id"/>
+                                    <field name="name"/>
+                                    <field name="debit"/>
+                                    <field name="credit"/>
+                                    <field name="reconciled" widget="boolean_toggle"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_flousflow_bank_statement_line_search" model="ir.ui.view">
+        <field name="name">flousflow.account.bank.statement.line.search</field>
+        <field name="model">account.bank.statement.line</field>
+        <field name="arch" type="xml">
+            <search string="Bank Transactions">
+                <field name="payment_ref"/>
+                <field name="partner_id"/>
+                <field name="journal_id"/>
+                <filter name="unreconciled" string="Unreconciled" domain="[('is_reconciled', '=', False)]"/>
+                <filter name="reconciled" string="Reconciled" domain="[('is_reconciled', '=', True)]"/>
+                <filter name="no_partner" string="No Partner" domain="[('partner_id', '=', False), ('is_reconciled', '=', False)]"/>
+                <filter name="group_journal" string="Journal" context="{'group_by': 'journal_id'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="flousflow_action_bank_statement_lines" model="ir.actions.act_window">
+        <field name="name">Bank Reconciliation</field>
+        <field name="res_model">account.bank.statement.line</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_ids" eval="[(5, 0, 0),
+            (0, 0, {'view_mode': 'list', 'view_id': ref('view_flousflow_bank_statement_line_list')}),
+            (0, 0, {'view_mode': 'form', 'view_id': ref('view_flousflow_bank_statement_line_form')})]"/>
+        <field name="search_view_id" ref="view_flousflow_bank_statement_line_search"/>
+        <field name="context">{'search_default_unreconciled': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No bank transaction to reconcile</p>
+            <p>Import or create a bank statement to see its transactions here.</p>
+        </field>
+    </record>
+
+    <!-- Partner / account / model setup wizard -->
+    <record id="view_flousflow_statement_line_setup_form" model="ir.ui.view">
+        <field name="name">flousflow.statement.line.setup.form</field>
+        <field name="model">flousflow.statement.line.setup</field>
+        <field name="arch" type="xml">
+            <form string="Set Partner / Account">
+                <sheet>
+                    <group>
+                        <field name="statement_line_id" readonly="1"/>
+                        <field name="partner_id" options="{'no_create': True}"/>
+                        <field name="account_id" options="{'no_create': True}"/>
+                        <field name="reconcile_model_id" options="{'no_create': True}"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_apply" type="object" string="Apply" class="btn-primary"/>
+                    <button string="Cancel" special="cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

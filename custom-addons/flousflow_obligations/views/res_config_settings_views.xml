@@ -1,0 +1,19 @@
+<odoo>
+  <record id="res_config_settings_view_form_inherit_flousflow_obligations" model="ir.ui.view">
+    <field name="name">res.config.settings.view.form.inherit.flousflow.obligations</field>
+    <field name="model">res.config.settings</field>
+    <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//form" position="inside">
+        <app name="flousflow_obligations" string="FlousFlow Obligations">
+          <block title="WhatsApp Notifications">
+            <setting string="WhatsApp Webhook" help="Connect your WhatsApp provider or FlousFlow WhatsApp gateway. The endpoint must accept a JSON POST request.">
+              <field name="flousflow_obligations_whatsapp_webhook_url" placeholder="https://your-gateway.example/api/send"/>
+              <field name="flousflow_obligations_whatsapp_webhook_token" password="True"/>
+            </setting>
+          </block>
+        </app>
+      </xpath>
+    </field>
+  </record>
+</odoo>

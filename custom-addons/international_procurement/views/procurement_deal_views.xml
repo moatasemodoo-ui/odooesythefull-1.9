@@ -1,0 +1,67 @@
+<odoo>
+        <record id="view_international_deal_search" model="ir.ui.view">
+        <field name="name">international.purchase.deal.search</field>
+        <field name="model">international.purchase.deal</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="title"/>
+                <field name="vendor_id"/>
+                <field name="buyer_id"/>
+                <field name="category_id"/>
+                <field name="procurement_method"/>
+                <filter name="open" string="Open Deals"
+                        domain="[('state', 'not in', ['closed', 'cancelled'])]"/>
+                <group>
+                    <filter name="group_state" string="Status"
+                            context="{'group_by': 'state'}"/>
+                    <filter name="group_buyer" string="Buyer"
+                            context="{'group_by': 'buyer_id'}"/>
+                    <filter name="group_vendor" string="Supplier"
+                            context="{'group_by': 'vendor_id'}"/>
+                    <filter name="group_category" string="Category"
+                            context="{'group_by': 'category_id'}"/>
+                    <filter name="group_date" string="Request Date"
+                            context="{'group_by': 'request_date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="view_international_deal_list" model="ir.ui.view"><field name="name">international.purchase.deal.list</field><field name="model">international.purchase.deal</field><field name="arch" type="xml"><list decoration-danger="state == 'cancelled'" decoration-success="state in ('received','closed')" decoration-warning="state in ('evaluation','shipping')"><field name="name"/><field name="title"/><field name="procurement_method"/><field name="category_id"/><field name="vendor_id"/><field name="request_date"/><field name="expected_delivery_date"/><field name="currency_id" column_invisible="True"/><field name="amount_total" sum="Total Value"/><field name="amount_paid" sum="Paid"/><field name="state" widget="badge"/></list></field></record>
+    <record id="view_international_deal_kanban" model="ir.ui.view"><field name="name">international.purchase.deal.kanban</field><field name="model">international.purchase.deal</field><field name="arch" type="xml"><kanban default_group_by="state" class="o_kanban_small_column"><field name="name"/><field name="title"/><field name="vendor_id"/><field name="amount_total"/><field name="currency_id"/><field name="expected_delivery_date"/><field name="state"/><templates><t t-name="card"><div class="oe_kanban_global_click"><div class="d-flex justify-content-between"><strong><field name="name"/></strong><span class="badge rounded-pill text-bg-secondary"><field name="state"/></span></div><div class="mt-2"><field name="title"/></div><div class="text-muted mt-1"><field name="vendor_id"/></div><div class="mt-2"><field name="amount_total" widget="monetary"/></div><div class="text-muted">ETA: <field name="expected_delivery_date"/></div></div></t></templates></kanban></field></record>
+    <record id="view_international_deal_form" model="ir.ui.view"><field name="name">international.purchase.deal.form</field><field name="model">international.purchase.deal</field><field name="arch" type="xml"><form string="International Procurement Deal">
+        <header>
+            <button name="action_submit_rfq" type="object" string="Send RFQ" class="btn-primary" invisible="state not in ('draft','quote')"/>
+            <button name="action_open_tender" type="object" string="Open Tender" invisible="state not in ('draft','rfq')"/>
+            <button name="action_start_evaluation" type="object" string="Start Evaluation" invisible="state not in ('rfq','tender')"/>
+            <button name="action_award" type="object" string="Award Supplier" class="btn-primary" invisible="state != 'evaluation'"/>
+            <button name="action_create_purchase_order" type="object" string="Create Purchase Order" class="btn-primary" invisible="state != 'awarded'"/>
+            <button name="action_mark_shipping" type="object" string="Mark In Transit" invisible="state != 'ordered'"/>
+            <button name="action_mark_received" type="object" string="Mark Received" invisible="state != 'shipping'"/>
+            <button name="action_close" type="object" string="Close Deal" invisible="state not in ('received','ordered')"/>
+            <button name="action_cancel" type="object" string="Cancel" invisible="state in ('closed','cancelled')"/>
+            <field name="state" widget="statusbar" statusbar_visible="draft,rfq,tender,evaluation,awarded,ordered,shipping,received,closed"/>
+        </header>
+        <sheet>
+            <div class="oe_button_box" name="button_box">
+                <button name="action_open_lcs" type="object" class="oe_stat_button" icon="fa-credit-card"><field name="lc_count" widget="statinfo" string="Letters of Credit"/></button>
+                <button name="action_open_guarantees" type="object" class="oe_stat_button" icon="fa-shield"><field name="guarantee_count" widget="statinfo" string="Guarantees"/></button>
+                <button name="action_open_shipments" type="object" class="oe_stat_button" icon="fa-truck"><field name="shipment_count" widget="statinfo" string="Shipments"/></button>
+                <button name="action_open_purchase_order" type="object" class="oe_stat_button" icon="fa-shopping-cart" invisible="not purchase_order_id"><span class="o_stat_text">Purchase Order</span></button>
+                <button name="action_create_vendor_bill" type="object" class="oe_stat_button" icon="fa-file-text-o" invisible="not purchase_order_id"><span class="o_stat_text">Create / View Vendor Bill</span></button>
+            </div>
+            <div class="oe_title"><label for="title"/><h1><field name="title" placeholder="Import of materials / project name"/></h1><div><field name="name" class="oe_inline"/></div></div>
+            <group><group string="Request and Ownership"><field name="request_date"/><field name="requester_id"/><field name="buyer_id"/><field name="procurement_method"/><field name="procurement_type_id"/><field name="category_id"/></group><group string="Supplier and Delivery"><field name="vendor_id"/><field name="supplier_country_id"/><field name="origin_country_id"/><field name="quotation_deadline"/><field name="expected_delivery_date"/><field name="agreement_number"/><field name="agreement_date"/><field name="agreement_expiry_date"/></group></group>
+            <group string="Trade and Logistics"><group><field name="incoterm_id"/><field name="payment_term_id"/><field name="loading_port_id"/><field name="discharge_port_id"/></group><group><field name="currency_id"/><field name="company_id" groups="base.group_multi_company"/><field name="purchase_order_id" readonly="1"/></group></group>
+            <notebook>
+                <page string="Products and Cost"><field name="line_ids"><list editable="bottom"><field name="sequence" widget="handle"/><field name="product_id"/><field name="description"/><field name="quantity"/><field name="uom_id"/><field name="unit_price"/><field name="tax_ids" widget="many2many_tags"/><field name="amount_untaxed" sum="Untaxed"/><field name="amount_tax" sum="Tax"/><field name="amount_total" sum="Total"/></list></field><group class="oe_subtotal_footer"><field name="amount_total"/><field name="amount_company_currency"/><field name="amount_paid"/><field name="balance_due"/></group></page>
+                <page string="Supplier Offers"><field name="bid_ids"><list editable="bottom"><field name="name"/><field name="supplier_id"/><field name="bid_reference"/><field name="bid_date"/><field name="currency_id"/><field name="amount"/><field name="validity_date"/><field name="delivery_days"/><field name="technical_score"/><field name="commercial_score"/><field name="total_score"/><field name="status" widget="badge"/><button name="action_select" type="object" string="Select" icon="fa-check"/></list></field><group><field name="selected_bid_id"/><field name="evaluation_notes"/></group></page>
+                <page string="Payment Schedule"><field name="milestone_ids"><list editable="bottom"><field name="sequence" widget="handle"/><field name="name"/><field name="milestone_type"/><field name="due_date"/><field name="percent"/><field name="amount"/><field name="state"/><field name="payment_reference"/></list></field><field name="payment_ids"><list editable="bottom"><field name="name"/><field name="payment_date"/><field name="payment_type"/><field name="milestone_id"/><field name="amount"/><field name="bank_id"/><field name="reference"/><field name="state"/></list></field></page>
+                <page string="Documents"><field name="attachment_ids" widget="many2many_binary"/></page>
+                <page string="Contract and Risk"><group><field name="contract_terms"/><field name="risk_notes"/></group></page>
+                <page string="Internal Notes"><field name="internal_notes"/></page>
+            </notebook>
+        </sheet><chatter/></form></field></record>
+    <record id="action_international_deal" model="ir.actions.act_window"><field name="name">International Deals</field><field name="res_model">international.purchase.deal</field><field name="view_mode">kanban,list,form,pivot,graph</field><field name="search_view_id" ref="view_international_deal_search"/><field name="context">{'search_default_open': 1}</field></record>
+    <record id="action_international_deal_reports" model="ir.actions.act_window"><field name="name">Deal Analysis</field><field name="res_model">international.purchase.deal</field><field name="view_mode">pivot,graph,list</field></record>
+</odoo>

@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_esy_saas_subscription_admin,esy.saas.subscription saas admin,model_esy_saas_subscription,esy_saas_manager.group_saas_admin,1,1,1,1
+access_esy_saas_subscription_period_admin,esy.saas.subscription.period saas admin,model_esy_saas_subscription_period,esy_saas_manager.group_saas_admin,1,1,1,0

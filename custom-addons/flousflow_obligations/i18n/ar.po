@@ -1,0 +1,862 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flousflow_obligations
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 15:49+0000\n"
+"PO-Revision-Date: 2026-12-14 15:49+0000\n"
+"Last-Translator: \n"
+"Language-Team: Arabic\n"
+"MIME-Version: 1.0\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid ""
+"%(name)s (%(ref)s) is %(status)s. Due date: %(date)s. Outstanding principal:"
+" %(amount)s %(currency)s."
+msgstr "%(name)s (%(ref)s) %(status)s. تاريخ الاستحقاق: %(date)s. أصل المبلغ المتبقي: %(amount)s %(currency)s."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_needaction
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_needaction
+msgid "Action Needed"
+msgstr "يلزم إجراء"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "Additional details..."
+msgstr "تفاصيل إضافية..."
+
+#. module: flousflow_obligations
+#: model:ir.actions.act_window,name:flousflow_obligations.action_flousflow_obligations
+#: model:ir.ui.menu,name:flousflow_obligations.menu_flousflow_obligations_all
+msgid "All Obligations"
+msgstr "كل الالتزامات"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__amount
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__amount
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__amount_paid
+msgid "Amount Paid"
+msgstr "المبلغ المدفوع"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_fine_form
+msgid "Approve Fine"
+msgstr "اعتماد الغرامة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation_fine__state__approved
+msgid "Approved"
+msgstr "معتمدة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__approved_by
+msgid "Approved By"
+msgstr "اعتمدها"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__approved_date
+msgid "Approved Date"
+msgstr "تاريخ الاعتماد"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__attachment_count
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_attachment_count
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__balance_due
+msgid "Balance Due"
+msgstr "الرصيد المستحق"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__state__cancelled
+msgid "Cancelled"
+msgstr "ملغي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__category
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_search
+msgid "Category"
+msgstr "التصنيف"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__category__license
+msgid "Commercial License"
+msgstr "رخصة تجارية"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__company_id
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__company_id
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__company_id
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_search
+msgid "Company"
+msgstr "الشركة"
+
+#. module: flousflow_obligations
+#: model:ir.model,name:flousflow_obligations.model_res_config_settings
+msgid "Config Settings"
+msgstr "إعدادات التهيئة"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.res_config_settings_view_form_inherit_flousflow_obligations
+msgid ""
+"Connect your WhatsApp provider or FlousFlow WhatsApp gateway. The endpoint "
+"must accept a JSON POST request."
+msgstr "اربط مزوّد واتساب أو بوابة FlousFlow لواتساب. يجب أن تقبل نقطة الاتصال طلب JSON POST."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__create_uid
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__create_uid
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__create_uid
+msgid "Created by"
+msgstr "أنشأه"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__create_date
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__create_date
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__currency_id
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__currency_id
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__description
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "Description"
+msgstr "الوصف"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__display_name
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__display_name
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__display_name
+#: model:ir.model.fields,field_description:flousflow_obligations.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__state__draft
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation_fine__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__due_date
+msgid "Due Date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__employee_id
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "Financial Summary"
+msgstr "الملخص المالي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__fine_amount
+msgid "Fine Amount"
+msgstr "مبلغ الغرامات"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__fine_date
+msgid "Fine Date"
+msgstr "تاريخ الغرامة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__name
+msgid "Fine Description"
+msgstr "وصف الغرامة"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/fine.py:0
+msgid "Fine amount must be greater than zero."
+msgstr "يجب أن يكون مبلغ الغرامة أكبر من صفر."
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/fine.py:0
+msgid "Fine approved: %(fine)s — %(amount)s %(currency)s."
+msgstr "اعتُمدت الغرامة: %(fine)s — %(amount)s %(currency)s."
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+#: model:ir.actions.act_window,name:flousflow_obligations.action_flousflow_fines
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__fine_ids
+#: model:ir.ui.menu,name:flousflow_obligations.menu_flousflow_obligations_fines
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "Fines"
+msgstr "الغرامات"
+
+#. module: flousflow_obligations
+#: model:ir.model,name:flousflow_obligations.model_flousflow_obligation
+msgid "FlousFlow Obligation"
+msgstr "التزام FlousFlow"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.res_config_settings_view_form_inherit_flousflow_obligations
+msgid "FlousFlow Obligations"
+msgstr "التزامات FlousFlow"
+
+#. module: flousflow_obligations
+#: model:res.groups,name:flousflow_obligations.group_flousflow_obligation_manager
+msgid "FlousFlow Obligations Manager"
+msgstr "مدير التزامات FlousFlow"
+
+#. module: flousflow_obligations
+#: model:ir.actions.server,name:flousflow_obligations.ir_cron_flousflow_obligation_reminders_ir_actions_server
+msgid "FlousFlow: Daily obligation reminders"
+msgstr "FlousFlow: تذكيرات الالتزامات اليومية"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_follower_ids
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_partner_ids
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثل fa-tasks"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__category__government
+msgid "Government Fees"
+msgstr "رسوم حكومية"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_res_config_settings__flousflow_obligations_whatsapp_webhook_url
+msgid ""
+"HTTPS endpoint that accepts JSON fields: to, message, company and reference."
+msgstr "نقطة اتصال HTTPS تقبل حقول JSON: إلى، الرسالة، الشركة، المرجع."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__has_message
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__has_message
+msgid "Has Message"
+msgstr "توجد رسالة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__id
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__id
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__id
+#: model:ir.model.fields,field_description:flousflow_obligations.field_res_config_settings__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة تدل على نشاط استثنائي."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__message_needaction
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation_fine__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "عند التفعيل، تتطلب الرسائل الجديدة انتباهك."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__message_has_error
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__message_has_sms_error
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation_fine__message_has_error
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation_fine__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "عند التفعيل، توجد أخطاء تسليم في بعض الرسائل."
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "International format, e.g. 9677..."
+msgstr "بالصيغة الدولية، مثال 9677..."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_is_follower
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_is_follower
+msgid "Is Follower"
+msgstr "متابِع"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__last_reminder_date
+msgid "Last Reminder Date"
+msgstr "تاريخ آخر تذكير"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__last_reminder_key
+msgid "Last Reminder Key"
+msgstr "مفتاح آخر تذكير"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__write_uid
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__write_uid
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__write_date
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__write_date
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: flousflow_obligations
+#: model:ir.model,name:flousflow_obligations.model_flousflow_obligation_fine
+msgid "Manual Obligation Fine"
+msgstr "غرامة التزام يدوية"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__category__insurance
+msgid "Medical Insurance"
+msgstr "تأمين طبي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_has_error
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ تسليم الرسالة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_ids
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__recurrence__monthly
+msgid "Monthly"
+msgstr "شهري"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث تقويم النشاط التالي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__note
+msgid "Note"
+msgstr "ملاحظة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_needaction_counter
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_has_error_counter
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__message_needaction_counter
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation_fine__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__message_has_error_counter
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation_fine__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل ذات خطأ التسليم"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__name
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__obligation_id
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__obligation_id
+msgid "Obligation"
+msgstr "الالتزام"
+
+#. module: flousflow_obligations
+#: model:ir.model,name:flousflow_obligations.model_flousflow_obligation_payment
+msgid "Obligation Payment"
+msgstr "دفعة التزام"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "Obligation confirmed."
+msgstr "تم تأكيد الالتزام."
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "Obligation reminder"
+msgstr "تذكير بالالتزام"
+
+#. module: flousflow_obligations
+#: model:ir.ui.menu,name:flousflow_obligations.menu_flousflow_obligations_root
+msgid "Obligations"
+msgstr "الالتزامات"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__authority_reference
+msgid "Official Fine Reference"
+msgstr "مرجع الغرامة الرسمي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__recurrence__none
+msgid "One Time"
+msgstr "مرة واحدة"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/fine.py:0
+msgid "Only an Obligations Manager can approve fines."
+msgstr "مدير الالتزامات فقط يستطيع اعتماد الغرامات."
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/fine.py:0
+msgid "Only an Obligations Manager can reject fines."
+msgstr "مدير الالتزامات فقط يستطيع رفض الغرامات."
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/fine.py:0
+msgid "Only draft fines can be approved."
+msgstr "يمكن اعتماد الغرامات المسودة فقط."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__state__open
+msgid "Open"
+msgstr "مفتوح"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__account_move_id
+msgid ""
+"Optional accounting document reference; no entry is created automatically."
+msgstr "مرجع اختياري لمستند محاسبي؛ لا يُنشأ أي قيد تلقائياً."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__category__other
+msgid "Other Expense"
+msgstr "مصروف آخر"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__state__overdue
+#: model:ir.ui.menu,name:flousflow_obligations.menu_flousflow_obligations_overdue
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_search
+msgid "Overdue"
+msgstr "متأخر"
+
+#. module: flousflow_obligations
+#: model:ir.actions.act_window,name:flousflow_obligations.action_flousflow_obligations_overdue
+msgid "Overdue Obligations"
+msgstr "الالتزامات المتأخرة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__state__paid
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__category__passport
+msgid "Passport Renewal"
+msgstr "تجديد جواز سفر"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__partner_id
+msgid "Payee / Authority"
+msgstr "المستفيد / الجهة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__payment_date
+msgid "Payment Date"
+msgstr "تاريخ الدفعة"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "Payment amount must be greater than zero."
+msgstr "يجب أن يكون مبلغ الدفعة أكبر من صفر."
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "Payment recorded: %(amount)s %(currency)s."
+msgstr "سُجّلت دفعة: %(amount)s %(currency)s."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__payment_ids
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "Payments"
+msgstr "الدفعات"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__recurrence__quarterly
+msgid "Quarterly"
+msgstr "ربع سنوي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__rating_ids
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__reason
+msgid "Reason"
+msgstr "السبب"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_payment__reference
+msgid "Receipt / Reference"
+msgstr "الإيصال / المرجع"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__recurrence
+msgid "Recurrence"
+msgstr "التكرار"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__reference
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "Register Payment"
+msgstr "تسجيل دفعة"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_fine_form
+msgid "Reject"
+msgstr "رفض"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation_fine__state__rejected
+msgid "Rejected"
+msgstr "مرفوضة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__account_move_id
+msgid "Related Journal Entry"
+msgstr "القيد المحاسبي المرتبط"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__category__rent
+msgid "Rent"
+msgstr "إيجار"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "Reset to Draft"
+msgstr "إعادة إلى مسودة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__category__residency
+msgid "Residency Renewal"
+msgstr "تجديد إقامة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__responsible_id
+msgid "Responsible"
+msgstr "المسؤول"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__message_has_sms_error
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ تسليم الرسائل النصية"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__state
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr "الحالة بناءً على الأنشطة\nمتأخر: مرّ تاريخ الاستحقاق\nاليوم: تاريخ النشاط هو اليوم\nمخطط: أنشطة مستقبلية."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__category__subscription
+msgid "Subscription"
+msgstr "اشتراك"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "The obligation amount must be greater than zero."
+msgstr "يجب أن يكون مبلغ الالتزام أكبر من صفر."
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_list
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__total_due
+msgid "Total Due"
+msgstr "إجمالي المستحق"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط الاستثنائي في السجل."
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_search
+msgid "Unpaid"
+msgstr "غير مدفوع"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_search
+msgid "Upcoming 30 Days"
+msgstr "القادمة خلال 30 يوماً"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__website_message_ids
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation_fine__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__website_message_ids
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation_fine__website_message_ids
+msgid "Website communication history"
+msgstr "سجل تواصل الموقع"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.res_config_settings_view_form_inherit_flousflow_obligations
+msgid "WhatsApp Notifications"
+msgstr "إشعارات واتساب"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__phone
+msgid "WhatsApp Number"
+msgstr "رقم واتساب"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.res_config_settings_view_form_inherit_flousflow_obligations
+msgid "WhatsApp Webhook"
+msgstr "خطاف واتساب (Webhook)"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_res_config_settings__flousflow_obligations_whatsapp_webhook_token
+msgid "WhatsApp Webhook Token"
+msgstr "رمز خطاف واتساب"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_res_config_settings__flousflow_obligations_whatsapp_webhook_url
+msgid "WhatsApp Webhook URL"
+msgstr "رابط خطاف واتساب"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__category__work_permit
+msgid "Work Permit"
+msgstr "تصريح عمل"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields.selection,name:flousflow_obligations.selection__flousflow_obligation__recurrence__yearly
+msgid "Yearly"
+msgstr "سنوي"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "due in 30 days"
+msgstr "يستحق بعد 30 يوماً"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "due in 7 days"
+msgstr "يستحق بعد 7 أيام"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "due today"
+msgstr "يستحق اليوم"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_form
+msgid "e.g. Residency renewal - employee"
+msgstr "مثال: تجديد إقامة - موظف"
+
+#. module: flousflow_obligations
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.res_config_settings_view_form_inherit_flousflow_obligations
+msgid "https://your-gateway.example/api/send"
+msgstr "https://your-gateway.example/api/send"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "obligation_id"
+msgstr "obligation_id"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "overdue"
+msgstr "متأخر"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__date_from
+msgid "From Date"
+msgstr "من تاريخ"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__date_to
+msgid "To Date (End)"
+msgstr "إلى تاريخ (الانتهاء)"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__reminder_days_before
+msgid "Remind Before (Days)"
+msgstr "التذكير قبل (أيام)"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__reminder_date
+msgid "Reminder Date"
+msgstr "تاريخ التذكير"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,field_description:flousflow_obligations.field_flousflow_obligation__days_remaining
+msgid "Days Remaining"
+msgstr "الأيام المتبقية"
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__date_from
+msgid "Start of the obligation period, e.g. visa validity start."
+msgstr "بداية مدة الالتزام، مثل بداية صلاحية التأشيرة."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__date_to
+msgid "End of the obligation period. When set, it drives the due date."
+msgstr "نهاية مدة الالتزام، وعند تعيينها تقود تاريخ الاستحقاق."
+
+#. module: flousflow_obligations
+#: model:ir.model.fields,help:flousflow_obligations.field_flousflow_obligation__reminder_days_before
+msgid "Remind this many days before the end/due date."
+msgstr "يذكّر النظام قبل تاريخ الانتهاء/الاستحقاق بهذا العدد من الأيام."
+
+#. module: flousflow_obligations
+#: model:ir.actions.act_window,name:flousflow_obligations.action_flousflow_obligations_prepare
+#: model:ir.ui.menu,name:flousflow_obligations.menu_flousflow_obligations_prepare
+#: model_terms:ir.ui.view,arch_db:flousflow_obligations.view_flousflow_obligation_search
+msgid "Due for Preparation"
+msgstr "مستحقة للتجهيز"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "time to prepare (reminder date reached)"
+msgstr "حان وقت التجهيز (وصل تاريخ التذكير)"
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "The start date must be before the end date."
+msgstr "يجب أن يكون تاريخ البداية قبل تاريخ الانتهاء."
+
+#. module: flousflow_obligations
+#. odoo-python
+#: code:addons/flousflow_obligations/models/obligation.py:0
+msgid "Reminder days before cannot be negative."
+msgstr "لا يمكن أن تكون أيام التذكير قبل الانتهاء سالبة."

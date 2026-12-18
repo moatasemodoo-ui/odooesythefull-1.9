@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_poultry_daily_log_list" model="ir.ui.view">
+        <field name="name">poultry.daily.log.list</field>
+        <field name="model">poultry.daily.log</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="date"/>
+                <field name="flock_id"/>
+                <field name="house_id"/>
+                <field name="age_days"/>
+                <field name="mortality"/>
+                <field name="culls"/>
+                <field name="closing_birds"/>
+                <field name="water_litres"/>
+                <field name="eggs_collected"/>
+                <field name="eggs_broken" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_poultry_daily_log_form" model="ir.ui.view">
+        <field name="name">poultry.daily.log.form</field>
+        <field name="model">poultry.daily.log</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="flock_id"/>
+                            —
+                            <field name="date"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group string="Birds">
+                            <field name="age_days" readonly="1"/>
+                            <field name="mortality"/>
+                            <field name="culls"/>
+                            <field name="closing_birds" readonly="1"/>
+                        </group>
+                        <group string="Environment &amp; Water">
+                            <field name="water_litres"/>
+                            <field name="water_cost"/>
+                            <field name="temp_min"/>
+                            <field name="temp_max"/>
+                        </group>
+                    </group>
+                    <group string="Egg Production (layers)">
+                        <group>
+                            <field name="eggs_collected"/>
+                        </group>
+                        <group>
+                            <field name="eggs_broken"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Feed Issued" name="feed">
+                            <field name="feed_line_ids">
+                                <list editable="bottom">
+                                    <field name="product_id"/>
+                                    <field name="phase"/>
+                                    <field name="qty"/>
+                                    <field name="uom_id"/>
+                                    <field name="qty_kg"/>
+                                    <field name="unit_price"/>
+                                    <field name="cost"/>
+                                </list>
+                            </field>
+                            <div class="text-muted">Issued feed leaves the warehouse stock to farm consumption immediately. Cost = quantity (kg) x price per kg; the price defaults to the product cost or its last purchase price and can be edited.</div>
+                        </page>
+                        <page string="Treatments" name="treatments">
+                            <field name="treatment_line_ids">
+                                <list editable="bottom">
+                                    <field name="name"/>
+                                    <field name="product_id"/>
+                                    <field name="qty"/>
+                                    <field name="uom_id"/>
+                                    <field name="unit_price"/>
+                                    <field name="cost"/>
+                                    <field name="note"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_poultry_daily_logs" model="ir.actions.act_window">
+        <field name="name">Daily Logs</field>
+        <field name="res_model">poultry.daily.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

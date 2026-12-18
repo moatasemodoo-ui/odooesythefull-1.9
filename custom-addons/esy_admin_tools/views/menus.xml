@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_esy_admin_tools_root" name="Admin Tools" sequence="95"
+              action="action_esy_audit_log"
+              web_icon="esy_admin_tools,static/description/icon.png"
+              groups="base.group_system"/>
+    <menuitem id="menu_esy_audit_log" name="Audit Log"
+              parent="menu_esy_admin_tools_root"
+              action="action_esy_audit_log" sequence="10"/>
+    <menuitem id="menu_esy_audit_rules" name="Audit Rules"
+              parent="menu_esy_admin_tools_root"
+              action="action_esy_audit_rule" sequence="20"/>
+    <menuitem id="menu_esy_backups" name="Backups"
+              parent="menu_esy_admin_tools_root"
+              action="action_esy_backup" sequence="30"/>
+    <menuitem id="menu_esy_backup_now" name="Backup Now"
+              parent="menu_esy_admin_tools_root"
+              action="action_esy_backup_wizard" sequence="40"/>
+</odoo>

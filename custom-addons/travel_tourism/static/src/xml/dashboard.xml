@@ -1,0 +1,18 @@
+<templates xml:space="preserve">
+    <t t-name="travel_tourism.Dashboard">
+        <div class="o_travel_dashboard container-fluid py-4">
+            <div class="d-flex justify-content-between align-items-center mb-4"><div><h1>Travel &amp; Tourism</h1><p class="text-muted mb-0">Bookings, travelers, visas and service delivery at a glance</p></div><button class="btn btn-primary" t-on-click="openBookings">Open Bookings</button></div>
+            <div class="row g-3 mb-4">
+                <div class="col-12 col-md-6 col-xl-3"><button class="travel_kpi w-100" t-on-click="openBookings"><span>Total Bookings</span><strong t-esc="state.bookings"/></button></div>
+                <div class="col-12 col-md-6 col-xl-3"><button class="travel_kpi w-100" t-on-click="openBookings"><span>Active Trips</span><strong t-esc="state.active"/></button></div>
+                <div class="col-12 col-md-6 col-xl-3"><button class="travel_kpi w-100" t-on-click="openVisas"><span>Visa Applications</span><strong t-esc="state.visas"/></button></div>
+                <div class="col-12 col-md-6 col-xl-3"><button class="travel_kpi w-100 travel_alert" t-on-click="openVisas"><span>Visas Near Expiry</span><strong t-esc="state.dueVisas"/></button></div>
+                <div class="col-12 col-md-6 col-xl-3"><button class="travel_kpi w-100 travel_alert" t-on-click="openTravelers"><span>Passports Near Expiry</span><strong t-esc="state.duePassports"/></button></div>
+            </div>
+            <div class="row g-3">
+                <div class="col-12 col-xl-8"><section class="travel_panel"><div class="d-flex justify-content-between align-items-center mb-3"><h3>Upcoming Departures</h3><button class="btn btn-link" t-on-click="openBookings">All bookings</button></div><div t-if="!state.upcoming.length" class="text-muted py-4 text-center">No upcoming departures are scheduled.</div><div t-foreach="state.upcoming" t-as="booking" t-key="booking.id" class="travel_departure"><div><strong t-esc="booking.name"/><div class="text-muted"><t t-esc="booking.partner_id and booking.partner_id[1]"/> · <t t-esc="booking.destination_id and booking.destination_id[1]"/></div></div><div class="text-end"><strong t-esc="booking.departure_date"/><div class="text-muted" t-esc="booking.state"/></div></div></section></div>
+                <div class="col-12 col-xl-4"><section class="travel_panel"><h3>Quick Access</h3><div class="d-grid gap-2 mt-3"><button class="btn btn-outline-primary" t-on-click="openBookings">Manage bookings</button><button class="btn btn-outline-primary" t-on-click="openPackages">Tour packages</button><button class="btn btn-outline-primary" t-on-click="openVisas">Visa tracking</button><button class="btn btn-outline-primary" t-on-click="openReports">Sales and booking reports</button></div><hr/><div class="text-muted">Published packages <strong class="float-end" t-esc="state.packages"/></div></section></div>
+            </div>
+        </div>
+    </t>
+</templates>

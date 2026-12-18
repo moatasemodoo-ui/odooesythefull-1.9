@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ============================================================
+         SEO landing page records (19.0.2.2.0). Templates live in
+         views/pages_seo.xml. Each meta title starts with its target
+         keyword; each meta description carries the keyword, اليمن,
+         and a call to action. On-page SEO groundwork only — no
+         ranking is promised anywhere.
+         ============================================================ -->
+    <record id="page_seo_accounting_rec" model="website.page">
+        <field name="name">نظام محاسبة في اليمن</field>
+        <field name="url">/accounting-system</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_seo_accounting"/>
+        <field name="website_meta_title">نظام محاسبة في اليمن — قيود وفواتير ومحافظ إلكترونية يمنية | Odoo.ESY</field>
+        <field name="website_meta_description">نظام محاسبة في اليمن بالعربية: قيود يومية وفواتير وكشف حساب عميل و١١ تقريرًا ماليًا، والمحافظ الإلكترونية اليمنية داخل محاسبتك. اطلب عرضًا حيًا الآن.</field>
+    </record>
+    <record id="page_seo_erp_rec" model="website.page">
+        <field name="name">نظام ERP في اليمن</field>
+        <field name="url">/erp-yemen</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_seo_erp"/>
+        <field name="website_meta_title">نظام ERP في اليمن — للشركات المتوسطة والناشئة | Odoo.ESY</field>
+        <field name="website_meta_description">نظام ERP في اليمن عربي بالكامل يجمع المحاسبة والمبيعات والمخزون والموظفين وواتساب في نظام واحد — سحابي أو محلي، للشركات المتوسطة والناشئة. اطلب عرضًا حيًا وشاهد الباقات.</field>
+    </record>
+    <record id="page_seo_supermarket_pos_rec" model="website.page">
+        <field name="name">برنامج إدارة سوبرماركت</field>
+        <field name="url">/supermarket-pos</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_seo_supermarket_pos"/>
+        <field name="website_meta_title">برنامج إدارة سوبرماركت في اليمن — باركود ونقاط بيع | Odoo.ESY</field>
+        <field name="website_meta_description">برنامج إدارة سوبرماركت مصمم للسوق في اليمن: باركود ونقاط بيع سريعة، تنبيه قرب انتهاء الصلاحية، دفتر ديون بحدود ائتمان، وأسعار صنعاء وعدن. اطلب عرضًا حيًا اليوم.</field>
+    </record>
+    <record id="page_seo_poultry_farm_rec" model="website.page">
+        <field name="name">نظام إدارة مزارع الدواجن</field>
+        <field name="url">/poultry-farm-system</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_seo_poultry_farm"/>
+        <field name="website_meta_title">نظام إدارة مزارع الدواجن — عنابر ودفعات وربحية كل دفعة | Odoo.ESY</field>
+        <field name="website_meta_description">نظام إدارة مزارع الدواجن في اليمن: عنابر ودفعات وسجل يومي يصرف العلف من المخزون، نسب نفوق ومؤشرات كفاءة، وتكلفة علف وربحية لكل دفعة. اطلب عرضًا حيًا الآن.</field>
+    </record>
+    <record id="page_seo_carpentry_rec" model="website.page">
+        <field name="name">نظام إدارة المناجر والأثاث</field>
+        <field name="url">/carpentry-system</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_seo_carpentry_sys"/>
+        <field name="website_meta_title">نظام إدارة المناجر والأثاث — من عرض السعر إلى المعرض | Odoo.ESY</field>
+        <field name="website_meta_description">نظام إدارة المناجر والأثاث في اليمن: عرض سعر يتحول إلى طلب إنتاج، مراحل تصنيع تعرّفها بنفسك، استهلاك خامات من المخزون، ومحفظة ودفتر لكل طلب. اطلب عرضًا حيًا اليوم.</field>
+    </record>
+    <record id="page_seo_inventory_rec" model="website.page">
+        <field name="name">نظام إدارة المخزون والمستودعات</field>
+        <field name="url">/inventory-system</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_seo_inventory"/>
+        <field name="website_meta_title">نظام إدارة المخزون والمستودعات — حركات لحظية وجرد دقيق | Odoo.ESY</field>
+        <field name="website_meta_description">نظام إدارة المخزون والمستودعات في اليمن: حركات مخزون لحظية مع كل بيع وشراء، مستودعات ومواقع متعددة، تحويلات موثقة وجرد فعلي بتسوية فروقات. اطلب عرضًا حيًا الآن.</field>
+    </record>
+    <record id="page_seo_whatsapp_business_rec" model="website.page">
+        <field name="name">خدمة العملاء عبر واتساب</field>
+        <field name="url">/whatsapp-business</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_seo_whatsapp_business"/>
+        <field name="website_meta_title">إدارة خدمة العملاء عبر واتساب داخل نظامك | Odoo.ESY</field>
+        <field name="website_meta_description">إدارة خدمة العملاء عبر واتساب داخل نظامك في اليمن: صندوق وارد موحد لفريقك، إسناد محادثات ومتابعتها، إرسال فواتير وتذكير ديون — دون مغادرة النظام. اطلب عرضًا حيًا اليوم.</field>
+    </record>
+</odoo>

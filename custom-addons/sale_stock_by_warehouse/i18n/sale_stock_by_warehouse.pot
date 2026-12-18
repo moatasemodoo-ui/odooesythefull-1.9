@@ -1,0 +1,166 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sale_stock_by_warehouse
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 17:52+0000\n"
+"PO-Revision-Date: 2026-11-24 17:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__available
+msgid "Available"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Close"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__company_id
+msgid "Company"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__create_uid
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__create_date
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__display_name
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_order_line__id
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__id
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__id
+msgid "ID"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__write_uid
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__write_date
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__on_hand
+msgid "On Hand"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#. odoo-python
+#: code:addons/sale_stock_by_warehouse/models/sale_order_line.py:0
+msgid "Please select a product first."
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__product_id
+msgid "Product"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model,name:sale_stock_by_warehouse.model_sale_stock_warehouse_wizard
+msgid "Product Stock by Warehouse"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__reserved
+msgid "Reserved"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model,name:sale_stock_by_warehouse.model_sale_order_line
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__order_line_id
+msgid "Sales Order Line"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_order_form_inherit_stock_by_warehouse
+msgid "Stock"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Stock by Warehouse"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model,name:sale_stock_by_warehouse.model_sale_stock_warehouse_wizard_line
+msgid "Stock by Warehouse Line"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#. odoo-python
+#: code:addons/sale_stock_by_warehouse/models/sale_order_line.py:0
+msgid "Stock by Warehouse: %s"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#. odoo-python
+#: code:addons/sale_stock_by_warehouse/wizard/stock_warehouse_wizard.py:0
+msgid "The selected product no longer exists."
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__total_available
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Total Available"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__total_on_hand
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Total On Hand"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__total_reserved
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Total Reserved"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Totals"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__warehouse_id
+msgid "Warehouse"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__line_ids
+msgid "Warehouses"
+msgstr ""
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__wizard_id
+msgid "Wizard"
+msgstr ""

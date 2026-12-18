@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_payroll_run_list" model="ir.ui.view">
+        <field name="name">esy.payroll.run.list</field>
+        <field name="model">esy.payroll.run</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="payslip_count"/>
+                <field name="total_gross" sum="Total"/>
+                <field name="total_deduction" sum="Total"/>
+                <field name="total_net" sum="Total"/>
+                <field name="state"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_payroll_run_form" model="ir.ui.view">
+        <field name="name">esy.payroll.run.form</field>
+        <field name="model">esy.payroll.run</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_generate_payslips" type="object"
+                            string="Generate Payslips" class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_confirm" type="object"
+                            string="Confirm &amp; Create Entry"
+                            class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_mark_paid" type="object"
+                            string="Mark as Paid" class="btn-primary"
+                            invisible="state != 'confirmed'"/>
+                    <button name="action_cancel" type="object"
+                            string="Cancel"
+                            invisible="state not in ('draft', 'confirmed')"/>
+                    <button name="action_back_to_draft" type="object"
+                            string="Back to Draft"
+                            invisible="state != 'cancelled'"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,confirmed,paid"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id"
+                                   readonly="state != 'draft'"/>
+                            <field name="year" readonly="state != 'draft'"/>
+                            <field name="month" readonly="state != 'draft'"/>
+                            <field name="date_from"/>
+                            <field name="date_to"/>
+                        </group>
+                        <group>
+                            <field name="total_gross"/>
+                            <field name="total_deduction"/>
+                            <field name="total_net"/>
+                            <field name="payslip_count"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Payslips">
+                            <field name="payslip_ids" readonly="1">
+                                <list>
+                                    <field name="employee_id"/>
+                                    <field name="gross_amount"/>
+                                    <field name="deduction_amount"/>
+                                    <field name="net_amount"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Accounting">
+                            <group>
+                                <group>
+                                    <field name="journal_id"
+                                           readonly="state != 'draft'"/>
+                                    <field name="expense_account_id"
+                                           readonly="state != 'draft'"/>
+                                    <field name="payable_account_id"
+                                           readonly="state != 'draft'"/>
+                                    <field name="deduction_account_id"
+                                           readonly="state != 'draft'"/>
+                                </group>
+                                <group>
+                                    <field name="move_id"/>
+                                    <field name="payment_journal_id"/>
+                                    <field name="paid_date"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_payroll_runs" model="ir.actions.act_window">
+        <field name="name">Payroll Runs</field>
+        <field name="res_model">esy.payroll.run</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

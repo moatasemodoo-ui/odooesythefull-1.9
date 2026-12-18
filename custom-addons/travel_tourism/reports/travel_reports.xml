@@ -1,0 +1,22 @@
+<odoo>
+    <record id="action_report_travel_booking" model="ir.actions.report">
+        <field name="name">Travel Itinerary / Booking</field>
+        <field name="model">travel.booking</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">travel_tourism.report_travel_booking_document</field>
+        <field name="report_file">travel_tourism.report_travel_booking_document</field>
+        <field name="print_report_name">'Travel Booking - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_travel_booking"/>
+        <field name="binding_type">report</field>
+    </record>
+    <record id="action_report_visa_application" model="ir.actions.report">
+        <field name="name">Visa Application Checklist</field>
+        <field name="model">travel.visa.application</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">travel_tourism.report_travel_visa_document</field>
+        <field name="report_file">travel_tourism.report_travel_visa_document</field>
+        <field name="print_report_name">'Visa - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_travel_visa_application"/>
+        <field name="binding_type">report</field>
+    </record>
+</odoo>

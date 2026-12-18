@@ -1,0 +1,21 @@
+{
+    'name': 'التكاليف الإضافية للمشتريات',
+    'summary': 'Purchase Additional Costs with per-cost distribution and preview',
+    'version': '19.0.5.0.0',
+    'category': 'Purchases',
+    'author': 'Odoo.Esy',
+    'license': 'LGPL-3',
+    'depends': ['purchase', 'stock_landed_costs', 'account'],
+    'data': [
+        'security/security.xml',
+        'security/ir.model.access.csv',
+        'data/data.xml',
+        'views/additional_cost_views.xml',
+        'views/wizard_views.xml',
+        'views/purchase_views.xml',
+        'views/account_move_views.xml',
+        'report/report.xml',
+    ],
+    'application': False,
+    'installable': True,
+}

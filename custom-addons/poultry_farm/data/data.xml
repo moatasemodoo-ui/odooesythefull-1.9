@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_poultry_flock" model="ir.sequence">
+        <field name="name">دفعة دواجن</field>
+        <field name="code">poultry.flock</field>
+        <field name="prefix">PF/%(year)s/</field>
+        <field name="padding">4</field>
+    </record>
+
+    <!-- Virtual farm locations (usage='production', like manufacturing):
+         consumption swallows feed/medicine/vaccine issues, production is
+         the source of eggs entering stock. -->
+    <record id="stock_location_consumption" model="stock.location">
+        <field name="name">استهلاك المزرعة</field>
+        <field name="usage">production</field>
+    </record>
+    <record id="stock_location_production" model="stock.location">
+        <field name="name">إنتاج المزرعة</field>
+        <field name="usage">production</field>
+    </record>
+
+    <!-- Egg units (Odoo 19 relative-UoM tree): بيضة is the root unit;
+         طبق contains 30 eggs (Yemen standard tray). -->
+    <record id="uom_egg" model="uom.uom">
+        <field name="name">بيضة</field>
+    </record>
+    <record id="uom_tray" model="uom.uom">
+        <field name="name">طبق (30 بيضة)</field>
+        <field name="relative_factor" eval="30"/>
+        <field name="relative_uom_id" ref="uom_egg"/>
+    </record>
+
+    <!-- Products -->
+    <record id="product_live_broiler" model="product.template">
+        <field name="name">دجاج لاحم حي</field>
+        <field name="type">consu</field>
+        <field name="is_storable" eval="False"/>
+        <field name="uom_id" ref="uom.product_uom_kgm"/>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+    </record>
+    <record id="product_egg" model="product.template">
+        <field name="name">بيض مائدة</field>
+        <field name="type">consu</field>
+        <field name="is_storable" eval="True"/>
+        <field name="uom_id" ref="uom_egg"/>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+    </record>
+    <record id="product_feed_starter" model="product.template">
+        <field name="name">علف بادئ</field>
+        <field name="type">consu</field>
+        <field name="is_storable" eval="True"/>
+        <field name="uom_id" ref="uom.product_uom_kgm"/>
+        <field name="purchase_ok" eval="True"/>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_feed_grower" model="product.template">
+        <field name="name">علف نامي</field>
+        <field name="type">consu</field>
+        <field name="is_storable" eval="True"/>
+        <field name="uom_id" ref="uom.product_uom_kgm"/>
+        <field name="purchase_ok" eval="True"/>
+        <field name="sale_ok" eval="False"/>
+    </record>
+    <record id="product_feed_finisher" model="product.template">
+        <field name="name">علف ناهي</field>
+        <field name="type">consu</field>
+        <field name="is_storable" eval="True"/>
+        <field name="uom_id" ref="uom.product_uom_kgm"/>
+        <field name="purchase_ok" eval="True"/>
+        <field name="sale_ok" eval="False"/>
+    </record>
+
+    <record id="seq_poultry_showroom_transfer" model="ir.sequence">
+        <field name="name">نقل إلى المعرض</field>
+        <field name="code">poultry.showroom.transfer</field>
+        <field name="prefix">PS/%(year)s/</field>
+        <field name="padding">4</field>
+    </record>
+
+    <!-- Showroom live-bird product: the same bird as the direct-sale
+         product, but storable so the farm-to-showroom transfer creates
+         real showroom stock the point of sale can sell. -->
+    <record id="product_live_broiler_showroom" model="product.template">
+        <field name="name">دجاج حي — معرض</field>
+        <field name="type">consu</field>
+        <field name="is_storable" eval="True"/>
+        <field name="uom_id" ref="uom.product_uom_kgm"/>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+        <field name="is_poultry_product" eval="True"/>
+        <field name="poultry_purpose">sale</field>
+    </record>
+
+    <!-- Vaccination programs (Yemen MAI-based templates; the farm's vet
+         adapts them per flock — maternal antibodies and local challenge
+         always govern the final schedule). -->
+    <record id="program_broiler" model="poultry.vaccination.program">
+        <field name="name">برنامج تحصين اللاحم (اليمن)</field>
+        <field name="flock_type">broiler</field>
+        <field name="note">قالب مبني على برنامج وزارة الزراعة اليمنية وإرشادات MSD للاحم. يُعدَّل حسب الطبيب البيطري والأجسام المناعية الأمية.</field>
+    </record>
+    <record id="program_broiler_l1" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_broiler"/>
+        <field name="age_days">1</field>
+        <field name="vaccine_name">Marek's HVT + ND/IB</field>
+        <field name="route">hatchery</field>
+        <field name="note">في المفقس يوم الفقس</field>
+    </record>
+    <record id="program_broiler_l2" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_broiler"/>
+        <field name="age_days">10</field>
+        <field name="vaccine_name">ND + IB booster</field>
+        <field name="route">drinking_water</field>
+    </record>
+    <record id="program_broiler_l3" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_broiler"/>
+        <field name="age_days">14</field>
+        <field name="vaccine_name">IBD / Gumboro 1st</field>
+        <field name="route">drinking_water</field>
+        <field name="note">سلالة متوسطة (Intermediate)</field>
+    </record>
+    <record id="program_broiler_l4" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_broiler"/>
+        <field name="age_days">18</field>
+        <field name="vaccine_name">IBD / Gumboro 2nd</field>
+        <field name="route">drinking_water</field>
+        <field name="note">في مناطق التحدي العالي</field>
+    </record>
+    <record id="program_broiler_l5" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_broiler"/>
+        <field name="age_days">21</field>
+        <field name="vaccine_name">ND booster (Clone 30 / LaSota)</field>
+        <field name="route">drinking_water</field>
+    </record>
+    <record id="program_broiler_l6" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_broiler"/>
+        <field name="age_days">28</field>
+        <field name="vaccine_name">ND extra</field>
+        <field name="route">drinking_water</field>
+        <field name="note">فقط إذا استمرت التربية بعد 42 يومًا</field>
+    </record>
+
+    <record id="program_layer" model="poultry.vaccination.program">
+        <field name="name">برنامج تحصين البيّاض (اليمن)</field>
+        <field name="flock_type">layer</field>
+        <field name="note">قالب مبني على برنامج وزارة الزراعة اليمنية للبيّاض (يشمل H9N2 وEDS والسالمونيلا والكوريزا). يُعدَّل حسب الطبيب البيطري.</field>
+    </record>
+    <record id="program_layer_l1" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">1</field>
+        <field name="vaccine_name">Marek's + IB</field>
+        <field name="route">hatchery</field>
+        <field name="note">في المفقس</field>
+    </record>
+    <record id="program_layer_l2" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">12</field>
+        <field name="vaccine_name">ND live 1st</field>
+        <field name="route">drinking_water</field>
+    </record>
+    <record id="program_layer_l3" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">18</field>
+        <field name="vaccine_name">IBD / Gumboro 1st</field>
+        <field name="route">drinking_water</field>
+    </record>
+    <record id="program_layer_l4" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">25</field>
+        <field name="vaccine_name">IBD / Gumboro 2nd</field>
+        <field name="route">drinking_water</field>
+    </record>
+    <record id="program_layer_l5" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">49</field>
+        <field name="vaccine_name">Fowl Pox</field>
+        <field name="route">wing_web</field>
+        <field name="note">أسبوع 6–8، وخز غشاء الجناح</field>
+    </record>
+    <record id="program_layer_l6" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">63</field>
+        <field name="vaccine_name">ND + IB booster</field>
+        <field name="route">drinking_water</field>
+    </record>
+    <record id="program_layer_l7" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">77</field>
+        <field name="vaccine_name">Avian Encephalomyelitis (AE)</field>
+        <field name="route">drinking_water</field>
+    </record>
+    <record id="program_layer_l8" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">77</field>
+        <field name="vaccine_name">Coryza</field>
+        <field name="route">injection</field>
+        <field name="note">حيثما تكون متوطنة</field>
+    </record>
+    <record id="program_layer_l9" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">105</field>
+        <field name="vaccine_name">ND + IB killed</field>
+        <field name="route">injection</field>
+        <field name="note">أسبوع 14–16، لقاح ميت بالحقن</field>
+    </record>
+    <record id="program_layer_l10" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">112</field>
+        <field name="vaccine_name">H9N2</field>
+        <field name="route">injection</field>
+        <field name="note">ضمن برنامج وزارة الزراعة اليمنية</field>
+    </record>
+    <record id="program_layer_l11" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">119</field>
+        <field name="vaccine_name">EDS killed</field>
+        <field name="route">injection</field>
+        <field name="note">أسبوع 16–18</field>
+    </record>
+    <record id="program_layer_l12" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">119</field>
+        <field name="vaccine_name">Salmonella</field>
+        <field name="route">injection</field>
+        <field name="note">جرعتان حسب برنامج الوزارة</field>
+    </record>
+    <record id="program_layer_l13" model="poultry.vaccination.program.line">
+        <field name="program_id" ref="program_layer"/>
+        <field name="age_days">161</field>
+        <field name="vaccine_name">ND live booster (in lay)</field>
+        <field name="route">drinking_water</field>
+        <field name="note">يُكرر كل 6–8 أسابيع أثناء الإنتاج في المناطق الموبوءة</field>
+    </record>
+</odoo>

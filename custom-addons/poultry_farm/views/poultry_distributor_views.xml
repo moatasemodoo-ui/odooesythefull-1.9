@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Partner form: Poultry Distributor page -->
+    <record id="view_partner_form_poultry_distributor" model="ir.ui.view">
+        <field name="name">res.partner.form.poultry.distributor</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Poultry Distributor" name="poultry_distributor"
+                      groups="poultry_farm.group_poultry_user,poultry_farm.group_poultry_manager,base.group_system">
+                    <group>
+                        <field name="is_poultry_distributor"/>
+                    </group>
+                    <group string="Poultry Sales Totals"
+                           invisible="not is_poultry_distributor">
+                        <field name="poultry_distributor_birds" readonly="1"/>
+                        <field name="poultry_distributor_weight_kg" readonly="1"/>
+                        <field name="poultry_distributor_amount" readonly="1"/>
+                        <field name="poultry_distributor_sales_count" readonly="1"/>
+                        <field name="poultry_distributor_last_sale_date" readonly="1"/>
+                    </group>
+                    <group string="Distributor Account"
+                           invisible="not is_poultry_distributor">
+                        <field name="poultry_distributor_invoiced" readonly="1"/>
+                        <field name="poultry_distributor_paid" readonly="1"/>
+                        <field name="poultry_distributor_balance" readonly="1"/>
+                    </group>
+                    <div invisible="not is_poultry_distributor">
+                        <button name="action_open_poultry_distributor_sales"
+                                type="object" string="Poultry Sales"
+                                class="btn-secondary"/>
+                        <button name="action_open_poultry_distributor_statement"
+                                type="object" string="Distributor Statement"
+                                class="btn-secondary"/>
+                    </div>
+                    <div class="text-muted"
+                         invisible="not is_poultry_distributor">
+                        Totals come from the farm's flock sales to this distributor; the account figures come from their posted customer invoices.
+                    </div>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Partner search: distributors filter -->
+    <record id="view_partner_search_poultry_distributor" model="ir.ui.view">
+        <field name="name">res.partner.search.poultry.distributor</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_res_partner_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <filter name="poultry_distributors" string="Poultry Distributors"
+                        domain="[('is_poultry_distributor', '=', True)]"
+                        groups="poultry_farm.group_poultry_user,poultry_farm.group_poultry_manager,base.group_system"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Distributors list -->
+    <record id="view_poultry_distributor_list" model="ir.ui.view">
+        <field name="name">poultry.distributor.list</field>
+        <field name="model">res.partner</field>
+        <field name="arch" type="xml">
+            <list string="Poultry Distributors" create="1">
+                <field name="name"/>
+                <field name="phone"/>
+                <field name="poultry_distributor_birds" string="Birds Sold"/>
+                <field name="poultry_distributor_amount" string="Sales Amount"/>
+                <field name="poultry_distributor_balance" string="Outstanding Balance"/>
+                <field name="poultry_distributor_last_sale_date" string="Last Sale"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_poultry_distributors" model="ir.actions.act_window">
+        <field name="name">Poultry Distributors</field>
+        <field name="res_model">res.partner</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_ids" eval="[(5, 0, 0),
+            (0, 0, {'view_mode': 'list', 'view_id': ref('view_poultry_distributor_list')}),
+            (0, 0, {'view_mode': 'form', 'view_id': ref('base.view_partner_form')})]"/>
+        <field name="domain">[('is_poultry_distributor', '=', True)]</field>
+        <field name="context">{'default_is_poultry_distributor': True}</field>
+        <field name="search_view_id" ref="base.view_res_partner_filter"/>
+    </record>
+</odoo>

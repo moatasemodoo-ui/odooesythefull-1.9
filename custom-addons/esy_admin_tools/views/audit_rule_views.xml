@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_audit_rule_list" model="ir.ui.view">
+        <field name="name">esy.audit.rule.list</field>
+        <field name="model">esy.audit.rule</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="model_name"/>
+                <field name="track_create"/>
+                <field name="track_write"/>
+                <field name="track_unlink"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_audit_rule_form" model="ir.ui.view">
+        <field name="name">esy.audit.rule.form</field>
+        <field name="model">esy.audit.rule</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="e.g. Partner changes"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="model_id"/>
+                            <field name="model_name"/>
+                            <field name="active"/>
+                        </group>
+                        <group>
+                            <field name="track_create"/>
+                            <field name="track_write"/>
+                            <field name="track_unlink"/>
+                        </group>
+                    </group>
+                    <group string="Tracked Fields">
+                        <field name="field_ids" nolabel="1" widget="many2many_tags"/>
+                    </group>
+                    <div class="oe_chatter">
+                        <p class="text-muted">
+                            Leave the field list empty to track every stored
+                            field of the model. Models using chatter tracking
+                            keep their history as usual; this rule adds the
+                            administrator-owned audit trail.
+                        </p>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_audit_rule" model="ir.actions.act_window">
+        <field name="name">Audit Rules</field>
+        <field name="res_model">esy.audit.rule</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

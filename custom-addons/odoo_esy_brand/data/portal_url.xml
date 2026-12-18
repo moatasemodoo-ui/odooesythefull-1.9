@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="1">
+    <!-- White label (owner order 2026-11-30): default target of the
+         «My Package» («باقتي») user-menu item — the system's own home
+         page (the app launcher). noupdate so the owner's later edit
+         in Settings -> Odoo.Esy (his final portal address) is never
+         overwritten by an upgrade. -->
+    <record id="portal_url_default" model="ir.config_parameter">
+        <field name="key">odoo_esy_brand.portal_url</field>
+        <field name="value">/odoo</field>
+    </record>
+</odoo>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Shelf / aisle on the product card and list -->
+    <record id="view_product_template_form_supermarket" model="ir.ui.view">
+        <field name="name">product.template.form.supermarket</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='barcode']" position="after">
+                <field name="supermarket_module_installed" invisible="1"/>
+                <field name="supermarket_shelf"
+                       placeholder="Aisle 3 — Shelf B"
+                       invisible="not supermarket_module_installed"/>
+                <field name="supermarket_has_expiry"
+                       invisible="not supermarket_module_installed"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_product_template_tree_supermarket" model="ir.ui.view">
+        <field name="name">product.template.tree.supermarket</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_tree_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='default_code']" position="after">
+                <field name="supermarket_module_installed" invisible="1"/>
+                <field name="supermarket_shelf" optional="show" invisible="not supermarket_module_installed"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Replenishment board: orderpoints below their minimum -->
+    <record id="view_supermarket_orderpoint_tree" model="ir.ui.view">
+        <field name="name">supermarket.orderpoint.tree</field>
+        <field name="model">stock.warehouse.orderpoint</field>
+        <field name="arch" type="xml">
+            <list string="Replenishment Board">
+                <field name="product_id"/>
+                <field name="location_id"/>
+                <field name="qty_on_hand"/>
+                <field name="product_min_qty"/>
+                <field name="product_max_qty"/>
+                <field name="supermarket_qty_to_order"/>
+                <field name="supermarket_supplier_id"/>
+                <field name="supermarket_last_price"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_supermarket_replenishment" model="ir.actions.act_window">
+        <field name="name">Replenishment Board</field>
+        <field name="res_model">stock.warehouse.orderpoint</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" ref="view_supermarket_orderpoint_tree"/>
+        <field name="domain">[('product_min_qty', '&gt;', 0)]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No reordering rules yet</p>
+            <p>Set minimum and maximum quantities on products (reordering rules) and the board will suggest what to buy, from whom, and at which last price.</p>
+        </field>
+    </record>
+
+    <!-- One-click draft PO from the replenishment board (action menu) -->
+    <record id="server_action_supermarket_create_po" model="ir.actions.server">
+        <field name="name">Create Draft PO (Supermarket)</field>
+        <field name="model_id" ref="stock.model_stock_warehouse_orderpoint"/>
+        <field name="binding_model_id" ref="stock.model_stock_warehouse_orderpoint"/>
+        <field name="binding_view_types">list</field>
+        <field name="state">code</field>
+        <field name="code">action = records.action_supermarket_create_draft_po()</field>
+    </record>
+</odoo>

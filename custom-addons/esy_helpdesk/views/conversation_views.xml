@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_conversation_form_helpdesk" model="ir.ui.view">
+        <field name="name">flousflow.whatsapp.conversation.form.helpdesk</field>
+        <field name="model">flousflow.whatsapp.conversation</field>
+        <field name="inherit_id" ref="flousflow_whatsapp.view_whatsapp_conversation_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_create_helpdesk_ticket" type="object"
+                        string="Create Ticket" class="btn-secondary"/>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <div class="oe_button_box" name="button_box">
+                    <button name="action_open_helpdesk_tickets" type="object"
+                            class="oe_stat_button" icon="fa-life-ring">
+                        <field name="helpdesk_ticket_count" widget="statinfo" string="Tickets"/>
+                    </button>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

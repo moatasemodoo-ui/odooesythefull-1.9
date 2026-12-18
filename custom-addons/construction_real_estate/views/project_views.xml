@@ -1,0 +1,106 @@
+<odoo>
+    <record id="view_construction_project_list" model="ir.ui.view">
+        <field name="name">construction.project.list</field>
+        <field name="model">construction.project</field>
+        <field name="arch" type="xml">
+            <list string="Projects" decoration-muted="stage == 'closed'">
+                <field name="code"/><field name="name"/><field name="project_type_id"/>
+                <field name="partner_id"/><field name="manager_id"/>
+                <field name="start_date"/><field name="planned_end_date"/>
+                <field name="planned_cost" sum="Total Budget"/>
+                <field name="progress" widget="progressbar"/>
+                <field name="stage" widget="badge"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_construction_project_search" model="ir.ui.view">
+        <field name="name">construction.project.search</field>
+        <field name="model">construction.project</field>
+        <field name="arch" type="xml">
+            <search string="Search Projects">
+                <field name="name"/><field name="code"/><field name="partner_id"/><field name="manager_id"/>
+                <filter name="construction" string="Under Construction" domain="[('stage','=','construction')]"/>
+                <filter name="planning" string="Planning" domain="[('stage','=','planning')]"/>
+                <group>
+                    <filter name="group_stage" string="Stage" context="{'group_by':'stage'}"/>
+                    <filter name="group_manager" string="Project Manager" context="{'group_by':'manager_id'}"/>
+                    <filter name="group_kind" string="Project Type" context="{'group_by':'project_type_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="view_construction_project_form" model="ir.ui.view">
+        <field name="name">construction.project.form</field>
+        <field name="model">construction.project</field>
+        <field name="arch" type="xml">
+            <form string="Construction Project">
+                <header>
+                    <button name="action_start_construction" type="object" string="Start Construction" class="oe_highlight" invisible="stage not in ['draft','planning']"/>
+                    <button name="action_mark_handover" type="object" string="Mark Handover" invisible="stage != 'construction'"/>
+                    <button name="action_close" type="object" string="Close Project" invisible="stage in ['closed','draft']"/>
+                    <field name="stage" widget="statusbar" statusbar_visible="draft,planning,construction,handover,closed"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_units" type="object" class="oe_stat_button" icon="fa-building">
+                            <field name="unit_count" widget="statinfo" string="Units"/>
+                        </button>
+                        <button name="action_open_tasks" type="object" class="oe_stat_button" icon="fa-tasks">
+                            <span class="o_stat_text">Project Tasks</span>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <label for="name"/><h1><field name="name" placeholder="Project name"/></h1>
+                        <h3><field name="code"/></h3>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="project_type_id"/><field name="partner_id"/>
+                            <field name="manager_id"/><field name="project_task_id"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                        <group>
+                            <field name="address"/><field name="city"/><field name="country_id"/>
+                            <field name="land_area"/><field name="budget_amount"/>
+                        </group>
+                    </group>
+                    <group string="Schedule and Progress">
+                        <field name="start_date"/><field name="planned_end_date"/><field name="actual_end_date"/>
+                        <field name="progress" widget="progressbar"/>
+                    </group>
+                    <notebook>
+                        <page string="Units">
+                            <field name="unit_ids" context="{'default_project_id': id}">
+                                <list editable="bottom">
+                                    <field name="name"/><field name="building"/><field name="floor"/>
+                                    <field name="unit_type_id"/><field name="area"/><field name="sale_price"/>
+                                    <field name="monthly_rent"/><field name="state" widget="badge"/>
+                                    <field name="partner_id"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Budget and Costs">
+                            <group><field name="planned_cost"/><field name="sold_value"/><field name="available_unit_count"/></group>
+                            <field name="cost_line_ids" context="{'default_project_id': id}">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/><field name="name"/>
+                                    <field name="category_id"/><field name="product_id"/><field name="supplier_id"/>
+                                    <field name="quantity"/><field name="uom_id"/>
+                                    <field name="unit_cost"/><field name="total_cost" sum="Total"/>
+                                    <field name="state" widget="badge"/><field name="purchase_order_id"/>
+                                    <button name="action_create_purchase_order" type="object" string="Purchase Order" icon="fa-shopping-cart" invisible="purchase_order_id or not supplier_id or not product_id"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes"><field name="description" nolabel="1" placeholder="Project scope, assumptions, risks..."/></page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="action_construction_projects" model="ir.actions.act_window">
+        <field name="name">Projects</field><field name="res_model">construction.project</field>
+        <field name="view_mode">list,form</field><field name="search_view_id" ref="view_construction_project_search"/>
+    </record>
+</odoo>

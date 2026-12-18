@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_tenant_list" model="ir.ui.view">
+        <field name="name">esy.saas.tenant.list</field>
+        <field name="model">esy.saas.tenant</field>
+        <field name="arch" type="xml">
+            <list string="Tenants"
+                  decoration-danger="state == 'expired' or (days_remaining &lt; 0 and state in ('trial', 'active')) or sector_failed"
+                  decoration-warning="expiring_soon or sector_pending"
+                  decoration-muted="state == 'suspended'">
+                <field name="name"/>
+                <field name="subdomain"/>
+                <field name="package_id"/>
+                <field name="sector_summary"/>
+                <field name="state"/>
+                <field name="expiry_date"/>
+                <field name="days_remaining"/>
+                <field name="expiring_soon" widget="boolean_toggle"/>
+                <field name="user_count"/>
+                <field name="last_sync"/>
+                <field name="sector_pending" invisible="1"/>
+                <field name="sector_failed" invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_tenant_form" model="ir.ui.view">
+        <field name="name">esy.saas.tenant.form</field>
+        <field name="model">esy.saas.tenant</field>
+        <field name="arch" type="xml">
+            <form string="Tenant">
+                <header>
+                    <button name="action_provision_info" type="object"
+                            string="Provision (CLI)…"
+                            class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_provision_button" type="object"
+                            string="تجهيز من اللوحة"
+                            class="btn-primary"
+                            groups="esy_saas_manager.group_saas_admin"
+                            invisible="state != 'draft'"/>
+                    <button name="action_mark_provisioned" type="object"
+                            string="Mark provisioned / Sync"
+                            invisible="state != 'draft'"/>
+                    <button name="action_sync" type="object" string="Sync"
+                            invisible="state == 'draft'"/>
+                    <button name="action_convert_trial" type="object"
+                            string="Convert trial to paid"
+                            class="btn-primary"
+                            invisible="state != 'trial'"/>
+                    <button name="action_renew" type="object"
+                            string="Renew" class="btn-primary"
+                            invisible="state not in ('trial', 'active', 'expired')"/>
+                    <button name="action_suspend" type="object"
+                            string="Suspend"
+                            invisible="state not in ('trial', 'active')"/>
+                    <button name="action_reactivate" type="object"
+                            string="Reactivate" class="btn-primary"
+                            invisible="state != 'suspended'"/>
+                    <button name="action_change_package" type="object"
+                            string="Apply package (upgrade/downgrade)"
+                            invisible="state == 'draft'"/>
+                    <button name="action_apply_sectors" type="object"
+                            string="Apply sectors"
+                            invisible="state == 'draft'"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,trial,active,suspended,expired"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-warning" role="alert"
+                         invisible="not expiring_soon">
+                        This tenant expires within 7 days — contact the
+                        client before the read-only grace starts.
+                    </div>
+                    <div class="alert alert-danger" role="alert"
+                         invisible="state != 'expired'">
+                        Expired (past the grace window): tenant users
+                        are blocked at login; the provider account
+                        still enters. Data is NOT deleted.
+                    </div>
+                    <div class="alert alert-danger" role="alert"
+                         invisible="not sector_failed">
+                        The last sector activation on this tenant
+                        FAILED (partially or fully) — see "Last sector
+                        failure" in the Sector add-ons section and the
+                        Operations tab before retrying.
+                    </div>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="subdomain"/>
+                            <field name="db_name"/>
+                            <field name="package_id"/>
+                            <field name="start_as"/>
+                        </group>
+                        <group>
+                            <field name="start_date"/>
+                            <field name="expiry_date"/>
+                            <field name="days_remaining"/>
+                            <field name="grace_days"/>
+                            <field name="renew_days"/>
+                        </group>
+                    </group>
+                    <group string="Sector add-ons (per tenant, on top of the package)">
+                        <group>
+                            <field name="sector_ids" widget="many2many_tags"/>
+                            <field name="sectors_synced"/>
+                        </group>
+                        <group>
+                            <field name="sector_status"/>
+                            <field name="sector_failed"
+                                   invisible="not sector_failed"/>
+                        </group>
+                    </group>
+                    <group string="Accounts">
+                        <group>
+                            <field name="admin_login"/>
+                            <field name="admin_email"/>
+                        </group>
+                        <group>
+                            <field name="provider_login"/>
+                            <field name="provider_password" password="True"/>
+                        </group>
+                    </group>
+                    <group string="Synced from tenant">
+                        <field name="user_count"/>
+                        <field name="last_sync"/>
+                        <field name="installed_modules"/>
+                    </group>
+                    <group string="Provisioning (operator CLI on the SaaS host)">
+                        <field name="provision_command" readonly="1"/>
+                    </group>
+                    <group string="Danger zone">
+                        <field name="confirm_downgrade"/>
+                        <field name="confirm_sector_removal"/>
+                    </group>
+                    <notebook>
+                        <page string="Operations">
+                            <field name="operation_ids" readonly="1">
+                                <list>
+                                    <field name="create_date"/>
+                                    <field name="type"/>
+                                    <field name="summary"/>
+                                    <field name="state"/>
+                                    <field name="user_id"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes">
+                            <field name="notes"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_tenant" model="ir.actions.act_window">
+        <field name="name">Tenants</field>
+        <field name="res_model">esy.saas.tenant</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

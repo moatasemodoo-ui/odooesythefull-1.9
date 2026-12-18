@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Phase 7 fix: the action/menu name was hardcoded Arabic
+         ("مركز التطبيقات"). The source string is now English so it can
+         be translated per user language (see i18n/ar.po); the Arabic
+         rendering is unchanged for Arabic users. -->
+    <record id="action_mohammed_home_launcher" model="ir.actions.client">
+        <field name="name">App Centre</field>
+        <field name="tag">mohammed_home_launcher</field>
+    </record>
+
+    <menuitem
+        id="menu_mohammed_home_launcher"
+        name="App Centre"
+        action="action_mohammed_home_launcher"
+        web_icon="mohammed_home_launcher,static/description/icon.png"
+        sequence="1"
+    />
+</odoo>

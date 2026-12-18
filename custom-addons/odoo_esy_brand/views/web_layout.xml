@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        Odoo.Esy brand: browser tab title on server-rendered pages.
+
+        Odoo core renders <title t-esc="title or 'Odoo'"/> in the
+        web.layout template (odoo/addons/web/views/webclient_templates.xml).
+        The login page (web.login) calls web.layout without passing a
+        title, so it showed the default "Odoo". The backend tab title is
+        handled separately by the WebClient patch in
+        static/src/js/title.js, which only runs once the web client
+        loads and therefore never reaches the login page.
+
+        This inheritance changes ONLY the default fallback, from 'Odoo'
+        to 'Odoo.Esy'. Any page that passes its own title keeps it, so
+        no page-specific title is clobbered. No Odoo core file is
+        modified; this is a standard template inheritance on web.layout.
+    -->
+    <template id="web_layout" name="Odoo.Esy Web Layout" inherit_id="web.layout">
+        <xpath expr="//title" position="attributes">
+            <attribute name="t-esc">title or 'Odoo.Esy'</attribute>
+        </xpath>
+    </template>
+</odoo>

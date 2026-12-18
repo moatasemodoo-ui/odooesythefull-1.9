@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_inherit_esy_sale_contract" model="ir.ui.view">
+        <field name="name">res.partner.form.esy.sale.contract</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Sales Contracts">
+                    <field name="contract_ids" readonly="1">
+                        <list>
+                            <field name="name"/>
+                            <field name="contract_type"/>
+                            <field name="date_start"/>
+                            <field name="date_end"/>
+                            <field name="amount_total"/>
+                            <field name="state"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

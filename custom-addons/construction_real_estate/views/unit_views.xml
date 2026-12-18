@@ -1,0 +1,54 @@
+<odoo>
+    <record id="view_real_estate_unit_list" model="ir.ui.view">
+        <field name="name">real.estate.unit.list</field><field name="model">real.estate.unit</field>
+        <field name="arch" type="xml">
+            <list string="Property Units" decoration-muted="state == 'sold'">
+                <field name="name"/><field name="project_id"/><field name="building"/><field name="floor"/>
+                <field name="unit_type_id"/><field name="area"/><field name="sale_price"/><field name="monthly_rent"/>
+                <field name="partner_id"/><field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_real_estate_unit_search" model="ir.ui.view">
+        <field name="name">real.estate.unit.search</field><field name="model">real.estate.unit</field>
+        <field name="arch" type="xml">
+            <search string="Search Units">
+                <field name="name"/><field name="project_id"/><field name="partner_id"/>
+                <filter name="available" string="Available" domain="[('state','=','available')]"/>
+                <filter name="reserved" string="Reserved" domain="[('state','=','reserved')]"/>
+                <filter name="sold" string="Sold" domain="[('state','=','sold')]"/>
+                <filter name="rented" string="Rented" domain="[('state','=','rented')]"/>
+                <group><filter name="group_project" string="Project" context="{'group_by':'project_id'}"/><filter name="group_state" string="Status" context="{'group_by':'state'}"/><filter name="group_type" string="Unit Type" context="{'group_by':'unit_type_id'}"/></group>
+            </search>
+        </field>
+    </record>
+    <record id="view_real_estate_unit_form" model="ir.ui.view">
+        <field name="name">real.estate.unit.form</field><field name="model">real.estate.unit</field>
+        <field name="arch" type="xml">
+            <form string="Property Unit">
+                <header>
+                    <button name="action_make_available" type="object" string="Mark Available" invisible="state == 'available'"/>
+                    <button name="action_view_contracts" type="object" string="Contracts" icon="fa-file-text-o"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,available,reserved,sold,rented,maintenance"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><label for="name"/><h1><field name="name"/></h1></div>
+                    <group>
+                        <group><field name="project_id"/><field name="building"/><field name="floor"/><field name="unit_type_id"/></group>
+                        <group><field name="area"/><field name="bedrooms"/><field name="bathrooms"/><field name="partner_id"/></group>
+                    </group>
+                    <group string="Pricing"><field name="sale_price"/><field name="monthly_rent"/><field name="currency_id"/></group>
+                    <notebook>
+                        <page string="Contracts"><field name="contract_ids" readonly="1"><list><field name="name"/><field name="contract_type"/><field name="partner_id"/><field name="date"/><field name="amount"/><field name="state" widget="badge"/></list></field></page>
+                        <page string="Notes"><field name="notes" nolabel="1"/></page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="action_real_estate_units" model="ir.actions.act_window">
+        <field name="name">Units</field><field name="res_model">real.estate.unit</field>
+        <field name="view_mode">list,form</field><field name="search_view_id" ref="view_real_estate_unit_search"/>
+    </record>
+</odoo>

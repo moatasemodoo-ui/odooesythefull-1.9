@@ -1,0 +1,519 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* warehouse_physical_count
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 17:52+0000\n"
+"PO-Revision-Date: 2026-11-24 17:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__active
+msgid "Active"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__company_id
+msgid "Company"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__count_id
+msgid "Count"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.actions.act_window,name:warehouse_physical_count.action_warehouse_physical_count_team
+#: model:ir.ui.menu,name:warehouse_physical_count.menu_warehouse_physical_count_team
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_team_list
+msgid "Count Teams"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__create_uid
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__create_uid
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__create_date
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__create_date
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,help:warehouse_physical_count.field_warehouse_physical_count_line__uom_id
+msgid "Default unit of measure used for all stock operations."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__display_name
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__display_name
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__id
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__id
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__id
+msgid "ID"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__write_uid
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__write_uid
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__write_date
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__write_date
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.actions.act_window,name:warehouse_physical_count.action_warehouse_physical_count
+#: model:ir.ui.menu,name:warehouse_physical_count.menu_warehouse_physical_count
+#: model:ir.ui.menu,name:warehouse_physical_count.menu_warehouse_physical_count_list
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_list
+msgid "Physical Count"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model,name:warehouse_physical_count.model_warehouse_physical_count
+msgid "Warehouse Physical Count"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model,name:warehouse_physical_count.model_warehouse_physical_count_line
+msgid "Warehouse Physical Count Line"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model,name:warehouse_physical_count.model_warehouse_physical_count_team
+msgid "Warehouse Physical Count Team"
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "أضف المنتجات قبل إنهاء الجرد."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__member_ids
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "أعضاء الفريق"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__team_user_ids
+msgid "أعضاء فريق الجرد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "إعادة إلى مسودة"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "إلغاء"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "إنهاء إدخال الكميات"
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid ""
+"اختر الوضع التلقائي لتحميل الأصناف، أو أضف الأصناف يدوياً من جدول البنود."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__name
+msgid "اسم الفريق"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__product_id
+msgid "اسم المنتج"
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "اعتماد الجرد متاح لمدير المخزون فقط."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "اعتماد وتحديث المخزون"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__approved_by
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "اعتمد بواسطة"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "اكتب بيان الجرد أو ملاحظاته هنا..."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__note
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "البيان"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "البيانات الأساسية"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "التاريخ"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__state
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "الحالة"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__company_id
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "الشركة"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__difference_qty
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "الفرق"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__theoretical_qty
+msgid "الكمية الدفترية"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__actual_qty
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "الكمية الفعلية"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__applied_qty
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "الكمية المعتمدة"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "الكمية في النظام"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__warehouse_id
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "المستودع"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "المنتج"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "الوحدة"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__line_ids
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "بنود الجرد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "بيانات الاعتماد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__approved_at
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "تاريخ الاعتماد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__count_date
+msgid "تاريخ الجرد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "تحميل المنتجات"
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "تعذر معالجة العجز للصنف %s بسبب عدم كفاية أرصدة المواقع الداخلية."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.actions.report,name:warehouse_physical_count.action_warehouse_physical_count_report
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "تقرير جرد المخزون"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields.selection,name:warehouse_physical_count.selection__warehouse_physical_count__product_load_mode__auto
+msgid "تلقائي"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "تم إنشاء التقرير من شاشة الجرد المخزني."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "تم اعتماد الجرد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid ""
+"تم تطبيق الكميات الفعلية على مخزون المستودع من خلال تسوية المخزون في Odoo."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "توجد منتجات مضافة بالفعل. احذف البنود الحالية قبل إعادة التحميل."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields.selection,name:warehouse_physical_count.selection__warehouse_physical_count__state__counted
+msgid "جاهز للاعتماد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_team__leader_id
+msgid "رئيس الفريق"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__name
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "رقم الجرد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid "طباعة تقرير الجرد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__product_load_mode
+msgid "طريقة إضافة المنتجات"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "طريقة الإضافة"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__line_count
+msgid "عدد المنتجات"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count__team_id
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_team_form
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "فريق الجرد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.view_warehouse_physical_count_form
+msgid ""
+"في الوضع التلقائي، يتم تحميل الأصناف التي لها رصيد غير صفري داخل المواقع "
+"الداخلية للمستودع، وتُعبَّأ الكمية الفعلية مبدئياً بالكمية الدفترية فيصحَّح "
+"الفرق فقط. عند الاعتماد، تُطبّق الكميات الفعلية كتسوية مخزنية في Odoo. "
+"الأصناف ذات العجز تُسوّى من مواقعها الحالية، والزيادة تُضاف إلى الموقع "
+"الرئيسي للمستودع."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا توجد أصناف لها رصيد في المواقع الداخلية لهذا المستودع."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا توجد بنود لاعتمادها."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن أن تكون الكمية الفعلية سالبة."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن إدخال كمية فعلية سالبة."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن إضافة منتجات بعد إنهاء إدخال الكميات."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن إعادة كشف معتمد إلى المسودة. أنشئ كشف جرد جديداً عند الحاجة."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن إلغاء كشف جرد معتمد."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن تعديل بنود الجرد بعد إنهاء إدخال الكميات."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن تعديل كشف جرد معتمد أو ملغي."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن تكرار المنتج في كشف الجرد نفسه."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن حذف بنود الجرد بعد إنهاء إدخال الكميات."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لا يمكن حذف كشف جرد معتمد."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "لم يتم إعداد موقع المخزون الرئيسي لهذا المستودع."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields.selection,name:warehouse_physical_count.selection__warehouse_physical_count__state__draft
+msgid "مسودة"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields.selection,name:warehouse_physical_count.selection__warehouse_physical_count__state__approved
+msgid "معتمد"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__note
+#: model_terms:ir.ui.view,arch_db:warehouse_physical_count.warehouse_physical_count_report_document
+msgid "ملاحظة"
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields.selection,name:warehouse_physical_count.selection__warehouse_physical_count__state__cancel
+msgid "ملغي"
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "هذا الكشف ليس في حالة المسودة."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields,field_description:warehouse_physical_count.field_warehouse_physical_count_line__uom_id
+msgid "وحدة القياس"
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "يجب إنهاء إدخال الكميات أولاً."
+msgstr ""
+
+#. module: warehouse_physical_count
+#: model:ir.model.fields.selection,name:warehouse_physical_count.selection__warehouse_physical_count__product_load_mode__manual
+msgid "يدوي"
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "يرجى اختيار المستودع أولاً."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "يرجى اختيار المستودع."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "يمكن تحميل المنتجات في حالة المسودة فقط."
+msgstr ""
+
+#. module: warehouse_physical_count
+#. odoo-python
+#: code:addons/warehouse_physical_count/models/warehouse_count.py:0
+msgid "يوجد صنف مكرر في كشف الجرد."
+msgstr ""

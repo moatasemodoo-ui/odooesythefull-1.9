@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Daily subscription check: refreshes esy_saas.days_left and
+             sends the 7/3/1-day + grace warnings to the tenant admin.
+             Inert on databases without esy_saas.state (local installs
+             that somehow carry the addon). -->
+        <record id="cron_saas_daily" model="ir.cron">
+            <field name="name">OdooESY SaaS: daily subscription check</field>
+            <field name="model_id" ref="model_esy_saas_guard"/>
+            <field name="state">code</field>
+            <field name="code">model._cron_daily()</field>
+            <field name="interval_number">1</field>
+            <field name="interval_type">days</field>
+            <field name="active" eval="True"/>
+        </record>
+    </data>
+</odoo>

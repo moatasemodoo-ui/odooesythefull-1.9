@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="flousflow_pos_camera_scanner.NavbarExtension"
+       t-inherit="point_of_sale.Navbar"
+       t-inherit-mode="extension">
+        <xpath expr="//button[@t-on-click='onClickScan']" position="after">
+            <button type="button"
+                    class="btn btn-light btn-lg lh-lg"
+                    t-on-click="onFlousFlowCameraScan"
+                    title="مسح الباركود بالكاميرا">
+                <i class="fa fa-fw fa-lg fa-camera"/>
+                <span class="ms-1">كاميرا</span>
+            </button>
+        </xpath>
+    </t>
+</templates>

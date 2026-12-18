@@ -1,0 +1,9 @@
+.o_international_dashboard { background: #f5f7fb; min-height: 100%; color: #192434; }
+.o_international_dashboard h1 { font-weight: 700; margin-bottom: .25rem; }
+.procurement_kpi { border: 0; border-radius: 14px; text-align: left; background: #fff; padding: 22px; color: #637083; }
+.procurement_kpi strong { display: block; color: #17263d; font-size: 2rem; margin-top: 8px; }
+.procurement_kpi:hover { background: #f4eff3; }
+.procurement_alert strong { color: #b54708; }
+.procurement_panel { background: #fff; border-radius: 14px; padding: 22px; min-height: 230px; }
+.procurement_panel h3 { font-size: 1.1rem; font-weight: 650; margin: 0; }
+.procurement_deal { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 14px 2px; border-top: 1px solid #edf0f4; }

@@ -1,0 +1,295 @@
+/* Odoo.Esy App Centre — layout skeleton (Enterprise-Look v2).
+ *
+ * ALL colours and tile geometry live in the design-token layer
+ * (odoo_esy_brand/static/src/css/design_system.css, --esy-ds-* /
+ * --esy-* variables): the measured Odoo Enterprise identity —
+ * small rounded tiles with the app's original coloured icon inside
+ * and its name below, on ONE flat background colour in both modes
+ * (--esy-ds-launcher-flat; the v2 gradient was flattened by owner
+ * order 2026-11-29). This file owns only LAYOUT: the scroll
+ * container, the header / content scaffolding, the grid template
+ * (driven by the size variables) and direction. It deliberately
+ * sets no palette colour of its own; the pre-v2 immersive gradient
+ * + glass tiles that used to live here are discarded (they
+ * contradicted the reference).
+ *
+ * Direction: unchanged since Phase 7 — the scoped html[dir] rules
+ * at the bottom of this file (rtl:ignore-protected) own direction;
+ * the flex/grid layout mirrors automatically with it, so the first
+ * app sits at the right in Arabic and at the left in English.
+ */
+
+.mh_launcher {
+    /* Improvement round 2026-11-27 — scroll fix (live-verified root
+       cause): Odoo 19 mounts a client action's root directly inside
+       .o_action_manager, which is overflow:hidden at viewport-minus-
+       navbar height and never scrolls; standard views bring their own
+       scroll containers, so a custom action must too. With the old
+       min-height:100vh the launcher simply overflowed the manager and
+       everything past ~2 rows was clipped away — no scrollbar anywhere
+       (wheel events did nothing). The launcher is now its own scroll
+       container: exactly the manager's height, scrolling internally.
+       The gradient background (design-system layer) paints the full
+       scrollable area from first tile to last. */
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+    /* Vertical scrolling ONLY (owner report 2026-11-29): with only
+       overflow-y set, CSS computes the unset overflow-x: visible to
+       auto, so any too-wide content silently turned the launcher
+       into a sideways scroller. The grid fix below removes the
+       overflow itself; this declaration is the hard guarantee that
+       the launcher can never scroll horizontally again. */
+    overflow-x: hidden;
+    padding: 44px 40px 56px;
+    /* Phase 7 fix (kept): direction used to be hardcoded to rtl here,
+       so the launcher was RTL even for English users. Direction
+       follows the user's language via the scoped rules at the bottom
+       of this file; odoo_auto_direction sets html[dir] from
+       user.lang, and the template root carries dir="auto". */
+    direction: inherit;
+    font-family: inherit;
+
+    /* Launcher cleanup (owner order 2026-11-29): the brand block
+       that used to sit in this header (wordmark + subtitle + accent
+       rule) is removed from the template; the header now carries
+       only the search pill (hidden by the brand layer — filtering
+       lives in the global command palette), so it collapses to a
+       slim spacer above the grid. */
+    .mh_header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 24px;
+        max-width: 1080px;
+        margin: 0 auto 24px;
+        padding: 8px 20px 0;
+        background: transparent;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .mh_search {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 560px;
+        max-width: 100%;
+        padding: 15px 22px;
+        border-radius: 999px;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease,
+            background 0.2s ease;
+
+        i {
+            font-size: 16px;
+        }
+
+        input {
+            width: 100%;
+            border: 0;
+            outline: 0;
+            background: transparent;
+            font-size: 15px;
+        }
+    }
+
+    .mh_content {
+        /* Content column: the outer band the packed grid centres
+           itself inside (FIX E1 — the grid no longer spans this
+           width; it packs at tile size + 24–32px gaps and centres
+           as one block within the column). The header above uses
+           the same width so the two stay aligned. */
+        max-width: 1080px;
+        margin: 0 auto;
+    }
+
+    /* Grid — FIX E1 (launch-readiness escalation, 2026-11-30):
+       the adopted UI spec §4 and the approved adoption plan (§B-6)
+       replace the old 156px pitch with a 24–32px EDGE-TO-EDGE gap
+       in both axes. The previous template stretched its tracks
+       across the full 1,080px content column
+       (repeat(auto-fill, minmax(tile + 54px, 1fr))) and centred
+       the 78px tile inside a ~157px track, so the MEASURED
+       horizontal gap between neighbouring tile edges was 106.7px
+       (independent UI review, W3) even though the CSS column-gap
+       token itself was 28px — the leftover track width landed
+       between the tiles. The fix packs the grid: every track is
+       exactly the tile size, the column gap IS the edge-to-edge
+       gap (the design-system token, 28px at the default spacing),
+       and the whole grid is centred as one block
+       (justify-content: center). Automatic mode is the reference's
+       6 columns at every slider size (48–96px): the packed block
+       is 6 x tile + 5 x gap wide (428px at 48px, 608px at 78px,
+       716px at 96px) and adapts with the slider. Fixed column
+       counts use the override block after this rule. A CSS min()
+       cap for sub-pitch viewports was tried in an earlier round
+       and removed — libsass refuses to compile min() over a
+       calc()/var() expression. */
+    .mh_grid {
+        display: grid;
+        grid-template-columns: repeat(6, var(--esy-tile-size, 78px));
+        gap: var(--esy-gap-y, 28px) var(--esy-gap-x, 28px);
+        justify-content: center;
+        justify-items: center;
+    }
+
+    .mh_app {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        cursor: pointer;
+        font: inherit;
+        transition: transform 0.18s ease;
+        /* FIX E1: the button box IS the tile box. With
+           justify-items: center a grid item sizes to its content,
+           so at the 48px slider size an app name wider than the
+           tile (~59px) stretched the button to ~59px and the
+           measured button-to-button gap dropped to 17.3px even
+           though the icon-to-icon gap was already 28px. Pinning
+           the width keeps both measurements at the packed gap;
+           the name (capped at tile + 24px above) stays centred
+           and wraps inside the pitch. Fixed-column mode overrides
+           this with width: 100% (its track IS the tile size). */
+        width: var(--esy-tile-size, 78px);
+        min-width: 0;
+    }
+
+    .mh_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+
+        img {
+            display: block;
+        }
+
+        .mh_icon_symbol {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    .mh_app_name {
+        text-align: center;
+        line-height: 1.35;
+    }
+
+    .mh_loading,
+    .mh_empty {
+        padding: 50px;
+        text-align: center;
+        font-size: 15px;
+    }
+}
+
+/* Fixed column count (appearance setting "apps per row" > 0, painted
+   by odoo_esy_brand's appearance service as body[data-esy-cols-fixed]
+   plus the --esy-launcher-cols count): FIX E1 packs these tracks at
+   the tile size too, with the same 24–32px edge-to-edge gap, and the
+   packed block (cols x tile + (cols - 1) x gap) stays centred as one
+   block — it adapts to both the chosen column count and the icon
+   slider. At physically impossible combinations (e.g. 12 columns x
+   96px tiles = 1,460px on a 1,366px viewport) the block exceeds the
+   content column and the launcher's own overflow-x: hidden clips it
+   symmetrically — the page itself can never scroll sideways. The app
+   button fills its track (so the name, capped to the track by the
+   design-system layer, wraps inside its own column). */
+body.o_web_client[data-esy-cols-fixed="true"] .mh_launcher .mh_grid {
+    grid-template-columns: repeat(var(--esy-launcher-cols), var(--esy-tile-size, 78px));
+    justify-content: center;
+}
+body.o_web_client[data-esy-cols-fixed="true"] .mh_launcher .mh_app {
+    width: 100%;
+    min-width: 0;
+}
+
+/* FIX E1, automatic mode only: with tracks packed at the tile size,
+   the design-system layer's app-name allowance (tile + 62px, sized
+   for the old 156px pitch) would let a long name overflow its track
+   and reach into its neighbours. Cap the name at tile + 24px —
+   inside the packed pitch (tile + 28px gap) — so long names wrap
+   to the second line (the brand layer already line-clamps at 2)
+   instead of overlapping. Fixed-column mode keeps the brand
+   layer's own cap (100% of the track). */
+body.o_web_client.o_min_theme:not([data-esy-cols-fixed="true"]) .mh_launcher .mh_app_name {
+    max-width: calc(var(--esy-tile-size, 78px) + 24px) !important;
+}
+
+@media (max-width: 768px) {
+    .mh_launcher {
+        padding: 26px 18px 40px;
+
+        .mh_grid {
+            /* Small screens (FIX E1): pack as many tile-sized
+               tracks as fit the narrow content width, still centred
+               as one block with the same 24–32px edge-to-edge gap —
+               a tile can never be wider than its own track at any
+               saved tile size. */
+            grid-template-columns: repeat(auto-fill, var(--esy-tile-size, 78px));
+            justify-content: center;
+        }
+    }
+
+    /* Phone/tablet fit — FIXED column mode (owner phone report
+       2026-11-30, launcher 19.0.2.0.2). The auto-fill rule above
+       never applied in fixed mode: the desktop fixed-count rule
+       (body.o_web_client[data-esy-cols-fixed="true"] ..., set
+       earlier in this file) carries specificity (0,4,1) against
+       this block's (0,2,0), so a column count saved on the desktop
+       was applied literally at phone widths. The owner's own saved
+       settings (6 columns x 87px tiles x wide spacing = a ~727px
+       packed block) rendered on his 390px phone as a centred block
+       clipped at BOTH edges by the launcher's overflow-x: hidden —
+       18 of 28 tiles cut and unreachable, with no sideways scroll
+       to recover them (measured on the gate, before this fix).
+       FIX E1 had accepted symmetric clipping only for physically
+       impossible DESKTOP combinations; on a phone the reference's
+       own 6 columns are an everyday combination, so the exception
+       swallowed the rule.
+       This rule repeats the desktop selector verbatim inside the
+       media query — equal specificity, later in the file, so it
+       wins exactly where the media query applies — and re-derives
+       the count from the available width: tracks pack at the tile
+       size via auto-fill (the count is what physically fits), and
+       the grid's max-width is capped at the saved count's own
+       packed width (cols x (tile + gap) - gap), so the effective
+       column count is min(saved count, what fits): never more
+       than the user chose, never wider than the screen. Tiles keep
+       their exact saved size at every width; only the count gives.
+       Above 768px nothing in this block applies, so the desktop
+       geometry (packed block, exact 28px edge-to-edge gap at the
+       default spacing, centring) is byte-for-byte the pre-fix
+       behaviour. */
+    body.o_web_client[data-esy-cols-fixed="true"] .mh_launcher .mh_grid {
+        grid-template-columns: repeat(auto-fill, var(--esy-tile-size, 78px));
+        max-width: calc(var(--esy-launcher-cols) * (var(--esy-tile-size, 78px) + var(--esy-gap-x, 28px)) - var(--esy-gap-x, 28px));
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* Direction follows the user's language, not a hardcoded value.
+ * html[dir] is set by odoo_auto_direction from user.lang; :lang()
+ * is the fallback when the dir attribute is absent. Flex layouts
+ * inside (.mh_header, .mh_search) mirror automatically with
+ * direction, so no per-side margins are needed. */
+html[dir="rtl"] .mh_launcher,
+.mh_launcher:lang(ar) {
+    /* rtl:ignore */
+    direction: rtl;
+    /* rtl:ignore */
+    text-align: right;
+}
+
+html[dir="ltr"] .mh_launcher,
+.mh_launcher:lang(en) {
+    /* rtl:ignore */
+    direction: ltr;
+    /* rtl:ignore */
+    text-align: left;
+}

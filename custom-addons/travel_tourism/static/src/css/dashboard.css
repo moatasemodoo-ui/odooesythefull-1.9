@@ -1,0 +1,9 @@
+.o_travel_dashboard { background: #f5f7fb; min-height: 100%; color: #192434; }
+.o_travel_dashboard h1 { font-weight: 700; margin-bottom: .25rem; }
+.travel_kpi { border: 0; border-radius: 14px; text-align: left; background: #fff; padding: 22px; color: #637083; }
+.travel_kpi strong { display: block; color: #17263d; font-size: 2rem; margin-top: 8px; }
+.travel_kpi:hover { background: #f4eff3; }
+.travel_alert strong { color: #b54708; }
+.travel_panel { background: #fff; border-radius: 14px; padding: 22px; min-height: 230px; }
+.travel_panel h3 { font-size: 1.1rem; font-weight: 650; margin: 0; }
+.travel_departure { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 14px 2px; border-top: 1px solid #edf0f4; }

@@ -1,0 +1,2501 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* international_procurement
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 17:52+0000\n"
+"PO-Revision-Date: 2026-11-24 17:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: international_procurement
+#: model:ir.actions.report,print_report_name:international_procurement.action_report_international_lc
+msgid "'Letter of Credit - %s' % (object.name)"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.report,print_report_name:international_procurement.action_report_international_deal
+msgid "'Procurement Deal - %s' % (object.name)"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "<span class=\"o_stat_text\">Create / View Vendor Bill</span>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "<span class=\"o_stat_text\">Purchase Order</span>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Agreement:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Amount:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Balance:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Bank Number:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Beneficiary:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Contract Terms</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Deal:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Discharge Port:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Expected Delivery:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Incoterm:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Issuing Bank:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Latest Shipment:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Loading Port:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Method:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Open / Expiry:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Origin:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Paid:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Presentation Days:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Reference:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Risk Notes</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>SWIFT:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Supplier:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Title:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "<strong>Total:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "<strong>Type / Payment:</strong>"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid ""
+"A procurement manager must approve this letter of credit before issuance."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__payment_term__acceptance
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__milestone_type__acceptance
+msgid "Acceptance"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__account_payment_id
+msgid "Account Payment"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_needaction
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_needaction
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_needaction
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_needaction
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_guarantee_form
+msgid "Activate"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__active
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__active
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__active
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__active
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__state__active
+msgid "Active"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Active Letters of Credit"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_exception_decoration
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_exception_decoration
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_exception_decoration
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_state
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_state
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_state
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_type_icon
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_type_icon
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_type_icon
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__actual_arrival
+msgid "Actual Arrival"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Add at least one product line before sending a request for quotation."
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Add product lines before creating a purchase order."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__milestone_type__advance
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_payment__payment_type__advance
+msgid "Advance"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__guarantee_type__advance
+msgid "Advance Payment Guarantee"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__agreement_date
+msgid "Agreement Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__agreement_expiry_date
+msgid "Agreement Expiry Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__agreement_number
+msgid "Agreement Number"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Agreement expiry must be on or after its effective date."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__transport_mode__air
+msgid "Air"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_port__port_type__air
+msgid "Airport"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "All Deals"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "All deals"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__state__amended
+msgid "Amended"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__amendment_count
+msgid "Amendment Count"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__amendment_date
+msgid "Amendment Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__attachment_ids
+msgid "Amendment Documents"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__amendment_number
+msgid "Amendment Number"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__amendment_ids
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+msgid "Amendments"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__amount
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__amount
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__amount
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__amount
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__amount
+msgid "Amount"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__amount_change
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "Amount Change"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__amount_company_currency
+msgid "Amount Company Currency"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__amount_paid
+msgid "Amount Paid"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__amount_tax
+msgid "Amount Tax"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__amount_total
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__amount_total
+msgid "Amount Total"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__amount_untaxed
+msgid "Amount Untaxed"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__applicant_id
+msgid "Applicant"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+msgid "Approve Financial Review"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__financial_review_state__approved
+msgid "Approved"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__milestone_type__arrival
+msgid "Arrival"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__state__arrived
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_shipment_form
+msgid "Arrived"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_shipment_form
+msgid "At Customs"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__payment_term__sight
+msgid "At Sight"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_attachment_count
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_attachment_count
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_attachment_count
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_attachment_count
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Award Supplier"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Award the deal to a supplier before creating a purchase order."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__awarded
+msgid "Awarded"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__vendor_id
+msgid "Awarded Supplier"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__balance_due
+msgid "Balance Due"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__bank_charges
+msgid "Bank Charges"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__bank_fee
+msgid "Bank Fee"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__guarantee_number
+msgid "Bank Guarantee Number"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+#: model:ir.actions.act_window,name:international_procurement.action_international_guarantee
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__guarantee_ids
+#: model:ir.ui.menu,name:international_procurement.menu_international_guarantees
+msgid "Bank Guarantees"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__lc_number
+msgid "Bank LC Number"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_payment__payment_type__bank
+msgid "Bank Transfer"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Bank guarantees"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__beneficiary_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__beneficiary_id
+msgid "Beneficiary"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__guarantee_type__bid
+msgid "Bid / Tender Bond"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__bid_count
+msgid "Bid Count"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__bid_date
+msgid "Bid Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__attachment_ids
+msgid "Bid Documents"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__bid_reference
+msgid "Bid Reference"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Bid scores must be between 0 and 100."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__bill_of_lading
+msgid "Bill of Lading / AWB"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__state__booked
+msgid "Booked"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__booking_reference
+msgid "Booking Reference"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__buyer_id
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_search
+msgid "Buyer"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_guarantee_form
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+msgid "Cancel"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Cancel the confirmed purchase order before cancelling this deal."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__cancelled
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__state__cancelled
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__state__cancelled
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__state__cancelled
+msgid "Cancelled"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_cpt
+msgid "Carriage Paid To"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_cip
+msgid "Carriage and Insurance Paid To"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__carrier_id
+msgid "Carrier / Forwarder"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_categories
+msgid "Categories"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__category_id
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_search
+msgid "Category"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__claim_period_days
+msgid "Claim Period Days"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__state__claimed
+msgid "Claimed"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Close Deal"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__closed
+msgid "Closed"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__code
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__code
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__code
+msgid "Code"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__commercial_score
+msgid "Commercial Score"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__commission
+msgid "Commission"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__company_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__company_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__company_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__company_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__company_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__company_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__company_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__company_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__company_id
+msgid "Company"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__procurement_method__tender
+msgid "Competitive Tender"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_configuration
+msgid "Configuration"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Confirm the purchase order before creating a vendor bill."
+msgstr ""
+
+#. module: international_procurement
+#: model:international.procurement.category,name:international_procurement.category_construction
+msgid "Construction and Projects"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__container_numbers
+msgid "Container Numbers"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__contract_terms
+msgid "Contract Terms"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Contract and Risk"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_cfr
+msgid "Cost and Freight"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_cif
+msgid "Cost, Insurance and Freight"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__country_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__supplier_country_id
+msgid "Country"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__origin_country_id
+msgid "Country of Origin"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__transport_mode__courier
+msgid "Courier"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Create Purchase Order"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Create the purchase order before creating a vendor bill."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__create_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__create_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+msgid "Credit Details"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__currency_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__company_currency_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__currency_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__currency_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__currency_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__currency_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__currency_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__currency_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__currency_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_shipment_form
+msgid "Customs"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__customs_broker_id
+msgid "Customs Broker"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__state__customs
+msgid "Customs Clearance"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__customs_clearance_date
+msgid "Customs Clearance Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__customs_declaration
+msgid "Customs Declaration"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__customs_duty
+msgid "Customs Duty"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__guarantee_type__customs
+msgid "Customs Guarantee"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_dashboard
+msgid "Dashboard"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__deal_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__deal_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__deal_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__deal_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__deal_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__deal_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__deal_id
+msgid "Deal"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_deal_reports
+#: model:ir.ui.menu,name:international_procurement.menu_international_deal_analysis
+msgid "Deal Analysis"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_graph
+msgid "Deal Value by Month"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.constraint,message:international_procurement.constraint_international_purchase_deal_international_deal_name_co_1135efcf
+msgid "Deal reference must be unique per company."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_deals
+msgid "Deals and Tenders"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Deals and tenders"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Deals in Progress"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__payment_term__deferred
+msgid "Deferred Payment"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__state__delivered
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_shipment_form
+msgid "Delivered"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_ddp
+msgid "Delivered Duty Paid"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_dap
+msgid "Delivered at Place"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_dpu
+msgid "Delivered at Place Unloaded"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__delivery_days
+msgid "Delivery Days"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__state__departed
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_shipment_form
+msgid "Departed"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__description
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__description
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__description
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "Description"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.procurement.type,name:international_procurement.procurement_type_direct
+msgid "Direct / Urgent Procurement"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__procurement_method__direct
+msgid "Direct Purchase"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__display_name
+#: model:ir.model.fields,field_description:international_procurement.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__lc_type__documentary
+msgid "Documentary"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_guarantee_form
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_payment_form
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_shipment_form
+msgid "Documents"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__milestone_type__documents
+msgid "Documents Presented"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__draft
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__state__draft
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__state__draft
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_payment__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__state__due
+msgid "Due"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__due_date
+msgid "Due Date"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_kanban
+msgid "ETA:"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "Enter a positive LC amount and a tolerance between 0 and 100 percent."
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "Enter a positive guarantee amount and a non-negative claim period."
+msgstr ""
+
+#. module: international_procurement
+#: model:international.procurement.category,name:international_procurement.category_equipment
+msgid "Equipment and Machinery"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__eta
+msgid "Estimated Arrival"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__etd
+msgid "Estimated Departure"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__evaluation
+msgid "Evaluation"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__evaluation_notes
+msgid "Evaluation Notes"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_exw
+msgid "Ex Works"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__expected_delivery_date
+msgid "Expected Delivery Date"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Expected delivery cannot be before the purchase request date."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__state__expired
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__state__expired
+msgid "Expired"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_expiring_guarantees
+#: model:ir.ui.menu,name:international_procurement.menu_international_expiring_guarantees
+msgid "Expiring Guarantees"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__expiry_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__expiry_date
+msgid "Expiry Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_payment__payment_type__final
+msgid "Final Payment"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "Financial Review Required"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__financial_review_state
+msgid "Financial Review State"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "Financial review approved by %s."
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "Financial review is required before requesting issuance."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_follower_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_follower_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_follower_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_follower_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_partner_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_partner_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_partner_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_partner_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__activity_type_icon
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__activity_type_icon
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__activity_type_icon
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__procurement_method__framework
+msgid "Framework Agreement"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_fas
+msgid "Free Alongside Ship"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_fca
+msgid "Free Carrier"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.incoterm,name:international_procurement.incoterm_fob
+msgid "Free on Board"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.procurement.category,name:international_procurement.category_goods
+msgid "Goods and Materials"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__guarantee_count
+msgid "Guarantee Count"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__attachment_ids
+msgid "Guarantee Documents"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.res_config_settings_view_form_international_procurement
+msgid "Guarantee Expiry Reminder"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_res_config_settings__international_guarantee_reminder_days
+msgid "Guarantee Expiry Reminder (Days)"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_guarantee_analysis
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_guarantee_pivot
+msgid "Guarantee Exposure"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_guarantee_report
+msgid "Guarantee Exposure Analysis"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__guarantee_type
+msgid "Guarantee Type"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "Guarantee expiry must be on or after its issue date."
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Guarantees"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Guarantees Near Expiry"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__has_message
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__has_message
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__has_message
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__has_message
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__id
+#: model:ir.model.fields,field_description:international_procurement.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_exception_icon
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_exception_icon
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_exception_icon
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__activity_exception_icon
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__activity_exception_icon
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__activity_exception_icon
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__message_needaction
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__message_needaction
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__message_needaction
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_payment__message_needaction
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__message_has_error
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__message_has_sms_error
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__message_has_error
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__message_has_sms_error
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__message_has_error
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__message_has_sms_error
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_payment__message_has_error
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_payment__message_has_sms_error
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__message_has_error
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Import of materials / project name"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__shipping
+msgid "In Transit"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__incoterm_id
+msgid "Incoterm"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.constraint,message:international_procurement.constraint_international_incoterm_international_incoterm_code_uniq
+msgid "Incoterm code must be unique."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_incoterm
+#: model:ir.ui.menu,name:international_procurement.menu_international_incoterms
+msgid "Incoterms"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__internal_notes
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Internal Notes"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_purchase_guarantee
+msgid "International Bank Guarantee"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_deal
+msgid "International Deals"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_purchase_lc
+msgid "International Letter of Credit"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_port
+msgid "International Port"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+#: model:ir.ui.menu,name:international_procurement.menu_international_procurement_root
+#: model_terms:ir.ui.view,arch_db:international_procurement.res_config_settings_view_form_international_procurement
+msgid "International Procurement"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_pivot
+msgid "International Procurement Analysis"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_procurement_category
+msgid "International Procurement Category"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.client,name:international_procurement.action_international_dashboard
+msgid "International Procurement Dashboard"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.report,name:international_procurement.action_report_international_deal
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "International Procurement Deal"
+msgstr ""
+
+#. module: international_procurement
+#: model:res.groups,name:international_procurement.group_international_procurement_manager
+msgid "International Procurement Manager"
+msgstr ""
+
+#. module: international_procurement
+#: model:res.groups,name:international_procurement.group_international_procurement_user
+msgid "International Procurement User"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_purchase_deal
+msgid "International Purchase Deal"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_purchase_line
+msgid "International Purchase Line"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_purchase_payment
+msgid "International Purchase Payment"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_purchase_milestone
+msgid "International Purchase Payment Milestone"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_purchase_shipment
+msgid "International Purchase Shipment"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_purchase_bid
+msgid "International Supplier Bid"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_incoterm
+msgid "International Trade Term"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_is_follower
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_is_follower
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_is_follower
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_is_follower
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__issue_date
+msgid "Issue Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__issuing_bank_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__issuing_bank_id
+msgid "Issuing Bank"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_lc_analysis
+msgid "LC Exposure"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_lc_report
+msgid "LC Exposure Analysis"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_res_config_settings__international_lc_review_threshold
+#: model_terms:ir.ui.view,arch_db:international_procurement.res_config_settings_view_form_international_procurement
+msgid "LC Review Threshold"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_payment__payment_type__lc
+msgid "LC Settlement"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__attachment_ids
+msgid "LC and Bank Documents"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "LC expiry date cannot be before the latest shipment date."
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "LC expiry date must be on or after the opening date."
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.res_config_settings_view_form_international_procurement
+msgid ""
+"LCs at or above this value in company currency need manager approval before "
+"issuance is requested."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_port__port_type__land
+msgid "Land Border"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__write_uid
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__write_date
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__latest_shipment_date
+msgid "Latest Shipment Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__lc_id
+msgid "Lc"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__lc_count
+msgid "Lc Count"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__lc_type
+msgid "Lc Type"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.res_config_settings_view_form_international_procurement
+msgid "Lead time used for dashboard expiry alerts."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_purchase_lc_amendment
+msgid "Letter of Credit Amendment"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_pivot
+msgid "Letter of Credit Exposure"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.report,name:international_procurement.action_report_international_lc
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "Letter of Credit Summary"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+#: model:ir.actions.act_window,name:international_procurement.action_international_lc
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__lc_ids
+#: model:ir.ui.menu,name:international_procurement.menu_international_lcs
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Letters of Credit"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Letters of credit"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Mark In Transit"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+msgid "Mark Open"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Mark Received"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+msgid "Mark Utilized"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_has_error
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_has_error
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_has_error
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_has_error
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__milestone_id
+msgid "Milestone"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__milestone_type
+msgid "Milestone Type"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "Milestone percentage must be 0–100 and amount cannot be negative."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_res_config_settings__international_tender_minimum_quotes
+#: model_terms:ir.ui.view,arch_db:international_procurement.res_config_settings_view_form_international_procurement
+msgid "Minimum Supplier Quotes"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.res_config_settings_view_form_international_procurement
+msgid ""
+"Minimum unique supplier offers required before awarding a competitive RFQ or"
+" tender. Direct purchases are exempt."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__my_activity_date_deadline
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__my_activity_date_deadline
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__my_activity_date_deadline
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_incoterm__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__name
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__name
+msgid "Name"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__payment_term__negotiation
+msgid "Negotiation"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "New Expiry"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__new_expiry_date
+msgid "New Expiry Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_calendar_event_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_calendar_event_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_calendar_event_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_date_deadline
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_date_deadline
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_date_deadline
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_summary
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_summary
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_summary
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_type_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_type_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_type_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "No open deals."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__financial_review_state__not_required
+msgid "Not Required"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__notes
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__notes
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__notes
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__notes
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__notes
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__notes
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__notes
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__notes
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_guarantee_form
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_payment_form
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_shipment_form
+msgid "Notes"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "Number"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_needaction_counter
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_needaction_counter
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_needaction_counter
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_needaction_counter
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_has_error_counter
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_has_error_counter
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_has_error_counter
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_has_error_counter
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__message_needaction_counter
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__message_needaction_counter
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__message_needaction_counter
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_payment__message_needaction_counter
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__message_has_error_counter
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__message_has_error_counter
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__message_has_error_counter
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_payment__message_has_error_counter
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "Old Expiry"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__old_expiry_date
+msgid "Old Expiry Date"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid ""
+"Only an international procurement manager can approve this financial review."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__state__open
+msgid "Open"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__open_date
+msgid "Open Date"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_search
+msgid "Open Deals"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Open Tender"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "Order Lines"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__guarantee_type__other
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__milestone_type__other
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_payment__payment_type__other
+msgid "Other"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__state__paid
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_payment__state__paid
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_list
+msgid "Paid"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+msgid "Parties and Dates"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__bank_id
+msgid "Paying Bank"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__payment_date
+msgid "Payment Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__attachment_ids
+msgid "Payment Documents"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__guarantee_type__payment
+msgid "Payment Guarantee"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__milestone_ids
+msgid "Payment Milestones"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__payment_reference
+msgid "Payment Reference"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Payment Schedule"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__payment_term_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__payment_term
+msgid "Payment Term"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__payment_type
+msgid "Payment Type"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_finance.py:0
+msgid "Payment amount must be greater than zero."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_payment
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__payment_ids
+#: model:ir.ui.menu,name:international_procurement.menu_international_payments
+msgid "Payments"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__financial_review_state__pending
+msgid "Pending Review"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__percent
+msgid "Percent"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__guarantee_type__performance
+msgid "Performance Guarantee"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__state__planned
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__state__planned
+msgid "Planned"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_port__port_type
+msgid "Port Type"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__discharge_port_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__discharge_port_id
+msgid "Port of Discharge"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__loading_port_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__loading_port_id
+msgid "Port of Loading"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_port
+#: model:ir.ui.menu,name:international_procurement.menu_international_ports
+msgid "Ports and Airports"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__presentation_days
+msgid "Presentation Days"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_category
+msgid "Procurement Categories"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__procurement_method
+msgid "Procurement Method"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_operations
+msgid "Procurement Operations"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model,name:international_procurement.model_international_procurement_type
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__procurement_type_id
+msgid "Procurement Type"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_type
+#: model:ir.ui.menu,name:international_procurement.menu_international_types
+msgid "Procurement Types"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Procurement analysis"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__product_id
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "Product"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__milestone_type__production
+msgid "Production"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Products and Cost"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.procurement.category,name:international_procurement.category_services
+msgid "Professional Services"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__line_ids
+msgid "Purchase Lines"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__purchase_order_id
+msgid "Purchase Order"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__ordered
+msgid "Purchase Order Created"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__tax_ids
+msgid "Purchase Taxes"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__quantity
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "Quantity"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Quick Access"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__quotation_deadline
+msgid "Quotation Deadline"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__transport_mode__rail
+msgid "Rail"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__rating_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__rating_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__rating_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__rating_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__rating_ids
+msgid "Ratings"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc_amendment__reason
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_lc_document
+msgid "Reason"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_bid__status__received
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__received
+msgid "Received"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__reference
+msgid "Reference"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_bid__status__rejected
+msgid "Rejected"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_guarantee_form
+msgid "Release"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__state__released
+msgid "Released"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_reports
+msgid "Reports"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__request_date
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_search
+msgid "Request Date"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_guarantee_form
+msgid "Request Guarantee"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_lc_form
+msgid "Request Issuance"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Request and Ownership"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__procurement_method__rfq
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__rfq
+msgid "Request for Quotation"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__state__requested
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__state__requested
+msgid "Requested"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__requester_id
+msgid "Requester"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__require_tender
+msgid "Require Tender"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__activity_user_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__activity_user_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__activity_user_id
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_payment__state__reversed
+msgid "Reversed"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__lc_type__revolving
+msgid "Revolving"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__risk_notes
+msgid "Risk Notes"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__transport_mode__road
+msgid "Road"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_shipment_form
+msgid "Route and Tracking"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__message_has_sms_error
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__message_has_sms_error
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__message_has_sms_error
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__message_has_sms_error
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_shipment__transport_mode__sea
+msgid "Sea"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_port__port_type__sea
+msgid "Sea Port"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Select"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Select a supplier bid belonging to this deal before awarding it."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_bid__status__selected
+msgid "Selected"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__selected_bid_id
+msgid "Selected Bid"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Send RFQ"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_category__sequence
+#: model:ir.model.fields,field_description:international_procurement.field_international_procurement_type__sequence
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__sequence
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__milestone_type__shipment
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_shipment_form
+msgid "Shipment"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__shipment_count
+msgid "Shipment Count"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__shipment_ids
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Shipments"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_shipments
+msgid "Shipments and Customs"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_shipment
+msgid "Shipments and Logistics"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Shipments and customs"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Shipments in transit"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__attachment_ids
+msgid "Shipping and Customs Documents"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-javascript
+#: code:addons/international_procurement/static/src/xml/dashboard.xml:0
+msgid "Sourcing, trade finance, guarantees and inbound logistics"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.procurement.category,name:international_procurement.category_spares
+msgid "Spare Parts"
+msgstr ""
+
+#. module: international_procurement
+#: model:international.procurement.type,name:international_procurement.procurement_type_standard
+msgid "Standard Competitive Procurement"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__lc_type__standby
+msgid "Standby"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Start Evaluation"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__state
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__state
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__state
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_milestone__state
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__state
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__state
+msgid "State"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__status
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_search
+msgid "Status"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__activity_state
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__activity_state
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__activity_state
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__supplier_id
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_search
+msgid "Supplier"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__bid_ids
+msgid "Supplier Bids"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "Supplier Bills"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Supplier Offers"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Supplier and Delivery"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__swift_reference
+msgid "Swift Reference"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Tax"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__technical_score
+msgid "Technical Score"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_deal__state__tender
+msgid "Tender Open"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__attachment_ids
+msgid "Tender and Contract Documents"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.res_config_settings_view_form_international_procurement
+msgid "Tender and Finance Controls"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid ""
+"This competitive procurement requires at least %s supplier quotations before"
+" award."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__title
+msgid "Title"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__tolerance_percent
+msgid "Tolerance Percent"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Total"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__total_score
+msgid "Total Score"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_list
+msgid "Total Value"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__tracking_url
+msgid "Tracking Url"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.ui.menu,name:international_procurement.menu_international_finance
+msgid "Trade Finance"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Trade and Logistics"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__transport_mode
+msgid "Transport Mode"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__activity_exception_decoration
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__activity_exception_decoration
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__activity_exception_decoration
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_bid__status__under_review
+msgid "Under Review"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__unit_price
+#: model_terms:ir.ui.view,arch_db:international_procurement.report_international_deal_document
+msgid "Unit Price"
+msgstr ""
+
+#. module: international_procurement
+#: model_terms:ir.ui.view,arch_db:international_procurement.view_international_deal_form
+msgid "Untaxed"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_line__uom_id
+msgid "Uom"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.actions.act_window,name:international_procurement.action_international_due_shipments
+#: model:ir.ui.menu,name:international_procurement.menu_international_upcoming_shipments
+msgid "Upcoming Shipments"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid ""
+"Use the same currency as the deal when recording and comparing supplier "
+"bids."
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_lc__state__utilized
+msgid "Utilized"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_bid__validity_date
+msgid "Validity Date"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__vessel_or_flight
+msgid "Vessel Or Flight"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_milestone__state__waived
+msgid "Waived"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields.selection,name:international_procurement.selection__international_purchase_guarantee__guarantee_type__warranty
+msgid "Warranty / Maintenance Guarantee"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_deal__website_message_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_guarantee__website_message_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_lc__website_message_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_payment__website_message_ids
+#: model:ir.model.fields,field_description:international_procurement.field_international_purchase_shipment__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: international_procurement
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_deal__website_message_ids
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_guarantee__website_message_ids
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_lc__website_message_ids
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_payment__website_message_ids
+#: model:ir.model.fields,help:international_procurement.field_international_purchase_shipment__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "deal_id"
+msgstr ""
+
+#. module: international_procurement
+#. odoo-python
+#: code:addons/international_procurement/models/procurement_deal.py:0
+msgid "id"
+msgstr ""

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_additional_cost_list" model="ir.ui.view">
+        <field name="name">esy.purchase.additional.cost.list</field>
+        <field name="model">esy.purchase.additional.cost</field>
+        <field name="arch" type="xml">
+            <list string="عمليات التكاليف الإضافية">
+                <field name="name"/>
+                <field name="date"/>
+                <field name="purchase_order_id"/>
+                <field name="vendor_bill_id"/>
+                <field name="apply_scope"/>
+                <field name="amount_total" sum="الإجمالي"/>
+                <field name="state" widget="badge"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_additional_cost_form" model="ir.ui.view">
+        <field name="name">esy.purchase.additional.cost.form</field>
+        <field name="model">esy.purchase.additional.cost</field>
+        <field name="arch" type="xml">
+            <form string="عملية التكاليف الإضافية">
+                <header>
+                    <button name="action_resume_wizard" type="object"
+                            string="معاينة واعتماد التكاليف" class="btn-primary"
+                            invisible="state not in ('draft', 'preview')"/>
+                    <button name="action_import_service_bills" type="object"
+                            string="إنشاء البنود من فواتير الخدمات" class="btn-primary"
+                            invisible="state not in ('draft', 'preview')"/>
+                    <button name="action_print_report" type="object" string="طباعة تقرير التوزيع"/>
+                    <button name="action_open_landed_cost" type="object"
+                            string="التكلفة المخزنية" invisible="not landed_cost_id"/>
+                    <button name="action_open_journal_entry" type="object"
+                            string="القيد المحاسبي" invisible="not account_move_id"/>
+                    <button name="action_cancel_operation" type="object"
+                            string="إلغاء العملية" class="btn-danger"
+                            invisible="state == 'cancelled'"
+                            confirm="سيُنشأ قيد وتكلفة عكسية إذا كانت العملية منفذة. هل تريد المتابعة؟"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,preview,done,cancelled"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="date"/>
+                            <field name="purchase_order_id"/>
+                            <field name="vendor_bill_id"/>
+                            <field name="service_bill_ids" widget="many2many_tags"
+                                   readonly="state in ('done', 'cancelled')"/>
+                            <field name="picking_ids" widget="many2many_tags"/>
+                        </group>
+                        <group>
+                            <field name="apply_scope"/>
+                            <field name="selected_purchase_line_ids"
+                                   widget="many2many_tags"
+                                   invisible="apply_scope != 'selected'"/>
+                            <field name="currency_id"/>
+                            <field name="tax_mode"/>
+                            <field name="amount_total_currency"/>
+                            <field name="amount_total"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <group string="الربط المحاسبي والمخزني">
+                        <group>
+                            <field name="landed_cost_id"/>
+                            <field name="account_move_id"/>
+                        </group>
+                        <group>
+                            <field name="reversal_landed_cost_id"/>
+                            <field name="reversal_move_id"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="بنود التكلفة" name="cost_lines">
+                            <field name="cost_line_ids" readonly="state in ('done', 'cancelled')">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="cost_type"/>
+                                    <field name="name"/>
+                                    <field name="product_id"/>
+                                    <field name="account_id"/>
+                                    <field name="vendor_bill_id"/>
+                                    <field name="source_move_line_id" optional="hide"/>
+                                    <field name="split_method"/>
+                                    <field name="amount_currency" sum="الإجمالي"/>
+                                    <field name="amount_company" sum="الإجمالي بعملة الشركة"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                    <field name="company_currency_id" column_invisible="1"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="نتائج التوزيع" name="results">
+                            <field name="result_line_ids" readonly="1">
+                                <list>
+                                    <field name="product_id"/>
+                                    <field name="quantity"/>
+                                    <field name="unit_price"/>
+                                    <field name="line_total"/>
+                                    <field name="shipping_share" sum="الشحن"/>
+                                    <field name="customs_share" sum="الجمارك"/>
+                                    <field name="insurance_share" sum="التأمين"/>
+                                    <field name="handling_share" sum="التحميل"/>
+                                    <field name="other_share" sum="أخرى"/>
+                                    <field name="total_loaded" sum="إجمالي المحمل"/>
+                                    <field name="additional_unit_cost"/>
+                                    <field name="final_unit_cost"/>
+                                    <field name="company_currency_id" column_invisible="1"/>
+                                </list>
+                                <form>
+                                    <sheet>
+                                        <group>
+                                            <group>
+                                                <field name="product_id"/>
+                                                <field name="purchase_line_id"/>
+                                                <field name="quantity"/>
+                                                <field name="unit_price"/>
+                                                <field name="line_total"/>
+                                            </group>
+                                            <group>
+                                                <field name="total_loaded"/>
+                                                <field name="additional_unit_cost"/>
+                                                <field name="final_unit_cost"/>
+                                            </group>
+                                        </group>
+                                        <field name="share_line_ids" readonly="1">
+                                            <list>
+                                                <field name="cost_line_id"/>
+                                                <field name="cost_type"/>
+                                                <field name="amount_company"/>
+                                                <field name="company_currency_id" column_invisible="1"/>
+                                            </list>
+                                        </field>
+                                    </sheet>
+                                </form>
+                            </field>
+                        </page>
+                        <page string="ملاحظات" name="notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_esy_additional_cost_search" model="ir.ui.view">
+        <field name="name">esy.purchase.additional.cost.search</field>
+        <field name="model">esy.purchase.additional.cost</field>
+        <field name="arch" type="xml">
+            <search string="عمليات التكاليف الإضافية">
+                <field name="name"/>
+                <field name="purchase_order_id"/>
+                <field name="vendor_bill_id"/>
+                <filter name="done" string="منفذة" domain="[('state', '=', 'done')]"/>
+                <filter name="cancelled" string="ملغاة" domain="[('state', '=', 'cancelled')]"/>
+                <group>
+                    <filter name="group_po" string="أمر الشراء" context="{'group_by': 'purchase_order_id'}"/>
+                    <filter name="group_state" string="الحالة" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_esy_additional_cost" model="ir.actions.act_window">
+        <field name="name">التكاليف الإضافية للمشتريات</field>
+        <field name="res_model">esy.purchase.additional.cost</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_esy_additional_cost"
+              name="التكاليف الإضافية"
+              parent="purchase.menu_procurement_management"
+              action="action_esy_additional_cost"
+              sequence="40"
+              groups="purchase.group_purchase_user,account.group_account_user"/>
+</odoo>

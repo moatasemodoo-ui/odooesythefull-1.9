@@ -1,0 +1,34 @@
+<odoo>
+ <!-- Attendance uses the native hr.attendance views (hr_attendance module):
+      only the Mohammed HR fields are added, no native field is redefined. -->
+ <record id="view_hr_attendance_form_mhr" model="ir.ui.view">
+  <field name="name">hr.attendance.form.mhr</field>
+  <field name="model">hr.attendance</field>
+  <field name="inherit_id" ref="hr_attendance.hr_attendance_view_form"/>
+  <field name="arch" type="xml">
+   <xpath expr="//field[@name='check_out']" position="after">
+    <field name="mhr_company_id"/>
+    <field name="mhr_expected_hours"/>
+    <field name="mhr_late_minutes"/>
+    <field name="mhr_note"/>
+   </xpath>
+  </field>
+ </record>
+ <record id="view_hr_attendance_list_mhr" model="ir.ui.view">
+  <field name="name">hr.attendance.list.mhr</field>
+  <field name="model">hr.attendance</field>
+  <field name="inherit_id" ref="hr_attendance.view_attendance_tree"/>
+  <field name="arch" type="xml">
+   <xpath expr="//field[@name='employee_id']" position="after">
+    <field name="mhr_company_id"/>
+    <field name="mhr_expected_hours"/>
+    <field name="mhr_late_minutes"/>
+   </xpath>
+  </field>
+ </record>
+ <record id="action_mhr_attendances" model="ir.actions.act_window">
+  <field name="name">الحضور</field>
+  <field name="res_model">hr.attendance</field>
+  <field name="view_mode">list,form,calendar</field>
+ </record>
+</odoo>

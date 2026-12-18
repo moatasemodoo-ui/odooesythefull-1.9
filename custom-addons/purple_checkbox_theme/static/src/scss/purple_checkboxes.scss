@@ -1,0 +1,46 @@
+/* Odoo.Esy — checkboxes follow the product accent, not a hardcoded pink.
+ *
+ * Before (Phase 6 fix): this file hardcoded a pink accent with
+ * !important, which fought Minimalism's admin accent preset
+ * (--min-accent, default #2563eb blue, server default "enterprise"
+ * plum #b64b96) and clashed with the Odoo.Esy emerald identity.
+ *
+ * Now: every colour comes from var(--min-accent), which the
+ * odoo_esy_brand design-token layer re-anchors to the measured
+ * Odoo Enterprise teal (Enterprise-Look v2: #3E7C74 light /
+ * #1F8E87 dark, extracted from the owner's reference screenshots).
+ * The fallback #3e7c74 keeps the identity colour even if this
+ * module is installed without minimalism_theme / odoo_esy_brand.
+ * The focus ring uses color-mix() so the alpha follows the accent
+ * instead of a hardcoded pink rgba() (Chrome 111+, Firefox 113+,
+ * Safari 16.2+ — all supported by Odoo 19's browser baseline).
+ *
+ * Decision recorded in logs/phase6-7.md: the folder is NOT deleted
+ * (addon organisation is another agent's scope; the module is kept,
+ * only its colours are unified). If the organiser later excludes it
+ * from the active addon path, deleting this file is safe: Minimalism
+ * already styles checked boxes with var(--min-accent) itself
+ * (theme.css: .form-check-input:checked).
+ */
+
+/* High-specificity override for Odoo's native and list-row checkboxes. */
+.o_web_client .o-checkbox > input.form-check-input:checked,
+.o_web_client .o_list_view .o_list_record_selector input[type="checkbox"]:checked,
+.o_web_client .o_list_view thead input[type="checkbox"]:checked,
+.o_web_client input.form-check-input[type="checkbox"]:checked {
+    accent-color: var(--min-accent, #3e7c74) !important;
+    background-color: var(--min-accent, #3e7c74) !important;
+    border-color: var(--min-accent, #3e7c74) !important;
+    box-shadow: 0 0 0 0.12rem color-mix(in srgb, var(--min-accent, #3e7c74) 30%, transparent) !important;
+}
+
+.o_web_client .o-checkbox > input.form-check-input:not(:checked),
+.o_web_client .o_list_view input[type="checkbox"]:not(:checked) {
+    accent-color: var(--min-accent, #3e7c74) !important;
+    border-color: var(--min-accent, #3e7c74) !important;
+}
+
+/* Hide the horizontal app/menu sections only while the home launcher is open. */
+body:has(.o_home_menu) .o_main_navbar .o_menu_sections {
+    display: none !important;
+}

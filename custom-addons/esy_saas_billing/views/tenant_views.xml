@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_tenant_form_billing" model="ir.ui.view">
+        <field name="name">esy.saas.tenant.form.billing</field>
+        <field name="model">esy.saas.tenant</field>
+        <field name="inherit_id"
+               ref="esy_saas_manager.view_tenant_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Billing">
+                    <group>
+                        <field name="billing_state"/>
+                        <field name="billing_summary" nolabel="1"
+                               readonly="1"/>
+                    </group>
+                    <button name="action_open_billing" type="object"
+                            string="Open / create subscription"
+                            class="btn-primary"/>
+                    <field name="subscription_ids" readonly="1">
+                        <list>
+                            <field name="name"/>
+                            <field name="package_id"/>
+                            <field name="period_type"/>
+                            <field name="state"/>
+                            <field name="current_period_label"/>
+                            <field name="last_invoice_state"/>
+                            <field name="paid_through"/>
+                            <field name="next_due_date"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_tenant_list_billing" model="ir.ui.view">
+        <field name="name">esy.saas.tenant.list.billing</field>
+        <field name="model">esy.saas.tenant</field>
+        <field name="inherit_id"
+               ref="esy_saas_manager.view_tenant_list"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='state']" position="after">
+                <field name="billing_state"
+                       decoration-danger="billing_state == 'escalated'"
+                       decoration-warning="billing_state == 'overdue'"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

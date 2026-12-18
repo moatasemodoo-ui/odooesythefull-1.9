@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.dump
+*.sql
+*.zip
+*.tar.gz
+filestore/

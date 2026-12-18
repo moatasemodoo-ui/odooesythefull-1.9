@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Dedicated analytical list views avoid fragile inheritance of version-specific
+         standard form external IDs. The native manufacturing and accounting flows remain intact. -->
+
+    <record id="view_mcc_workorder_tree" model="ir.ui.view">
+        <field name="name">mcc.workorder.tree</field>
+        <field name="model">mrp.workorder</field>
+        <field name="priority">24</field>
+        <field name="arch" type="xml">
+            <list string="Work Order Cost Analysis">
+                <field name="production_id"/>
+                <field name="name"/>
+                <field name="workcenter_id"/>
+                <field name="mcc_standard_duration_hours"/>
+                <field name="mcc_actual_duration_hours"/>
+                <field name="mcc_hourly_rate"/>
+                <field name="mcc_standard_labor_cost"/>
+                <field name="mcc_actual_labor_cost"/>
+                <field name="mcc_time_variance_hours"/>
+                <field name="mcc_labor_variance"/>
+                <field name="mcc_scrap_qty" optional="show"/>
+                <field name="mcc_scrap_cost" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_mcc_production_tree" model="ir.ui.view">
+        <field name="name">mcc.production.tree</field>
+        <field name="model">mrp.production</field>
+        <field name="priority">24</field>
+        <field name="arch" type="xml">
+            <list string="Manufacturing Cost Analysis">
+                <field name="name"/>
+                <field name="product_id"/>
+                <field name="product_qty"/>
+                <field name="qty_produced"/>
+                <field name="state"/>
+                <field name="mcc_planned_material_cost"/>
+                <field name="mcc_actual_material_cost"/>
+                <field name="mcc_standard_labor_cost"/>
+                <field name="mcc_actual_labor_cost"/>
+                <field name="mcc_labor_variance"/>
+                <field name="mcc_actual_total_cost"/>
+                <field name="mcc_byproduct_valuation" optional="show"/>
+                <field name="mcc_scrap_qty" optional="show"/>
+                <field name="mcc_scrap_cost" optional="show"/>
+                <field name="mcc_net_total_cost"/>
+                <field name="mcc_actual_unit_cost"/>
+                <field name="mcc_finished_valuation" optional="show"/>
+                <field name="mcc_output_valuation"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_mcc_production_form" model="ir.ui.view">
+        <field name="name">mcc.production.form</field>
+        <field name="model">mrp.production</field>
+        <field name="priority">24</field>
+        <field name="arch" type="xml">
+            <form string="Manufacturing Cost Analysis" create="0" edit="0">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="product_id"/>
+                            <field name="product_qty"/>
+                            <field name="qty_produced"/>
+                            <field name="state"/>
+                        </group>
+                        <group>
+                            <field name="company_id"/>
+                            <field name="date_start"/>
+                            <field name="date_finished"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Material Cost">
+                            <group>
+                                <field name="mcc_planned_material_cost"/>
+                                <field name="mcc_actual_material_cost"/>
+                            </group>
+                            <field name="move_raw_ids">
+                                <list>
+                                    <field name="product_id"/>
+                                    <field name="product_uom_qty"/>
+                                    <field name="quantity"/>
+                                    <field name="state"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Labor Cost">
+                            <group>
+                                <field name="mcc_standard_labor_cost"/>
+                                <field name="mcc_actual_labor_cost"/>
+                                <field name="mcc_labor_variance"/>
+                            </group>
+                            <field name="workorder_ids">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="workcenter_id"/>
+                                    <field name="mcc_standard_duration_hours"/>
+                                    <field name="mcc_actual_duration_hours"/>
+                                    <field name="mcc_hourly_rate"/>
+                                    <field name="mcc_standard_labor_cost"/>
+                                    <field name="mcc_actual_labor_cost"/>
+                                    <field name="mcc_time_variance_hours"/>
+                                    <field name="mcc_labor_variance"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Summary &amp; Valuation">
+                            <group>
+                                <field name="mcc_actual_total_cost"/>
+                                <field name="mcc_actual_unit_cost"/>
+                                <field name="mcc_cost_variance"/>
+                                <field name="mcc_output_valuation"/>
+                            </group>
+                            <group>
+                                <field name="mcc_byproduct_valuation"/>
+                                <field name="mcc_finished_valuation"/>
+                                <field name="mcc_scrap_qty"/>
+                                <field name="mcc_scrap_cost"/>
+                                <field name="mcc_net_total_cost"/>
+                            </group>
+                            <div class="o_form_label">Analytical values only. Stock valuation and journal entries are generated by standard Odoo flows.</div>
+                        </page>
+                        <page string="By-Products &amp; Scrap">
+                            <group string="By-Products">
+                                <field name="mcc_byproduct_valuation"/>
+                                <field name="mcc_finished_valuation"/>
+                            </group>
+                            <field name="move_byproduct_ids">
+                                <list>
+                                    <field name="product_id"/>
+                                    <field name="quantity"/>
+                                    <field name="cost_share"/>
+                                    <field name="value"/>
+                                    <field name="state"/>
+                                </list>
+                            </field>
+                            <group string="Scrap / Waste">
+                                <field name="mcc_scrap_qty"/>
+                                <field name="mcc_scrap_cost"/>
+                                <field name="mcc_net_total_cost"/>
+                            </group>
+                            <field name="scrap_ids">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="product_id"/>
+                                    <field name="scrap_qty"/>
+                                    <field name="scrap_reason_tag_ids" widget="many2many_tags"/>
+                                    <field name="mcc_scrap_valuation"/>
+                                    <field name="mcc_account_move_id"/>
+                                    <field name="state"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_mcc_scrap_tree" model="ir.ui.view">
+        <field name="name">mcc.scrap.tree</field>
+        <field name="model">stock.scrap</field>
+        <field name="priority">24</field>
+        <field name="arch" type="xml">
+            <list string="Scrap Cost Analysis">
+                <field name="name"/>
+                <field name="date_done" optional="show"/>
+                <field name="product_id"/>
+                <field name="scrap_qty"/>
+                <field name="scrap_reason_tag_ids" widget="many2many_tags"/>
+                <field name="production_id" optional="show"/>
+                <field name="workorder_id" optional="hide"/>
+                <field name="location_id" optional="hide"/>
+                <field name="scrap_location_id" optional="hide"/>
+                <field name="state"/>
+                <field name="mcc_scrap_valuation" sum="Total Scrap Cost"/>
+                <field name="mcc_account_move_id" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_mcc_unbuild_tree" model="ir.ui.view">
+        <field name="name">mcc.unbuild.tree</field>
+        <field name="model">mrp.unbuild</field>
+        <field name="priority">24</field>
+        <field name="arch" type="xml">
+            <list string="Unbuild Cost Analysis">
+                <field name="name"/>
+                <field name="product_id"/>
+                <field name="product_qty"/>
+                <field name="state"/>
+                <field name="mcc_original_labor_cost"/>
+                <field name="mcc_returned_material_value"/>
+            </list>
+        </field>
+    </record>
+</odoo>

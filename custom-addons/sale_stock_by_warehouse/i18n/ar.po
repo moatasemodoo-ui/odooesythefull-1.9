@@ -1,0 +1,164 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__available
+msgid "Available"
+msgstr "متاح"
+
+#. module: sale_stock_by_warehouse
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__create_uid
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__create_uid
+msgid "Created by"
+msgstr "أُنشئ بواسطة"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__create_date
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__create_date
+msgid "Created on"
+msgstr "أُنشئ في"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__display_name
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_order_line__id
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__id
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__write_uid
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__write_date
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__on_hand
+msgid "On Hand"
+msgstr "الكمية في اليد"
+
+#. module: sale_stock_by_warehouse
+#. odoo-python
+#: code:addons/sale_stock_by_warehouse/models/sale_order_line.py:0
+msgid "Please select a product first."
+msgstr "اختر منتجاً أولاً."
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model,name:sale_stock_by_warehouse.model_sale_stock_warehouse_wizard
+msgid "Product Stock by Warehouse"
+msgstr "مخزون المنتج حسب المستودع"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__reserved
+msgid "Reserved"
+msgstr "محجوز"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model,name:sale_stock_by_warehouse.model_sale_order_line
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__order_line_id
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"
+
+#. module: sale_stock_by_warehouse
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_order_form_inherit_stock_by_warehouse
+msgid "Stock"
+msgstr "المخزون"
+
+#. module: sale_stock_by_warehouse
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Stock by Warehouse"
+msgstr "المخزون حسب المستودع"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model,name:sale_stock_by_warehouse.model_sale_stock_warehouse_wizard_line
+msgid "Stock by Warehouse Line"
+msgstr "سطر المخزون حسب المستودع"
+
+#. module: sale_stock_by_warehouse
+#. odoo-python
+#: code:addons/sale_stock_by_warehouse/models/sale_order_line.py:0
+msgid "Stock by Warehouse: %s"
+msgstr "المخزون حسب المستودع: %s"
+
+#. module: sale_stock_by_warehouse
+#. odoo-python
+#: code:addons/sale_stock_by_warehouse/wizard/stock_warehouse_wizard.py:0
+msgid "The selected product no longer exists."
+msgstr "المنتج المختار لم يعد موجوداً."
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__total_available
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Total Available"
+msgstr "إجمالي المتوفر"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__total_on_hand
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Total On Hand"
+msgstr "الإجمالي في اليد"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__total_reserved
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Total Reserved"
+msgstr "إجمالي المحجوز"
+
+#. module: sale_stock_by_warehouse
+#: model_terms:ir.ui.view,arch_db:sale_stock_by_warehouse.view_sale_stock_warehouse_wizard_form
+msgid "Totals"
+msgstr "الإجماليات"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__warehouse_id
+msgid "Warehouse"
+msgstr "المستودع"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard__line_ids
+msgid "Warehouses"
+msgstr "المستودعات"
+
+#. module: sale_stock_by_warehouse
+#: model:ir.model.fields,field_description:sale_stock_by_warehouse.field_sale_stock_warehouse_wizard_line__wizard_id
+msgid "Wizard"
+msgstr "معالج"

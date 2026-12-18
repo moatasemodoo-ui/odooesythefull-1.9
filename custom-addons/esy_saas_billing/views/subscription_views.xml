@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_subscription_list" model="ir.ui.view">
+        <field name="name">esy.saas.subscription.list</field>
+        <field name="model">esy.saas.subscription</field>
+        <field name="arch" type="xml">
+            <list string="Subscriptions"
+                  decoration-danger="state == 'escalated'"
+                  decoration-warning="state == 'overdue' or sync_error"
+                  decoration-muted="state in ('draft', 'cancelled')">
+                <field name="name"/>
+                <field name="tenant_id"/>
+                <field name="package_id"/>
+                <field name="period_type"/>
+                <field name="state"/>
+                <field name="current_period_label"/>
+                <field name="last_invoice_state"/>
+                <field name="paid_through"/>
+                <field name="next_due_date"/>
+                <field name="sync_error" invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_subscription_form" model="ir.ui.view">
+        <field name="name">esy.saas.subscription.form</field>
+        <field name="model">esy.saas.subscription</field>
+        <field name="arch" type="xml">
+            <form string="Subscription">
+                <header>
+                    <button name="action_activate" type="object"
+                            string="Activate" class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_run_billing" type="object"
+                            string="Run billing now"
+                            invisible="state in ('draft', 'cancelled')"/>
+                    <button name="action_open_last_invoice"
+                            type="object" string="Last invoice"
+                            invisible="not last_invoice_id"/>
+                    <button name="action_cancel" type="object"
+                            string="Cancel subscription"
+                            invisible="state == 'cancelled'"
+                            confirm="Cancel this subscription? Billing will stop managing the tenant's expiry (the tenant itself is NOT touched)."/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,active,overdue,escalated,cancelled"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-danger" role="alert"
+                         invisible="state != 'escalated'">
+                        Escalated: an invoice is unpaid past the
+                        payment grace, so this tenant's expiry was
+                        pulled back to its paid-through date — the
+                        tenant agent's read-only grace / login block
+                        ladder now applies. Register the payment on
+                        the invoice, then "Run billing now" to
+                        restore the tenant.
+                    </div>
+                    <div class="alert alert-warning" role="alert"
+                         invisible="not sync_error">
+                        The last tenant sync failed — the expiry
+                        below was NOT pushed into the tenant
+                        database. The run retries automatically.
+                        Error: <field name="sync_error" readonly="1"
+                                      nolabel="1"/>
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="tenant_id"/>
+                            <field name="partner_id"/>
+                            <field name="package_id"/>
+                            <field name="company_id"/>
+                        </group>
+                        <group>
+                            <field name="period_type"/>
+                            <field name="start_date"/>
+                            <field name="paid_through"/>
+                            <field name="next_due_date"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group>
+                            <field name="current_period_label"
+                                   string="Current period"/>
+                            <field name="last_invoice_id"/>
+                            <field name="last_invoice_state"/>
+                        </group>
+                        <group>
+                            <field name="synced_expiry"/>
+                            <field name="escalated_date"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Billing periods">
+                            <field name="period_ids" readonly="1">
+                                <list>
+                                    <field name="period_key"/>
+                                    <field name="date_start"/>
+                                    <field name="date_end"/>
+                                    <field name="due_date"/>
+                                    <field name="state"/>
+                                    <field name="invoice_id"/>
+                                    <field name="invoice_payment_state"/>
+                                    <field name="amount"/>
+                                    <field name="currency_id"/>
+                                    <field name="blocked_reason"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_subscription_search" model="ir.ui.view">
+        <field name="name">esy.saas.subscription.search</field>
+        <field name="model">esy.saas.subscription</field>
+        <field name="arch" type="xml">
+            <search string="Subscriptions">
+                <field name="tenant_id"/>
+                <field name="package_id"/>
+                <filter name="f_active" string="Active"
+                        domain="[('state', '=', 'active')]"/>
+                <filter name="f_overdue" string="Overdue"
+                        domain="[('state', '=', 'overdue')]"/>
+                <filter name="f_escalated" string="Escalated"
+                        domain="[('state', '=', 'escalated')]"/>
+                <filter name="f_sync_error" string="Sync failed"
+                        domain="[('sync_error', '!=', False)]"/>
+                <group>
+                    <filter name="g_tenant" string="Tenant"
+                            context="{'group_by': 'tenant_id'}"/>
+                    <filter name="g_state" string="State"
+                            context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_subscription" model="ir.actions.act_window">
+        <field name="name">Subscriptions</field>
+        <field name="res_model">esy.saas.subscription</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_subscription_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No subscription yet
+            </p>
+            <p>
+                Create one subscription per tenant. Prices come from
+                the billing parameters (SaaS Manager -&gt; Billing
+                settings): while a package's price is unset, its
+                periods produce no invoice — only a visible
+                "price not set" event.
+            </p>
+        </field>
+    </record>
+
+    <record id="view_period_list" model="ir.ui.view">
+        <field name="name">esy.saas.subscription.period.list</field>
+        <field name="model">esy.saas.subscription.period</field>
+        <field name="arch" type="xml">
+            <list string="Billing periods" create="0" delete="0"
+                  decoration-danger="state == 'invoiced' and invoice_payment_state not in ('paid', 'in_payment')">
+                <field name="tenant_id"/>
+                <field name="subscription_id"/>
+                <field name="period_key"/>
+                <field name="date_start"/>
+                <field name="date_end"/>
+                <field name="due_date"/>
+                <field name="state"/>
+                <field name="invoice_id"/>
+                <field name="invoice_payment_state"/>
+                <field name="amount"/>
+                <field name="currency_id"/>
+                <field name="blocked_reason"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_period" model="ir.actions.act_window">
+        <field name="name">Billing periods</field>
+        <field name="res_model">esy.saas.subscription.period</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

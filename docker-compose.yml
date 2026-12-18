@@ -1,0 +1,40 @@
+name: odoo3
+services:
+  db3:
+    image: postgres:16
+    mem_limit: 1g
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: ${ODOO3_PGUSER}
+      POSTGRES_PASSWORD: ${ODOO3_PGPASSWORD}
+    volumes:
+      - odoo3_pgdata:/var/lib/postgresql/data
+  web3:
+    image: odoo:19.0
+    mem_limit: 2g
+    restart: unless-stopped
+    depends_on:
+      - db3
+    ports:
+      - "8069:8069"
+    environment:
+      HOST: db3
+      USER: ${ODOO3_PGUSER}
+      PASSWORD: ${ODOO3_PGPASSWORD}
+    volumes:
+      - odoo3_data:/var/lib/odoo
+      - ./custom-addons:/mnt/extra-addons:ro
+      - ./odoo.conf:/etc/odoo/odoo.conf:ro
+    networks:
+      default:
+      odoo2_gateway:
+        aliases:
+          - web3
+volumes:
+  odoo3_pgdata:
+  odoo3_data:
+networks:
+  odoo2_gateway:
+    external: true
+    name: odoo2_default

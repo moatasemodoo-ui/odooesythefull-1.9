@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_esy_bill_ocr_document_list" model="ir.ui.view">
+        <field name="name">esy.bill.ocr.document.list</field>
+        <field name="model">esy.bill.ocr.document</field>
+        <field name="arch" type="xml">
+            <list string="Supplier Bill Imports">
+                <field name="name"/>
+                <field name="vendor_name"/>
+                <field name="invoice_date"/>
+                <field name="total_extracted"/>
+                <field name="partner_id"/>
+                <field name="bill_id"/>
+                <field name="state"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_bill_ocr_document_form" model="ir.ui.view">
+        <field name="name">esy.bill.ocr.document.form</field>
+        <field name="model">esy.bill.ocr.document</field>
+        <field name="arch" type="xml">
+            <form string="Supplier Bill Import">
+                <header>
+                    <button name="action_extract" type="object"
+                            string="Extract with AI"
+                            class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_extract" type="object"
+                            string="Re-extract"
+                            invisible="state != 'extracted'"/>
+                    <button name="action_create_bill" type="object"
+                            string="Create Draft Bill"
+                            class="btn-primary"
+                            invisible="state != 'extracted'"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,extracted,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_bill" type="object"
+                                class="oe_stat_button" icon="fa-file-text-o"
+                                invisible="not bill_id">
+                            <field name="bill_id" widget="statinfo"
+                                   string="Draft Bill"/>
+                        </button>
+                    </div>
+                    <group>
+                        <group string="Source File">
+                            <field name="file" filename="filename"/>
+                            <field name="filename" invisible="1"/>
+                            <field name="company_id" groups="base.group_multi_company"
+                                   readonly="state == 'done'"/>
+                        </group>
+                        <group string="Vendor">
+                            <field name="partner_id"
+                                   readonly="state == 'done'"/>
+                            <field name="partner_match" readonly="1"/>
+                            <field name="create_new_partner"
+                                   invisible="partner_id or state == 'done'"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Source Image">
+                            <field name="preview" widget="image"
+                                   class="oe_avatar" nolabel="1"/>
+                        </group>
+                        <group string="Extracted Header">
+                            <field name="vendor_name" readonly="state == 'done'"/>
+                            <field name="vendor_vat" readonly="state == 'done'"/>
+                            <field name="invoice_number" readonly="state == 'done'"/>
+                            <field name="invoice_date" readonly="state == 'done'"/>
+                            <field name="currency_name" readonly="state == 'done'"/>
+                            <field name="subtotal_extracted" readonly="state == 'done'"/>
+                            <field name="tax_total_extracted" readonly="state == 'done'"/>
+                            <field name="total_extracted" readonly="state == 'done'"/>
+                            <field name="totals_match" readonly="1"/>
+                            <field name="invoice_date_raw" readonly="1"
+                                   invisible="not invoice_date_raw"/>
+                            <field name="dropped_lines" readonly="1"
+                                   invisible="not dropped_lines"/>
+                            <field name="confirm_totals_mismatch"
+                                   invisible="totals_match or not total_extracted or state != 'extracted'"/>
+                            <field name="confirm_incomplete_lines"
+                                   invisible="not dropped_lines or state != 'extracted'"/>
+                            <field name="confirm_currency_mismatch"
+                                   invisible="state != 'extracted' or not currency_name"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Lines">
+                            <field name="line_ids" readonly="state == 'done'">
+                                <list editable="bottom">
+                                    <field name="name"/>
+                                    <field name="barcode"/>
+                                    <field name="quantity"/>
+                                    <field name="price_unit"/>
+                                    <field name="tax_rate"/>
+                                    <field name="tax_id"/>
+                                    <field name="line_total_extracted"/>
+                                    <field name="uncertain" widget="boolean_toggle"/>
+                                    <field name="product_id"/>
+                                    <field name="product_match"/>
+                                    <field name="create_new_product"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Raw Extraction">
+                            <field name="raw_response" readonly="1" nolabel="1"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_bill_ocr_document" model="ir.actions.act_window">
+        <field name="name">Import Supplier Bills (OCR)</field>
+        <field name="res_model">esy.bill.ocr.document</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Upload a supplier bill photo or PDF and let the AI read it
+            </p>
+            <p>
+                The image is sent to Google Gemini (the AI Assistant's key)
+                only when you press Extract. You review every figure, then
+                confirm to create a DRAFT vendor bill — nothing is posted
+                automatically, and no vendor or product is ever created
+                without your explicit tick.
+            </p>
+        </field>
+    </record>
+
+    <menuitem id="menu_esy_bill_ocr_document"
+              name="Import Supplier Bills (OCR)"
+              parent="account.menu_finance_payables"
+              action="action_esy_bill_ocr_document"
+              sequence="15"
+              groups="account.group_account_invoice"/>
+
+</odoo>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_quotation" model="ir.actions.report">
+        <field name="name">عرض سعر</field>
+        <field name="model">carpentry.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">carpentry_workshop.report_quotation</field>
+        <field name="report_file">carpentry_workshop.report_quotation</field>
+        <field name="print_report_name">'Quotation - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_carpentry_order"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <record id="action_report_contract" model="ir.actions.report">
+        <field name="name">عقد</field>
+        <field name="model">carpentry.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">carpentry_workshop.report_contract</field>
+        <field name="report_file">carpentry_workshop.report_contract</field>
+        <field name="print_report_name">'Contract - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_carpentry_order"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_quotation">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page" style="direction: rtl; text-align: right;">
+                        <h2>عرض سعر رقم <span t-field="o.name"/></h2>
+                        <table class="table table-sm" style="direction: rtl;">
+                            <tr>
+                                <td><strong>العميل:</strong> <span t-field="o.partner_id"/></td>
+                                <td><strong>الهاتف:</strong> <span t-field="o.phone"/></td>
+                            </tr>
+                            <tr>
+                                <td><strong>تاريخ الحجز:</strong> <span t-field="o.booking_date"/></td>
+                                <td><strong>تاريخ التسليم المتوقع:</strong> <span t-field="o.delivery_date"/></td>
+                            </tr>
+                        </table>
+
+                        <table class="table table-sm table-bordered" style="direction: rtl;">
+                            <thead>
+                                <tr>
+                                    <th>الوصف</th>
+                                    <th>المقاس (عرض × ارتفاع × سماكة)</th>
+                                    <th>الخامة / اللون</th>
+                                    <th>الكمية</th>
+                                    <th>سعر الوحدة</th>
+                                    <th>المجموع</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="o.line_ids" t-as="l">
+                                    <td><span t-field="l.name"/></td>
+                                    <td>
+                                        <t t-out="l.width"/> × <t t-out="l.height"/> × <t t-out="l.thickness"/>
+                                    </td>
+                                    <td><span t-field="l.wood_type"/> <span t-field="l.color"/></td>
+                                    <td><t t-out="l.qty"/></td>
+                                    <td><t t-out="l.unit_price" t-options="{'widget': 'float', 'precision': 2}"/></td>
+                                    <td><t t-out="l.subtotal" t-options="{'widget': 'float', 'precision': 2}"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <table class="table table-sm" style="width: 50%; direction: rtl;">
+                            <tr>
+                                <td><strong>الإجمالي</strong></td>
+                                <td><span t-field="o.amount_total"/></td>
+                            </tr>
+                            <tr t-if="o.deposit_required">
+                                <td><strong>العربون المطلوب</strong></td>
+                                <td><span t-field="o.deposit_required"/></td>
+                            </tr>
+                        </table>
+
+                        <p t-if="o.notes"><strong>ملاحظات:</strong> <span t-field="o.notes"/></p>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+
+    <template id="report_contract">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page" style="direction: rtl; text-align: right;">
+                        <h2 class="text-center">عقد اتفاق تصنيع</h2>
+                        <p class="text-center">رقم: <span t-field="o.name"/></p>
+
+                        <p>
+                            تم الاتفاق بين <strong><span t-field="o.company_id.name"/></strong> (الطرف الأول)
+                            و<strong><span t-field="o.partner_id"/></strong> (الطرف الثاني)
+                            على تصنيع وتسليم المنتجات الموضحة أدناه.
+                        </p>
+
+                        <table class="table table-sm table-bordered" style="direction: rtl;">
+                            <thead>
+                                <tr>
+                                    <th>الوصف</th>
+                                    <th>المقاس</th>
+                                    <th>الخامة / اللون</th>
+                                    <th>الكمية</th>
+                                    <th>المجموع</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="o.line_ids" t-as="l">
+                                    <td><span t-field="l.name"/></td>
+                                    <td><t t-out="l.width"/> × <t t-out="l.height"/> × <t t-out="l.thickness"/></td>
+                                    <td><span t-field="l.wood_type"/> <span t-field="l.color"/></td>
+                                    <td><t t-out="l.qty"/></td>
+                                    <td><t t-out="l.subtotal" t-options="{'widget': 'float', 'precision': 2}"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <p>
+                            <strong>إجمالي قيمة العقد:</strong> <span t-field="o.amount_total"/><br/>
+                            <strong>المدفوع حتى تاريخه:</strong> <span t-field="o.amount_paid"/><br/>
+                            <strong>المتبقي:</strong> <span t-field="o.balance"/>
+                        </p>
+
+                        <h4>البنود</h4>
+                        <ol>
+                            <li>تُصنع المنتجات وفق المقاسات والخامات والألوان المذكورة أعلاه.</li>
+                            <li>
+                                موعد التسليم المتفق عليه:
+                                <strong><span t-field="o.delivery_date"/></strong>.
+                            </li>
+                            <li>يُسدَّد المبلغ على الدفعات المتفق عليها، ويُسدَّد المتبقي عند التسليم.</li>
+                            <li>أي تعديل في المقاسات أو المواصفات بعد بدء التصنيع قد يترتب عليه تكلفة ومدة إضافية يُتفق عليها كتابةً.</li>
+                            <li>يلتزم الطرف الثاني باستلام المنتجات في الموعد المحدد.</li>
+                        </ol>
+                        <p class="text-muted" style="font-size: 11px;">
+                            نص العقد نموذجي قابل للتعديل من قالب التقرير، ويُنصح بمراجعته مع مختص قانوني.
+                        </p>
+
+                        <table style="width: 100%; margin-top: 60px; direction: rtl;">
+                            <tr>
+                                <td style="width: 50%;">الطرف الأول<br/><br/>التوقيع: ...................</td>
+                                <td style="width: 50%;">الطرف الثاني<br/><br/>التوقيع: ...................</td>
+                            </tr>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

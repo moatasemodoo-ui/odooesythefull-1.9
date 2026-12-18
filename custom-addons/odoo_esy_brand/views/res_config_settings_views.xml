@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- White label (owner order 2026-11-30): the owner retargets the
+         «My Package» («باقتي») user-menu item here — same settings
+         pattern as minimalism_theme (own app block + own action and
+         menu under Administration). -->
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.odoo_esy_brand</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app string="Odoo.Esy" name="odoo_esy_brand" groups="base.group_system"
+                     logo="/odoo_esy_brand/static/description/icon.png">
+                    <block title="My Package Button" name="esy_my_package">
+                        <setting id="esy_portal_url_setting" string="Our Website URL (My Package Button)"
+                                 help="The «My Package» item in the user menu opens this address. An internal path (for example /odoo) stays inside the system in the same tab; a full https:// address opens your website in a new tab.">
+                            <field name="esy_portal_url" placeholder="/odoo"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+    <record id="action_esy_brand_settings" model="ir.actions.act_window">
+        <field name="name">Odoo.Esy Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'odoo_esy_brand', 'bin_size': False}</field>
+    </record>
+    <menuitem id="menu_esy_brand_settings" name="Odoo.Esy" parent="base.menu_administration"
+              action="action_esy_brand_settings" groups="base.group_system" sequence="21"/>
+</odoo>

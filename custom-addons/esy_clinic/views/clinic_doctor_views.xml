@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_clinic_doctor_list" model="ir.ui.view">
+        <field name="name">esy.clinic.doctor.list</field>
+        <field name="model">esy.clinic.doctor</field>
+        <field name="arch" type="xml">
+            <list string="الأطباء">
+                <field name="name" string="اسم الطبيب"/>
+                <field name="specialty" string="التخصص"/>
+                <field name="appointment_count" string="عدد المواعيد"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_doctor_form" model="ir.ui.view">
+        <field name="name">esy.clinic.doctor.form</field>
+        <field name="model">esy.clinic.doctor</field>
+        <field name="arch" type="xml">
+            <form string="طبيب">
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_appointments" type="object"
+                                class="oe_stat_button" icon="fa-calendar">
+                            <field name="appointment_count" widget="statinfo"
+                                   string="المواعيد"/>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="اسم الطبيب"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="specialty"/>
+                            <field name="default_duration"/>
+                        </group>
+                        <group>
+                            <field name="user_id"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="المواعيد" name="appointments">
+                            <field name="appointment_ids">
+                                <list>
+                                    <field name="date_start"/>
+                                    <field name="patient_id"/>
+                                    <field name="state" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_doctor" model="ir.actions.act_window">
+        <field name="name">الأطباء</field>
+        <field name="res_model">esy.clinic.doctor</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

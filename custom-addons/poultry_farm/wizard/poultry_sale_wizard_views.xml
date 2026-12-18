@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_poultry_sale_wizard_form" model="ir.ui.view">
+        <field name="name">poultry.sale.wizard.form</field>
+        <field name="model">poultry.sale.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="flock_id" readonly="1"/>
+                            <field name="partner_id"/>
+                            <field name="date"/>
+                            <field name="count"/>
+                        </group>
+                        <group>
+                            <field name="weight_mode" widget="radio"/>
+                            <field name="total_weight_kg"
+                                   invisible="weight_mode != 'total'"/>
+                            <field name="avg_weight_kg"
+                                   invisible="weight_mode != 'avg'"/>
+                            <field name="weight_kg" readonly="1"/>
+                            <field name="price_per_kg"/>
+                            <field name="amount" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Notes">
+                        <field name="note" nolabel="1"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_confirm_sale" type="object"
+                            string="Confirm Sale" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary"
+                            special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

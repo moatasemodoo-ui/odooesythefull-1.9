@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_esy_approvals_root" name="Approvals" sequence="40"
+              action="action_esy_approval_request_mine"
+              web_icon="esy_approvals,static/description/icon.png"
+              groups="base.group_user"/>
+    <menuitem id="menu_esy_approvals_waiting" name="Waiting For Me"
+              parent="menu_esy_approvals_root"
+              action="action_esy_approval_request_mine" sequence="10"/>
+    <menuitem id="menu_esy_approvals_requests" name="Approval Requests"
+              parent="menu_esy_approvals_root"
+              action="action_esy_approval_request" sequence="20"/>
+    <menuitem id="menu_esy_payment_requests" name="Payment Requests"
+              parent="menu_esy_approvals_root"
+              action="action_esy_payment_request" sequence="30"/>
+    <menuitem id="menu_esy_approvals_config" name="Configuration"
+              parent="menu_esy_approvals_root" sequence="90"
+              groups="base.group_system"/>
+    <menuitem id="menu_esy_approval_categories" name="Categories"
+              parent="menu_esy_approvals_config"
+              action="action_esy_approval_category" sequence="10"/>
+</odoo>

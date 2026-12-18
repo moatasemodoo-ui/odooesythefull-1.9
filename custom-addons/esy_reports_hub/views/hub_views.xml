@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Hub kanban: one card per report, grouped by sector. Native
+         kanban, so it inherits the Odoo.ESY theme (light/dark, RTL). -->
+    <record id="view_esy_report_entry_kanban" model="ir.ui.view">
+        <field name="name">esy.report.entry.kanban</field>
+        <field name="model">esy.report.entry</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="sector_id" create="false" delete="false"
+                    records_draggable="false" class="o_kanban_mobile">
+                <field name="name"/>
+                <field name="description"/>
+                <field name="sector_id"/>
+                <field name="action_kind"/>
+                <templates>
+                    <t t-name="card">
+                        <div class="d-flex flex-column gap-2 py-1">
+                            <div class="d-flex align-items-start justify-content-between">
+                                <strong class="fs-6">
+                                    <field name="name"/>
+                                </strong>
+                                <span class="text-muted" title="نوع التقرير">
+                                    <i t-if="record.action_kind.raw_value == 'report'" class="fa fa-file-pdf-o"/>
+                                    <i t-elif="record.action_kind.raw_value == 'client'" class="fa fa-desktop"/>
+                                    <i t-else="" class="fa fa-table"/>
+                                </span>
+                            </div>
+                            <div class="text-muted small">
+                                <field name="description"/>
+                            </div>
+                            <div>
+                                <button name="action_open" type="object"
+                                        class="btn btn-primary btn-sm">
+                                    <i class="fa fa-external-link me-1"/>فتح التقرير
+                                </button>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="view_esy_report_entry_search" model="ir.ui.view">
+        <field name="name">esy.report.entry.search</field>
+        <field name="model">esy.report.entry</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="description"/>
+                <field name="sector_id"/>
+                <group>
+                    <filter string="القطاع" name="group_sector"
+                            context="{'group_by': 'sector_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- The hub itself: only entries the current user may open. -->
+    <record id="action_esy_reports_hub" model="ir.actions.act_window">
+        <field name="name">التقارير</field>
+        <field name="res_model">esy.report.entry</field>
+        <field name="view_mode">kanban,list</field>
+        <field name="view_id" ref="view_esy_report_entry_kanban"/>
+        <field name="search_view_id" ref="view_esy_report_entry_search"/>
+        <field name="domain">[('available', '=', True)]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا تقارير متاحة لحسابك بعد</p>
+            <p>تظهر هنا فقط التقارير التي تملك صلاحية الوصول إليها في النظام.</p>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_esy_reports_root" name="التقارير"
+              web_icon="esy_reports_hub,static/description/icon.png"
+              sequence="92"/>
+    <menuitem id="menu_esy_reports_all" name="كل التقارير"
+              parent="menu_esy_reports_root"
+              action="action_esy_reports_hub" sequence="10"/>
+    <menuitem id="menu_esy_reports_admin" name="إدارة المركز"
+              parent="menu_esy_reports_root" sequence="90"
+              groups="odoo_esy_brand.group_apps_owner"/>
+    <menuitem id="menu_esy_reports_entries" name="إدخالات التقارير"
+              parent="menu_esy_reports_admin"
+              action="action_esy_report_entries_admin" sequence="10"
+              groups="odoo_esy_brand.group_apps_owner"/>
+    <menuitem id="menu_esy_reports_sectors" name="القطاعات"
+              parent="menu_esy_reports_admin"
+              action="action_esy_report_sectors_admin" sequence="20"
+              groups="odoo_esy_brand.group_apps_owner"/>
+    <menuitem id="menu_esy_reports_resync_item" name="مزامنة إجراء مخزون المزرعة"
+              parent="menu_esy_reports_admin"
+              action="action_esy_reports_resync" sequence="30"
+              groups="odoo_esy_brand.group_apps_owner"/>
+</odoo>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="view_whatsapp_number_form_meta" model="ir.ui.view">
+    <field name="name">flousflow.whatsapp.number.form.meta</field>
+    <field name="model">flousflow.whatsapp.number</field>
+    <field name="inherit_id" ref="flousflow_whatsapp.view_whatsapp_number_form"/>
+    <field name="arch" type="xml">
+      <!-- Round 7: the Connector page is hidden ONLY for Meta numbers
+           (meta_phone_number_id set). It used to be invisible="True" for
+           every number, so a Baileys number had no UI path to set
+           connector_session_key — the field the external connector uses
+           to find the number — and the QR image was unreachable too.
+           Round 8 (2026-11-30): the hiding expression must be the plain
+           field name, NOT a domain list. A domain-list invisible on a
+           notebook page is never used by Odoo 19 core and the web client
+           hid the page unconditionally (proven live: server arch, groups
+           and the Python-side domain all said "visible", yet the page
+           never rendered, even in a fresh incognito session). A Char
+           field name evaluates by truthiness in the client: empty/False
+           keeps the page visible, a set Meta id hides it. -->
+      <xpath expr="//page[.//field[@name='connector_session_key']]" position="attributes">
+        <attribute name="invisible">meta_phone_number_id</attribute>
+      </xpath>
+      <xpath expr="//notebook" position="inside">
+        <page string="Meta Cloud API" groups="flousflow_whatsapp.group_whatsapp_admin">
+          <group>
+            <group string="WhatsApp Business Account">
+              <field name="meta_waba_id"/>
+              <field name="meta_business_id"/>
+              <field name="meta_phone_number_id"/>
+              <field name="meta_display_phone_number" readonly="1"/>
+              <field name="meta_verified_name" readonly="1"/>
+            </group>
+            <group string="Connection">
+              <field name="meta_access_token" password="True"/>
+              <field name="meta_connection_state" widget="badge"/>
+              <field name="meta_last_error" readonly="1"/>
+              <button name="action_open_embedded_signup" type="object" string="Connect via Meta Embedded Signup" class="oe_highlight" groups="base.group_system"/>
+              <button name="action_test_meta_connection" type="object" string="Test Meta Connection" class="oe_highlight"/>
+              <button name="action_clear_meta_credentials" type="object" string="Clear Meta Credentials" confirm="Clear the Meta credentials for this number?"/>
+            </group>
+          </group>
+        </page>
+      </xpath>
+    </field>
+  </record>
+</odoo>

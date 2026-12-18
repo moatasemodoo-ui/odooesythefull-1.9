@@ -1,0 +1,218 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_dashboard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 17:52+0000\n"
+"PO-Revision-Date: 2026-11-24 17:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__cash_bank_balance
+msgid "Cash & Bank"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__company_id
+msgid "Company"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__whatsapp_today
+msgid "Conversations Today"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.actions.act_window,name:esy_dashboard.action_esy_dashboard
+#: model:ir.ui.menu,name:esy_dashboard.menu_esy_dashboard_root
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Dashboard"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model,name:esy_dashboard.model_esy_dashboard
+msgid "ESY Executive Dashboard"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__hr_employees
+msgid "Employees"
+msgstr ""
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Finance"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_crm
+msgid "Has Crm"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_finance
+msgid "Has Finance"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_hr
+msgid "Has Hr"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_sales
+msgid "Has Sales"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_stock
+msgid "Has Stock"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__has_whatsapp
+msgid "Has Whatsapp"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__id
+msgid "ID"
+msgstr ""
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Inventory & CRM"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__refreshed_at
+msgid "Last Refresh"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Last refresh:"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__name
+msgid "Name"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.actions.server,name:esy_dashboard.action_dashboard_server
+msgid "Open Executive Dashboard"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__crm_open_count
+msgid "Open Opportunities"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__crm_open_value
+msgid "Open Pipeline"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__sales_orders_today
+msgid "Orders Today"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__invoices_overdue_count
+msgid "Overdue Invoices"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__payables_overdue
+msgid "Overdue Payables"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__receivables_overdue
+msgid "Overdue Receivables"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__hr_present
+msgid "Present Now"
+msgstr ""
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Refresh"
+msgstr ""
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Sales"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__sales_month
+msgid "Sales Month"
+msgstr ""
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "Sales This Month"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__sales_today
+msgid "Sales Today"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__stock_value
+msgid "Stock Value"
+msgstr ""
+
+#. module: esy_dashboard
+#: model:ir.model.fields,field_description:esy_dashboard.field_esy_dashboard__whatsapp_unassigned
+msgid "Unassigned Queue"
+msgstr ""
+
+#. module: esy_dashboard
+#: model_terms:ir.ui.view,arch_db:esy_dashboard.view_esy_dashboard_form
+msgid "WhatsApp & Team"
+msgstr ""

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- POS order: WhatsApp receipt button -->
+    <record id="view_pos_order_form_supermarket" model="ir.ui.view">
+        <field name="name">pos.order.form.supermarket</field>
+        <field name="model">pos.order</field>
+        <field name="inherit_id" ref="point_of_sale.view_pos_pos_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_supermarket_send_receipt_whatsapp"
+                        type="object" string="Send Receipt by WhatsApp"
+                        class="btn-secondary" icon="fa-whatsapp"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Vendor bill: price-update wizard entry -->
+    <record id="view_move_form_supermarket" model="ir.ui.view">
+        <field name="name">account.move.form.supermarket</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_supermarket_price_update" type="object"
+                        string="Update Prices from This Bill"
+                        class="btn-secondary"
+                        groups="supermarket_management.group_supermarket_manager"
+                        invisible="move_type != 'in_invoice'"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Purchase order: price-update wizard entry -->
+    <record id="view_purchase_order_form_supermarket" model="ir.ui.view">
+        <field name="name">purchase.order.form.supermarket</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_supermarket_price_update" type="object"
+                        string="Update Prices from This Order"
+                        class="btn-secondary"
+                        groups="supermarket_management.group_supermarket_manager"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

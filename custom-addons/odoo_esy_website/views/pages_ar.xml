@@ -1,0 +1,898 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ============================================================
+         Arabic pages (primary). v2 (19.0.2.0.0): structure adopted
+         from the owner's promotion plan where it fits this system —
+         hero promise + customisation line, problem→solution,
+         outcome cards, a standalone «لماذا نحن؟» section, how-to-
+         start with the reviewed signup model, and the plan's six
+         FAQ questions. Dropped from the plan: Saudi framing, its
+         invented price figures, ZATCA badges/acceptance claims,
+         and any invented testimonial or count. Honesty rules stand:
+         proven features only, ZATCA is «جاهز للربط» only, prices
+         are owner-filled slots rendering «غير محدد» while unset.
+         ============================================================ -->
+
+    <!-- ================= HOME (replaces the stock homepage body) ================= -->
+    <template id="home_ar" inherit_id="website.homepage" name="Odoo.ESY Home (AR)">
+        <xpath expr="//div[@id='wrap']" position="replace">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <!-- ① Hero: one promise + the customisation line -->
+                <section class="esy-hero">
+                    <div class="container"><div class="esy-hero-grid">
+                        <div class="esy-hero-copy">
+                            <span class="esy-eyebrow">نظام إدارة أعمال عربي متكامل</span>
+                            <h1>كل أعمال شركتك في نظام واحد</h1>
+                            <p class="esy-custom-line">ونخصّص لك نظامك <span class="esy-custom-hl">على حسب طلباتك وشركتك</span></p>
+                            <p class="esy-hero-sub">مبيعات ومحاسبة وفوترة ومخزون ومشتريات وموارد بشرية ونقاط بيع — وصندوق واتساب واحد لفريقك، ومساعد ذكي يقرأ أرقامك. يُركَّب على جهازك أو يصلك سحابيًا.</p>
+                            <div class="esy-hero-actions">
+                                <a class="btn esy-btn esy-btn-primary esy-btn-lg" href="/demo">اطلب عرضًا حيًا</a>
+                                <t t-call="odoo_esy_website.wa_button">
+                                    <t t-set="wa_key" t-value="'general'"/>
+                                    <t t-set="wa_label" t-value="'راسلنا واتساب'"/>
+                                    <t t-set="wa_class" t-value="'esy-btn-ghost-light esy-btn-lg'"/>
+                                    <t t-set="wa_fallback" t-value="'/contact'"/>
+                                </t>
+                            </div>
+                            <ul class="esy-micro-trust">
+                                <li>عربي كامل · RTL سليم</li>
+                                <li>بياناتك ملكك — تصدير كامل متى شئت</li>
+                                <li>دعم عربي مباشر</li>
+                                <li>محلي على جهازك أو سحابي</li>
+                            </ul>
+                        </div>
+                        <div class="esy-hero-visual">
+                            <figure class="esy-browser-frame">
+                                <img src="/odoo_esy_website/static/img/launcher.jpg" alt="مشغّل تطبيقات Odoo.ESY بالعربية" loading="lazy"/>
+                                <figcaption>مشغّل التطبيقات الحقيقي في النظام — كما يراه فريقك كل صباح.</figcaption>
+                            </figure>
+                            <figure class="esy-float-card">
+                                <img src="/odoo_esy_website/static/img/whatsapp.jpg" alt="صندوق وارد واتساب الجماعي داخل النظام" loading="lazy"/>
+                                <figcaption>صندوق واتساب الجماعي — داخل النظام نفسه.</figcaption>
+                            </figure>
+                        </div>
+                    </div></div>
+                </section>
+
+                <!-- ② Honesty strip -->
+                <section class="esy-strip">
+                    <div class="container">
+                        <h2 class="esy-strip-title">يعمل اليوم فعلًا — لا وعود مؤجلة</h2>
+                        <div class="esy-strip-grid">
+                            <div class="esy-strip-item"><span class="esy-badge-live">مُختبَر حيًا</span><p>واتساب حي: استلام وإرسال مُختبَران على رقم حقيقي مربوط بالنظام.</p></div>
+                            <div class="esy-strip-item"><span class="esy-badge-live">مُختبَر حيًا</span><p>مساعد ذكي يجيب من أرقام شركتك الحية، لا من إجابات جاهزة.</p></div>
+                            <div class="esy-strip-item"><span class="esy-badge-live">مُختبَر حيًا</span><p>عزل كامل بين الشركات في الوضع السحابي — مُختبَر بشركتين منفصلتين.</p></div>
+                            <div class="esy-strip-item"><span class="esy-badge-live">مُختبَر حيًا</span><p>نسخ احتياطي آلي مجدول يحفظ بياناتك دون تدخّل منك.</p></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ③ Problem → solution -->
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title">مألوف؟</h2>
+                        <div class="esy-problem">
+                            <div class="esy-problem-lines">
+                                <p>فواتيرك في برنامج… ومخزونك في جدول إكسل…</p>
+                                <p>ومحادثات عملائك متناثرة في هواتف الموظفين الشخصية…</p>
+                                <p>وديون زبائنك في دفتر ورقي لا يعرف أحد رصيده الحقيقي.</p>
+                            </div>
+                            <div class="esy-problem-arrow">↓</div>
+                            <p class="esy-problem-solution">Odoo.ESY يجمعها كلها في قاعدة بيانات واحدة: الفاتورة تحدّث المخزون والمحاسبة ورصيد العميل في لحظتها — بلا إعادة إدخال، وبلا نسخ متضاربة.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ④ Outcome cards -->
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">نتائج تلمسها في شغلك اليومي</h2>
+                        <p class="esy-section-sub">لا نعدّد مواصفات تقنية — هذه نتائج عملية تصل إليها كل وحدة في عملك.</p>
+                        <div class="esy-cards esy-cards-2">
+                            <div class="esy-card esy-outcome"><div class="esy-card-body">
+                                <h3>أرقامك المالية جاهزة في أي لحظة</h3>
+                                <p>ميزان مراجعة وقائمة دخل وميزانية وأعمار ديون من قيودك الحقيقية، والمحافظ الإلكترونية اليمنية دفاتر يومية داخل محاسبتك — وفوترة إلكترونية جاهزة للربط عند الحاجة.</p>
+                                <p class="esy-for-whom">لمن تناسب: كل شركة تريد أن تعرف أين تقف ماليًا الآن، لا آخر الشهر.</p>
+                                <a class="esy-card-link" href="/features#accounting">المحاسبة بالتفصيل ←</a>
+                            </div></div>
+                            <div class="esy-card esy-outcome"><div class="esy-card-body">
+                                <h3>بيع واشترِ وخزّن — بلا إعادة إدخال</h3>
+                                <p>عرض السعر يصبح أمر بيع ثم فاتورة، والفاتورة تخصم المخزون وتحدّث المحاسبة ورصيد العميل تلقائيًا. جرد فعلي ومرتجعات ونقطة بيع مرتبطة لحظيًا.</p>
+                                <p class="esy-for-whom">لمن تناسب: التجار والموزعون ومحلات التجزئة ونقاط البيع.</p>
+                                <a class="esy-card-link" href="/features#sales">المبيعات والمخزون ←</a>
+                            </div></div>
+                            <div class="esy-card esy-outcome"><div class="esy-card-body">
+                                <h3>فريقك منضبط بلا أوراق</h3>
+                                <p>حضور وإجازات وعقود ومسيرات رواتب تُرحَّل بقيد محاسبي واحد متوازن، واعتمادات مالية: ما فوق الحد الذي تحدده لا يتم إلا بموافقة المدير — وكل شيء موثّق في سجل تدقيق.</p>
+                                <p class="esy-for-whom">لمن تناسب: الشركات التي ينمو فريقها وتحتاج ضبطًا دون بيروقراطية.</p>
+                                <a class="esy-card-link" href="/features#hr">الموظفون والاعتمادات ←</a>
+                            </div></div>
+                            <div class="esy-card esy-outcome"><div class="esy-card-body">
+                                <h3>أوراقك ودعمك وأرقامك في مكان واحد</h3>
+                                <p>مستندات بمجلدات متدرجة ووسوم ملوّنة ومعاينة فورية، وتذاكر دعم تُسند وتُتابَع حتى الإغلاق، ولوحة مؤشرات تجمع أرقام شركتك في شاشة واحدة عند الدخول.</p>
+                                <p class="esy-for-whom">لمن تناسب: من ضاعت ملفاته بين الأجهزة والرسائل والمجلدات المشتركة.</p>
+                                <a class="esy-card-link" href="/features#documents">المستندات والمؤشرات ←</a>
+                            </div></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ⑤ WhatsApp showcase -->
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <span class="esy-eyebrow esy-eyebrow-dark">ميزتنا الأولى</span>
+                            <h2 class="esy-section-title esy-align-start">واتساب داخل النظام — لا تطبيق خارجي</h2>
+                            <ol class="esy-steps">
+                                <li>تُنشئ الفاتورة في المحاسبة كالمعتاد.</li>
+                                <li>تُرسلها إلى واتساب العميل بضغطة واحدة من نفس الشاشة.</li>
+                                <li>تُتابَع حالة الرسالة والمحادثة في صندوق وارد جماعي يُسند لفريقك.</li>
+                                <li>عند تأخر سداد، يُصاغ تذكير مهذب من دفتر الديون ويُرسل من نفس المكان.</li>
+                            </ol>
+                            <a class="btn esy-btn esy-btn-primary" href="/whatsapp">اكتشف واتساب للأعمال</a>
+                        </div>
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/whatsapp.jpg" alt="صندوق وارد واتساب الجماعي" loading="lazy"/>
+                            <figcaption>محادثات عملائك وفريقك في صندوق واحد داخل النظام.</figcaption>
+                        </figure>
+                    </div></div>
+                </section>
+
+                <!-- ⑥ AI showcase -->
+                <section class="esy-section esy-section-alt">
+                    <div class="container"><div class="esy-split">
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/ai.jpg" alt="محادثة المساعد الذكي داخل النظام" loading="lazy"/>
+                            <figcaption>سؤال بالعربية — وجواب من أرقام الشركة الحية.</figcaption>
+                        </figure>
+                        <div>
+                            <span class="esy-eyebrow esy-eyebrow-dark">إضافة مميزة</span>
+                            <h2 class="esy-section-title esy-align-start">اسأل نظامك… فيجيبك من أرقامك</h2>
+                            <p>المساعد الذكي داخل Odoo.ESY يقرأ بيانات شركتك المسموح لك بها ويجيب بالعربية: كم مبيعات اليوم؟ من أكثر عميل متأخر؟ ما الأصناف التي قاربت النفاد؟ كما يشرح لك كيف تنفّذ أي مهمة داخل النظام خطوة بخطوة.</p>
+                            <a class="btn esy-btn esy-btn-primary" href="/ai">تعرّف على المساعد الذكي</a>
+                        </div>
+                    </div></div>
+                </section>
+
+                <!-- ⑦ OCR showcase -->
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <span class="esy-eyebrow esy-eyebrow-dark">قراءة آلية</span>
+                            <h2 class="esy-section-title esy-align-start">صوّر فاتورة المورد… تصلك مسودة جاهزة</h2>
+                            <p>ارفع صورة فاتورة مورد أو ملف <bdi>PDF</bdi>، فيقرأ النظام المورد والبنود والكميات والأسعار والمجاميع ويعرضها لك في شاشة مراجعة بجانب الصورة الأصلية. لا يُنشأ شيء نهائي قبل تأكيدك، ولا تُطابَق البنود إلا بدقة — ثم تصبح فاتورة مورد عادية تحدّث منها أسعار بيعك.</p>
+                            <a class="btn esy-btn esy-btn-primary" href="/features#ocr">كيف تعمل القراءة الآلية؟</a>
+                        </div>
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/ocr.jpg" alt="شاشة مراجعة قراءة فاتورة مورد آليًا" loading="lazy"/>
+                            <figcaption>شاشة المراجعة: البيانات المستخرجة بجانب صورة الفاتورة الأصلية.</figcaption>
+                        </figure>
+                    </div></div>
+                </section>
+
+                <!-- ⑧ Sectors -->
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">قطاعات تعرف شغلك — لا قوالب عامة</h2>
+                        <p class="esy-section-sub">ستة قطاعات مبنية بسير عمل كامل من أول خطوة إلى الفاتورة، تُفعَّل على أي باقة بحسب نشاطك.</p>
+                        <div class="esy-cards esy-cards-3">
+                            <a class="esy-card" href="/sectors/carpentry"><img src="/odoo_esy_website/static/img/carpentry.jpg" alt="طلب إنتاج في قطاع المنجرة" loading="lazy"/><div class="esy-card-body"><h3>المنجرة والأثاث</h3><p>عرض سعر ← طلب إنتاج يستهلك الخامة ← قطعة جاهزة في المعرض ← بيع وفاتورة.</p></div></a>
+                            <a class="esy-card" href="/sectors/poultry"><img src="/odoo_esy_website/static/img/poultry.jpg" alt="سجل قطيع في قطاع الدواجن" loading="lazy"/><div class="esy-card-body"><h3>مزارع الدواجن</h3><p>قطعان وسجلات يومية ومؤشرات كفاءة وتحصين — وبيع حي بالوزن عند البوابة.</p></div></a>
+                            <a class="esy-card" href="/sectors/supermarket"><img src="/odoo_esy_website/static/img/supermarket.jpg" alt="دفتر الديون في قطاع السوبرماركت" loading="lazy"/><div class="esy-card-body"><h3>السوبرماركت والتجزئة</h3><p>دفتر ديون حي، تنبيه قرب انتهاء الصلاحية، وتسعير مزدوج صنعاء وعدن.</p></div></a>
+                            <a class="esy-card" href="/sectors/construction"><img src="/odoo_esy_website/static/img/construction.jpg" alt="مشاريع الإنشاءات داخل النظام" loading="lazy"/><div class="esy-card-body"><h3>الإنشاءات والعقارات</h3><p>مشاريع وعقود ومراحل تنفيذ مرتبطة بالمحاسبة والمشتريات.</p></div></a>
+                            <a class="esy-card" href="/sectors/travel"><div class="esy-card-body"><h3>السفر والسياحة</h3><p>حجوزات وبرامج رحلات وعملاء — من الاستفسار حتى التحصيل.</p></div></a>
+                            <a class="esy-card" href="/sectors/procurement"><div class="esy-card-body"><h3>الاستيراد والمشتريات الخارجية</h3><p>دورة استيراد كاملة: طلب خارجي وشحن وتكاليف وصول حتى المخزن.</p></div></a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ⑨ Why us — customisation -->
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title">لماذا نحن؟ لأن نظامك يُبنى حول شركتك</h2>
+                        <p class="esy-why-lead">أنظمة جاهزة تفرض عليك طريقتها. نحن نعكس المعادلة: ندرس طلباتك وطبيعة شركتك أولاً، ثم نخصّص المبيعات والمحاسبة والمخزون والتقارير وسير العمل على مقاسك.</p>
+                        <div class="esy-cards esy-cards-3">
+                            <div class="esy-card"><div class="esy-card-body"><h3>على حسب شركتك</h3><p>نشاطك يحدد البداية: تجزئة، مقاولات، خدمات، توزيع، تصنيع أو قطاع متخصص — نفعّل الوحدات التي تحتاجها فعلًا ونخفي ما لا تحتاجه، بعدد فروعك وفريقك.</p></div></div>
+                            <div class="esy-card"><div class="esy-card-body"><h3>على حسب طلباتك</h3><p>تحتاج تقريرًا بشكل معيّن؟ خطوة اعتماد إضافية؟ ميزة خاصة بعملك؟ اطلبها — طلبات التخصيص تُسجَّل عندنا كطلبات موثّقة في نظام إدارة العملاء، وما يتكرر طلبه يتحول إلى إضافة جاهزة في النظام.</p></div></div>
+                            <div class="esy-card"><div class="esy-card-body"><h3>يكبر معك</h3><p>تبدأ بما تحتاجه اليوم فقط، ثم تضيف: فرعًا جديدًا، قطاعًا إضافيًا، أو مستخدمين أكثر — بدون إعادة بناء النظام وبدون فقدان بياناتك. التخصيص ليس مرة واحدة، هو مسار مستمر.</p></div></div>
+                        </div>
+                        <div class="esy-why-actions">
+                            <a class="btn esy-btn esy-btn-mauve esy-btn-lg" href="/demo">اطلب نظامك المخصّص</a>
+                            <t t-call="odoo_esy_website.wa_button">
+                                <t t-set="wa_key" t-value="'custom'"/>
+                                <t t-set="wa_label" t-value="'أخبرنا كيف تعمل شركتك'"/>
+                                <t t-set="wa_class" t-value="'esy-btn-primary esy-btn-lg'"/>
+                                <t t-set="wa_fallback" t-value="'/demo'"/>
+                            </t>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ⑩ Yemeni wallets strip -->
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">محافظك اليمنية… داخل محاسبتك</h2>
+                        <p class="esy-section-sub">المحافظ الإلكترونية اليمنية تُدار كدفاتر يومية بحسابات سيولة مستقلة داخل المحاسبة — ترى رصيد كل محفظة وتحوّل بينها كأي حساب بنكي. بصياغة دقيقة: المحافظ دفاتر وحسابات داخل النظام، ولا ندّعي ربطًا آليًا بخدمات المحافظ نفسها.</p>
+                        <div class="esy-wallets">
+                            <span class="esy-wallet">المحافظ الإلكترونية اليمنية</span>
+                            <span class="esy-wallet">دفتر يومية لكل محفظة</span>
+                            <span class="esy-wallet">حساب سيولة مستقل</span>
+                            <span class="esy-wallet">تحويلات موثقة بين الدفاتر</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ⑪ Gallery — real screenshots -->
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title">لقطات حقيقية من النظام — لا صور تجميلية</h2>
+                        <p class="esy-section-sub">كل صورة في هذا الموقع ملتقطة من النظام نفسه بواجهته العربية الحالية وببيانات تجريبية — ما تراه هو ما ستحصل عليه.</p>
+                        <div class="esy-gallery">
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/accounting.jpg" alt="لوحة المحاسبة" loading="lazy"/><figcaption>لوحة المحاسبة ودفاترها.</figcaption></figure>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/sales.jpg" alt="شاشة المبيعات والفواتير" loading="lazy"/><figcaption>المبيعات والفواتير.</figcaption></figure>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/saas.jpg" alt="لوحة إدارة النسخ السحابية بالعربية" loading="lazy"/><figcaption>لوحة إدارة العملاء والقطاعات.</figcaption></figure>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/login.jpg" alt="صفحة تسجيل الدخول بهوية النظام" loading="lazy"/><figcaption>صفحة دخول نسختك بهويتك.</figcaption></figure>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ⑫ How to start -->
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">كيف تبدأ؟ ثلاث خطوات</h2>
+                        <div class="esy-cards esy-cards-3">
+                            <div class="esy-card esy-how-step"><span class="esy-step-num">1</span><div class="esy-card-body"><h3>اطلب عرضك أو تجربتك</h3><p>املأ نموذجًا قصيرًا — اسمك واسم شركتك ورقم جوالك — أو راسلنا واتساب مباشرة. يصل طلبك إلينا موثّقًا في نظام إدارة العملاء.</p></div></div>
+                            <div class="esy-card esy-how-step"><span class="esy-step-num">2</span><div class="esy-card-body"><h3>نراجع طلبك ونجهّز مساحتك</h3><p>نتواصل معك لنفهم شركتك، ثم نجهّز نسختك بالباقة والوحدات والإعدادات التي تناسبها ونضبط شركتك ودفاترك الأساسية، ونبدأ التجهيز فور اكتمال المعلومات.</p></div></div>
+                            <div class="esy-card esy-how-step"><span class="esy-step-num">3</span><div class="esy-card-body"><h3>ابدأ العمل ودرّب فريقك</h3><p>تصدر أول فاتورة على النظام، ويتدرّب فريقك على شاشاته الحقيقية، ودعمنا معك على واتساب — القناة التي يعمل بها فريقك أصلًا.</p></div></div>
+                        </div>
+                        <p class="esy-how-note">لا تفعيل فوريًا أعمى: مراجعة الطلب تمنع النسخ الوهمية، وتعطينا فرصة أن نجهّز لك بداية صحيحة بدل نسخة فارغة تكتشفها وحدك.</p>
+                    </div>
+                </section>
+
+                <!-- ⑬ Packages teaser -->
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title">ثلاث باقات تنمو مع شركتك</h2>
+                        <p class="esy-section-sub">كل باقة تشمل ما قبلها، وتُضاف الإضافات القطاعية على أي باقة. الأسعار تُحدَّد بحسب حجم شركتك واحتياجها.</p>
+                        <div class="esy-cards esy-cards-3">
+                            <div class="esy-card esy-price-card"><div class="esy-card-body"><h3>الأساسية</h3><p>محاسبة ومبيعات ومشتريات ومخزون وجرد ومرتجعات ومستندات — قلب شركتك اليومي، حتى ٣ مستخدمين.</p><p class="esy-price-line">السعر: <t t-call="odoo_esy_website.price_slot"><t t-set="slot_key" t-value="'price_basic'"/></t></p></div></div>
+                            <div class="esy-card esy-price-card"><div class="esy-card-body"><h3>التجارية</h3><p>الأساسية + واتساب للأعمال وفوترة إلكترونية جاهزة للربط وعقود مبيعات ودفاتر إيصالات — حتى ١٠ مستخدمين.</p><p class="esy-price-line">السعر: <t t-call="odoo_esy_website.price_slot"><t t-set="slot_key" t-value="'price_commercial'"/></t></p></div></div>
+                            <div class="esy-card esy-price-card"><div class="esy-card-body"><h3>الشاملة</h3><p>التجارية + موظفون ورواتب واعتمادات ولوحة مؤشرات ومكتب مساعدة ونسخ احتياطي آلي — مستخدمون بلا حد.</p><p class="esy-price-line">السعر: <t t-call="odoo_esy_website.price_slot"><t t-set="slot_key" t-value="'price_full'"/></t></p></div></div>
+                        </div>
+                        <p class="esy-center esy-compare-row"><a class="btn esy-btn esy-btn-mauve" href="/packages">قارن الباقات بالتفصيل</a></p>
+                    </div>
+                </section>
+
+                <!-- ⑭ Local vs cloud -->
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">محلي أم سحابي؟ القرار لك — بصدق</h2>
+                        <div class="esy-cards esy-cards-2">
+                            <div class="esy-card"><div class="esy-card-body"><h3>تركيب محلي — متاح اليوم</h3><ul class="esy-checks"><li>على جهازك أو خادم شركتك، وبياناتك عندك.</li><li>يعمل داخل شبكتك حتى عند انقطاع الإنترنت.</li><li>دفعة تركيب واحدة، بلا رسوم لكل مستخدم.</li></ul></div></div>
+                            <div class="esy-card"><div class="esy-card-body"><h3>سحابي — متاح اليوم</h3><ul class="esy-checks"><li>اشتراك شهري، ويُفعَّل نظامك على نطاق فرعي خاص بشركتك.</li><li>قاعدة بيانات منفصلة لكل شركة وعزل كامل بينها.</li><li>تجربة ١٤ يومًا بالباقة الشاملة قبل الاشتراك.</li></ul></div></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ⑮ FAQ -->
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title">أسئلة تصلنا قبل أي قرار</h2>
+                        <details class="esy-faq"><summary>أين بياناتي؟ وكيف أصدّرها؟</summary><p>بياناتك في قاعدة بيانات خاصة بشركتك وحدها: على جهازك أو خادمك في التركيب المحلي، أو في قاعدة معزولة لك في الوضع السحابي — لا تختلط ببيانات أي شركة أخرى. وتستطيع في أي وقت تصدير بياناتك كاملة (تقارير وجداول ونسخًا احتياطية) من داخل النظام نفسه؛ بياناتك ملكك قبل التعاقد وبعده، ولا نحبسها عندنا بأي صيغة.</p></details>
+                        <details class="esy-faq"><summary>كيف ألغي إن لم يناسبني النظام؟</summary><p>في التركيب المحلي: النظام مركّب عندك أصلًا، وتتوقف عن خدمات الدعم والتحديث متى شئت دون أن يتعطل عملك. وفي الوضع السحابي: الإلغاء بطلب واحد منك، ونسلّمك قبل الإيقاف نسخة مصدّرة كاملة من بياناتك؛ الإيقاف يمنع الوصول فقط ولا يحذف بياناتك — تبقى محفوظة خلال فترة السماح المتفق عليها لتصديرها أو العودة.</p></details>
+                        <details class="esy-faq"><summary>كم يستغرق الإعداد حتى أول فاتورة؟</summary><p>بعد أن يصلنا طلبك نراجعه ونتواصل معك، ثم نجهّز نسختك ونضبط شركتك ودفاتر اليومية الأساسية وأول مستخدميك — والهدف أن تصدر أول فاتورة في يوم التجهيز نفسه. ما قد يحتاج وقتًا أطول هو ترحيل أرصدة وبيانات قديمة كبيرة إن طلبت نقلها من نظامك السابق، ويُتفق على جدولها معك مسبقًا بلا مفاجآت.</p></details>
+                        <details class="esy-faq"><summary>ماذا لو احتجت مستخدمين أكثر لاحقًا؟</summary><p>حدود المستخدمين واضحة من البداية: الباقة الأساسية حتى ٣ مستخدمين، والتجارية حتى ١٠، والشاملة بلا حد. وعندما يكبر فريقك ترقّي باقتك فتتسع السعة فورًا — دون نقل بيانات ودون إعادة تركيب؛ نظامك وقاعدتك كما هما، يتغير فقط ما هو مفعّل لك.</p></details>
+                        <details class="esy-faq"><summary>كيف أدفع؟</summary><p>بطرق السوق التي تعمل بها أصلًا: تحويل بنكي، أو عبر المحافظ الإلكترونية اليمنية، وهي نفسها التي يديرها النظام داخل محاسبتك لاحقًا. نتفق على الطريقة عند التعاقد ونوثّق كل دفعة بفاتورة وسند رسمي في نظامك ونظامنا.</p></details>
+                        <details class="esy-faq"><summary>هل يناسب النظام قطاع شركتي؟</summary><p>فوق نواة المحاسبة والمبيعات والمخزون — وهي تناسب أي شركة تجارية أو خدمية — توجد ست إضافات قطاعية بسير عمل كامل: المنجرة والأثاث، مزارع الدواجن، السوبرماركت والتجزئة، الإنشاءات والعقارات، السفر والسياحة، والاستيراد والمشتريات الخارجية. وإن كان لعملك خصوصية لا يغطيها قطاع جاهز، فالتخصيص على حسب طلباتك جزء أصيل من عرضنا — اسألنا في العرض الحي عن حالتك تحديدًا وسنجيبك بصراحة عمّا يناسبك وعمّا لا يناسبك.</p></details>
+                    </div>
+                </section>
+
+                <!-- ⑯ CTA -->
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </xpath>
+    </template>
+
+    <!-- ================= FEATURES ================= -->
+    <template id="page_features" name="ESY Features (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">المزايا والتطبيقات</t>
+                    <t t-set="hero_text">كل تطبيق بقائمة قدرات حقيقية من النظام نفسه — وما تراه هنا هو ما يعمل عندك حرفيًا.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <div class="esy-feature" id="accounting">
+                            <div class="esy-feature-body"><h2>المحاسبة</h2>
+                            <ul class="esy-checks"><li>فواتير عملاء وموردين ومدفوعات وقيود يومية.</li><li>١١ تقريرًا ماليًا: ميزان مراجعة ودفتر أستاذ وقائمة دخل وميزانية عمومية وتدفقات نقدية وأعمار ديون وغيرها.</li><li>المحافظ الإلكترونية اليمنية كدفاتر بحسابات مستقلة.</li><li>فوترة إلكترونية جاهزة للربط مع هيئة الزكاة والضريبة والجمارك.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/accounting.jpg" alt="لوحة المحاسبة" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature" id="sales">
+                            <div class="esy-feature-body"><h2>المبيعات والعقود</h2>
+                            <ul class="esy-checks"><li>عروض أسعار تتحول إلى أوامر بيع ثم فواتير بلا إعادة إدخال.</li><li>عقود مبيعات بتوقيع مرسوم من العميل داخل أمر البيع.</li><li>مبيعات بحسب المستودع ومرتجعات مبيعات ونقطة بيع منظمة.</li><li>إرسال الفاتورة إلى واتساب العميل بضغطة واحدة.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/sales.jpg" alt="شاشة المبيعات" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature" id="purchase">
+                            <div class="esy-feature-body"><h2>المشتريات والاستيراد</h2>
+                            <ul class="esy-checks"><li>طلبات وأوامر شراء واستلام بضاعة وفواتير موردين.</li><li>قطاع استيراد كامل: طلبات خارجية وشحن وتكاليف وصول حتى المخزن.</li></ul></div>
+                        </div>
+                        <div class="esy-feature" id="ocr">
+                            <div class="esy-feature-body"><h2>قراءة فواتير الموردين آليًا</h2>
+                            <ul class="esy-checks"><li>ارفع صورة فاتورة المورد أو ملف <bdi>PDF</bdi>، فيستخرج النظام المورد ورقم الفاتورة وتاريخها والبنود والكميات والأسعار والمجاميع.</li><li>شاشة مراجعة تعرض البيانات المستخرجة بجانب صورة الفاتورة الأصلية، وتُنبَّه للبنود غير الواضحة ولمجاميع لا تتطابق.</li><li>لا يُنشأ شيء قبل تأكيدك: الناتج مسودة فاتورة مورد عادية، والمطابقة بمطابقة دقيقة (رقم ضريبي أو اسم أو باركود) أو باختيارك الصريح — لا تخمين.</li><li>من الفاتورة المؤكدة تحدّث أسعار بيعك في قطاع السوبرماركت بهامشك وسعرَي صنعاء وعدن.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/ocr.jpg" alt="شاشة مراجعة قراءة فاتورة مورد" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature" id="stock">
+                            <div class="esy-feature-body"><h2>المخزون</h2>
+                            <ul class="esy-checks"><li>مستودعات ومواقع وحركات مخزون لحظية مع كل بيع وشراء.</li><li>جرد فعلي بفرق عدّ وتسوية فروقات موثقة.</li><li>تنبيهات قرب انتهاء الصلاحية في قطاع السوبرماركت.</li></ul></div>
+                        </div>
+                        <div class="esy-feature" id="pos">
+                            <div class="esy-feature-body"><h2>نقطة البيع</h2>
+                            <ul class="esy-checks"><li>بيع سريع من الكاشير مرتبط بالمخزون والمحاسبة مباشرة.</li><li>إيصال واتساب للعميل على طلبات نقطة البيع.</li></ul></div>
+                        </div>
+                        <div class="esy-feature" id="hr">
+                            <div class="esy-feature-body"><h2>الموظفون والرواتب</h2>
+                            <ul class="esy-checks"><li>ملفات موظفين وحضور وانصراف وإجازات.</li><li>عقود ومسيرات رواتب شهرية: مسودة ثم اعتماد ثم صرف بقيد محاسبي واحد متوازن.</li><li>كشف راتب لكل موظف بهوية النظام.</li></ul></div>
+                        </div>
+                        <div class="esy-feature" id="approvals">
+                            <div class="esy-feature-body"><h2>الاعتمادات</h2>
+                            <ul class="esy-checks"><li>مشتريات ومدفوعات فوق حدّ تحدده لا تتم إلا بموافقة المدير.</li><li>سجل تدقيق يوثّق من فعل ماذا ومتى.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/approvals.jpg" alt="شاشة الاعتمادات" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature" id="documents">
+                            <div class="esy-feature-body"><h2>المستندات</h2>
+                            <ul class="esy-checks"><li>مجلدات متدرجة ووسوم ملوّنة ومرفقات حقيقية بمعاينة.</li><li>مشاركة مضبوطة بالصلاحيات وعزل كامل بين الشركات.</li></ul></div>
+                        </div>
+                        <div class="esy-feature" id="helpdesk">
+                            <div class="esy-feature-body"><h2>مكتب المساعدة</h2>
+                            <ul class="esy-checks"><li>تذاكر دعم من عملائك أو فريقك تُسند وتُتابَع حتى الإغلاق.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/helpdesk.jpg" alt="مكتب المساعدة" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature" id="dashboard">
+                            <div class="esy-feature-body"><h2>لوحة المؤشرات وأدوات الإدارة</h2>
+                            <ul class="esy-checks"><li>مؤشرات شركتك الأساسية في شاشة واحدة عند الدخول.</li><li>نسخ احتياطي آلي وسجل تدقيق للإدارة.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/dashboard.jpg" alt="لوحة المؤشرات" loading="lazy"/></figure>
+                        </div>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= WHATSAPP ================= -->
+    <template id="page_whatsapp" name="ESY WhatsApp (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">واتساب للأعمال — داخل نظامك</t>
+                    <t t-set="hero_text">رقم شركتك على واتساب مربوط بنظامك مباشرة: صندوق وارد جماعي لفريقك، وفواتير وتذكيرات تخرج من شاشات العمل نفسها.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">صندوق وارد جماعي، لا هاتف واحد يدور بين الموظفين</h2>
+                            <ul class="esy-checks">
+                                <li>كل محادثات العملاء في صندوق واحد داخل النظام، تُسند لأعضاء الفريق وتُتابَع حالتها.</li>
+                                <li>ربط اختياري برقمك عبر مسح رمز QR من هاتفك — كما تربط واتساب ويب.</li>
+                                <li>إرسال فاتورة العميل إلى واتسابه بضغطة من شاشة الفاتورة نفسها.</li>
+                                <li>تذكير ديون يُصاغ من دفتر الديون ويُرسل من نفس المحادثة.</li>
+                                <li>تنبيهات أمان مدمجة: روابط خارجية موسومة بوضوح، ومرفقات خطرة محجوبة التنفيذ.</li>
+                                <li>مسار اختياري عبر واجهة Meta الرسمية (Cloud API) لمن يفضّلها.</li>
+                            </ul>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">شاهدها تعمل في عرض حي</a>
+                        </div>
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/whatsapp.jpg" alt="صندوق وارد واتساب الجماعي" loading="lazy"/>
+                            <figcaption>حالة الاتصال والفرق والمحادثات — من داخل النظام.</figcaption>
+                        </figure>
+                    </div></div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container">
+                        <h2 class="esy-section-title">كيف تربط رقمك؟</h2>
+                        <ol class="esy-steps esy-steps-horizontal">
+                            <li>من إعدادات واتساب في النظام، أنشئ رقمًا واختر فريقه الأساسي.</li>
+                            <li>امسح رمز QR الظاهر بهاتفك من «الأجهزة المرتبطة».</li>
+                            <li>يصبح الرقم «متصلًا» ويبدأ الصندوق باستقبال المحادثات وإرسالها.</li>
+                        </ol>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= AI ================= -->
+    <template id="page_ai" name="ESY AI Assistant (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">المساعد الذكي — إضافة مميزة</t>
+                    <t t-set="hero_text">مساعد داخل النظام يجيب بالعربية من أرقام شركتك الحية، ويشرح لك كيف تنفّذ مهامك خطوة بخطوة. يُعرض هنا كإضافة مميزة مستقلة عن الباقات حتى يقرر المالك إدراجه فيها.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <figure class="esy-browser-frame">
+                            <img src="/odoo_esy_website/static/img/ai.jpg" alt="محادثة المساعد الذكي" loading="lazy"/>
+                            <figcaption>المساعد في شريط النظام العلوي — سؤال وجواب من بياناتك.</figcaption>
+                        </figure>
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">ماذا يفعل فعلًا؟</h2>
+                            <ul class="esy-checks">
+                                <li>يجيب عن أسئلة الأرقام: مبيعات اليوم، أفضل العملاء، حالة الفواتير، الأصناف منخفضة المخزون.</li>
+                                <li>يشرح كيفية استخدام النظام: إنشاء أمر بيع، إصدار فاتورة، استخدام صندوق واتساب، تغيير كلمة السر.</li>
+                                <li>يعمل دائمًا بصلاحيات المستخدم نفسه: لا يرى إلا ما يحق له رؤيته، ولا يعدّل أي بيانات — قراءة فقط.</li>
+                                <li>رؤى سريعة بلا أي مفتاح خارجي؛ والردود الحرة تعمل عبر نموذج ذكاء خارجي بمفتاح تضعه أنت في إعدادات نظامك.</li>
+                                <li>ملخص يومي للمدير يصله على واتساب: مبيعات الأمس وأرصدة الدفاتر وأكبر الديون المستحقة وتنبيهات المخزون.</li>
+                            </ul>
+                            <a class="btn esy-btn esy-btn-primary" href="/demo">جرّبه في عرض حي</a>
+                        </div>
+                    </div></div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SECTORS HUB ================= -->
+    <template id="page_sectors" name="ESY Sectors (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">قطاعات تعرف شغلك</t>
+                    <t t-set="hero_text">إضافات قطاعية تُركَّب على أي باقة، وكلٌّ منها سير عمل كامل داخل نفس المحاسبة والمخزون والمبيعات — لا برامج جانبية.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <div class="esy-cards esy-cards-3">
+                            <a class="esy-card" href="/sectors/carpentry"><img src="/odoo_esy_website/static/img/carpentry.jpg" alt="قطاع المنجرة" loading="lazy"/><div class="esy-card-body"><h3>المنجرة والأثاث</h3><p>من عرض السعر إلى قطعة جاهزة في المعرض، مع استهلاك خامة حقيقي من المخزون ودفعات في دفتر تختاره لكل طلب.</p></div></a>
+                            <a class="esy-card" href="/sectors/poultry"><img src="/odoo_esy_website/static/img/poultry.jpg" alt="قطاع الدواجن" loading="lazy"/><div class="esy-card-body"><h3>مزارع الدواجن</h3><p>قطعان وسجلات يومية تصرف العلف واللقاح من المخزون، ومؤشرات كفاءة، وبيع حي بالوزن.</p></div></a>
+                            <a class="esy-card" href="/sectors/supermarket"><img src="/odoo_esy_website/static/img/supermarket.jpg" alt="قطاع السوبرماركت" loading="lazy"/><div class="esy-card-body"><h3>السوبرماركت والتجزئة</h3><p>دفتر ديون حي وتنبيه انتهاء صلاحية وتحديث أسعار من فاتورة المورد بهامشك وسعرَي صنعاء وعدن.</p></div></a>
+                            <a class="esy-card" href="/sectors/construction"><img src="/odoo_esy_website/static/img/construction.jpg" alt="قطاع الإنشاءات" loading="lazy"/><div class="esy-card-body"><h3>الإنشاءات والعقارات</h3><p>مشاريع وعقود ومراحل ومقاولات مرتبطة بالمشتريات والمحاسبة.</p></div></a>
+                            <a class="esy-card" href="/sectors/travel"><div class="esy-card-body"><h3>السفر والسياحة</h3><p>حجوزات وبرامج وعملاء ووكالات — دورة كاملة من الحجز إلى التحصيل.</p></div></a>
+                            <a class="esy-card" href="/sectors/procurement"><div class="esy-card-body"><h3>الاستيراد والمشتريات الخارجية</h3><p>طلبات خارجية وشحنات وتكاليف وصول تُوزَّع على البضاعة حتى تصل مخزنك بسعرها الحقيقي.</p></div></a>
+                        </div>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SECTOR: CARPENTRY ================= -->
+    <template id="page_sector_carpentry" name="ESY Sector Carpentry (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">قطاع المنجرة والأثاث</t>
+                    <t t-set="hero_text">ورشة تُدار كخط إنتاج ومحاسبة معًا: طلبات إنتاج ومراحل تصنعها أنت، وخامة تُستهلك من المخزون، وقطعة جاهزة تدخل المعرض.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">سير العمل الكامل</h2>
+                            <ol class="esy-steps">
+                                <li>عرض سعر للعميل يتحول عند التأكيد إلى طلب منجرة تلقائيًا.</li>
+                                <li>مراحل إنتاج تضيفها بنفسك بحسب شغلك (تقطيع، تجميع، دهان…).</li>
+                                <li>عند بدء الإنتاج تُستهلك الخامات من مخزن الخامات بحركات مخزون حقيقية.</li>
+                                <li>عند الجاهزية تدخل القطعة مخزن المعرض وتصبح قابلة للبيع والتسليم.</li>
+                                <li>دفعات وعربون في دفتر يومية تختاره لكل طلب (نقدية المنجرة أو محفظتها أو أي محفظة يمنية).</li>
+                            </ol>
+                        </div>
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/carpentry.jpg" alt="طلب منجرة في مرحلة الإنتاج" loading="lazy"/><figcaption>خطة إنتاج الطلب ومراحله داخل النظام.</figcaption></figure>
+                    </div></div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SECTOR: POULTRY ================= -->
+    <template id="page_sector_poultry" name="ESY Sector Poultry (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">قطاع مزارع الدواجن</t>
+                    <t t-set="hero_text">القطيع مركز تكلفة حي: كل كيس علف وكل جرعة لقاح وكل طبق بيض يتحرك في مخزونك ومحاسبتك، ومؤشرات الكفاءة تُحسب لك لا عليك.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">ماذا يدير القطاع؟</h2>
+                            <ul class="esy-checks">
+                                <li>عنابر وقطعان بمؤشرات حية: نسبة النفوق، معامل تحويل العلف <bdi>FCR</bdi>، كفاءة الإنتاج <bdi>EPEF</bdi>، ونسبة إنتاج البيض.</li>
+                                <li>سجل يومي واحد يصرف العلف والأدوية من المخزون إلى موقع «استهلاك المزرعة».</li>
+                                <li>بيض المائدة بوحدة «طبق = ٣٠ بيضة» تُباع وتُخزَّن كما تتعامل بها فعليًا.</li>
+                                <li>برامج تحصين جاهزة (لاحم وبيّاض) بمواعيد، وإتمامها يصرف اللقاح من المخزون.</li>
+                                <li>بيع الطيور الحية بالوزن عند بوابة المزرعة عبر معالج ينشئ أمر بيع حقيقيًا — ولو بيعًا جزئيًا.</li>
+                                <li>توقّع احتياج العلف وربحية كل قطيع في تقرير <bdi>PDF</bdi>.</li>
+                            </ul>
+                        </div>
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/poultry.jpg" alt="سجل قطيع دواجن" loading="lazy"/><figcaption>بطاقة القطيع ومؤشراته الحية.</figcaption></figure>
+                    </div></div>
+                </section>
+                <section class="esy-section esy-section-alt">
+                    <div class="container"><div class="esy-split">
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/poultry_logs.jpg" alt="السجل اليومي للقطيع" loading="lazy"/><figcaption>السجل اليومي: علف وماء ونفوق وإنتاج — في شاشة واحدة.</figcaption></figure>
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">السجل اليومي — قلب المزرعة</h2>
+                            <p>كل يوم تُدخل أرقام القطيع مرة واحدة: العلف المستهلك والماء والنفوق وعدد الطيور ووزنها وإنتاج البيض. النظام يصرف العلف والعلاج من مخزونك تلقائيًا، ويحدّث مؤشرات القطيع وكلفته لحظيًا — فتعرف ربحية القطيع وهو ما زال في العنبر، لا بعد بيعه.</p>
+                        </div>
+                    </div></div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SECTOR: SUPERMARKET ================= -->
+    <template id="page_sector_supermarket" name="ESY Sector Supermarket (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">قطاع السوبرماركت والتجزئة</t>
+                    <t t-set="hero_text">أدوات صُنعت لواقع السوق اليمني: ديون على الدفاتر، أسعار تتغير بين صنعاء وعدن، وبضاعة تنتهي صلاحيتها إن لم تنتبه.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>دفتر الديون الحي</h2>
+                            <ul class="esy-checks"><li>حد ائتمان لكل عميل وأعمار ديون حية من قيود المحاسبة نفسها — لا دفتر موازٍ.</li><li>خيار منع ترحيل فاتورة لمن تجاوز حدّه.</li><li>تذكير واتساب بضغطة واحدة من سجل العميل.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/supermarket.jpg" alt="دفتر الديون" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>قرب الانتهاء والهالك</h2>
+                            <ul class="esy-checks"><li>لوحة قرب انتهاء الصلاحية بقيمة المخزون المعرّض للخطر.</li><li>إتلاف موثّق بسبب إلزامي ولقطة تكلفة — يخرج من المخزون بحركة رسمية.</li><li>باركود مكرر يرفضه النظام أصلًا على مستوى الشركة.</li></ul></div>
+                            <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/expiry.jpg" alt="لوحة قرب انتهاء الصلاحية" loading="lazy"/></figure>
+                        </div>
+                        <div class="esy-feature">
+                            <div class="esy-feature-body"><h2>أسعار من فاتورة المورد</h2>
+                            <ul class="esy-checks"><li>من فاتورة شراء: حدّث سعر التكلفة، واحسب سعر بيع صنعاء بهامشك، وسعر عدن بمعامل الصرف الذي تحدده.</li><li>وفواتير مورديك تُقرأ آليًا بالتصوير — مسودة جاهزة للمراجعة بدل الإدخال اليدوي سطرًا سطرًا.</li><li>لوحة إعادة طلب تُنشئ أوامر شراء مسودة للأصناف الناقصة.</li><li>ملصقات أرفف جاهزة للطباعة، وربحية محمية برقم سري لا يراها الكاشير.</li></ul></div>
+                        </div>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SECTOR: CONSTRUCTION ================= -->
+    <template id="page_sector_construction" name="ESY Sector Construction (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">قطاع الإنشاءات والعقارات</t>
+                    <t t-set="hero_text">مشاريعك وعقودك ومراحل تنفيذك في نفس نظام محاسبتك ومشترياتك — تعرف كلفة كل مشروع وهو يُبنى، لا بعد أن ينتهي.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">ماذا يدير القطاع؟</h2>
+                            <ul class="esy-checks">
+                                <li>مشاريع برموز فريدة لكل شركة ومراحل تنفيذ متتابعة.</li>
+                                <li>عقود ومقاولات مرتبطة بالعملاء والموردين.</li>
+                                <li>مشتريات مواد تُسجَّل على المشروع فتظهر كلفته الحقيقية أولًا بأول.</li>
+                                <li>دفعات عملاء ومقاولين من دفاتر المحاسبة نفسها.</li>
+                            </ul>
+                        </div>
+                        <figure class="esy-browser-frame"><img src="/odoo_esy_website/static/img/construction.jpg" alt="مشاريع الإنشاءات داخل النظام" loading="lazy"/><figcaption>شاشة القطاع داخل النظام بالعربية.</figcaption></figure>
+                    </div></div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SECTOR: TRAVEL ================= -->
+    <template id="page_sector_travel" name="ESY Sector Travel (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">قطاع السفر والسياحة</t>
+                    <t t-set="hero_text">حجوزات وبرامج رحلات وعملاء مكاتب السفر — من أول استفسار حتى تحصيل آخر دفعة، داخل محاسبتك نفسها.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title esy-align-start">ماذا يدير القطاع؟</h2>
+                        <ul class="esy-checks esy-checks-2col">
+                            <li>حجوزات برقم مرجعي فريد لكل شركة وحالة متابعة واضحة.</li>
+                            <li>برامج وباقات سفر بأسعار ومكونات محددة.</li>
+                            <li>عملاء ووكالات ومدفوعات جزئية على الحجز.</li>
+                            <li>فواتير ومدفوعات من محاسبة النظام مباشرة.</li>
+                        </ul>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= SECTOR: PROCUREMENT ================= -->
+    <template id="page_sector_procurement" name="ESY Sector Procurement (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">قطاع الاستيراد والمشتريات الخارجية</t>
+                    <t t-set="hero_text">للمستورد: دورة كاملة من طلب الشراء الخارجي حتى وصول البضاعة مخزنك — بتكلفتها الحقيقية بعد الشحن والجمارك.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <h2 class="esy-section-title esy-align-start">ماذا يدير القطاع؟</h2>
+                        <ul class="esy-checks esy-checks-2col">
+                            <li>طلبات استيراد برقم فريد لكل شركة ومراحل متابعة للشحنة.</li>
+                            <li>موردون خارجيون وعملات الشراء وسعر الصرف على الطلب.</li>
+                            <li>تكاليف وصول (شحن وجمارك وتخليص) تُوزَّع على بنود البضاعة.</li>
+                            <li>استلام نهائي في المخزون يغذّي المبيعات والمحاسبة مباشرة.</li>
+                        </ul>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= PACKAGES ================= -->
+    <template id="page_packages" name="ESY Packages (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">الباقات</t>
+                    <t t-set="hero_text">ثلاث باقات تراكمية: كل باقة تشمل كل ما قبلها. الباقة هي ببساطة قائمة الوحدات التي تُركَّب في قاعدة شركتك — ما ليس في باقتك غير موجود عندك أصلًا.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container">
+                        <div class="esy-cards esy-cards-3">
+                            <div class="esy-card esy-price-card">
+                                <div class="esy-card-body">
+                                    <h3>الأساسية</h3>
+                                    <p class="esy-price-line">السعر: <t t-call="odoo_esy_website.price_slot"><t t-set="slot_key" t-value="'price_basic'"/></t></p>
+                                    <ul class="esy-checks">
+                                        <li>المحاسبة الكاملة والتقارير المالية</li>
+                                        <li>المبيعات والمشتريات والمخزون</li>
+                                        <li>نقطة البيع</li>
+                                        <li>الجرد الفعلي ومرتجعات المبيعات</li>
+                                        <li>المستندات: مجلدات ووسوم ومرفقات بمعاينة</li>
+                                        <li>حتى ٣ مستخدمين</li>
+                                        <li>هوية Odoo.ESY وواجهة عربية كاملة</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="esy-card esy-price-card esy-price-featured">
+                                <div class="esy-card-body">
+                                    <h3>التجارية</h3>
+                                    <p class="esy-price-line">السعر: <t t-call="odoo_esy_website.price_slot"><t t-set="slot_key" t-value="'price_commercial'"/></t></p>
+                                    <ul class="esy-checks">
+                                        <li>كل ما في الأساسية</li>
+                                        <li>واتساب للأعمال: صندوق جماعي وإرسال فواتير</li>
+                                        <li>قوالب واتساب عبر واجهة Meta الرسمية</li>
+                                        <li>فوترة إلكترونية جاهزة للربط (ZATCA)</li>
+                                        <li>عقود المبيعات ودفاتر إيصالات المندوبين</li>
+                                        <li>مبيعات بحسب المستودع</li>
+                                        <li>حتى ١٠ مستخدمين</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="esy-card esy-price-card">
+                                <div class="esy-card-body">
+                                    <h3>الشاملة</h3>
+                                    <p class="esy-price-line">السعر: <t t-call="odoo_esy_website.price_slot"><t t-set="slot_key" t-value="'price_full'"/></t></p>
+                                    <ul class="esy-checks">
+                                        <li>كل ما في التجارية</li>
+                                        <li>الموظفون والحضور والرواتب</li>
+                                        <li>الاعتمادات المالية وسجل التدقيق</li>
+                                        <li>لوحة مؤشرات الإدارة</li>
+                                        <li>مكتب المساعدة</li>
+                                        <li>أدوات إدارة ونسخ احتياطي آلي وبوت تيليجرام</li>
+                                        <li>مستخدمون بلا حد</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Comparison table -->
+                        <div class="esy-compare-wrap">
+                            <table class="esy-compare">
+                                <thead><tr><th>المزية</th><th>الأساسية</th><th>التجارية</th><th>الشاملة</th></tr></thead>
+                                <tbody>
+                                    <tr><td>المحاسبة والتقارير المالية</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>المبيعات والمشتريات والمخزون ونقطة البيع</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>الجرد الفعلي ومرتجعات المبيعات</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>المستندات والمرفقات</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>واتساب للأعمال — صندوق جماعي</td><td class="esy-no">—</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>قوالب Meta الرسمية (Cloud API)</td><td class="esy-no">—</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>فوترة إلكترونية جاهزة للربط (ZATCA)</td><td class="esy-no">—</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>عقود المبيعات ودفاتر الإيصالات والمبيعات بحسب المستودع</td><td class="esy-no">—</td><td class="esy-yes">✓</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>الموظفون والحضور والرواتب</td><td class="esy-no">—</td><td class="esy-no">—</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>الاعتمادات المالية وسجل التدقيق</td><td class="esy-no">—</td><td class="esy-no">—</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>لوحة مؤشرات الإدارة ومكتب المساعدة</td><td class="esy-no">—</td><td class="esy-no">—</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>نسخ احتياطي آلي وبوت تيليجرام</td><td class="esy-no">—</td><td class="esy-no">—</td><td class="esy-yes">✓</td></tr>
+                                    <tr><td>حد المستخدمين</td><td class="esy-limit">٣</td><td class="esy-limit">١٠</td><td class="esy-limit">بلا حد</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="esy-note">
+                            <h3>إضافات قطاعية على أي باقة</h3>
+                            <p>المنجرة والأثاث · مزارع الدواجن · السوبرماركت والتجزئة · الإنشاءات والعقارات · السفر والسياحة · الاستيراد والمشتريات الخارجية — تُفعَّل من لوحة الإدارة بحسب نشاط شركتك، وأسعارها تُحدَّد عند الطلب.</p>
+                            <h3>إضافتان مميزتان عند الطلب</h3>
+                            <p>المساعد الذكي الذي يجيب من أرقامك الحية، وقراءة فواتير الموردين آليًا من الصورة — إضافتان مستقلتان تُفعَّلان على أي باقة عند الطلب.</p>
+                            <p>السعر النهائي يُحدَّد بحسب حجم شركتك وطريقة التركيب (محلي أو سحابي). <a href="/demo">اطلب عرضًا حيًا</a> وسنقترح عليك الباقة المناسبة بلا مبالغة، أو <t t-call="odoo_esy_website.wa_button"><t t-set="wa_key" t-value="'packages'"/><t t-set="wa_label" t-value="'اسألنا عن الباقات واتساب'"/><t t-set="wa_class" t-value="'esy-btn-primary'"/><t t-set="wa_fallback" t-value="'/contact'"/></t></p>
+                        </div>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= DEMO ================= -->
+    <template id="page_demo" name="ESY Demo (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">اطلب عرضًا حيًا — ٢٠ دقيقة</t>
+                    <t t-set="hero_text">نريك النظام يعمل على بيانات تشبه بيانات شركتك، ونجيب عن أسئلتك بصراحة — بما فيها ما لا يستطيع النظام فعله. بلا التزام وبلا ضغط بيع.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">ماذا يحدث بعد إرسال الطلب؟</h2>
+                            <ol class="esy-steps">
+                                <li>يصل طلبك مباشرة إلى نظام إدارة العملاء عندنا كفرصة موثّقة — لا يضيع في بريد أو رسائل متفرقة.</li>
+                                <li>نراجع طلبك ونتواصل معك: نفهم نشاط شركتك وحجمها، ونحدد موعدًا يناسبك.</li>
+                                <li>نجهّز للعرض نسخة ببيانات تشبه بياناتك وقطاعك إن وُجد له قطاع عندنا.</li>
+                                <li>في العرض: جولة حية في المحاسبة والمبيعات وواتساب وقطاعك — وبعدها تقرر بهدوء، وإن لم يناسبك النظام نقولها لك صراحة.</li>
+                            </ol>
+                            <figure class="esy-browser-frame">
+                                <img src="/odoo_esy_website/static/img/login.jpg" alt="صفحة تسجيل الدخول بهوية Odoo.ESY" loading="lazy"/>
+                                <figcaption>صفحة دخول نسختك عند التجهيز — بهوية النظام وبطاقة بيضاء واضحة.</figcaption>
+                            </figure>
+                        </div>
+                        <div class="esy-form-card">
+                            <h3>نموذج طلب العرض</h3>
+                            <section class="s_website_form" data-vcss="001" data-snippet="s_website_form">
+                                <form id="esy_demo_form" action="/website/form/" method="post" enctype="multipart/form-data"
+                                      class="o_mark_required" data-mark="*" data-model_name="crm.lead"
+                                      data-success-mode="redirect" data-success-page="/demo-thank-you" data-pre-fill="true">
+                                    <input type="hidden" name="esy_website_request" value="1"/>
+                                    <div class="s_website_form_rows row s_col_no_bgcolor">
+                                        <div class="mb-3 col-lg-6 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_demo_contact"><span class="s_website_form_label_content">اسمك</span><span class="s_website_form_mark"> *</span></label>
+                                            <input id="esy_demo_contact" type="text" class="form-control s_website_form_input" name="contact_name" required="required"/>
+                                        </div>
+                                        <div class="mb-3 col-lg-6 s_website_form_field s_website_form_custom" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_demo_company"><span class="s_website_form_label_content">اسم الشركة</span></label>
+                                            <input id="esy_demo_company" type="text" class="form-control s_website_form_input" name="partner_name"/>
+                                        </div>
+                                        <div class="mb-3 col-lg-6 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_demo_phone"><span class="s_website_form_label_content">رقم الهاتف / واتساب</span><span class="s_website_form_mark"> *</span></label>
+                                            <input id="esy_demo_phone" type="tel" class="form-control s_website_form_input" name="phone" required="required"/>
+                                        </div>
+                                        <div class="mb-3 col-lg-6 s_website_form_field s_website_form_custom" data-type="email" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_demo_email"><span class="s_website_form_label_content">البريد الإلكتروني</span></label>
+                                            <input id="esy_demo_email" type="email" class="form-control s_website_form_input" name="email_from"/>
+                                        </div>
+                                        <div class="mb-3 col-12 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_demo_subject"><span class="s_website_form_label_content">موضوع الطلب</span><span class="s_website_form_mark"> *</span></label>
+                                            <input id="esy_demo_subject" type="text" class="form-control s_website_form_input" name="name" required="required" value="طلب عرض حي — Odoo.ESY"/>
+                                        </div>
+                                        <div class="mb-3 col-12 s_website_form_field s_website_form_custom" data-type="text" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_demo_desc"><span class="s_website_form_label_content">أخبرنا عن شركتك: نشاطها وحجمها وما تريد حله</span></label>
+                                            <textarea id="esy_demo_desc" class="form-control s_website_form_input" name="description" rows="5"></textarea>
+                                        </div>
+                                        <div class="mb-0 py-2 col-12 s_website_form_submit s_website_form_no_submit_label text-end" data-name="Submit Button">
+                                            <a href="#" role="button" class="btn esy-btn esy-btn-primary s_website_form_send">إرسال الطلب</a>
+                                            <span id="s_website_form_result"></span>
+                                        </div>
+                                    </div>
+                                </form>
+                            </section>
+                        </div>
+                    </div></div>
+                </section>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= DEMO THANKS ================= -->
+    <template id="page_demo_thanks" name="ESY Demo Thanks (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <section class="esy-section">
+                    <div class="container esy-narrow esy-center">
+                        <h1 class="esy-section-title">وصلنا طلبك — شكرًا لك</h1>
+                        <p>سنراجع طلبك ونتواصل معك قريبًا لتحديد موعد العرض الحي وتجهيز نسختك. إن أردت الاستعداد، تصفّح <a href="/features">المزايا</a> أو <a href="/sectors">قطاعات</a> النظام وحضّر أسئلتك.</p>
+                        <a class="btn esy-btn esy-btn-mauve" href="/">عودة إلى الرئيسية</a>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= ABOUT ================= -->
+    <template id="page_about" name="ESY About (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">من نحن</t>
+                    <t t-set="hero_text">Odoo.ESY نظام إدارة أعمال يُبنى ويُطوَّر محليًا فوق منصة Odoo العالمية مفتوحة المصدر — للشركات المتوسطة والناشئة في اليمن والمنطقة.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container esy-narrow">
+                        <h2 class="esy-section-title esy-align-start">قصتنا باختصار وصدق</h2>
+                        <p>بدأنا من ملاحظة بسيطة: الشركات عندنا تدير مالها ومخزونها وعملاءها بين دفاتر ورقية وجداول إكسل ورسائل واتساب متفرقة، والأنظمة العالمية إما غالية أو لا تتكلم لغتها ولا تعرف سوقها. فبنينا فوق منصة عالمية مجرّبة طبقة كاملة من الهوية والتطبيقات والقطاعات المصنوعة هنا: محاسبة تعرف المحافظ اليمنية، وسوبرماركت يعرف دفتر الديون وسعرَي صنعاء وعدن، ومنجرة ودواجن بسير عمل حقيقي — وكل ذلك بواجهة عربية مصممة للعربية من الأساس.</p>
+                        <h2 class="esy-section-title esy-align-start">كيف نعمل</h2>
+                        <ul class="esy-checks">
+                            <li>نطوّر النظام تدريجيًا مع عملائه: ما يُبنى يُختبَر ويُوثَّق قبل أن يُباع.</li>
+                            <li>لا نبيع ما لم يُبنَ ويُختبَر: إن لم تكن الميزة جاهزة قلنا ذلك بصراحة.</li>
+                            <li>بيانات العميل ملكه: قاعدة بياناته عنده أو معزولة له، وقابلة للتصدير الكامل.</li>
+                            <li>نخصّص على حسب طلبات كل شركة وقطاعها — لا قالب واحد يُفرض على الجميع.</li>
+                            <li>الدعم بقناة السوق الحقيقية: واتساب.</li>
+                        </ul>
+                    </div>
+                </section>
+                <t t-call="odoo_esy_website.cta_band"/>
+            </div>
+        </t>
+    </template>
+
+    <!-- ================= CONTACT ================= -->
+    <template id="page_contact" name="ESY Contact (AR)">
+        <t t-call="website.layout">
+            <div id="wrap" class="esy-site" dir="rtl" lang="ar">
+                <t t-call="odoo_esy_website.page_hero">
+                    <t t-set="hero_title">تواصل معنا</t>
+                    <t t-set="hero_text">أرسل رسالتك من النموذج وستصلنا مباشرة في نظام إدارة العملاء، أو اطلب عرضًا حيًا إن أردت رؤية النظام يعمل.</t>
+                </t>
+                <section class="esy-section">
+                    <div class="container"><div class="esy-split">
+                        <div>
+                            <h2 class="esy-section-title esy-align-start">قنوات التواصل</h2>
+                            <t t-set="esy_slots" t-value="request.env['odoo_esy.website.public'].get_slots()"/>
+                            <ul class="esy-contact-list">
+                                <li t-if="esy_slots.get('public_number')"><strong>رقم التواصل:</strong> <t t-call="odoo_esy_website.contact_number_slot"/></li>
+                                <li t-else=""><strong>مراسلة مباشرة:</strong> أرسل رسالتك من النموذج في هذه الصفحة وتصلنا فورًا، أو <a href="/demo">اطلب عرضًا توضيحيًا</a> لرؤية النظام يعمل.</li>
+                                <li><strong>طلب عرض حي:</strong> <a href="/demo">نموذج العرض الحي (٢٠ دقيقة)</a></li>
+                                <li><strong>عملاؤنا الحاليون:</strong> <a href="/web/login">دخول العملاء إلى النظام</a></li>
+                            </ul>
+                            <p>النموذج المجاور هو أسرع قناة للوصول إلينا — نرد على كل رسالة.</p>
+                        </div>
+                        <div class="esy-form-card">
+                            <h3>أرسل رسالة</h3>
+                            <section class="s_website_form" data-vcss="001" data-snippet="s_website_form">
+                                <form id="esy_contact_form" action="/website/form/" method="post" enctype="multipart/form-data"
+                                      class="o_mark_required" data-mark="*" data-model_name="crm.lead"
+                                      data-success-mode="redirect" data-success-page="/demo-thank-you" data-pre-fill="true">
+                                    <input type="hidden" name="esy_website_request" value="1"/>
+                                    <div class="s_website_form_rows row s_col_no_bgcolor">
+                                        <div class="mb-3 col-lg-6 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_contact_name"><span class="s_website_form_label_content">اسمك</span><span class="s_website_form_mark"> *</span></label>
+                                            <input id="esy_contact_name" type="text" class="form-control s_website_form_input" name="contact_name" required="required"/>
+                                        </div>
+                                        <div class="mb-3 col-lg-6 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_contact_phone"><span class="s_website_form_label_content">رقم الهاتف / واتساب</span><span class="s_website_form_mark"> *</span></label>
+                                            <input id="esy_contact_phone" type="tel" class="form-control s_website_form_input" name="phone" required="required"/>
+                                        </div>
+                                        <div class="mb-3 col-12 s_website_form_field s_website_form_custom s_website_form_required" data-type="char" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_contact_subject"><span class="s_website_form_label_content">الموضوع</span><span class="s_website_form_mark"> *</span></label>
+                                            <input id="esy_contact_subject" type="text" class="form-control s_website_form_input" name="name" required="required"/>
+                                        </div>
+                                        <div class="mb-3 col-12 s_website_form_field s_website_form_custom" data-type="text" data-name="Field">
+                                            <label class="s_website_form_label" for="esy_contact_desc"><span class="s_website_form_label_content">رسالتك</span></label>
+                                            <textarea id="esy_contact_desc" class="form-control s_website_form_input" name="description" rows="5"></textarea>
+                                        </div>
+                                        <div class="mb-0 py-2 col-12 s_website_form_submit s_website_form_no_submit_label text-end" data-name="Submit Button">
+                                            <a href="#" role="button" class="btn esy-btn esy-btn-primary s_website_form_send">إرسال</a>
+                                            <span id="s_website_form_result"></span>
+                                        </div>
+                                    </div>
+                                </form>
+                            </section>
+                        </div>
+                    </div></div>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>

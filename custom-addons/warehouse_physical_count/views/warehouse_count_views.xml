@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="seq_warehouse_physical_count" model="ir.sequence">
+        <field name="name">Warehouse Physical Count</field>
+        <field name="code">warehouse.physical.count</field>
+        <field name="prefix">WC/%(year)s/</field>
+        <field name="padding">5</field>
+    </record>
+
+    <record id="view_warehouse_physical_count_list" model="ir.ui.view">
+        <field name="name">warehouse.physical.count.list</field>
+        <field name="model">warehouse.physical.count</field>
+        <field name="arch" type="xml">
+            <list string="Physical Count" decoration-success="state == 'approved'" decoration-muted="state == 'cancel'">
+                <field name="name"/>
+                <field name="warehouse_id"/>
+                <field name="company_id"/>
+                <field name="team_id"/>
+                <field name="count_date"/>
+                <field name="product_load_mode"/>
+                <field name="line_count"/>
+                <field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_warehouse_physical_count_form" model="ir.ui.view">
+        <field name="name">warehouse.physical.count.form</field>
+        <field name="model">warehouse.physical.count</field>
+        <field name="arch" type="xml">
+            <form string="Physical Count">
+                <header>
+                    <button name="action_load_products" type="object" string="تحميل المنتجات" class="btn-primary" invisible="state != 'draft' or product_load_mode != 'auto'"/>
+                    <button name="action_mark_counted" type="object" string="إنهاء إدخال الكميات" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_approve" type="object" string="اعتماد وتحديث المخزون" groups="stock.group_stock_manager" invisible="state != 'counted'"/>
+                    <button name="action_print_report" type="object" string="طباعة تقرير الجرد" invisible="state == 'draft'"/>
+                    <button name="action_reset_draft" type="object" string="إعادة إلى مسودة" invisible="state not in ('counted', 'cancel')"/>
+                    <button name="action_cancel" type="object" string="إلغاء" invisible="state in ('approved', 'cancel')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,counted,approved,cancel"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group string="البيانات الأساسية">
+                        <group>
+                            <field name="warehouse_id" readonly="state != 'draft'"/>
+                            <field name="company_id" readonly="state != 'draft'"/>
+                            <field name="team_id" readonly="state != 'draft'"/>
+                            <field name="team_user_ids" widget="many2many_tags" options="{'no_create': True}" readonly="state != 'draft'"/>
+                        </group>
+                        <group>
+                            <field name="count_date" readonly="state != 'draft'"/>
+                            <field name="product_load_mode" widget="radio" readonly="state != 'draft'"/>
+                            <field name="line_count" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="بيانات الاعتماد" invisible="state != 'approved'"><field name="approved_by"/><field name="approved_at"/></group>
+                    <notebook>
+                        <page string="بنود الجرد">
+                            <field name="line_ids" readonly="state != 'draft'">
+                                <list editable="bottom">
+                                    <field name="product_id"/>
+                                    <field name="uom_id"/>
+                                    <field name="theoretical_qty" readonly="1"/>
+                                    <field name="actual_qty"/>
+                                    <field name="difference_qty" readonly="1" decoration-danger="difference_qty != 0"/>
+                                    <field name="applied_qty" readonly="1"/>
+                                    <field name="note"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="البيان">
+                            <field name="note" placeholder="اكتب بيان الجرد أو ملاحظاته هنا..." readonly="state in ('approved', 'cancel')"/>
+                        </page>
+                    </notebook>
+                    <div class="text-muted">
+                        في الوضع التلقائي، يتم تحميل الأصناف التي لها رصيد غير صفري داخل المواقع الداخلية للمستودع، وتُعبَّأ الكمية الفعلية مبدئياً بالكمية الدفترية فيصحَّح الفرق فقط. عند الاعتماد، تُطبّق الكميات الفعلية كتسوية مخزنية في Odoo. الأصناف ذات العجز تُسوّى من مواقعها الحالية، والزيادة تُضاف إلى الموقع الرئيسي للمستودع.
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_warehouse_physical_count_team_list" model="ir.ui.view">
+        <field name="name">warehouse.physical.count.team.list</field>
+        <field name="model">warehouse.physical.count.team</field>
+        <field name="arch" type="xml">
+            <list string="Count Teams">
+                <field name="name"/>
+                <field name="leader_id"/>
+                <field name="company_id"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_warehouse_physical_count_team_form" model="ir.ui.view">
+        <field name="name">warehouse.physical.count.team.form</field>
+        <field name="model">warehouse.physical.count.team</field>
+        <field name="arch" type="xml">
+            <form string="فريق الجرد">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="leader_id"/>
+                        <field name="member_ids" widget="many2many_tags"/>
+                        <field name="company_id"/>
+                        <field name="active"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_warehouse_physical_count" model="ir.actions.act_window">
+        <field name="name">Physical Count</field>
+        <field name="res_model">warehouse.physical.count</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_warehouse_physical_count_team" model="ir.actions.act_window">
+        <field name="name">Count Teams</field>
+        <field name="res_model">warehouse.physical.count.team</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Ready rebuild fix (UI-05): menu/action names were hardcoded Arabic
+         in the XML source, so the English UI showed Arabic labels. Source
+         strings are English now; Arabic lives in i18n/ar.po. -->
+    <menuitem id="menu_warehouse_physical_count" name="Physical Count" parent="stock.menu_stock_root" sequence="90" groups="stock.group_stock_user"/>
+    <menuitem id="menu_warehouse_physical_count_list" name="Physical Count" parent="menu_warehouse_physical_count" action="action_warehouse_physical_count" sequence="10" groups="stock.group_stock_user"/>
+    <menuitem id="menu_warehouse_physical_count_team" name="Count Teams" parent="menu_warehouse_physical_count" action="action_warehouse_physical_count_team" sequence="20" groups="stock.group_stock_user"/>
+</odoo>

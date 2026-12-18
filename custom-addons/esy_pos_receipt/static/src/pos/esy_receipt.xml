@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="esy_pos_receipt.EsyReceiptBatch">
+        <div class="esy-receipt-batch">
+            <t t-foreach="props.copies" t-as="copy" t-key="copy_index">
+                <div t-att-class="'pos-receipt esy-receipt-copy p-2 ' + templateClass(copy)"
+                     t-att-style="copyStyle(copy)"
+                     t-att-data-design="copy.design">
+                    <!-- Logo -->
+                    <div t-if="copy.settings and copy.settings.show_logo and copy.logo_url"
+                         class="esy-logo">
+                        <img t-att-src="copy.logo_url" alt=""/>
+                    </div>
+                    <!-- Copy title -->
+                    <div class="esy-copy-title" t-att-style="titleStyle(copy)">
+                        <t t-esc="copy.name"/>
+                        <t t-if="copy.section_name"> — <t t-esc="copy.section_name"/></t>
+                    </div>
+                    <!-- Header: company / header text / order / date -->
+                    <div class="esy-receipt-head">
+                        <div class="esy-company" t-att-style="companyStyle(copy)">
+                            <t t-esc="copy.company"/>
+                        </div>
+                        <div t-if="copy.settings and copy.settings.header_text"
+                             class="esy-header-text">
+                            <t t-esc="copy.settings.header_text"/>
+                        </div>
+                        <div class="esy-config"><t t-esc="copy.config_name"/></div>
+                        <div class="esy-order-ref"><t t-esc="copy.order_ref"/></div>
+                        <div class="esy-order-date"><t t-esc="copy.order_date"/></div>
+                    </div>
+                    <!-- Lines -->
+                    <div class="esy-lines">
+                        <div t-if="copy.design != 'kitchen'" class="esy-lines-head"
+                             t-att-style="titleStyle(copy)">
+                            <span class="esy-line-name">Item</span>
+                            <span class="esy-line-qty">Qty</span>
+                            <span class="esy-line-amount">Amount</span>
+                        </div>
+                        <t t-foreach="copy.lines" t-as="line" t-key="line_index">
+                            <div class="esy-line">
+                                <span class="esy-line-name"><t t-esc="line.product"/></span>
+                                <span class="esy-line-qty">x <t t-esc="line.qty"/></span>
+                                <span t-if="copy.design != 'kitchen'" class="esy-line-amount">
+                                    <t t-esc="formatAmount(line.subtotal_incl, copy.currency)"/>
+                                </span>
+                            </div>
+                            <div t-if="line.note" class="esy-line-note">
+                                <t t-esc="line.note"/>
+                            </div>
+                        </t>
+                    </div>
+                    <!-- Totals (all designs except kitchen) -->
+                    <div t-if="copy.design != 'kitchen'" class="esy-totals"
+                         t-att-style="ruleStyle(copy)">
+                        <div class="esy-total-row">
+                            <span>Subtotal</span>
+                            <span><t t-esc="formatAmount(copy.subtotal, copy.currency)"/></span>
+                        </div>
+                        <div t-if="showTax(copy)" class="esy-total-row">
+                            <span>Tax</span>
+                            <span><t t-esc="formatAmount(copy.tax, copy.currency)"/></span>
+                        </div>
+                        <div class="esy-total-row esy-grand-total"
+                             t-att-style="grandTotalStyle(copy)">
+                            <span>Total</span>
+                            <span><t t-esc="formatAmount(copy.total, copy.currency)"/></span>
+                        </div>
+                    </div>
+                    <!-- Payments -->
+                    <div t-if="showPayments(copy)" class="esy-payments">
+                        <t t-foreach="copy.payments" t-as="pay" t-key="pay_index">
+                            <div class="esy-pay-row">
+                                <span><t t-esc="pay.name"/></span>
+                                <span><t t-esc="formatAmount(pay.amount, copy.currency)"/></span>
+                            </div>
+                        </t>
+                        <div t-if="copy.change" class="esy-pay-row">
+                            <span>Change</span>
+                            <span><t t-esc="formatAmount(copy.change, copy.currency)"/></span>
+                        </div>
+                    </div>
+                    <!-- Footer text -->
+                    <div t-if="copy.settings and copy.settings.footer_text"
+                         class="esy-footer-text">
+                        <t t-esc="copy.settings.footer_text"/>
+                    </div>
+                    <!-- Cut / page-break separator between copies -->
+                    <div class="esy-copy-separator">- - - - - - - - - -</div>
+                </div>
+            </t>
+        </div>
+    </t>
+</templates>

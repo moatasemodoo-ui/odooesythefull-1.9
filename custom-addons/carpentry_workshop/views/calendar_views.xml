@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="carpentry_off_day_view_list" model="ir.ui.view">
+        <field name="name">carpentry.off.day.list</field>
+        <field name="model">carpentry.off.day</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="weekday"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="carpentry_off_day_action" model="ir.actions.act_window">
+        <field name="name">أيام العطلة الأسبوعية</field>
+        <field name="res_model">carpentry.off.day</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <record id="carpentry_holiday_view_list" model="ir.ui.view">
+        <field name="name">carpentry.holiday.list</field>
+        <field name="model">carpentry.holiday</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name"/>
+                <field name="date_from"/>
+                <field name="date_to"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="carpentry_holiday_action" model="ir.actions.act_window">
+        <field name="name">العطل والإجازات</field>
+        <field name="res_model">carpentry.holiday</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

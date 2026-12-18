@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_carpentry_order" model="ir.sequence">
+        <field name="name">طلب منجرة</field>
+        <field name="code">carpentry.order</field>
+        <field name="prefix">MNJ/%(year)s/</field>
+        <field name="padding">4</field>
+    </record>
+
+    <record id="stage_cut" model="carpentry.stage">
+        <field name="name">التقطيع</field>
+        <field name="sequence">10</field>
+        <field name="duration_days">1</field>
+    </record>
+    <record id="stage_sanding" model="carpentry.stage">
+        <field name="name">الصنفرة</field>
+        <field name="sequence">20</field>
+        <field name="duration_days">1</field>
+    </record>
+    <record id="stage_assembly" model="carpentry.stage">
+        <field name="name">التجميع</field>
+        <field name="sequence">30</field>
+        <field name="duration_days">2</field>
+    </record>
+    <record id="stage_paint" model="carpentry.stage">
+        <field name="name">الدهان</field>
+        <field name="sequence">40</field>
+        <field name="duration_days">2</field>
+    </record>
+    <record id="stage_install" model="carpentry.stage">
+        <field name="name">التشطيب</field>
+        <field name="sequence">50</field>
+        <field name="duration_days">1</field>
+    </record>
+
+    <!-- The workshop's own virtual production location (mrp is not a
+         dependency, so the module carries its own, like core's Vendors /
+         Customers virtual locations). -->
+    <record id="stock_location_production" model="stock.location">
+        <field name="name">إنتاج المنجرة</field>
+        <field name="usage">production</field>
+    </record>
+
+    <record id="off_day_friday" model="carpentry.off.day">
+        <field name="weekday">4</field>
+    </record>
+</odoo>

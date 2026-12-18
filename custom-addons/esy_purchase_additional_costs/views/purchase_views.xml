@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_purchase_order_additional_costs" model="ir.ui.view">
+        <field name="name">purchase.order.additional.costs</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button type="object" name="action_view_additional_cost_operations"
+                        class="oe_stat_button" icon="fa-calculator"
+                        invisible="esy_additional_cost_count == 0">
+                    <field name="esy_additional_cost_count" widget="statinfo"
+                           string="التكاليف الإضافية"/>
+                </button>
+            </xpath>
+        </field>
+    </record>
+</odoo>

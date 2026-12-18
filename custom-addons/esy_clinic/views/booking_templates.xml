@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="booking_page" name="حجز موعد عيادة">
+        <t t-call="website.layout">
+            <div class="container py-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 col-md-8">
+                        <h2 class="text-center mb-2">حجز موعد</h2>
+                        <p class="text-center text-muted mb-4">
+                            اختر الطبيب واليوم والساعة — وسيصلك تأكيد على واتساب.
+                        </p>
+                        <t t-if="error">
+                            <div class="alert alert-danger" role="alert">
+                                <t t-esc="error"/>
+                            </div>
+                        </t>
+                        <t t-if="success and success is not True">
+                            <div class="alert alert-success" role="alert">
+                                تم استلام حجزك بنجاح يا
+                                <strong><t t-esc="success['patient']"/></strong>.
+                                الطبيب: <t t-esc="success['doctor']"/> —
+                                الموعد: <t t-esc="success['when']"/>.
+                                سنذكّرك قبل الموعد.
+                            </div>
+                        </t>
+                        <t t-if="success is True">
+                            <div class="alert alert-success" role="alert">
+                                تم استلام طلبك بنجاح.
+                            </div>
+                        </t>
+                        <form method="post" action="/clinic/book/submit"
+                              class="card card-body shadow-sm">
+                            <input type="hidden" name="csrf_token"
+                                   t-att-value="request.csrf_token()"/>
+                            <div class="d-none" aria-hidden="true">
+                                <label>اترك هذا الحقل فارغًا
+                                    <input type="text" name="website"
+                                           tabindex="-1" autocomplete="off"/>
+                                </label>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="cb_name">الاسم الكامل</label>
+                                <input id="cb_name" type="text" name="patient_name"
+                                       class="form-control" required="required"
+                                       minlength="3"/>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="cb_phone">رقم الهاتف (واتساب)</label>
+                                <input id="cb_phone" type="tel" name="phone"
+                                       class="form-control" required="required"/>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="cb_doctor">الطبيب</label>
+                                <select id="cb_doctor" name="doctor_id"
+                                        class="form-select" required="required">
+                                    <t t-foreach="doctors" t-as="doc">
+                                        <option t-att-value="doc.id">
+                                            <t t-esc="doc.name"/> —
+                                            <t t-esc="doc.specialty"/>
+                                        </option>
+                                    </t>
+                                </select>
+                            </div>
+                            <div class="row">
+                                <div class="col-7 mb-3">
+                                    <label class="form-label" for="cb_date">اليوم</label>
+                                    <input id="cb_date" type="date" name="date"
+                                           class="form-control" required="required"/>
+                                </div>
+                                <div class="col-5 mb-3">
+                                    <label class="form-label" for="cb_time">الساعة</label>
+                                    <select id="cb_time" name="time" class="form-select">
+                                        <t t-foreach="hours" t-as="h">
+                                            <option t-att-value="h"><t t-esc="h"/></option>
+                                        </t>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="cb_note">ملاحظة (اختياري)</label>
+                                <input id="cb_note" type="text" name="note"
+                                       class="form-control" maxlength="120"/>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">
+                                تأكيد الحجز
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+</odoo>

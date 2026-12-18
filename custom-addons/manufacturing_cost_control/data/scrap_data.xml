@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Item 7: make by-products and scrap locations visible to the
+         managers who use them.  Before this, mrp.group_mrp_byproducts
+         and stock.group_stock_multi_locations had NO users on odoo3,
+         so the By-Products pages (BoM + MO) and the scrap source /
+         scrap location fields were invisible even to the admin. -->
+    <record id="mrp.group_mrp_manager" model="res.groups">
+        <field name="implied_ids"
+               eval="[(4, ref('mrp.group_mrp_byproducts'))]"/>
+    </record>
+    <record id="stock.group_stock_manager" model="res.groups">
+        <field name="implied_ids"
+               eval="[(4, ref('stock.group_stock_multi_locations'))]"/>
+    </record>
+</odoo>

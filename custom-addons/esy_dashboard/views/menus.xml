@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_esy_dashboard_root" name="Dashboard" sequence="5"
+              action="action_dashboard_server"
+              web_icon="esy_dashboard,static/description/icon.png"
+              groups="base.group_user"/>
+</odoo>

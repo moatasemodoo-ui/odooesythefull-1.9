@@ -1,0 +1,2045 @@
+# Arabic translation for poultry_farm (OdooESY).
+msgid ""
+msgstr ""
+"Project-Id-Version: OdooESY poultry_farm 19.0.1.0.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+msgid "%s vaccination events scheduled."
+msgstr "تمت جدولة %s حدث تحصين."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/wizard/poultry_sale_wizard.py:0
+msgid "%s — %s birds (flock %s)"
+msgstr "%s — %s طائر (الدفعة %s)"
+
+#. module: poultry_farm
+#: model:ir.actions.report,print_report_name:poultry_farm.action_report_flock
+msgid "'Flock - %s' % (object.name)"
+msgstr "'دفعة - %s' % (object.name)"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "<span class=\"o_stat_text\">Daily Logs</span>"
+msgstr "<span class=\"o_stat_text\">السجل اليومي</span>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_house_form
+msgid "<span class=\"o_stat_text\">Flocks</span>"
+msgstr "<span class=\"o_stat_text\">الدفعات</span>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "<span class=\"o_stat_text\">Vacc. Due</span>"
+msgstr "<span class=\"o_stat_text\">تحصينات مستحقة</span>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Age (days):</strong>"
+msgstr "<strong>العمر (يوم):</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Breed:</strong>"
+msgstr "<strong>السلالة:</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Close Date:</strong>"
+msgstr "<strong>تاريخ الإغلاق:</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Company:</strong>"
+msgstr "<strong>الشركة:</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>House:</strong>"
+msgstr "<strong>العنبر:</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Placement Date:</strong>"
+msgstr "<strong>تاريخ التسكين:</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Profit / (Loss)</strong>"
+msgstr "<strong>الربح / (الخسارة)</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Status:</strong>"
+msgstr "<strong>الحالة:</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Supplier:</strong>"
+msgstr "<strong>المورّد:</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Total Cost</strong>"
+msgstr "<strong>إجمالي التكلفة</strong>"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "<strong>Type:</strong>"
+msgstr "<strong>النوع:</strong>"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__adg_g
+msgid "ADG (g/day)"
+msgstr "متوسط الزيادة اليومية (غ/يوم)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__active
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__active
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_search
+msgid "Active"
+msgstr "نشطة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__active_flocks
+msgid "Active Flocks"
+msgstr "الدفعات النشطة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__done_date
+msgid "Actual Date"
+msgstr "التاريخ الفعلي"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__age_days
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__age_days
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__age_days
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__age_days
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__age_days
+msgid "Age (days)"
+msgstr "العمر (يوم)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__amount
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__amount
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__amount
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Apply Vaccination Program"
+msgstr "تطبيق برنامج التحصين"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__area_m2
+msgid "Area (m²)"
+msgstr "المساحة (م²)"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__route__hatchery
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program_line__route__hatchery
+msgid "At Hatchery"
+msgstr "في المفقس"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_dashboard_form
+msgid "Attention"
+msgstr "تنبيهات"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_weighing__adg_g
+msgid "Average Daily Gain since placement."
+msgstr "متوسط الزيادة اليومية في الوزن منذ التسكين."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__avg_weight_g
+msgid "Average Weight (g)"
+msgstr "متوسط الوزن (غ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__avg_weight_kg
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__avg_weight_kg
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__avg_weight_kg
+msgid "Average Weight (kg)"
+msgstr "متوسط الوزن (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_sale_wizard__weight_mode__avg
+msgid "Average Weight per Bird"
+msgstr "متوسط الوزن لكل طائر"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_flock__chick_weight_kg
+msgid "Average day-old chick weight, used for biomass gain / FCR."
+msgstr "متوسط وزن الكتكوت عمر يوم، يُستخدم لحساب زيادة الكتلة الحيوية ومعامل التحويل الغذائي."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__avg_daily_kg
+msgid "Avg Daily Use (kg)"
+msgstr "متوسط الاستهلاك اليومي (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__biomass_gain_kg
+msgid "Biomass Gain (kg)"
+msgstr "زيادة الكتلة الحيوية (كغ)"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_daily_log_form
+msgid "Birds"
+msgstr "الطيور"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__birds_alive
+msgid "Birds Alive"
+msgstr "الطيور الحية"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__current_birds
+msgid "Birds Now"
+msgstr "الطيور الحالية"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Birds Remaining"
+msgstr "الطيور المتبقية"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__sold_count
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__count
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_distributor_list
+msgid "Birds Sold"
+msgstr "الطيور المباعة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__count
+msgid "Birds to Sell"
+msgstr "عدد الطيور للبيع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__breed
+msgid "Breed / Strain"
+msgstr "السلالة / النوع"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock__flock_type__broiler
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_house__house_type__broiler
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program__flock_type__broiler
+msgid "Broiler"
+msgstr "لاحم (تسمين)"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_search
+msgid "Broilers"
+msgstr "اللاحم"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__eggs_broken
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__egg_broken
+msgid "Broken Eggs"
+msgstr "البيض المكسور"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_sale_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__capacity
+msgid "Capacity (birds)"
+msgstr "السعة (طائر)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__supplier_id
+msgid "Chick Supplier"
+msgstr "مورّد الكتاكيت"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__chick_unit_price
+msgid "Chick Unit Price"
+msgstr "سعر الكتكوت"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__chick_weight_kg
+msgid "Chick Weight (kg)"
+msgstr "وزن الكتكوت (كغ)"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Chicks"
+msgstr "الكتاكيت"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Chicks Placed"
+msgstr "الكتاكيت المسكّنة"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_house__state__cleaning
+msgid "Cleaning / Disinfection"
+msgstr "تنظيف / تطهير"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_feed_forecast_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Close Flock"
+msgstr "إغلاق الدفعة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid ""
+"Close this flock? The closing report freezes its final cost and profit."
+msgstr "إغلاق هذه الدفعة؟ تقرير الإغلاق يثبّت تكلفتها النهائية وربحها."
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock__state__closed
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_search
+msgid "Closed"
+msgstr "مغلقة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__closing_birds
+msgid "Closing Birds"
+msgstr "الطيور عند الإغلاق"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__close_date
+msgid "Closing Date"
+msgstr "تاريخ الإغلاق"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__code
+msgid "Code"
+msgstr "الرمز"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__company_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__company_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__company_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__company_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__company_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__company_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__company_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_sale_wizard_form
+msgid "Confirm Sale"
+msgstr "تأكيد البيع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__cost
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__cost
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__cost
+msgid "Cost"
+msgstr "التكلفة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Cost & Profit"
+msgstr "التكلفة والربح"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Cost Breakdown"
+msgstr "تفصيل التكاليف"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__cost_per_bird
+msgid "Cost per Bird"
+msgstr "تكلفة الطائر"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Cost per Bird Placed"
+msgstr "تكلفة الطائر المسكّن"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__cost_per_kg
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Cost per kg Sold"
+msgstr "تكلفة الكيلو المباع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__create_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__create_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__culls
+msgid "Culls"
+msgstr "المستبعد (الفرز)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__current_birds
+msgid "Current Birds"
+msgstr "الطيور الحالية"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__current_flock_id
+msgid "Current Flock"
+msgstr "الدفعة الحالية"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__partner_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__partner_id
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Customer"
+msgstr "العميل"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__log_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__log_id
+msgid "Daily Log"
+msgstr "السجل اليومي"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_daily_log_feed
+msgid "Daily Log Feed Line"
+msgstr "سطر علف السجل اليومي"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_daily_log_treatment
+msgid "Daily Log Treatment Line"
+msgstr "سطر علاج السجل اليومي"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_daily_logs
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__log_ids
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Daily Logs"
+msgstr "السجلات اليومية"
+
+#. module: poultry_farm
+#: model:res.groups,comment:poultry_farm.group_poultry_user
+msgid ""
+"Daily farm work: houses and flocks in read, daily logs, weighings and "
+"vaccination execution."
+msgstr "العمل اليومي في المزرعة: عرض العنابر والدفعات، السجلات اليومية، الوزنات وتنفيذ التحصينات."
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_dashboard
+msgid "Dashboard"
+msgstr "لوحة المؤشرات"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__date
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__days_left
+msgid "Days Left"
+msgstr "الأيام المتبقية"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_feed_forecast_form
+msgid ""
+"Days left = current stock ÷ average daily issue of\n"
+"                        the last 7 days across active flocks."
+msgstr "الأيام المتبقية = المخزون الحالي ÷ متوسط الصرف اليومي لآخر 7 أيام في الدفعات النشطة."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_stock_helper__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__display_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__state__done
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_event_search
+msgid "Done"
+msgstr "تم"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__dose_qty
+msgid "Doses"
+msgstr "الجرعات"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__route__drinking_water
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program_line__route__drinking_water
+msgid "Drinking Water"
+msgstr "ماء الشرب"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__due_date
+msgid "Due Date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__epef
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "EPEF"
+msgstr "معامل الكفاءة الإنتاجية الأوروبي"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_flock__sale_order_ids
+msgid ""
+"Egg (or other) sale orders whose revenue belongs to this flock. Live-bird "
+"sales made from the flock are tracked separately and are not double-counted."
+msgstr "أوامر بيع البيض (أو غيره) التي يعود إيرادها لهذه الدفعة. مبيعات الطيور الحية من الدفعة تُتتبّع منفصلة ولا تُحتسب مرتين."
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_daily_log_form
+msgid "Egg Production (layers)"
+msgstr "إنتاج البيض (البيّاض)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__egg_move_id
+msgid "Egg Production Move"
+msgstr "حركة إنتاج البيض"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__eggs_collected
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Eggs Collected"
+msgstr "البيض المجموع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__egg_moved_qty
+msgid "Eggs Moved to Stock"
+msgstr "البيض المنقول للمخزون"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_daily_log.py:0
+msgid "Eggs reversed: %s"
+msgstr "تراجع البيض: %s"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_flock__hen_day_pct
+msgid "Eggs ÷ hen-days (sum of daily closing hens) × 100."
+msgstr "البيض ÷ أيام الدجاجة (مجموع دجاج الإغلاق اليومي) × 100."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_daily_log.py:0
+msgid "Eggs: %s"
+msgstr "بيض: %s"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock_expense__expense_type__electricity
+msgid "Electricity & Generator"
+msgstr "كهرباء ومولّد"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_house__state__empty
+msgid "Empty"
+msgstr "فارغ"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid ""
+"Enter daily logs from the Daily Logs menu —\n"
+"                                feed and treatments there move real stock."
+msgstr "أدخل السجلات اليومية من قائمة السجل اليومي — العلف والعلاجات هناك تحرّك مخزوناً حقيقياً."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/wizard/poultry_sale_wizard.py:0
+msgid "Enter the number of birds to sell."
+msgstr "أدخل عدد الطيور المراد بيعها."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/wizard/poultry_sale_wizard.py:0
+msgid "Enter the sale weight."
+msgstr "أدخل وزن البيع."
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_daily_log_form
+msgid "Environment & Water"
+msgstr "البيئة والماء"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_flock__epef
+msgid ""
+"European Production Efficiency Factor = (livability % × live weight kg) ÷ "
+"(age days × FCR) × 100."
+msgstr "معامل الكفاءة الإنتاجية الأوروبي = (نسبة الحيوية % × الوزن الحي كغ) ÷ (العمر بالأيام × معامل التحويل) × 100."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__expense_type
+msgid "Expense Type"
+msgstr "نوع المصروف"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__expense_ids
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Expenses"
+msgstr "المصروفات"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__route__eye_drop
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program_line__route__eye_drop
+msgid "Eye Drop"
+msgstr "تقطير بالعين"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__fcr
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "FCR"
+msgstr "معامل التحويل الغذائي"
+
+#. module: poultry_farm
+#: model:res.groups.privilege,name:poultry_farm.privilege_poultry
+msgid "Farm"
+msgstr "المزرعة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_dashboard_form
+msgid "Farm Dashboard"
+msgstr "لوحة مؤشرات المزرعة"
+
+#. module: poultry_farm
+#: model:ir.module.category,name:poultry_farm.module_category_poultry
+msgid "Farm Management"
+msgstr "إدارة المزرعة"
+
+#. module: poultry_farm
+#: model:res.groups,name:poultry_farm.group_poultry_manager
+msgid "Farm Manager"
+msgstr "مدير المزرعة"
+
+#. module: poultry_farm
+#: model:res.groups,name:poultry_farm.group_poultry_user
+msgid "Farm User"
+msgstr "مستخدم المزرعة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Feed"
+msgstr "العلف"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_flock__fcr
+msgid "Feed Conversion Ratio = total feed ÷ biomass gain."
+msgstr "معامل التحويل الغذائي = إجمالي العلف ÷ زيادة الكتلة الحيوية."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__feed_cost
+msgid "Feed Cost"
+msgstr "تكلفة العلف"
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_feed_forecast
+msgid "Feed Forecast"
+msgstr "توقّع العلف"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_feed_forecast_line
+msgid "Feed Forecast Line"
+msgstr "سطر توقّع العلف"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__feed_line_ids
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_daily_log_form
+msgid "Feed Issued"
+msgstr "العلف المصروف"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__phase
+msgid "Feed Phase"
+msgstr "مرحلة العلف"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__product_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__product_id
+msgid "Feed Product"
+msgstr "منتج العلف"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_feed_forecast
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_feed_forecast_form
+msgid "Feed Stock Forecast"
+msgstr "توقّع مخزون العلف"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_daily_log.py:0
+msgid "Feed reversed: %s"
+msgstr "تراجع العلف: %s"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_daily_log.py:0
+msgid "Feed: %s"
+msgstr "علف: %s"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_daily_log_feed__phase__finisher
+msgid "Finisher"
+msgstr "ناهي"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__flock_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__flock_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__flock_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__flock_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__flock_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__flock_id
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_event_search
+msgid "Flock"
+msgstr "الدفعة"
+
+#. module: poultry_farm
+#: model:ir.actions.report,name:poultry_farm.action_report_flock
+msgid "Flock Closing Report"
+msgstr "تقرير إغلاق الدفعة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Flock Closing Report —"
+msgstr "تقرير إغلاق الدفعة —"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_flock_expense
+msgid "Flock Expense"
+msgstr "مصروف الدفعة"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_flock_sale
+msgid "Flock Live Bird Sale"
+msgstr "بيع طيور حية من الدفعة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Flock Summary"
+msgstr "ملخص الدفعة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__flock_type
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__flock_type
+msgid "Flock Type"
+msgstr "نوع الدفعة"
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_flocks
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__flock_ids
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_house_form
+msgid "Flocks"
+msgstr "الدفعات"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_dashboard_form
+msgid "Flocks & Birds"
+msgstr "الدفعات والطيور"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__forecast_id
+msgid "Forecast"
+msgstr "التوقّع"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock_expense__expense_type__fuel
+msgid "Fuel & Diesel"
+msgstr "وقود وديزل"
+
+#. module: poultry_farm
+#: model:res.groups,comment:poultry_farm.group_poultry_manager
+msgid "Full farm management: flocks, programs, expenses, sales and closing."
+msgstr "إدارة كاملة للمزرعة: الدفعات والبرامج والمصروفات والمبيعات والإغلاق."
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_daily_log_feed__phase__grower
+msgid "Grower"
+msgstr "نامي"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock__state__growing
+msgid "Growing"
+msgstr "نشطة (نمو)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__hen_day_pct
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Hen-Day %"
+msgstr "نسبة إنتاج البيض %"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__house_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__house_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__house_id
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_search
+msgid "House"
+msgstr "العنبر"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__house_type
+msgid "House Type"
+msgstr "نوع العنبر"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_house_form
+msgid "House name"
+msgstr "اسم العنبر"
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_houses
+msgid "Houses"
+msgstr "العنابر"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_stock_helper__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__route__feed
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program_line__route__feed
+msgid "In Feed"
+msgstr "في العلف"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__initial_count
+msgid "Initial Chicks"
+msgstr "الكتاكيت عند التسكين"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__route__injection
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program_line__route__injection
+msgid "Injection"
+msgstr "حقن"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_daily_log_form
+msgid "Issued feed leaves the warehouse stock to farm consumption immediately. Cost = quantity (kg) x price per kg; the price defaults to the product cost or its last purchase price and can be edited."
+msgstr "العلف المصروف يخرج من مخزون المستودع إلى استهلاك المزرعة فوراً. التكلفة = الكمية (كجم) × سعر الكيلو؛ ويُؤخذ السعر افتراضياً من تكلفة المنتج أو آخر سعر شراء له ويمكن تعديله."
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Item"
+msgstr "البند"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock_expense__expense_type__labour
+msgid "Labour"
+msgstr "عمالة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__write_uid
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__write_date
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__write_date
+msgid "Last Updated on"
+msgstr "آخر تاريخ تحديث"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__latest_avg_weight_kg
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Latest Avg Weight (kg)"
+msgstr "آخر متوسط وزن (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_daily_log_feed__phase__layer
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock__flock_type__layer
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_house__house_type__layer
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program__flock_type__layer
+msgid "Layer"
+msgstr "بيّاض"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_search
+msgid "Layers"
+msgstr "البيّاض"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_vaccination_program__company_id
+msgid ""
+"Leave empty in the form to share the template; seeded templates are shared "
+"across companies."
+msgstr "اتركه فارغاً في النموذج لمشاركة القالب؛ القوالب المزروعة مشتركة بين الشركات."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast__line_ids
+msgid "Lines"
+msgstr "السطور"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__sale_order_ids
+msgid "Linked Sale Orders"
+msgstr "أوامر البيع المرتبطة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Linked Sale Orders (eggs & other)"
+msgstr "أوامر البيع المرتبطة (بيض وغيره)"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock_expense__expense_type__litter
+msgid "Litter"
+msgstr "فرشة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__livability_pct
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Livability %"
+msgstr "نسبة الحيوية %"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__sale_ids
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Live Bird Sales"
+msgstr "مبيعات الطيور الحية"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/wizard/poultry_sale_wizard.py:0
+msgid "Live broiler product is missing."
+msgstr "منتج الدجاج اللاحم الحي مفقود."
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_event_form
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_event_list
+msgid "Mark Done"
+msgstr "تعليم كمنفّذ"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_house_form
+msgid "Mark Ready (Empty)"
+msgstr "تعليم كجاهز (فارغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__temp_max
+msgid "Max Temperature (°C)"
+msgstr "الحرارة العظمى (°م)"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Medications"
+msgstr "الأدوية"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__name
+msgid "Medicine / Vaccine"
+msgstr "الدواء / اللقاح"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__med_cost
+msgid "Medicine Cost"
+msgstr "تكلفة الأدوية"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__temp_min
+msgid "Min Temperature (°C)"
+msgstr "الحرارة الصغرى (°م)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__mortality
+msgid "Mortality"
+msgstr "النفوق"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__mortality_pct
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Mortality %"
+msgstr "نسبة النفوق %"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+msgid "New"
+msgstr "جديد"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_feed_forecast_line__state__idle
+msgid "No Recent Use"
+msgstr "لا استهلاك حديث"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "No live bird sales recorded."
+msgstr "لا توجد مبيعات طيور حية مسجلة."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_daily_log.py:0
+#: code:addons/poultry_farm/models/poultry_vaccination.py:0
+msgid "No warehouse found for this company."
+msgstr "لا يوجد مستودع لهذه الشركة."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_expense__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__note
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__note
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_daily_log_form
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_event_form
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_house_form
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_program_form
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_sale_wizard_form
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_weighing_form
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_house__state__occupied
+msgid "Occupied"
+msgstr "مشغول"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__houses_occupied
+msgid "Occupied Houses"
+msgstr "العنابر المشغولة"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+msgid "Only a draft flock can be placed."
+msgstr "يمكن تسكين الدفعات في حالة المسودة فقط."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+msgid "Only a growing flock can start selling."
+msgstr "يمكن بدء البيع للدفعات النشطة فقط."
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_dashboard_form
+msgid "Open Active Flocks"
+msgstr "فتح الدفعات النشطة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_dashboard_form
+msgid "Open Due Vaccinations"
+msgstr "فتح التحصينات المستحقة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_vaccination_program_line__product_id
+msgid "Optional stock item deducted when the event is done."
+msgstr "صنف مخزون اختياري يُخصم عند تنفيذ الحدث."
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_daily_log_treatment__product_id
+msgid "Optional: when set, the quantity is issued from stock."
+msgstr "اختياري: عند تعيينه تُصرف الكمية من المخزون."
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_daily_log_feed__phase__other
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock_expense__expense_type__other
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__route__other
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program_line__route__other
+msgid "Other"
+msgstr "أخرى"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__expense_total
+msgid "Other Expenses"
+msgstr "مصروفات أخرى"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__is_overdue
+msgid "Overdue"
+msgstr "متأخر"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__state__pending
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_event_search
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Performance"
+msgstr "الأداء"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Place Flock"
+msgstr "تسكين الدفعة"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Placement"
+msgstr "التسكين"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__placement_date
+msgid "Placement Date"
+msgstr "تاريخ التسكين"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_daily_log
+msgid "Poultry Daily Log"
+msgstr "سجل الدواجن اليومي"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_dashboard
+msgid "Poultry Dashboard"
+msgstr "لوحة مؤشرات الدواجن"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_flock
+msgid "Poultry Flock"
+msgstr "دفعة دواجن"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_house
+msgid "Poultry House"
+msgstr "عنبر دواجن"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_stock_helper
+msgid "Poultry Stock Helper"
+msgstr "مساعد مخزون الدواجن"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_weighing
+msgid "Poultry Weighing"
+msgstr "وزنة دواجن"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Price / kg"
+msgstr "السعر / كغ"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__price_per_kg
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__price_per_kg
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__unit_price
+msgid "Price per kg"
+msgstr "سعر الكيلو"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__profit
+msgid "Profit / Loss"
+msgstr "الربح / الخسارة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__program_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__program_id
+msgid "Program"
+msgstr "البرنامج"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__name
+msgid "Program Name"
+msgstr "اسم البرنامج"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_daily_log_feed__phase__pullet
+msgid "Pullet Grower"
+msgstr "نامي (فرخات)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__qty
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__qty
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__qty_kg
+msgid "Quantity (kg)"
+msgstr "الكمية (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_vaccination_event__dose_qty
+msgid ""
+"Quantity issued from stock when marked done, in the product unit (defaults "
+"to the number of birds)."
+msgstr "الكمية المصروفة من المخزون عند التعليم كمنفّذ، بوحدة المنتج (الافتراضي: عدد الطيور)."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__name
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Result"
+msgstr "النتيجة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__route
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__route
+msgid "Route"
+msgstr "طريقة الإعطاء"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_feed_forecast_line__state__low
+msgid "Runs Out Soon"
+msgstr "يوشك على النفاد"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/wizard/poultry_sale_wizard.py:0
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__sale_order_id
+msgid "Sale Order"
+msgstr "أمر البيع"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Sales"
+msgstr "المبيعات"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__sample_count
+msgid "Sample Size (birds)"
+msgstr "حجم العيّنة (طائر)"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_program_form
+msgid "Schedule"
+msgstr "الجدول"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program__line_ids
+msgid "Schedule Lines"
+msgstr "سطور الجدول"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+msgid "Select a vaccination program first."
+msgstr "اختر برنامج تحصين أولاً."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Sell Live Birds"
+msgstr "بيع طيور حية"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_sale_wizard
+msgid "Sell Live Birds Wizard"
+msgstr "معالج بيع الطيور الحية"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock__state__selling
+msgid "Selling"
+msgstr "جارٍ البيع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_house__state
+msgid ""
+"Set automatically when a flock is placed or closed; can also be changed "
+"manually."
+msgstr "يُعيَّن تلقائياً عند تسكين الدفعة أو إغلاقها؛ ويمكن تغييره يدوياً أيضاً."
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_weighing__uniformity_pct
+msgid ""
+"Share of sampled birds within ±10% of the average (entered manually when "
+"measured)."
+msgstr "نسبة طيور العيّنة ضمن ±10% من المتوسط (تُدخل يدوياً عند قياسها)."
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_event_form
+msgid "Skip"
+msgstr "تخطّي"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__state__skipped
+msgid "Skipped"
+msgstr "تم تخطّيه"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__purchase_id
+msgid "Source Purchase Order"
+msgstr "أمر الشراء المصدر"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__route__spray
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program_line__route__spray
+msgid "Spray"
+msgstr "رش"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_house_form
+msgid "Start Cleaning"
+msgstr "بدء التنظيف"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Start Selling"
+msgstr "بدء البيع"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_daily_log_feed__phase__starter
+msgid "Starter"
+msgstr "بادئ"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__state
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__state
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__state
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__state
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_event_search
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_feed_forecast_line__stock_kg
+msgid "Stock (kg)"
+msgstr "المخزون (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__move_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__move_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__move_id
+msgid "Stock Move"
+msgstr "حركة المخزون"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__product_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__product_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__product_id
+msgid "Stock Product"
+msgstr "منتج المخزون"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_feed_forecast_line__state__ok
+msgid "Sufficient"
+msgstr "كافٍ"
+
+#. module: poultry_farm
+#: model:ir.model.constraint,message:poultry_farm.constraint_poultry_daily_log_log_date_unique
+msgid "There is already a daily log for this flock on this date."
+msgstr "يوجد سجل يومي لهذه الدفعة في هذا التاريخ مسبقاً."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+msgid "This flock is already closed."
+msgstr "هذه الدفعة مغلقة مسبقاً."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/wizard/poultry_sale_wizard.py:0
+msgid "This flock is closed."
+msgstr "هذه الدفعة مغلقة."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__eggs_today
+msgid "Today's Eggs"
+msgstr "بيض اليوم"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__mortality_today
+msgid "Today's Mortality"
+msgstr "نفوق اليوم"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__chick_cost
+msgid "Total Chick Cost"
+msgstr "إجمالي تكلفة الكتاكيت"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__total_cost
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Total Cost"
+msgstr "إجمالي التكلفة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__culls_total
+msgid "Total Culls"
+msgstr "إجمالي المستبعد"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__egg_total
+msgid "Total Eggs"
+msgstr "إجمالي البيض"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__feed_total_kg
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Total Feed (kg)"
+msgstr "إجمالي العلف (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__houses_total
+msgid "Total Houses"
+msgstr "إجمالي العنابر"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__mortality_total
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Total Mortality"
+msgstr "إجمالي النفوق"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__revenue_total
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Total Revenue"
+msgstr "إجمالي الإيراد"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__total_weight_kg
+msgid "Total Sample Weight (kg)"
+msgstr "إجمالي وزن العيّنة (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_sale_wizard__weight_mode__total
+msgid "Total Weight"
+msgstr "الوزن الكلي"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock_sale__weight_kg
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__total_weight_kg
+msgid "Total Weight (kg)"
+msgstr "الوزن الكلي (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_flock__cost_per_bird
+msgid "Total cost ÷ initial chicks placed."
+msgstr "إجمالي التكلفة ÷ الكتاكيت المسكّنة."
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock_expense__expense_type__transport
+msgid "Transport & Fees"
+msgstr "نقل ورسوم"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_daily_log.py:0
+msgid "Treatment reversed: %s"
+msgstr "تراجع العلاج: %s"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_daily_log.py:0
+msgid "Treatment: %s"
+msgstr "علاج: %s"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__treatment_line_ids
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_daily_log_form
+msgid "Treatments"
+msgstr "العلاجات"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_search
+msgid "Type"
+msgstr "النوع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_weighing__uniformity_pct
+msgid "Uniformity %"
+msgstr "نسبة التجانس %"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_feed__uom_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__uom_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__uom_id
+msgid "Unit"
+msgstr "الوحدة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__vacc_cost
+msgid "Vaccination Cost"
+msgstr "تكلفة التحصينات"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_vaccination_event
+msgid "Vaccination Event"
+msgstr "حدث تحصين"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_events
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__event_ids
+msgid "Vaccination Events"
+msgstr "أحداث التحصين"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+#: model:ir.model,name:poultry_farm.model_poultry_vaccination_program
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__program_id
+msgid "Vaccination Program"
+msgstr "برنامج التحصين"
+
+#. module: poultry_farm
+#: model:ir.model,name:poultry_farm.model_poultry_vaccination_program_line
+msgid "Vaccination Program Line"
+msgstr "سطر برنامج التحصين"
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_programs
+msgid "Vaccination Programs"
+msgstr "برامج التحصين"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_vaccination.py:0
+msgid "Vaccination: %s"
+msgstr "تحصين: %s"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Vaccinations"
+msgstr "التحصينات"
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_events_due
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__vacc_due_count
+msgid "Vaccinations Due"
+msgstr "التحصينات المستحقة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__vacc_due
+msgid "Vaccinations Due (3 days)"
+msgstr "تحصينات مستحقة (3 أيام)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_dashboard__vacc_overdue
+msgid "Vaccinations Overdue"
+msgstr "تحصينات متأخرة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_event__vaccine_name
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_vaccination_program_line__vaccine_name
+msgid "Vaccine"
+msgstr "اللقاح"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_flock_expense__expense_type__water
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Water"
+msgstr "ماء"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__water_litres
+msgid "Water (litres)"
+msgstr "الماء (لتر)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log__water_cost
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__water_cost
+msgid "Water Cost"
+msgstr "تكلفة الماء"
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_weighings
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__weighing_ids
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+msgid "Weighings"
+msgstr "الوزنات"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__weight_kg
+#: model_terms:ir.ui.view,arch_db:poultry_farm.report_flock
+msgid "Weight (kg)"
+msgstr "الوزن (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_sale_wizard__weight_mode
+msgid "Weight Entry"
+msgstr "إدخال الوزن"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__sold_weight_kg
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__poultry_distributor_weight_kg
+msgid "Weight Sold (kg)"
+msgstr "الوزن المباع (كغ)"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_event__route__wing_web
+#: model:ir.model.fields.selection,name:poultry_farm.selection__poultry_vaccination_program_line__route__wing_web
+msgid "Wing Web"
+msgstr "غشاء الجناح"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/wizard/poultry_sale_wizard.py:0
+msgid "You cannot sell %s birds: only %s birds remain in the flock."
+msgstr "لا يمكنك بيع %s طائر: تبقّى في الدفعة %s طائر فقط."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_flock.py:0
+msgid "flock_id"
+msgstr "الدفعة"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_root
+msgid "إدارة المزرعة"
+msgstr "إدارة المزرعة"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_config
+msgid "الإعدادات"
+msgstr "الإعدادات"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_events_due
+msgid "التحصينات المستحقة"
+msgstr "التحصينات المستحقة"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_flocks
+msgid "الدفعات"
+msgstr "الدفعات"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_logs
+msgid "السجل اليومي"
+msgstr "السجل اليومي"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_houses
+msgid "العنابر"
+msgstr "العنابر"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_weighings
+msgid "الوزنات"
+msgstr "الوزنات"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_programs
+msgid "برامج التحصين"
+msgstr "برامج التحصين"
+
+#. module: poultry_farm
+#: model:product.template,name:poultry_farm.product_egg
+msgid "بيض مائدة"
+msgstr "بيض مائدة"
+
+#. module: poultry_farm
+#: model:uom.uom,name:poultry_farm.uom_egg
+msgid "بيضة"
+msgstr "بيضة"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_forecast
+msgid "توقّع العلف"
+msgstr "توقّع العلف"
+
+#. module: poultry_farm
+#: model:product.template,name:poultry_farm.product_live_broiler
+msgid "دجاج لاحم حي"
+msgstr "دجاج لاحم حي"
+
+#. module: poultry_farm
+#: model:uom.uom,name:poultry_farm.uom_tray
+msgid "طبق (30 بيضة)"
+msgstr "طبق (30 بيضة)"
+
+#. module: poultry_farm
+#: model:product.template,name:poultry_farm.product_feed_starter
+msgid "علف بادئ"
+msgstr "علف بادئ"
+
+#. module: poultry_farm
+#: model:product.template,name:poultry_farm.product_feed_grower
+msgid "علف نامي"
+msgstr "علف نامي"
+
+#. module: poultry_farm
+#: model:product.template,name:poultry_farm.product_feed_finisher
+msgid "علف ناهي"
+msgstr "علف ناهي"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_events_all
+msgid "كل التحصينات"
+msgstr "كل التحصينات"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_dashboard
+msgid "لوحة المؤشرات"
+msgstr "لوحة المؤشرات"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_house__warehouse_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__warehouse_id
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_showroom_transfer__warehouse_id
+msgid "Warehouse"
+msgstr "المستودع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__showroom_transfer_ids
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_showroom_transfers
+msgid "Showroom Transfers"
+msgstr "النقل إلى المعرض"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_flock__showroom_count
+msgid "Birds in Showroom"
+msgstr "دجاج في المعرض"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_product_template__is_poultry_product
+msgid "Poultry Product"
+msgstr "منتج دواجن"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_product_template__poultry_purpose
+msgid "Poultry Purpose"
+msgstr "الغرض (دواجن)"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__product_template__poultry_purpose__consumption
+msgid "Consumption"
+msgstr "استهلاك"
+
+#. module: poultry_farm
+#: model:ir.model.fields.selection,name:poultry_farm.selection__product_template__poultry_purpose__sale
+msgid "Sale"
+msgstr "بيع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_config_settings__poultry_warehouse_id
+msgid "Poultry Warehouse"
+msgstr "مستودع الدواجن"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_config_settings__poultry_showroom_location_id
+msgid "Showroom Location"
+msgstr "موقع المعرض"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_config_settings__poultry_pos_config_id
+msgid "Point of Sale"
+msgstr "نقطة البيع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_showroom_transfer__showroom_location_id
+msgid "Showroom"
+msgstr "المعرض"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_showroom_transfer__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_showroom_transfers
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_flock_form
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_showroom_transfer_form
+msgid "Transfer to Showroom"
+msgstr "نقل إلى المعرض"
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_settings
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_settings_form
+msgid "Poultry Settings"
+msgstr "إعدادات الدواجن"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_settings_form
+msgid "Warehouses"
+msgstr "المستودعات"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_settings_form
+msgid "Showroom & Point of Sale"
+msgstr "المعرض ونقطة البيع"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_product_template_form_poultry
+msgid "Poultry"
+msgstr "الدواجن"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_product_template_search_poultry
+msgid "Poultry Products"
+msgstr "منتجات الدواجن"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_product_template_search_poultry
+msgid "Poultry Consumption"
+msgstr "استهلاك الدواجن"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_product_template_search_poultry
+msgid "Poultry Sale"
+msgstr "بيع الدواجن"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_settings_form
+msgid "Save"
+msgstr "حفظ"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_showroom_transfer.py:0
+msgid "Enter the number of birds and the weight."
+msgstr "أدخل عدد الدجاج والوزن."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_showroom_transfer.py:0
+msgid "You cannot transfer %s birds: only %s birds remain in the flock."
+msgstr "لا يمكنك نقل %s دجاجة: بقي %s دجاجة فقط في الدفعة."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_showroom_transfer.py:0
+msgid "The flock has no warehouse. Set the warehouse on the flock or on its house first."
+msgstr "الدفعة بلا مستودع. حدد المستودع في الدفعة أو في العنبر أولاً."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_showroom_transfer.py:0
+msgid "Set the showroom location in the poultry settings first."
+msgstr "حدد موقع المعرض في إعدادات الدواجن أولاً."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_showroom_transfer.py:0
+msgid "Showroom: %s"
+msgstr "المعرض: %s"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__is_poultry_distributor
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_partner_form_poultry_distributor
+msgid "Poultry Distributor"
+msgstr "موزع دواجن"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_res_partner__is_poultry_distributor
+msgid "Mark this partner as a poultry distributor managed by the farm (sales, balances and statements are tracked)."
+msgstr "علّم هذا الشريك كموزع دواجن تديره المزرعة (تُتابع مبيعاته وأرصدته وكشوفاته)."
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_distributor.py:0
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__poultry_sale_ids
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_partner_form_poultry_distributor
+msgid "Poultry Sales"
+msgstr "مبيعات الدواجن"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__poultry_distributor_birds
+msgid "Birds Sold (Poultry)"
+msgstr "الطيور المباعة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__poultry_distributor_amount
+msgid "Sales Amount (Poultry)"
+msgstr "قيمة المبيعات"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__poultry_distributor_sales_count
+msgid "Poultry Sales Count"
+msgstr "عدد عمليات البيع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__poultry_distributor_last_sale_date
+msgid "Last Poultry Sale"
+msgstr "آخر عملية بيع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__poultry_distributor_invoiced
+msgid "Invoiced (Poultry)"
+msgstr "إجمالي الفواتير"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__poultry_distributor_balance
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_distributor_list
+msgid "Outstanding Balance"
+msgstr "الرصيد المستحق"
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_res_partner__poultry_distributor_paid
+msgid "Paid (Poultry)"
+msgstr "المسدد"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_partner_form_poultry_distributor
+msgid "Poultry Sales Totals"
+msgstr "إجماليات مبيعات الدواجن"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_partner_form_poultry_distributor
+msgid "Distributor Account"
+msgstr "حساب الموزع"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_partner_form_poultry_distributor
+msgid "Distributor Statement"
+msgstr "كشف حساب الموزع"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_partner_form_poultry_distributor
+msgid "Totals come from the farm's flock sales to this distributor; the account figures come from their posted customer invoices."
+msgstr "الإجماليات من مبيعات قطعان المزرعة لهذا الموزع؛ وأرقام الحساب من فواتير عملائه المرحّلة."
+
+#. module: poultry_farm
+#: model:ir.actions.act_window,name:poultry_farm.action_poultry_distributors
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_partner_search_poultry_distributor
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_distributor_list
+msgid "Poultry Distributors"
+msgstr "الموزعون"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_distributor_list
+msgid "Sales Amount"
+msgstr "قيمة المبيعات"
+
+#. module: poultry_farm
+#: model_terms:ir.ui.view,arch_db:poultry_farm.view_poultry_distributor_list
+msgid "Last Sale"
+msgstr "آخر عملية بيع"
+
+#. module: poultry_farm
+#: model:ir.ui.menu,name:poultry_farm.menu_poultry_distributors
+msgid "Distributors"
+msgstr "الموزعون"
+
+#. module: poultry_farm
+#. odoo-python
+#: code:addons/poultry_farm/models/poultry_distributor.py:0
+msgid "Distributor Invoices"
+msgstr "فواتير الموزع"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_daily_log_feed__unit_price
+msgid "Feed price per kilogram. Defaults to the product cost (or its last purchase price) and can be edited. Cost = quantity (kg) x this price."
+msgstr "سعر العلف لكل كيلوغرام. يُؤخذ افتراضياً من تكلفة المنتج (أو آخر سعر شراء له) ويمكن تعديله. التكلفة = الكمية (كجم) × هذا السعر."
+
+#. module: poultry_farm
+#: model:ir.model.fields,field_description:poultry_farm.field_poultry_daily_log_treatment__unit_price
+msgid "Unit Price"
+msgstr "سعر الوحدة"
+
+#. module: poultry_farm
+#: model:ir.model.fields,help:poultry_farm.field_poultry_daily_log_treatment__unit_price
+msgid "Price per product unit. Defaults to the product cost (or its last purchase price) and can be edited. Cost = quantity x this price."
+msgstr "السعر لكل وحدة من المنتج. يُؤخذ افتراضياً من تكلفة المنتج (أو آخر سعر شراء له) ويمكن تعديله. التكلفة = الكمية × هذا السعر."
+
+
+#. module: poultry_farm
+msgid "Poultry Sector Installed"
+msgstr "قطاع الدواجن مثبّت"

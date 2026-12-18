@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_pos_config_form_esy_receipt" model="ir.ui.view">
+        <field name="name">pos.config.form.view.esy.receipt</field>
+        <field name="model">pos.config</field>
+        <field name="inherit_id" ref="point_of_sale.pos_config_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='checklist']" position="after">
+                <page string="Receipts" name="esy_receipts">
+                    <group>
+                        <field name="esy_receipt_enabled"/>
+                    </group>
+                    <field name="esy_receipt_copy_ids">
+                        <list>
+                            <field name="sequence" widget="handle"/>
+                            <field name="active" widget="boolean_toggle"/>
+                            <field name="name"/>
+                            <field name="copy_type"/>
+                            <field name="section_id"/>
+                            <field name="design"/>
+                            <field name="template_style"/>
+                            <field name="paper_width"/>
+                            <field name="copies"/>
+                        </list>
+                    </field>
+                    <div class="oe_grey">
+                        <p>Each copy prints with its own design. Click a copy to edit its design — template, font, colors, paper width, header and footer — with a live preview. A section copy prints only the lines of that product category (and its sub-categories); it is skipped automatically when the order has no lines from that section. The customer copy always prints the full order.</p>
+                    </div>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

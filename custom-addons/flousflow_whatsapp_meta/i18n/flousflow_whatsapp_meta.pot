@@ -1,0 +1,570 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flousflow_whatsapp_meta
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 17:52+0000\n"
+"PO-Revision-Date: 2026-11-24 17:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Attachment exceeds the configured size limit."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.view_whatsapp_number_form_meta
+msgid "Clear Meta Credentials"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.view_whatsapp_number_form_meta
+msgid "Clear the Meta credentials for this number?"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model,name:flousflow_whatsapp_meta.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/number.py:0
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.xml:0
+msgid "Connect WhatsApp via Meta"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.view_whatsapp_number_form_meta
+msgid "Connect via Meta Embedded Signup"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields.selection,name:flousflow_whatsapp_meta.selection__flousflow_whatsapp_number__meta_connection_state__connected
+msgid "Connected"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.view_whatsapp_number_form_meta
+msgid "Connection"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid "Could not reach Meta: %s"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid ""
+"Create the WhatsApp number in Odoo first (Configuration > Numbers) and enter"
+" its Meta Phone Number ID, then complete the signup again."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid ""
+"Create your own random string and enter the same value in Meta Webhooks "
+"configuration."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Customer phone number is invalid."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_message__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_meta_api__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_meta_embedded_signup__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__display_name
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_res_config_settings__whatsapp_meta_configuration_id
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid "Embedded Signup Configuration ID"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/number.py:0
+msgid "Enter the Meta Phone Number ID and Access Token first."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields.selection,name:flousflow_whatsapp_meta.selection__flousflow_whatsapp_number__meta_connection_state__error
+msgid "Error"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model,name:flousflow_whatsapp_meta.model_flousflow_whatsapp_message
+msgid "Flous Flow WhatsApp Message"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model,name:flousflow_whatsapp_meta.model_flousflow_whatsapp_number
+msgid "Flous Flow WhatsApp Number"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model,name:flousflow_whatsapp_meta.model_flousflow_whatsapp_meta_api
+msgid "FlousFlow WhatsApp Meta Cloud API service"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_res_config_settings__whatsapp_meta_graph_version
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid "Graph API Version"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_message__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_meta_api__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_meta_embedded_signup__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__id
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Invalid Meta Graph API version. Example: v26.0"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid ""
+"Keep this secret private. It is used to verify Meta webhook signatures."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__meta_last_error
+msgid "Last Meta Error"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.xml:0
+msgid "Loading Meta settings…"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__meta_access_token
+msgid "Meta Access Token"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Meta Access Token is not configured."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_res_config_settings__whatsapp_meta_app_id
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid "Meta App ID"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_res_config_settings__whatsapp_meta_app_secret
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid "Meta App Secret"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__meta_business_id
+msgid "Meta Business Portfolio ID"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.view_whatsapp_number_form_meta
+msgid "Meta Cloud API"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Meta Cloud API does not accept this WebM audio format."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__meta_connection_state
+msgid "Meta Connection"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__meta_display_phone_number
+msgid "Meta Display Phone Number"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model,name:flousflow_whatsapp_meta.model_flousflow_whatsapp_meta_embedded_signup
+msgid "Meta Embedded Signup helper for FlousFlow WhatsApp"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__meta_phone_number_id
+msgid "Meta Phone Number ID"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/number.py:0
+msgid "Meta Phone Number ID must contain digits only."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_message__meta_template_values
+msgid "Meta Template Values (JSON)"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__meta_verified_name
+msgid "Meta Verified Name"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid "Meta WhatsApp Cloud API"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/number.py:0
+msgid "Meta connection test failed: %s"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid "Meta could not exchange the signup code for an access token."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Meta did not confirm the message ID."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+msgid ""
+"Meta did not report the WhatsApp Business Account and Phone Number. Close "
+"the dialog and try again, or enter the Meta Phone Number ID manually on the "
+"number form."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Meta did not return a media ID."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid ""
+"Meta did not return the authorization code, WhatsApp Business Account ID, "
+"and Phone Number ID."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid "Meta request failed: %s"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.xml:0
+msgid ""
+"Meta requires a public HTTPS address for this server\n"
+"                    before webhooks can be connected. A purely local\n"
+"                    address cannot complete the signup."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Meta returned an invalid JSON response."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields.selection,name:flousflow_whatsapp_meta.selection__flousflow_whatsapp_number__meta_connection_state__not_configured
+msgid "Not Configured"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid ""
+"Odoo must have a public HTTPS address before WhatsApp webhooks can be "
+"connected."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid "Only an Odoo administrator can complete WhatsApp account setup."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+#: code:addons/flousflow_whatsapp_meta/models/number.py:0
+msgid "Only an Odoo administrator can connect a WhatsApp account."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Only an approved WhatsApp template can be sent."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid ""
+"Only text messages can be sent without an attachment in this connector "
+"version."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.xml:0
+msgid "Open the WhatsApp number"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid "Pinned Meta Graph API version. Current configured default is v26.0."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid ""
+"Required for customer self-onboarding after Meta approves the app as a Tech "
+"Provider."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,help:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__meta_access_token
+msgid ""
+"Sensitive credential. Visible only to WhatsApp administrators. Do not share "
+"it."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "Template components must be a list."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.view_whatsapp_number_form_meta
+msgid "Test Meta Connection"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid ""
+"The 24-hour customer-service window is closed. Send an approved Meta "
+"template instead of a free-form message."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid ""
+"The Meta App ID and App Secret have not been configured by the product "
+"provider."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid "The Meta Developer App ID used by the WhatsApp integration."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+msgid "The Meta Embedded Signup settings could not be loaded."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+msgid ""
+"The Meta SDK could not be loaded. Check your internet connection and try "
+"again."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+msgid "The Meta signup could not be started."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+msgid "The Meta signup was cancelled or did not return an authorization code."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+msgid "The WhatsApp account could not be connected."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "The attachment is empty."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid ""
+"The product owner must configure Meta App ID and Embedded Signup "
+"Configuration ID first."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "The stored template values for this message are not valid JSON."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid ""
+"The stored template values for this message must be a list of text values."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "This WhatsApp number has no Meta Cloud API credentials."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "This attachment type is not supported by the Meta connector."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "This message has no WhatsApp template."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.xml:0
+msgid ""
+"This opens Meta's Embedded Signup dialog. Sign in with the\n"
+"                Meta account that owns the WhatsApp Business Account, pick\n"
+"                the business and phone number, and Odoo links the Meta\n"
+"                credentials to the WhatsApp number automatically."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid ""
+"This template message has no stored template values, and its values could "
+"not be recovered from the message text. Re-send it as a template so the "
+"values are stored."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/meta_api.py:0
+msgid "This template needs %s value(s), got %s."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+msgid "Waiting for Meta…"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid "Webhook URL: /flousflow/whatsapp/meta/webhook"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_res_config_settings__whatsapp_meta_verify_token
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.res_config_settings_view_form_flousflow_meta
+msgid "Webhook Verify Token"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model_terms:ir.ui.view,arch_db:flousflow_whatsapp_meta.view_whatsapp_number_form_meta
+msgid "WhatsApp Business Account"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.model.fields,field_description:flousflow_whatsapp_meta.field_flousflow_whatsapp_number__meta_waba_id
+msgid "WhatsApp Business Account ID"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#: model:ir.actions.server,name:flousflow_whatsapp_meta.cron_flousflow_whatsapp_meta_outbox_ir_actions_server
+msgid "WhatsApp Meta: Process Outbox"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+msgid "WhatsApp Numbers"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.xml:0
+msgid "WhatsApp account"
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.js:0
+msgid "WhatsApp account connected successfully."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-python
+#: code:addons/flousflow_whatsapp_meta/models/embedded_signup.py:0
+msgid "WhatsApp account was found but webhook subscription failed."
+msgstr ""
+
+#. module: flousflow_whatsapp_meta
+#. odoo-javascript
+#: code:addons/flousflow_whatsapp_meta/static/src/js/embedded_signup.xml:0
+msgid "connected successfully."
+msgstr ""

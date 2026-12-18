@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_payroll_payslip_list" model="ir.ui.view">
+        <field name="name">esy.payroll.payslip.list</field>
+        <field name="model">esy.payroll.payslip</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="employee_id"/>
+                <field name="run_id"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="gross_amount" sum="Total"/>
+                <field name="deduction_amount" sum="Total"/>
+                <field name="net_amount" sum="Total"/>
+                <field name="state"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_payroll_payslip_form" model="ir.ui.view">
+        <field name="name">esy.payroll.payslip.form</field>
+        <field name="model">esy.payroll.payslip</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_print_payslip" type="object"
+                            string="Print Payslip" class="btn-primary"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,confirmed,paid"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="employee_id"/>
+                            <field name="run_id"/>
+                            <field name="contract_id"/>
+                        </group>
+                        <group>
+                            <field name="gross_amount"/>
+                            <field name="deduction_amount"/>
+                            <field name="net_amount"/>
+                        </group>
+                    </group>
+                    <field name="line_ids" readonly="state != 'draft'">
+                        <list editable="bottom">
+                            <field name="name"/>
+                            <field name="kind"/>
+                            <field name="origin"/>
+                            <field name="amount"/>
+                            <field name="sequence" widget="handle"/>
+                        </list>
+                    </field>
+                    <group>
+                        <field name="note"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_payroll_payslips" model="ir.actions.act_window">
+        <field name="name">Payslips</field>
+        <field name="res_model">esy.payroll.payslip</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

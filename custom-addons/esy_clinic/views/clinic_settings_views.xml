@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_clinic_config_settings" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.esy.clinic</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="العيادة" string="العيادة" name="esy_clinic">
+                    <block title="فوترة العيادة" name="esy_clinic_billing_block">
+                        <setting string="وضع الفوترة"
+                                 help="«بخطوة واحدة»: الاستقبال ينشئ الفاتورة ويرحّلها ويقبض كامل مبلغها نقدًا في إجراء واحد. «مسودة»: تبقى الفاتورة مسودة لمراجعة المحاسب قبل أي قبض.">
+                            <div class="content-group">
+                                <div>
+                                    <label for="esy_clinic_invoice_mode"
+                                           string="وضع الفوترة"
+                                           class="col-3 o_light_label"/>
+                                    <field name="esy_clinic_invoice_mode"/>
+                                </div>
+                            </div>
+                        </setting>
+                        <setting string="تحصيل رسم الكشف عند تسجيل الحضور"
+                                 help="للعيادات التي تقبض الكشف مقدمًا: يظهر زر «حضور + تحصيل» على الموعد يجمع الحضور وفتح الزيارة والتحصيل في خطوة واحدة.">
+                            <field name="esy_clinic_collect_at_arrival"/>
+                        </setting>
+                    </block>
+                    <block title="واتساب والتذكيرات" name="esy_clinic_whatsapp_block">
+                        <setting string="تفعيل تأكيدات وتذكيرات واتساب"
+                                 help="عند التفعيل وتوفر رقم واتساب متصل: يُرسل تأكيد فور الحجز، وتذكير قبل الموعد بـ ٢٤ ساعة، وتذكير ثانٍ حسب الإعداد التالي. بلا رقم متصل لا يُرسل شيء ولا يتعطل الحجز.">
+                            <field name="esy_clinic_whatsapp_reminders"/>
+                        </setting>
+                        <setting string="التذكير الثاني"
+                                 help="موعد التذكير الثاني إضافة إلى تذكير الـ ٢٤ ساعة الأساسي.">
+                            <div class="content-group">
+                                <div>
+                                    <label for="esy_clinic_reminder_second"
+                                           string="التذكير الثاني"
+                                           class="col-3 o_light_label"/>
+                                    <field name="esy_clinic_reminder_second"/>
+                                </div>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_settings" model="ir.actions.act_window">
+        <field name="name">إعدادات الفوترة</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="context">{'module': 'esy_clinic'}</field>
+    </record>
+</odoo>

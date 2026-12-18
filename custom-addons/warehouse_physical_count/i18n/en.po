@@ -1,0 +1,319 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#   * warehouse_physical_count
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: warehouse_physical_count 19.0.1.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: warehouse_physical_count
+msgid "Warehouse Physical Count"
+msgstr "Warehouse Physical Count"
+
+#. module: warehouse_physical_count
+msgid "Warehouse Physical Count Line"
+msgstr "Warehouse Physical Count Line"
+
+#. module: warehouse_physical_count
+msgid "Warehouse Physical Count Team"
+msgstr "Warehouse Physical Count Team"
+
+#. module: warehouse_physical_count
+msgid "أضف المنتجات قبل إنهاء الجرد."
+msgstr "Add products before finishing the count."
+
+#. module: warehouse_physical_count
+msgid "أعضاء الفريق"
+msgstr "Team Members"
+
+#. module: warehouse_physical_count
+msgid "أعضاء فريق الجرد"
+msgstr "Count Team Members"
+
+#. module: warehouse_physical_count
+msgid "إعادة إلى مسودة"
+msgstr "Reset to Draft"
+
+#. module: warehouse_physical_count
+msgid "إلغاء"
+msgstr "Cancel"
+
+#. module: warehouse_physical_count
+msgid "إنهاء إدخال الكميات"
+msgstr "Finish Quantity Entry"
+
+#. module: warehouse_physical_count
+msgid ""
+"اختر الوضع التلقائي لتحميل الأصناف، أو أضف الأصناف يدوياً من جدول البنود."
+msgstr ""
+"Choose the automatic mode to load items, or add items manually from the "
+"lines table."
+
+#. module: warehouse_physical_count
+msgid "اسم الفريق"
+msgstr "Team Name"
+
+#. module: warehouse_physical_count
+msgid "اسم المنتج"
+msgstr "Product Name"
+
+#. module: warehouse_physical_count
+msgid "اعتماد الجرد متاح لمدير المخزون فقط."
+msgstr "Count validation is available to the inventory manager only."
+
+#. module: warehouse_physical_count
+msgid "اعتماد وتحديث المخزون"
+msgstr "Validate and Update Stock"
+
+#. module: warehouse_physical_count
+msgid "اعتمد بواسطة"
+msgstr "Validated By"
+
+#. module: warehouse_physical_count
+msgid "البيان"
+msgstr "Statement"
+
+#. module: warehouse_physical_count
+msgid "البيانات الأساسية"
+msgstr "Basic Data"
+
+#. module: warehouse_physical_count
+msgid "التاريخ"
+msgstr "Date"
+
+#. module: warehouse_physical_count
+msgid "Physical Count"
+msgstr "Physical Count"
+
+#. module: warehouse_physical_count
+msgid "الحالة"
+msgstr "Status"
+
+#. module: warehouse_physical_count
+msgid "الشركة"
+msgstr "Company"
+
+#. module: warehouse_physical_count
+msgid "الفرق"
+msgstr "Difference"
+
+#. module: warehouse_physical_count
+msgid "الكمية الدفترية"
+msgstr "Book Quantity"
+
+#. module: warehouse_physical_count
+msgid "الكمية الفعلية"
+msgstr "Actual Quantity"
+
+#. module: warehouse_physical_count
+msgid "الكمية المعتمدة"
+msgstr "Validated Quantity"
+
+#. module: warehouse_physical_count
+msgid "الكمية في النظام"
+msgstr "System Quantity"
+
+#. module: warehouse_physical_count
+msgid "المستودع"
+msgstr "Warehouse"
+
+#. module: warehouse_physical_count
+msgid "المنتج"
+msgstr "Product"
+
+#. module: warehouse_physical_count
+msgid "الوحدة"
+msgstr "Unit"
+
+#. module: warehouse_physical_count
+msgid "بنود الجرد"
+msgstr "Count Lines"
+
+#. module: warehouse_physical_count
+msgid "بيانات الاعتماد"
+msgstr "Validation Data"
+
+#. module: warehouse_physical_count
+msgid "تاريخ الاعتماد"
+msgstr "Validation Date"
+
+#. module: warehouse_physical_count
+msgid "تاريخ الجرد"
+msgstr "Count Date"
+
+#. module: warehouse_physical_count
+msgid "تحميل المنتجات"
+msgstr "Load Products"
+
+#. module: warehouse_physical_count
+msgid "تعذر معالجة العجز للصنف %s بسبب عدم كفاية أرصدة المواقع الداخلية."
+msgstr ""
+"Could not process the shortage for item %s due to insufficient stock in "
+"the internal locations."
+
+#. module: warehouse_physical_count
+msgid "تقرير جرد المخزون"
+msgstr "Inventory Count Report"
+
+#. module: warehouse_physical_count
+msgid "تم إنشاء التقرير من شاشة الجرد المخزني."
+msgstr "The report was created from the physical count screen."
+
+#. module: warehouse_physical_count
+msgid "تم اعتماد الجرد"
+msgstr "The count has been validated"
+
+#. module: warehouse_physical_count
+msgid ""
+"تم تطبيق الكميات الفعلية على مخزون المستودع من خلال تسوية المخزون في "
+"Odoo."
+msgstr ""
+"The actual quantities were applied to the warehouse stock through an "
+"inventory adjustment in Odoo."
+
+#. module: warehouse_physical_count
+msgid "توجد منتجات مضافة بالفعل. احذف البنود الحالية قبل إعادة التحميل."
+msgstr ""
+"Products have already been added. Delete the current lines before "
+"reloading."
+
+#. module: warehouse_physical_count
+msgid "رئيس الفريق"
+msgstr "Team Leader"
+
+#. module: warehouse_physical_count
+msgid "رقم الجرد"
+msgstr "Count Number"
+
+#. module: warehouse_physical_count
+msgid "طباعة تقرير الجرد"
+msgstr "Print Count Report"
+
+#. module: warehouse_physical_count
+msgid "طريقة إضافة المنتجات"
+msgstr "Product Adding Method"
+
+#. module: warehouse_physical_count
+msgid "طريقة الإضافة"
+msgstr "Adding Method"
+
+#. module: warehouse_physical_count
+msgid "عدد المنتجات"
+msgstr "Number of Products"
+
+#. module: warehouse_physical_count
+msgid "Count Teams"
+msgstr "Count Teams"
+
+#. module: warehouse_physical_count
+msgid "فريق الجرد"
+msgstr "Count Team"
+
+#. module: warehouse_physical_count
+msgid ""
+"في الوضع التلقائي، يتم تحميل الأصناف التي لها رصيد غير صفري داخل المواقع "
+"الداخلية للمستودع، وتُعبَّأ الكمية الفعلية مبدئياً بالكمية الدفترية "
+"فيصحَّح الفرق فقط. عند الاعتماد، تُطبّق الكميات الفعلية كتسوية مخزنية في "
+"Odoo. الأصناف ذات العجز تُسوّى من مواقعها الحالية، والزيادة تُضاف إلى "
+"الموقع الرئيسي للمستودع."
+msgstr ""
+"In automatic mode, items with a non-zero balance in the warehouse "
+"internal locations are loaded, and the actual quantity is initially "
+"filled with the book quantity so that only the difference is corrected. "
+"On validation, the actual quantities are applied as a stock adjustment in "
+"Odoo. Items with a shortage are settled from their current locations, and "
+"the surplus is added to the warehouse main location."
+
+#. module: warehouse_physical_count
+msgid "لا توجد أصناف لها رصيد في المواقع الداخلية لهذا المستودع."
+msgstr ""
+"There are no items with stock in the internal locations of this "
+"warehouse."
+
+#. module: warehouse_physical_count
+msgid "لا توجد بنود لاعتمادها."
+msgstr "There are no lines to validate."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن أن تكون الكمية الفعلية سالبة."
+msgstr "The actual quantity cannot be negative."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن إدخال كمية فعلية سالبة."
+msgstr "A negative actual quantity cannot be entered."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن إضافة منتجات بعد إنهاء إدخال الكميات."
+msgstr "Products cannot be added after quantity entry is finished."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن إعادة كشف معتمد إلى المسودة. أنشئ كشف جرد جديداً عند الحاجة."
+msgstr ""
+"A validated count cannot be reset to draft. Create a new count when "
+"needed."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن إلغاء كشف جرد معتمد."
+msgstr "A validated count cannot be cancelled."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن تعديل بنود الجرد بعد إنهاء إدخال الكميات."
+msgstr "Count lines cannot be modified after quantity entry is finished."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن تعديل كشف جرد معتمد أو ملغي."
+msgstr "A validated or cancelled count cannot be modified."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن تكرار المنتج في كشف الجرد نفسه."
+msgstr "The same product cannot be repeated in the same count."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن حذف بنود الجرد بعد إنهاء إدخال الكميات."
+msgstr "Count lines cannot be deleted after quantity entry is finished."
+
+#. module: warehouse_physical_count
+msgid "لا يمكن حذف كشف جرد معتمد."
+msgstr "A validated count cannot be deleted."
+
+#. module: warehouse_physical_count
+msgid "لم يتم إعداد موقع المخزون الرئيسي لهذا المستودع."
+msgstr "The main stock location for this warehouse has not been set up."
+
+#. module: warehouse_physical_count
+msgid "ملاحظة"
+msgstr "Note"
+
+#. module: warehouse_physical_count
+msgid "هذا الكشف ليس في حالة المسودة."
+msgstr "This count is not in draft state."
+
+#. module: warehouse_physical_count
+msgid "وحدة القياس"
+msgstr "Unit of Measure"
+
+#. module: warehouse_physical_count
+msgid "يجب إنهاء إدخال الكميات أولاً."
+msgstr "Quantity entry must be finished first."
+
+#. module: warehouse_physical_count
+msgid "يرجى اختيار المستودع أولاً."
+msgstr "Please select the warehouse first."
+
+#. module: warehouse_physical_count
+msgid "يرجى اختيار المستودع."
+msgstr "Please select the warehouse."
+
+#. module: warehouse_physical_count
+msgid "يمكن تحميل المنتجات في حالة المسودة فقط."
+msgstr "Products can only be loaded in draft state."
+
+#. module: warehouse_physical_count
+msgid "يوجد صنف مكرر في كشف الجرد."
+msgstr "There is a duplicate item in the count."

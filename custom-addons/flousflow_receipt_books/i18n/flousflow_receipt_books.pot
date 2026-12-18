@@ -1,0 +1,203 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* flousflow_receipt_books
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 17:52+0000\n"
+"PO-Revision-Date: 2026-11-24 17:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_account_payment__display_name
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_account_payment__id
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__id
+msgid "ID"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model,name:flousflow_receipt_books.model_account_payment
+msgid "Payments"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,help:flousflow_receipt_books.field_account_payment__receipt_number
+msgid "أدخل رقم السند يدوياً. يصبح إلزامياً عند اختيار مندوب تحصيل."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__name
+msgid "اسم المندوب"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__remaining_count
+msgid "الأرقام المتبقية"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__next_number
+msgid "الرقم التالي"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__code
+msgid "الرمز"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__company_id
+msgid "الشركة"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__start_number
+msgid "رقم البداية"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#. odoo-python
+#: code:addons/flousflow_receipt_books/models/account_payment.py:0
+msgid ""
+"رقم السند خارج نطاق دفتر المندوب. النطاق المسموح: من %(start)s إلى %(end)s."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#. odoo-python
+#: code:addons/flousflow_receipt_books/models/account_payment.py:0
+msgid "رقم السند مستخدم مسبقاً لهذا المندوب. أدخل رقماً آخر."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__end_number
+msgid "رقم النهاية"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_account_payment__receipt_number
+msgid "رقم سند القبض"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#. odoo-python
+#: code:addons/flousflow_receipt_books/models/account_payment.py:0
+msgid "رقم سند القبض إلزامي عند اختيار مندوب التحصيل. أدخل الرقم يدوياً."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.constraint,message:flousflow_receipt_books.constraint_flousflow_receipt_representative_receipt_rep_code_company_uniq
+msgid "رمز المندوب مستخدم مسبقاً في هذه الشركة."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#. odoo-python
+#: code:addons/flousflow_receipt_books/models/account_payment.py:0
+msgid "شركة المندوب لا تطابق شركة سند القبض."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#. odoo-python
+#: code:addons/flousflow_receipt_books/models/receipt_representative.py:0
+msgid "لا يمكن تعديل الرقم التالي يدوياً."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#. odoo-python
+#: code:addons/flousflow_receipt_books/models/account_payment.py:0
+msgid "لا يمكن تعديل المندوب أو رقم السند بعد ترحيل سند القبض."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model_terms:ir.ui.view,arch_db:flousflow_receipt_books.view_flousflow_receipt_representative_form
+msgid ""
+"لا يمكن تغيير نطاق الدفتر إلا بعد استهلاك جميع أرقامه. الأرقام الملغاة لا "
+"يعاد استخدامها."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#. odoo-python
+#: code:addons/flousflow_receipt_books/models/receipt_representative.py:0
+msgid "لا يمكن تغيير نطاق الدفتر قبل استهلاك أرقامه بالكامل."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_account_payment__representative_id
+msgid "مندوب التحصيل"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#. odoo-python
+#: code:addons/flousflow_receipt_books/models/account_payment.py:0
+msgid "مندوب التحصيل غير نشط."
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model_terms:ir.ui.view,arch_db:flousflow_receipt_books.view_flousflow_receipt_representative_form
+msgid "مندوب التحصيل ودفتر السندات"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model_terms:ir.ui.view,arch_db:flousflow_receipt_books.view_flousflow_receipt_representative_list
+msgid "مندوبو التحصيل ودفاتر السندات"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model,name:flousflow_receipt_books.model_flousflow_receipt_representative
+msgid "مندوبو التحصيل ودفاتر سندات القبض"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.actions.act_window,name:flousflow_receipt_books.action_flousflow_receipt_representatives
+#: model:ir.ui.menu,name:flousflow_receipt_books.menu_flousflow_receipt_representatives
+msgid "مندوبو سندات القبض"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model:ir.model.fields,field_description:flousflow_receipt_books.field_flousflow_receipt_representative__active
+msgid "نشط"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#: model_terms:ir.ui.view,arch_db:flousflow_receipt_books.view_flousflow_receipt_representative_form
+msgid "نطاق دفتر السندات"
+msgstr ""
+
+#. module: flousflow_receipt_books
+#. odoo-python
+#: code:addons/flousflow_receipt_books/models/receipt_representative.py:0
+msgid ""
+"يجب أن يكون رقم النهاية أكبر من أو يساوي رقم البداية، وأن يكون الرقمان "
+"موجبين."
+msgstr ""

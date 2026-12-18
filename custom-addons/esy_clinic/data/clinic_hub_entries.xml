@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Clinic cards in the reports hub (stage 4). Each entry only
+         POINTS at the clinic's original action by XML ID; the hub
+         itself checks the action's groups + model access per user,
+         so these cards grant nothing. -->
+    <record id="hub_sector_clinic" model="esy.report.sector">
+        <field name="name">العيادات</field>
+        <field name="sequence">65</field>
+        <field name="icon">fa fa-stethoscope</field>
+    </record>
+
+    <record id="hub_entry_clinic_today" model="esy.report.entry">
+        <field name="name">مواعيد اليوم</field>
+        <field name="description">مواعيد اليوم وطابور الحضور لكل طبيب</field>
+        <field name="sector_id" ref="hub_sector_clinic"/>
+        <field name="sequence">10</field>
+        <field name="action_xmlid">esy_clinic.action_esy_clinic_appointment_today</field>
+    </record>
+    <record id="hub_entry_clinic_followups" model="esy.report.entry">
+        <field name="name">عودات مستحقة</field>
+        <field name="description">مرضى حان موعد عودتهم ولم يراجعوا بعد</field>
+        <field name="sector_id" ref="hub_sector_clinic"/>
+        <field name="sequence">20</field>
+        <field name="action_xmlid">esy_clinic.action_esy_clinic_followup_due</field>
+    </record>
+    <record id="hub_entry_clinic_revenue" model="esy.report.entry">
+        <field name="name">إيرادات العيادة</field>
+        <field name="description">إيرادات الخدمات لكل طبيب وخدمة وفترة</field>
+        <field name="sector_id" ref="hub_sector_clinic"/>
+        <field name="sequence">30</field>
+        <field name="action_xmlid">esy_clinic.action_esy_clinic_report_revenue</field>
+    </record>
+    <record id="hub_entry_clinic_collections" model="esy.report.entry">
+        <field name="name">تحصيل اليوم</field>
+        <field name="description">مقبوضات اليوم لكل مستخدم وطريقة دفع</field>
+        <field name="sector_id" ref="hub_sector_clinic"/>
+        <field name="sequence">40</field>
+        <field name="action_xmlid">esy_clinic.action_esy_clinic_report_collections</field>
+    </record>
+    <record id="hub_entry_clinic_balances" model="esy.report.entry">
+        <field name="name">أرصدة المرضى</field>
+        <field name="description">مرضى عليهم مبالغ متبقية غير مسددة</field>
+        <field name="sector_id" ref="hub_sector_clinic"/>
+        <field name="sequence">50</field>
+        <field name="action_xmlid">esy_clinic.action_esy_clinic_report_balances</field>
+    </record>
+</odoo>

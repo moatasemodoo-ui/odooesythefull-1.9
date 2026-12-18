@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Company manager: the client-side admin of ONE company.
+             Manages that company's users inside the purchased package
+             only. Deliberately WITHOUT base.group_system (system
+             owner) and without module-install rights; the server-side
+             package guard (models/package_guard.py) refuses module
+             installs and any group grant beyond the manager's own
+             groups, so the package cannot be escaped from inside. -->
+        <record id="module_category_company_admin" model="ir.module.category">
+            <field name="name">Company Administration</field>
+            <field name="sequence">95</field>
+        </record>
+        <record id="privilege_company_admin" model="res.groups.privilege">
+            <field name="name">Company Administration</field>
+            <field name="category_id" ref="module_category_company_admin"/>
+        </record>
+        <record id="group_company_manager" model="res.groups">
+            <field name="name">Company Manager</field>
+            <field name="privilege_id" ref="privilege_company_admin"/>
+            <field name="comment">Client company manager: manages the
+                company's users within the purchased package only.
+                Never implies system-owner (base.group_system) rights;
+                module installation and granting groups beyond the
+                package stay with the system owner.</field>
+        </record>
+
+        <!-- Company users management screen for the company manager
+             (Settings itself stays system-owner only). -->
+        <record id="action_company_users" model="ir.actions.act_window">
+            <field name="name">Company Users</field>
+            <field name="res_model">res.users</field>
+            <field name="view_mode">list,form</field>
+            <field name="domain">[('share', '=', False)]</field>
+            <field name="group_ids" eval="[(4, ref('group_company_manager'))]"/>
+        </record>
+        <menuitem id="menu_company_admin"
+                  name="Company Administration"
+                  groups="group_company_manager"
+                  sequence="90"/>
+        <menuitem id="menu_company_users"
+                  name="Company Users"
+                  parent="menu_company_admin"
+                  action="action_company_users"
+                  groups="group_company_manager"
+                  sequence="10"/>
+    </data>
+</odoo>

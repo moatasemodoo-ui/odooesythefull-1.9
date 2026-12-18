@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="carpentry_task_view_list" model="ir.ui.view">
+        <field name="name">carpentry.task.list</field>
+        <field name="model">carpentry.task</field>
+        <field name="arch" type="xml">
+            <list decoration-warning="conflict">
+                <field name="order_id"/>
+                <field name="stage_id"/>
+                <field name="worker_id"/>
+                <field name="date_start"/>
+                <field name="date_end"/>
+                <field name="days"/>
+                <field name="state"/>
+                <field name="conflict" column_invisible="1"/>
+                <button name="action_start" type="object" string="بدء" icon="fa-play"
+                        invisible="state != 'todo'"/>
+                <button name="action_done" type="object" string="إنهاء" icon="fa-check"
+                        invisible="state == 'done'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="carpentry_task_view_form" model="ir.ui.view">
+        <field name="name">carpentry.task.form</field>
+        <field name="model">carpentry.task</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_start" type="object" string="بدء" class="btn-primary"
+                            invisible="state != 'todo'"/>
+                    <button name="action_done" type="object" string="إنهاء" class="btn-primary"
+                            invisible="state == 'done'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-warning" role="alert" invisible="not conflict">
+                        العامل لديه مهمة أخرى في نفس الفترة.
+                    </div>
+                    <group>
+                        <group>
+                            <field name="order_id"/>
+                            <field name="stage_id"/>
+                            <field name="worker_id"/>
+                            <field name="conflict" invisible="1"/>
+                        </group>
+                        <group>
+                            <field name="date_start"/>
+                            <field name="date_end"/>
+                            <field name="days"/>
+                            <field name="wage"/>
+                            <field name="paid"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="carpentry_task_view_calendar" model="ir.ui.view">
+        <field name="name">carpentry.task.calendar</field>
+        <field name="model">carpentry.task</field>
+        <field name="arch" type="xml">
+            <calendar string="خطة الإنتاج" date_start="date_start" date_stop="date_end"
+                      color="worker_id" mode="month" quick_create="0">
+                <field name="order_id"/>
+                <field name="stage_id"/>
+                <field name="worker_id"/>
+            </calendar>
+        </field>
+    </record>
+
+    <record id="carpentry_task_view_search" model="ir.ui.view">
+        <field name="name">carpentry.task.search</field>
+        <field name="model">carpentry.task</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="order_id"/>
+                <field name="stage_id"/>
+                <field name="worker_id"/>
+                <filter name="todo" string="قيد الانتظار" domain="[('state', '=', 'todo')]"/>
+                <filter name="doing" string="جارية" domain="[('state', '=', 'doing')]"/>
+                <filter name="done" string="منتهية" domain="[('state', '=', 'done')]"/>
+                <filter name="unpaid" string="أجر غير مدفوع" domain="[('state', '=', 'done'), ('paid', '=', False)]"/>
+                <group>
+                    <filter name="group_stage" string="المرحلة" context="{'group_by': 'stage_id'}"/>
+                    <filter name="group_worker" string="العامل" context="{'group_by': 'worker_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="carpentry_task_action" model="ir.actions.act_window">
+        <field name="name">خطة الإنتاج</field>
+        <field name="res_model">carpentry.task</field>
+        <field name="view_mode">calendar,list,form</field>
+    </record>
+
+    <!-- الأجور -->
+    <record id="carpentry_wage_view_list" model="ir.ui.view">
+        <field name="name">carpentry.task.wage.list</field>
+        <field name="model">carpentry.task</field>
+        <field name="arch" type="xml">
+            <list>
+                <header>
+                    <button name="action_mark_paid" type="object" string="تسجيل كمدفوع"/>
+                </header>
+                <field name="worker_id"/>
+                <field name="order_id"/>
+                <field name="stage_id"/>
+                <field name="date_start"/>
+                <field name="date_end"/>
+                <field name="days" sum="الأيام"/>
+                <field name="wage" sum="الأجور"/>
+                <field name="paid"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="carpentry_wage_action" model="ir.actions.act_window">
+        <field name="name">أجور العمال</field>
+        <field name="res_model">carpentry.task</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('state', '=', 'done')]</field>
+        <field name="context">{'search_default_unpaid': 1, 'search_default_group_worker': 1}</field>
+        <field name="view_ids" eval="[(5, 0, 0), (0, 0, {'view_mode': 'list', 'view_id': ref('carpentry_wage_view_list')}), (0, 0, {'view_mode': 'form', 'view_id': ref('carpentry_task_view_form')})]"/>
+    </record>
+
+    <!-- Stages -->
+    <record id="carpentry_stage_view_list" model="ir.ui.view">
+        <field name="name">carpentry.stage.list</field>
+        <field name="model">carpentry.stage</field>
+        <field name="arch" type="xml">
+            <list editable="bottom" default_order="sequence">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="duration_days"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="carpentry_stage_action" model="ir.actions.act_window">
+        <field name="name">مراحل الإنتاج</field>
+        <field name="res_model">carpentry.stage</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

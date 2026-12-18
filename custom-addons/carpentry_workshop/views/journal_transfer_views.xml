@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="carpentry_journal_transfer_form" model="ir.ui.view">
+        <field name="name">carpentry.journal.transfer.form</field>
+        <field name="model">carpentry.journal.transfer</field>
+        <field name="arch" type="xml">
+            <form string="تحويل بين اليوميات">
+                <group>
+                    <field name="amount"/>
+                    <field name="date"/>
+                    <field name="journal_from_id"/>
+                    <field name="journal_to_id"/>
+                    <field name="note"/>
+                </group>
+                <footer>
+                    <button name="action_transfer" type="object"
+                            string="تنفيذ التحويل" class="btn-primary"/>
+                    <button special="cancel" string="إلغاء"
+                            class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="carpentry_journal_transfer_action"
+            model="ir.actions.act_window">
+        <field name="name">تحويل بين اليوميات</field>
+        <field name="res_model">carpentry.journal.transfer</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

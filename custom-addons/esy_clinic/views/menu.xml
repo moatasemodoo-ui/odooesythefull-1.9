@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_esy_clinic_root" name="إدارة العيادة"
+              action="action_esy_clinic_appointment" sequence="96"
+              web_icon="esy_clinic,static/description/icon.png"
+              groups="esy_clinic.group_esy_clinic_receptionist,esy_clinic.group_esy_clinic_manager"/>
+    <menuitem id="menu_esy_clinic_today_group" name="اليوم"
+              parent="menu_esy_clinic_root" sequence="10"/>
+    <menuitem id="menu_esy_clinic_ops_group" name="المواعيد والزيارات"
+              parent="menu_esy_clinic_root" sequence="20"/>
+    <menuitem id="menu_esy_clinic_records_group" name="السجلات"
+              parent="menu_esy_clinic_root" sequence="30"/>
+    <menuitem id="menu_esy_clinic_appointment" name="المواعيد"
+              parent="menu_esy_clinic_ops_group"
+              action="action_esy_clinic_appointment" sequence="10"/>
+    <menuitem id="menu_esy_clinic_today" name="مواعيد اليوم"
+              parent="menu_esy_clinic_today_group"
+              action="action_esy_clinic_appointment_today" sequence="20"/>
+    <menuitem id="menu_esy_clinic_my_queue" name="طابوري اليوم"
+              parent="menu_esy_clinic_today_group"
+              action="action_esy_clinic_my_queue" sequence="10"/>
+    <menuitem id="menu_esy_clinic_visit" name="الزيارات"
+              parent="menu_esy_clinic_ops_group"
+              action="action_esy_clinic_visit" sequence="20"/>
+    <menuitem id="menu_esy_clinic_followup_due" name="عودات مستحقة"
+              parent="menu_esy_clinic_ops_group"
+              action="action_esy_clinic_followup_due" sequence="30"/>
+    <menuitem id="menu_esy_clinic_prescription" name="الوصفات"
+              parent="menu_esy_clinic_records_group"
+              action="action_esy_clinic_prescription" sequence="30"
+              groups="esy_clinic.group_esy_clinic_doctor,esy_clinic.group_esy_clinic_manager"/>
+    <menuitem id="menu_esy_clinic_patient" name="المرضى"
+              parent="menu_esy_clinic_records_group"
+              action="action_esy_clinic_patient" sequence="10"/>
+    <menuitem id="menu_esy_clinic_doctor" name="الأطباء"
+              parent="menu_esy_clinic_records_group"
+              action="action_esy_clinic_doctor" sequence="20"/>
+    <menuitem id="menu_esy_clinic_config" name="إعدادات العيادة"
+              parent="menu_esy_clinic_root" sequence="50"/>
+    <menuitem id="menu_esy_clinic_schedule" name="دوام الأطباء"
+              parent="menu_esy_clinic_config"
+              action="action_esy_clinic_schedule" sequence="10"/>
+    <menuitem id="menu_esy_clinic_leave" name="إجازات الأطباء"
+              parent="menu_esy_clinic_config"
+              action="action_esy_clinic_leave" sequence="20"/>
+    <menuitem id="menu_esy_clinic_medicine" name="أدوية العيادة"
+              parent="menu_esy_clinic_config"
+              action="action_esy_clinic_medicine" sequence="30"/>
+    <menuitem id="menu_esy_clinic_service" name="الخدمات والأسعار"
+              parent="menu_esy_clinic_config"
+              action="action_esy_clinic_service" sequence="40"/>
+    <menuitem id="menu_esy_clinic_settings" name="إعدادات الفوترة"
+              parent="menu_esy_clinic_config"
+              action="action_esy_clinic_settings" sequence="50"/>
+    <menuitem id="menu_esy_clinic_reports" name="تقارير العيادة"
+              parent="menu_esy_clinic_root" sequence="40"/>
+    <menuitem id="menu_esy_clinic_report_revenue" name="إيرادات العيادة"
+              parent="menu_esy_clinic_reports"
+              action="action_esy_clinic_report_revenue" sequence="10"/>
+    <menuitem id="menu_esy_clinic_report_collections" name="تحصيل اليوم"
+              parent="menu_esy_clinic_reports"
+              action="action_esy_clinic_report_collections" sequence="20"/>
+    <menuitem id="menu_esy_clinic_report_balances" name="أرصدة المرضى"
+              parent="menu_esy_clinic_reports"
+              action="action_esy_clinic_report_balances" sequence="30"/>
+    <menuitem id="menu_esy_clinic_report_appointments" name="حركة المواعيد"
+              parent="menu_esy_clinic_reports"
+              action="action_esy_clinic_report_appointments" sequence="40"/>
+</odoo>

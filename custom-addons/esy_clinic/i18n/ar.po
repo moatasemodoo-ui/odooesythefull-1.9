@@ -1,0 +1,1955 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_clinic
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 21:58+0000\n"
+"PO-Revision-Date: 2026-12-08 21:58+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid ""
+".\n"
+"                                الطبيب:"
+msgstr ""
+".\n"
+"                                الطبيب:"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid ""
+".\n"
+"                                سنذكّرك قبل الموعد."
+msgstr ""
+".\n"
+"                                سنذكّرك قبل الموعد."
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_res_config_settings
+msgid "Config Settings"
+msgstr "Config Settings"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_medicine__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__create_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_medicine__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__create_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_account_move__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_account_payment__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_medicine__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__display_name
+#: model:ir.model.fields,field_description:esy_clinic.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_account_move__id
+#: model:ir.model.fields,field_description:esy_clinic.field_account_payment__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_medicine__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__id
+#: model:ir.model.fields,field_description:esy_clinic.field_res_config_settings__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_account_move
+msgid "Journal Entry"
+msgstr "Journal Entry"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_medicine__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__write_uid
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_medicine__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__write_date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_account_payment
+msgid "Payments"
+msgstr "Payments"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid ""
+"«بخطوة واحدة»: الاستقبال ينشئ الفاتورة ويرحّلها ويقبض كامل مبلغها نقدًا في "
+"إجراء واحد. «مسودة»: تبقى الفاتورة مسودة لمراجعة المحاسب قبل أي قبض."
+msgstr ""
+"«بخطوة واحدة»: الاستقبال ينشئ الفاتورة ويرحّلها ويقبض كامل مبلغها نقدًا في "
+"إجراء واحد. «مسودة»: تبقى الفاتورة مسودة لمراجعة المحاسب قبل أي قبض."
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_medicine
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_medicine
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_medicine_list
+msgid "أدوية العيادة"
+msgstr "أدوية العيادة"
+
+#. module: esy_clinic
+#: model:esy.report.entry,name:esy_clinic.hub_entry_clinic_balances
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_report_balances
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_report_balances
+msgid "أرصدة المرضى"
+msgstr "أرصدة المرضى"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_service
+msgid ""
+"أضف «كشف» و«مراجعة» وأي إجراءات بسعرها؛ تُزرع خدمة النوع تلقائيًا في الزيارة"
+" الجديدة."
+msgstr ""
+"أضف «كشف» و«مراجعة» وأي إجراءات بسعرها؛ تُزرع خدمة النوع تلقائيًا في الزيارة"
+" الجديدة."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_leave
+msgid "أضف أول إجازة"
+msgstr "أضف أول إجازة"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_schedule
+msgid "أضف أول فترة دوام"
+msgstr "أضف أول فترة دوام"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_report_appointments
+msgid ""
+"أعداد المواعيد وحالاتها (حضر/لم يحضر/ملغي) لكل طبيب — أساس نسب الإلغاء وعدم "
+"الحضور."
+msgstr ""
+"أعداد المواعيد وحالاتها (حضر/لم يحضر/ملغي) لكل طبيب — أساس نسب الإلغاء وعدم "
+"الحضور."
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_visit.py:0
+msgid "أكمل الزيارة أولًا ثم أنشئ الفاتورة — الفوترة عند إكمال الزيارة."
+msgstr "أكمل الزيارة أولًا ثم أنشئ الفاتورة — الفوترة عند إكمال الزيارة."
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__chronic_diseases
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__patient_chronic
+msgid "أمراض مزمنة"
+msgstr "أمراض مزمنة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+msgid "أمراض مزمنة…"
+msgstr "أمراض مزمنة…"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_patient__gender__female
+msgid "أنثى"
+msgstr "أنثى"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_appointment
+msgid "أنشئ أول موعد"
+msgstr "أنشئ أول موعد"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__wa_reminder_second_sent
+msgid "أُرسل التذكير الثاني"
+msgstr "أُرسل التذكير الثاني"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__wa_confirmation_sent
+msgid "أُرسل تأكيد واتساب"
+msgstr "أُرسل تأكيد واتساب"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__wa_reminder_24h_sent
+msgid "أُرسل تذكير ٢٤ ساعة"
+msgstr "أُرسل تذكير ٢٤ ساعة"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_leave
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_leave
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_leave_list
+msgid "إجازات الأطباء"
+msgstr "إجازات الأطباء"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_leave
+msgid "إجازة الطبيب"
+msgstr "إجازة الطبيب"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_leave_form
+msgid "إجازة طبيب"
+msgstr "إجازة طبيب"
+
+#. module: esy_clinic
+#: model:ir.module.category,name:esy_clinic.module_category_esy_clinic
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_root
+#: model:res.groups.privilege,name:esy_clinic.privilege_esy_clinic
+msgid "إدارة العيادة"
+msgstr "إدارة العيادة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+msgid "إعادة إلى محجوز"
+msgstr "إعادة إلى محجوز"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "إعادة فتح"
+msgstr "إعادة فتح"
+
+#. module: esy_clinic
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_config
+msgid "إعدادات العيادة"
+msgstr "إعدادات العيادة"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_settings
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_settings
+msgid "إعدادات الفوترة"
+msgstr "إعدادات الفوترة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+msgid "إكمال"
+msgstr "إكمال"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "إكمال الزيارة"
+msgstr "إكمال الزيارة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+msgid "إلغاء الموعد"
+msgstr "إلغاء الموعد"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_leave_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_schedule_list
+msgid "إلى"
+msgstr "إلى"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__hour_to
+msgid "إلى الساعة"
+msgstr "إلى الساعة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__date_to
+msgid "إلى تاريخ"
+msgstr "إلى تاريخ"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "إنشاء فاتورة وتحصيل"
+msgstr "إنشاء فاتورة وتحصيل"
+
+#. module: esy_clinic
+#: model:esy.report.entry,description:esy_clinic.hub_entry_clinic_revenue
+msgid "إيرادات الخدمات لكل طبيب وخدمة وفترة"
+msgstr "إيرادات الخدمات لكل طبيب وخدمة وفترة"
+
+#. module: esy_clinic
+#: model:esy.report.entry,name:esy_clinic.hub_entry_clinic_revenue
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_report_revenue
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_report_revenue
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_graph
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_pivot
+msgid "إيرادات العيادة"
+msgstr "إيرادات العيادة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "اترك هذا الحقل فارغًا"
+msgstr "اترك هذا الحقل فارغًا"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_service__doctor_id
+msgid "اتركه فارغًا لخدمة عامة لكل الأطباء."
+msgstr "اتركه فارغًا لخدمة عامة لكل الأطباء."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_appointment_today
+msgid ""
+"احجز موعدًا أو سجّل حضورًا مباشرًا؛ يظهر هنا طابور اليوم مرتبًا برقم الدور."
+msgstr ""
+"احجز موعدًا أو سجّل حضورًا مباشرًا؛ يظهر هنا طابور اليوم مرتبًا برقم الدور."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_appointment
+msgid "احجز موعدًا لمريض مع طبيب؛ يمنع النظام تداخل مواعيد الطبيب نفسه."
+msgstr "احجز موعدًا لمريض مع طبيب؛ يمنع النظام تداخل مواعيد الطبيب نفسه."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "اختر الطبيب واليوم والساعة — وسيصلك تأكيد على واتساب."
+msgstr "اختر الطبيب واليوم والساعة — وسيصلك تأكيد على واتساب."
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_prescription_line__medicine_id
+msgid ""
+"اختر من قائمة أدوية العيادة أو اكتب اسمًا جديدًا فيُحفظ في القائمة للمرات "
+"القادمة."
+msgstr ""
+"اختر من قائمة أدوية العيادة أو اكتب اسمًا جديدًا فيُحفظ في القائمة للمرات "
+"القادمة."
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__name
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_form
+msgid "اسم الخدمة"
+msgstr "اسم الخدمة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_medicine__name
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_medicine_form
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_medicine_list
+msgid "اسم الدواء"
+msgstr "اسم الدواء"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__name
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_doctor_form
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_doctor_list
+msgid "اسم الطبيب"
+msgstr "اسم الطبيب"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__name
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_list
+msgid "اسم المريض"
+msgstr "اسم المريض"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_schedule__weekday__6
+msgid "الأحد"
+msgstr "الأحد"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__line_ids
+msgid "الأدوية"
+msgstr "الأدوية"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_schedule__weekday__2
+msgid "الأربعاء"
+msgstr "الأربعاء"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_doctor
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_doctor
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_doctor_list
+msgid "الأطباء"
+msgstr "الأطباء"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__name
+msgid "الإجازة"
+msgstr "الإجازة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__amount_total
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_list
+msgid "الإجمالي"
+msgstr "الإجمالي"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_schedule__weekday__0
+msgid "الاثنين"
+msgstr "الاثنين"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "الاسم الكامل"
+msgstr "الاسم الكامل"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__date
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_prescription_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_list
+msgid "التاريخ"
+msgstr "التاريخ"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_list
+msgid "التاريخ والوقت"
+msgstr "التاريخ والوقت"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "التاريخ:"
+msgstr "التاريخ:"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__collect_at_arrival
+msgid "التحصيل عند الحضور مفعّل"
+msgstr "التحصيل عند الحضور مفعّل"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__specialty
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_doctor_list
+msgid "التخصص"
+msgstr "التخصص"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_res_config_settings__esy_clinic_reminder_second
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid "التذكير الثاني"
+msgstr "التذكير الثاني"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__diagnosis
+msgid "التشخيص"
+msgstr "التشخيص"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "التشخيص:"
+msgstr "التشخيص:"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "التشخيص…"
+msgstr "التشخيص…"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__frequency
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "التكرار"
+msgstr "التكرار"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_schedule__weekday__1
+msgid "الثلاثاء"
+msgstr "الثلاثاء"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__dose
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "الجرعة"
+msgstr "الجرعة"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_schedule__weekday__4
+msgid "الجمعة"
+msgstr "الجمعة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__gender
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_list
+msgid "الجنس"
+msgstr "الجنس"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__state
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__state
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "الحالة"
+msgstr "الحالة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__temperature
+msgid "الحرارة"
+msgstr "الحرارة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__allergies
+msgid "الحساسية"
+msgstr "الحساسية"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__line_ids
+msgid "الخدمات"
+msgstr "الخدمات"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_service
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_service
+msgid "الخدمات والأسعار"
+msgstr "الخدمات والأسعار"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "الخدمات والفوترة"
+msgstr "الخدمات والفوترة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__service_id
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_list
+msgid "الخدمة"
+msgstr "الخدمة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_visit__discount_percent
+msgid "الخصم صلاحية مدير العيادة فقط، ويظهر في التقارير."
+msgstr "الخصم صلاحية مدير العيادة فقط، ويظهر في التقارير."
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_schedule__weekday__3
+msgid "الخميس"
+msgstr "الخميس"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__medicine_id
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "الدواء"
+msgstr "الدواء"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_today_list
+msgid "الدور"
+msgstr "الدور"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_list
+msgid "الرقم"
+msgstr "الرقم"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_visit
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__visit_ids
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_visit
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_list
+msgid "الزيارات"
+msgstr "الزيارات"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+msgid "الزيارات السابقة"
+msgstr "الزيارات السابقة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__visit_id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__visit_id
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_prescription_list
+msgid "الزيارة"
+msgstr "الزيارة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__origin_visit_id
+msgid "الزيارة الأصلية"
+msgstr "الزيارة الأصلية"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "الساعة"
+msgstr "الساعة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__reason
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_leave_list
+msgid "السبب"
+msgstr "السبب"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_schedule__weekday__5
+msgid "السبت"
+msgstr "السبت"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+msgid "السجل الطبي"
+msgstr "السجل الطبي"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__price
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__price_unit
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_list
+msgid "السعر"
+msgstr "السعر"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__complaint
+msgid "الشكوى الرئيسية"
+msgstr "الشكوى الرئيسية"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "الشكوى الرئيسية…"
+msgstr "الشكوى الرئيسية…"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__doctor_id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__doctor_id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__doctor_id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__doctor_id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__doctor_id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__doctor_id
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_today_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_leave_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_prescription_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_schedule_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_search
+msgid "الطبيب"
+msgstr "الطبيب"
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_appointment.py:0
+msgid ""
+"الطبيب %(doctor)s في إجازة من %(frm)s إلى %(to)s — لا يمكن حجز موعد في هذه "
+"الفترة."
+msgstr ""
+"الطبيب %(doctor)s في إجازة من %(frm)s إلى %(to)s — لا يمكن حجز موعد في هذه "
+"الفترة."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_queue_ticket
+msgid "الطبيب:"
+msgstr "الطبيب:"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "العلامات الحيوية"
+msgstr "العلامات الحيوية"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__age
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_list
+msgid "العمر"
+msgstr "العمر"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "العمر:"
+msgstr "العمر:"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_list
+msgid "العودة المخططة"
+msgstr "العودة المخططة"
+
+#. module: esy_clinic
+#: model:esy.report.sector,name:esy_clinic.hub_sector_clinic
+msgid "العيادات"
+msgstr "العيادات"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid "العيادة"
+msgstr "العيادة"
+
+#. module: esy_clinic
+#: model:ir.actions.server,name:esy_clinic.cron_clinic_reminders_ir_actions_server
+msgid "العيادة: تذكيرات المواعيد (واتساب)"
+msgstr "العيادة: تذكيرات المواعيد (واتساب)"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__invoice_id
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "الفاتورة"
+msgstr "الفاتورة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__name
+msgid "الفترة"
+msgstr "الفترة"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_medicine
+msgid "القائمة فارغة"
+msgstr "القائمة فارغة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "القادمة"
+msgstr "القادمة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "الكشف"
+msgstr "الكشف"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__quantity
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_list
+msgid "الكمية"
+msgstr "الكمية"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__amount_residual
+msgid "المتبقي"
+msgstr "المتبقي"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__price_subtotal
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_list
+msgid "المجموع"
+msgstr "المجموع"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__amount_subtotal
+msgid "المجموع قبل الخصم"
+msgstr "المجموع قبل الخصم"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__duration
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_list
+msgid "المدة"
+msgstr "المدة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__duration
+msgid "المدة (ساعات)"
+msgstr "المدة (ساعات)"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__duration
+msgid "المدة الافتراضية (ساعات)"
+msgstr "المدة الافتراضية (ساعات)"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__amount_paid
+msgid "المدفوع"
+msgstr "المدفوع"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_patient
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_patient
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_list
+msgid "المرضى"
+msgstr "المرضى"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__attachment_ids
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+msgid "المرفقات"
+msgstr "المرفقات"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__patient_id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__patient_id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__patient_id
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__patient_id
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_queue_ticket
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_today_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_prescription_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_search
+msgid "المريض"
+msgstr "المريض"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_appointment__is_walkin
+msgid ""
+"المريض حضر مباشرة دون حجز مسبق؛ يُسجَّل حضوره فورًا ويأخذ رقم دوره في طابور "
+"اليوم مع الحاجزين."
+msgstr ""
+"المريض حضر مباشرة دون حجز مسبق؛ يُسجَّل حضوره فورًا ويأخذ رقم دوره في طابور "
+"اليوم مع الحاجزين."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "المريض:"
+msgstr "المريض:"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_appointment
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__appointment_ids
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__appointment_ids
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_appointment
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_doctor_form
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+msgid "المواعيد"
+msgstr "المواعيد"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__name
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "الموعد"
+msgstr "الموعد"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__appointment_id
+msgid "الموعد المرتبط"
+msgstr "الموعد المرتبط"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__pulse
+msgid "النبض"
+msgstr "النبض"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__kind
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_search
+msgid "النوع"
+msgstr "النوع"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__weight
+msgid "الوزن (كجم)"
+msgstr "الوزن (كجم)"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__name
+msgid "الوصف"
+msgstr "الوصف"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_prescription
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__prescription_ids
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_prescription
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_prescription_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "الوصفات"
+msgstr "الوصفات"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__name
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__prescription_id
+msgid "الوصفة"
+msgstr "الوصفة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_today_list
+msgid "الوقت"
+msgstr "الوقت"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__date_day
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_schedule_list
+msgid "اليوم"
+msgstr "اليوم"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_search
+msgid "بحث الزيارات"
+msgstr "بحث الزيارات"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "بحث المواعيد"
+msgstr "بحث المواعيد"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__res_config_settings__esy_clinic_reminder_second__off
+msgid "بدون تذكير ثانٍ"
+msgstr "بدون تذكير ثانٍ"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_today_list
+msgid "بلا حجز"
+msgstr "بلا حجز"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+msgid "تأكيد"
+msgstr "تأكيد"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "تأكيد الحجز"
+msgstr "تأكيد الحجز"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__date
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__visit_date
+msgid "تاريخ الزيارة"
+msgstr "تاريخ الزيارة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__followup_date
+msgid "تاريخ العودة المخطط"
+msgstr "تاريخ العودة المخطط"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__birth_date
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_list
+msgid "تاريخ الميلاد"
+msgstr "تاريخ الميلاد"
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_leave.py:0
+msgid "تاريخ نهاية الإجازة قبل تاريخ بدايتها."
+msgstr "تاريخ نهاية الإجازة قبل تاريخ بدايتها."
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__date_start
+msgid "تاريخ ووقت الموعد"
+msgstr "تاريخ ووقت الموعد"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+msgid "تحاليل وأشعة وتقارير"
+msgstr "تحاليل وأشعة وتقارير"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_patient__attachment_ids
+msgid "تحاليل وأشعة وتقارير خارجية خاصة بالمريض."
+msgstr "تحاليل وأشعة وتقارير خارجية خاصة بالمريض."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_payment_pivot
+msgid "تحصيل العيادة"
+msgstr "تحصيل العيادة"
+
+#. module: esy_clinic
+#: model:esy.report.entry,name:esy_clinic.hub_entry_clinic_collections
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_report_collections
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_report_collections
+msgid "تحصيل اليوم"
+msgstr "تحصيل اليوم"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_res_config_settings__esy_clinic_collect_at_arrival
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid "تحصيل رسم الكشف عند تسجيل الحضور"
+msgstr "تحصيل رسم الكشف عند تسجيل الحضور"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+msgid "تسجيل حضور"
+msgstr "تسجيل حضور"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_followup_due
+msgid ""
+"تظهر هنا الزيارات التي حدّد الطبيب لها تاريخ عودة وحلّ التاريخ ولم يرجع "
+"المريض بعد — للاتصال به واستدعائه."
+msgstr ""
+"تظهر هنا الزيارات التي حدّد الطبيب لها تاريخ عودة وحلّ التاريخ ولم يرجع "
+"المريض بعد — للاتصال به واستدعائه."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_report_revenue
+msgid "تظهر هنا مبالغ خدمات الزيارات المكتملة لكل طبيب وخدمة وفترة."
+msgstr "تظهر هنا مبالغ خدمات الزيارات المكتملة لكل طبيب وخدمة وفترة."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_my_queue
+msgid ""
+"تظهر هنا مواعيدك أنت اليوم مرتبة برقم الدور — يلزم ربط حسابك بطبيب من شاشة "
+"الأطباء."
+msgstr ""
+"تظهر هنا مواعيدك أنت اليوم مرتبة برقم الدور — يلزم ربط حسابك بطبيب من شاشة "
+"الأطباء."
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription__note
+msgid "تعليمات إضافية"
+msgstr "تعليمات إضافية"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_prescription_form
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "تعليمات إضافية…"
+msgstr "تعليمات إضافية…"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "تعليمات:"
+msgstr "تعليمات:"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_res_config_settings__esy_clinic_whatsapp_reminders
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid "تفعيل تأكيدات وتذكيرات واتساب"
+msgstr "تفعيل تأكيدات وتذكيرات واتساب"
+
+#. module: esy_clinic
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_reports
+msgid "تقارير العيادة"
+msgstr "تقارير العيادة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "تم استلام حجزك بنجاح يا"
+msgstr "تم استلام حجزك بنجاح يا"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "تم استلام طلبك بنجاح."
+msgstr "تم استلام طلبك بنجاح."
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__followup_satisfied
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_list
+msgid "تمت العودة"
+msgstr "تمت العودة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "تنبيه طبي"
+msgstr "تنبيه طبي"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "توقيع الطبيب: ………………………"
+msgstr "توقيع الطبيب: ………………………"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_medicine
+msgid ""
+"تُبنى القائمة من الاستخدام: أي دواء يُكتب في وصفة يُحفظ هنا للاختيار السريع "
+"لاحقًا."
+msgstr ""
+"تُبنى القائمة من الاستخدام: أي دواء يُكتب في وصفة يُحفظ هنا للاختيار السريع "
+"لاحقًا."
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_doctor__default_duration
+msgid "تُستخدم تلقائيًا عند إنشاء موعد جديد لهذا الطبيب."
+msgstr "تُستخدم تلقائيًا عند إنشاء موعد جديد لهذا الطبيب."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_visit
+msgid "تُفتح الزيارة من موعد «حضر» بزر «فتح زيارة»، أو تُنشأ مباشرة من هنا."
+msgstr "تُفتح الزيارة من موعد «حضر» بزر «فتح زيارة»، أو تُنشأ مباشرة من هنا."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_prescription
+msgid "تُكتب الوصفة من داخل الزيارة، وتُطبع من زر الطباعة في نموذجها."
+msgstr "تُكتب الوصفة من داخل الزيارة، وتُطبع من زر الطباعة في نموذجها."
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_visit__state__draft
+msgid "جارية"
+msgstr "جارية"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit_line__visit_state
+msgid "حالة الزيارة"
+msgstr "حالة الزيارة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "حجز عودة"
+msgstr "حجز عودة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "حجز موعد"
+msgstr "حجز موعد"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_report_appointments
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_report_appointments
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_pivot
+msgid "حركة المواعيد"
+msgstr "حركة المواعيد"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_doctor__user_id
+msgid ""
+"حساب الدخول الخاص بالطبيب؛ يُستخدم لعرض «طابوري اليوم» لهذا الطبيب فقط."
+msgstr ""
+"حساب الدخول الخاص بالطبيب؛ يُستخدم لعرض «طابوري اليوم» لهذا الطبيب فقط."
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__user_id
+msgid "حساب المستخدم المرتبط"
+msgstr "حساب المستخدم المرتبط"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__patient_allergies
+msgid "حساسية المريض"
+msgstr "حساسية المريض"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_patient__allergies
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_visit__patient_allergies
+msgid "حساسية معروفة (أدوية/أطعمة) — تظهر للطبيب في الزيارة."
+msgstr "حساسية معروفة (أدوية/أطعمة) — تظهر للطبيب في الزيارة."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+msgid "حساسية معروفة…"
+msgstr "حساسية معروفة…"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_appointment__state__arrived
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "حضر"
+msgstr "حضر"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+msgid "حضور + تحصيل"
+msgstr "حضور + تحصيل"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__is_walkin
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "حضور بلا حجز"
+msgstr "حضور بلا حجز"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_list
+msgid "خدمات العيادة"
+msgstr "خدمات العيادة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_form
+msgid "خدمة"
+msgstr "خدمة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_service__kind
+msgid ""
+"خدمة «كشف» تُزرع تلقائيًا في زيارات الكشف، و«مراجعة» في زيارات المراجعة — "
+"يفضَّل ما خُصّص للطبيب نفسه."
+msgstr ""
+"خدمة «كشف» تُزرع تلقائيًا في زيارات الكشف، و«مراجعة» في زيارات المراجعة — "
+"يفضَّل ما خُصّص للطبيب نفسه."
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_service__kind__other
+msgid "خدمة إضافية"
+msgstr "خدمة إضافية"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_service
+msgid "خدمة العيادة"
+msgstr "خدمة العيادة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__discount_percent
+msgid "خصم %"
+msgstr "خصم %"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "د."
+msgstr "د."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_medicine_form
+msgid "دواء"
+msgstr "دواء"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_medicine
+msgid "دواء العيادة"
+msgstr "دواء العيادة"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_schedule
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_schedule
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_schedule_list
+msgid "دوام الأطباء"
+msgstr "دوام الأطباء"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_schedule
+msgid "دوام الطبيب"
+msgstr "دوام الطبيب"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_patient__gender__male
+msgid "ذكر"
+msgstr "ذكر"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "رأي الطبيب"
+msgstr "رأي الطبيب"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__amount_due
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_list
+msgid "رصيد مستحق"
+msgstr "رصيد مستحق"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__queue_no
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_queue_ticket
+msgid "رقم الدور"
+msgstr "رقم الدور"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__ref
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_search
+msgid "رقم الزيارة"
+msgstr "رقم الزيارة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__file_no
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_list
+msgid "رقم الملف"
+msgstr "رقم الملف"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_queue_ticket
+msgid "رقم الملف:"
+msgstr "رقم الملف:"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__phone
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_list
+msgid "رقم الهاتف"
+msgstr "رقم الهاتف"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "رقم الهاتف (واتساب)"
+msgstr "رقم الهاتف (واتساب)"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_patient__file_no
+msgid "رقم تسلسلي تلقائي لملف المريض (CL-0001…)."
+msgstr "رقم تسلسلي تلقائي لملف المريض (CL-0001…)."
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_appointment__queue_no
+msgid "رقم تسلسلي في طابور الطبيب لهذا اليوم، يُسنَد عند تسجيل الحضور."
+msgstr "رقم تسلسلي في طابور الطبيب لهذا اليوم، يُسنَد عند تسجيل الحضور."
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__followup_visit_ids
+msgid "زيارات المراجعة"
+msgstr "زيارات المراجعة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "زيارة"
+msgstr "زيارة"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_visit
+#: model:ir.model.fields,field_description:esy_clinic.field_account_bank_statement_line__esy_clinic_visit_id
+#: model:ir.model.fields,field_description:esy_clinic.field_account_move__esy_clinic_visit_id
+#: model:ir.model.fields,field_description:esy_clinic.field_account_payment__esy_clinic_visit_id
+msgid "زيارة العيادة"
+msgstr "زيارة العيادة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_patient__partner_id
+msgid ""
+"سجل الشريك المرتبط في المحاسبة؛ تُنشأ عليه فواتير المريض ودفعاته وكشف حسابه."
+" يُنشأ تلقائيًا عند الحاجة."
+msgstr ""
+"سجل الشريك المرتبط في المحاسبة؛ تُنشأ عليه فواتير المريض ودفعاته وكشف حسابه."
+" يُنشأ تلقائيًا عند الحاجة."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_leave
+msgid "سجّل إجازات الأطباء؛ يمنع النظام الحجز في أيام الإجازة."
+msgstr "سجّل إجازات الأطباء؛ يمنع النظام الحجز في أيام الإجازة."
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_visit_line
+msgid "سطر خدمة زيارة"
+msgstr "سطر خدمة زيارة"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_prescription_line
+msgid "سطر وصفة"
+msgstr "سطر وصفة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_line_list
+msgid "سطور الخدمات"
+msgstr "سطور الخدمات"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__partner_id
+msgid "شريك المحاسبة"
+msgstr "شريك المحاسبة"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__res_config_settings__esy_clinic_reminder_second__morning
+msgid "صباح يوم الموعد"
+msgstr "صباح يوم الموعد"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__res_config_settings__esy_clinic_invoice_mode__one_step
+msgid "صندوق بخطوة واحدة (إنشاء وترحيل وقبض)"
+msgstr "صندوق بخطوة واحدة (إنشاء وترحيل وقبض)"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__bp
+msgid "ضغط الدم"
+msgstr "ضغط الدم"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_today_list
+msgid "طابور اليوم"
+msgstr "طابور اليوم"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_my_queue
+msgid "طابورك فارغ اليوم"
+msgstr "طابورك فارغ اليوم"
+
+#. module: esy_clinic
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_my_queue
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_my_queue
+msgid "طابوري اليوم"
+msgstr "طابوري اليوم"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_doctor_form
+msgid "طبيب"
+msgstr "طبيب"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_doctor
+#: model:res.groups,name:esy_clinic.group_esy_clinic_doctor
+msgid "طبيب العيادة"
+msgstr "طبيب العيادة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__doctor_id
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_list
+msgid "طبيب مخصص"
+msgstr "طبيب مخصص"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__visit_count
+msgid "عدد الزيارات"
+msgstr "عدد الزيارات"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__appointment_count
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_patient__appointment_count
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_doctor_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_list
+msgid "عدد المواعيد"
+msgstr "عدد المواعيد"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_service
+msgid "عرّف أول خدمة"
+msgstr "عرّف أول خدمة"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_schedule
+msgid "عرّف أيام وساعات عمل كل طبيب؛ يمنع النظام الحجز خارج الدوام."
+msgstr "عرّف أيام وساعات عمل كل طبيب؛ يمنع النظام الحجز خارج الدوام."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid ""
+"عند التفعيل وتوفر رقم واتساب متصل: يُرسل تأكيد فور الحجز، وتذكير قبل الموعد "
+"بـ ٢٤ ساعة، وتذكير ثانٍ حسب الإعداد التالي. بلا رقم متصل لا يُرسل شيء ولا "
+"يتعطل الحجز."
+msgstr ""
+"عند التفعيل وتوفر رقم واتساب متصل: يُرسل تأكيد فور الحجز، وتذكير قبل الموعد "
+"بـ ٢٤ ساعة، وتذكير ثانٍ حسب الإعداد التالي. بلا رقم متصل لا يُرسل شيء ولا "
+"يتعطل الحجز."
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_appointment__followup_for_visit_id
+msgid ""
+"عند حجز عودة: الزيارة الأصلية التي يراجعها المريض؛ الزيارة التي ستُفتح من "
+"هذا الموعد ترث رابط المراجعة تلقائيًا."
+msgstr ""
+"عند حجز عودة: الزيارة الأصلية التي يراجعها المريض؛ الزيارة التي ستُفتح من "
+"هذا الموعد ترث رابط المراجعة تلقائيًا."
+
+#. module: esy_clinic
+#: model:esy.report.entry,name:esy_clinic.hub_entry_clinic_followups
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_followup_due
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_followup_due
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_search
+msgid "عودات مستحقة"
+msgstr "عودات مستحقة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__followup_for_visit_id
+msgid "عودة لزيارة"
+msgstr "عودة لزيارة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+msgid "فتح زيارة"
+msgstr "فتح زيارة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "فتح مراجعة الآن"
+msgstr "فتح مراجعة الآن"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_schedule_form
+msgid "فترة دوام"
+msgstr "فترة دوام"
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_schedule.py:0
+msgid ""
+"فترة دوام غير صحيحة: يجب أن تكون ساعة البداية أصغر من ساعة النهاية، وكلتاهما"
+" بين 0 و24."
+msgstr ""
+"فترة دوام غير صحيحة: يجب أن تكون ساعة البداية أصغر من ساعة النهاية، وكلتاهما"
+" بين 0 و24."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid "فوترة العيادة"
+msgstr "فوترة العيادة"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__res_config_settings__esy_clinic_reminder_second__3days
+msgid "قبل الموعد بثلاثة أيام"
+msgstr "قبل الموعد بثلاثة أيام"
+
+#. module: esy_clinic
+#: model:ir.actions.report,name:esy_clinic.action_report_esy_clinic_queue_ticket
+msgid "قسيمة الدور"
+msgstr "قسيمة الدور"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_queue_ticket
+msgid "قسيمة دور — عيادة"
+msgstr "قسيمة دور — عيادة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_schedule__weekday
+msgid "قيمة النص تطابق weekday() في بايثون: 0 = الاثنين … 6 = الأحد."
+msgstr "قيمة النص تطابق weekday() في بايثون: 0 = الاثنين … 6 = الأحد."
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_service__kind__first
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_visit__visit_type__first
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_search
+msgid "كشف"
+msgstr "كشف"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_report_balances
+msgid "كل فواتير المرضى مسددة — تظهر هنا المبالغ المتبقية فقط."
+msgstr "كل فواتير المرضى مسددة — تظهر هنا المبالغ المتبقية فقط."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_report_balances
+msgid "لا أرصدة مستحقة"
+msgstr "لا أرصدة مستحقة"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_report_revenue
+msgid "لا إيرادات بعد"
+msgstr "لا إيرادات بعد"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_report_collections
+msgid "لا تحصيل اليوم بعد"
+msgstr "لا تحصيل اليوم بعد"
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_visit.py:0
+msgid "لا توجد خدمات على الزيارة — أضف خدمة واحدة على الأقل قبل الفوترة."
+msgstr "لا توجد خدمات على الزيارة — أضف خدمة واحدة على الأقل قبل الفوترة."
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_appointment.py:0
+msgid ""
+"لا توجد خدمة افتراضية مضبوطة لهذا النوع/الطبيب — اضبط الخدمات والأسعار من "
+"إعدادات العيادة أولًا."
+msgstr ""
+"لا توجد خدمة افتراضية مضبوطة لهذا النوع/الطبيب — اضبط الخدمات والأسعار من "
+"إعدادات العيادة أولًا."
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_visit
+msgid "لا زيارات بعد"
+msgstr "لا زيارات بعد"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_followup_due
+msgid "لا عودات مستحقة"
+msgstr "لا عودات مستحقة"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_appointment_today
+msgid "لا مواعيد اليوم بعد"
+msgstr "لا مواعيد اليوم بعد"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_report_appointments
+msgid "لا مواعيد بعد"
+msgstr "لا مواعيد بعد"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_prescription
+msgid "لا وصفات بعد"
+msgstr "لا وصفات بعد"
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_visit.py:0
+msgid ""
+"لا يوجد دفتر يومية نقدي أو بنكي للشركة — عرّفه من المحاسبة أولًا ثم أعد "
+"التحصيل."
+msgstr ""
+"لا يوجد دفتر يومية نقدي أو بنكي للشركة — عرّفه من المحاسبة أولًا ثم أعد "
+"التحصيل."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid ""
+"للعيادات التي تقبض الكشف مقدمًا: يظهر زر «حضور + تحصيل» على الموعد يجمع "
+"الحضور وفتح الزيارة والتحصيل في خطوة واحدة."
+msgstr ""
+"للعيادات التي تقبض الكشف مقدمًا: يظهر زر «حضور + تحصيل» على الموعد يجمع "
+"الحضور وفتح الزيارة والتحصيل في خطوة واحدة."
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_visit__origin_visit_id
+msgid "للمراجعات: الزيارة الأولى التي تعود إليها هذه المراجعة."
+msgstr "للمراجعات: الزيارة الأولى التي تعود إليها هذه المراجعة."
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_appointment__state__no_show
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "لم يحضر"
+msgstr "لم يحضر"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_appointment__state__confirmed
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "مؤكد"
+msgstr "مؤكد"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_prescription_line__duration
+msgid "مثال: 5 أيام"
+msgstr "مثال: 5 أيام"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_prescription_line__dose
+msgid "مثال: قرص واحد / 5 مل"
+msgstr "مثال: قرص واحد / 5 مل"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_prescription_line__frequency
+msgid "مثال: مرتان يوميًا بعد الأكل"
+msgstr "مثال: مرتان يوميًا بعد الأكل"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_patient__amount_due
+msgid "مجموع المتبقي من فواتير المريض المرحّلة غير المسددة."
+msgstr "مجموع المتبقي من فواتير المريض المرحّلة غير المسددة."
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_appointment__state__booked
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "محجوز"
+msgstr "محجوز"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_doctor__default_duration
+msgid "مدة الموعد الافتراضية (ساعات)"
+msgstr "مدة الموعد الافتراضية (ساعات)"
+
+#. module: esy_clinic
+#: model:res.groups,name:esy_clinic.group_esy_clinic_manager
+msgid "مدير العيادة"
+msgstr "مدير العيادة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_medicine__line_count
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_medicine_list
+msgid "مرات الوصف"
+msgstr "مرات الوصف"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_service__kind__followup
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_visit__visit_type__followup
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_search
+msgid "مراجعة"
+msgstr "مراجعة"
+
+#. module: esy_clinic
+#: model:esy.report.entry,description:esy_clinic.hub_entry_clinic_followups
+msgid "مرضى حان موعد عودتهم ولم يراجعوا بعد"
+msgstr "مرضى حان موعد عودتهم ولم يراجعوا بعد"
+
+#. module: esy_clinic
+#: model:esy.report.entry,description:esy_clinic.hub_entry_clinic_balances
+msgid "مرضى عليهم مبالغ متبقية غير مسددة"
+msgstr "مرضى عليهم مبالغ متبقية غير مسددة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+msgid "مريض"
+msgstr "مريض"
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_patient
+msgid "مريض العيادة"
+msgstr "مريض العيادة"
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_patient.py:0
+msgid "مريض مكرر محتمل"
+msgstr "مريض مكرر محتمل"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_patient_form
+msgid "مستحق"
+msgstr "مستحق"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__res_config_settings__esy_clinic_invoice_mode__draft
+msgid "مسودة تنتظر المراجعة قبل القبض"
+msgstr "مسودة تنتظر المراجعة قبل القبض"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__active
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_list
+msgid "مفعّلة"
+msgstr "مفعّلة"
+
+#. module: esy_clinic
+#: model:esy.report.entry,description:esy_clinic.hub_entry_clinic_collections
+msgid "مقبوضات اليوم لكل مستخدم وطريقة دفع"
+msgstr "مقبوضات اليوم لكل مستخدم وطريقة دفع"
+
+#. module: esy_clinic
+#: model_terms:ir.actions.act_window,help:esy_clinic.action_esy_clinic_report_collections
+msgid ""
+"مقبوضات اليوم من فواتير العيادة، لكل مستخدم وطريقة دفع — من المحاسبة مباشرة."
+msgstr ""
+"مقبوضات اليوم من فواتير العيادة، لكل مستخدم وطريقة دفع — من المحاسبة مباشرة."
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_appointment__state__done
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "مكتمل"
+msgstr "مكتمل"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_visit__state__done
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_search
+msgid "مكتملة"
+msgstr "مكتملة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__notes
+msgid "ملاحظات الطبيب"
+msgstr "ملاحظات الطبيب"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_visit_form
+msgid "ملاحظات الطبيب…"
+msgstr "ملاحظات الطبيب…"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_prescription_line__note
+msgid "ملاحظة"
+msgstr "ملاحظة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid "ملاحظة (اختياري)"
+msgstr "ملاحظة (اختياري)"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__booking_note
+msgid "ملاحظة الحجز"
+msgstr "ملاحظة الحجز"
+
+#. module: esy_clinic
+#: model:ir.model.fields.selection,name:esy_clinic.selection__esy_clinic_appointment__state__cancelled
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_search
+msgid "ملغي"
+msgstr "ملغي"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_leave_list
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_schedule_list
+msgid "من"
+msgstr "من"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__hour_from
+msgid "من الساعة"
+msgstr "من الساعة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_leave__date_from
+msgid "من تاريخ"
+msgstr "من تاريخ"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_service__product_id
+msgid "منتج المحاسبة"
+msgstr "منتج المحاسبة"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_service__product_id
+msgid "منتج خدمة يُنشأ تلقائيًا في المحاسبة ويُستخدم في سطور الفواتير."
+msgstr "منتج خدمة يُنشأ تلقائيًا في المحاسبة ويُستخدم في سطور الفواتير."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_calendar
+msgid "مواعيد العيادة"
+msgstr "مواعيد العيادة"
+
+#. module: esy_clinic
+#: model:esy.report.entry,name:esy_clinic.hub_entry_clinic_today
+#: model:ir.actions.act_window,name:esy_clinic.action_esy_clinic_appointment_today
+#: model:ir.ui.menu,name:esy_clinic.menu_esy_clinic_today
+msgid "مواعيد اليوم"
+msgstr "مواعيد اليوم"
+
+#. module: esy_clinic
+#: model:esy.report.entry,description:esy_clinic.hub_entry_clinic_today
+msgid "مواعيد اليوم وطابور الحضور لكل طبيب"
+msgstr "مواعيد اليوم وطابور الحضور لكل طبيب"
+
+#. module: esy_clinic
+#: model:res.groups,name:esy_clinic.group_esy_clinic_receptionist
+msgid "موظف استقبال العيادة"
+msgstr "موظف استقبال العيادة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+msgid "موعد"
+msgstr "موعد"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid "موعد التذكير الثاني إضافة إلى تذكير الـ ٢٤ ساعة الأساسي."
+msgstr "موعد التذكير الثاني إضافة إلى تذكير الـ ٢٤ ساعة الأساسي."
+
+#. module: esy_clinic
+#: model:ir.model,name:esy_clinic.model_esy_clinic_appointment
+msgid "موعد العيادة"
+msgstr "موعد العيادة"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_prescription
+msgid "موعد المراجعة:"
+msgstr "موعد المراجعة:"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_visit__visit_type
+msgid "نوع الزيارة"
+msgstr "نوع الزيارة"
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_appointment.py:0
+msgid ""
+"هذا الموعد خارج دوام الطبيب %(doctor)s في هذا اليوم. راجع جدول الدوام من "
+"إعدادات العيادة."
+msgstr ""
+"هذا الموعد خارج دوام الطبيب %(doctor)s في هذا اليوم. راجع جدول الدوام من "
+"إعدادات العيادة."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_appointment_form
+msgid "هل تريد إلغاء هذا الموعد؟"
+msgstr "هل تريد إلغاء هذا الموعد؟"
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid "واتساب والتذكيرات"
+msgstr "واتساب والتذكيرات"
+
+#. module: esy_clinic
+#: model:ir.actions.report,name:esy_clinic.action_report_esy_clinic_prescription
+#: model:ir.model,name:esy_clinic.model_esy_clinic_prescription
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_prescription_form
+msgid "وصفة طبية"
+msgstr "وصفة طبية"
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_res_config_settings__esy_clinic_invoice_mode
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_config_settings
+msgid "وضع الفوترة"
+msgstr "وضع الفوترة"
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_appointment.py:0
+msgid ""
+"يتعارض هذا الموعد مع موعد آخر للطبيب %(doctor)s في نفس الوقت (%(when)s). "
+"غيّر الوقت أو الطبيب."
+msgstr ""
+"يتعارض هذا الموعد مع موعد آخر للطبيب %(doctor)s في نفس الوقت (%(when)s). "
+"غيّر الوقت أو الطبيب."
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_visit__followup_date
+msgid ""
+"يحدده الطبيب عند إكمال الزيارة: متى يجب أن يرجع المريض للمراجعة. تظهر "
+"الزيارة في قائمة «عودات مستحقة» عند حلول التاريخ ما لم تُنشأ مراجعة."
+msgstr ""
+"يحدده الطبيب عند إكمال الزيارة: متى يجب أن يرجع المريض للمراجعة. تظهر "
+"الزيارة في قائمة «عودات مستحقة» عند حلول التاريخ ما لم تُنشأ مراجعة."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.report_queue_ticket
+msgid "يرجى الاحتفاظ بالقسيمة حتى النداء على رقمك."
+msgstr "يرجى الاحتفاظ بالقسيمة حتى النداء على رقمك."
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_appointment__collect_at_arrival
+msgid "يعكس إعداد العيادة «تحصيل رسم الكشف عند الحضور»."
+msgstr "يعكس إعداد العيادة «تحصيل رسم الكشف عند الحضور»."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_schedule_form
+msgid ""
+"يمكن إضافة أكثر من فترة لليوم الواحد (صباحية\n"
+"                            ومسائية). متى وُجدت أي فترة دوام لطبيب، تُرفض\n"
+"                            المواعيد خارج دوامه أو في أيام بلا فترات."
+msgstr ""
+"يمكن إضافة أكثر من فترة لليوم الواحد (صباحية\n"
+"                            ومسائية). متى وُجدت أي فترة دوام لطبيب، تُرفض\n"
+"                            المواعيد خارج دوامه أو في أيام بلا فترات."
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_appointment__date_end
+msgid "ينتهي في"
+msgstr "ينتهي في"
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_patient.py:0
+msgid ""
+"يوجد مريض آخر بنفس رقم الهاتف: %(name)s (ملف %(file)s). تحقق قبل الحفظ — قد "
+"يكون المريض نفسه أو فردًا من عائلته يشاركه الرقم."
+msgstr ""
+"يوجد مريض آخر بنفس رقم الهاتف: %(name)s (ملف %(file)s). تحقق قبل الحفظ — قد "
+"يكون المريض نفسه أو فردًا من عائلته يشاركه الرقم."
+
+#. module: esy_clinic
+#. odoo-python
+#: code:addons/esy_clinic/models/clinic_patient.py:0
+msgid ""
+"يوجد مريض بنفس الاسم وتاريخ الميلاد: %(name)s (ملف %(file)s، هاتف "
+"%(phone)s). تحقق قبل الحفظ."
+msgstr ""
+"يوجد مريض بنفس الاسم وتاريخ الميلاد: %(name)s (ملف %(file)s، هاتف "
+"%(phone)s). تحقق قبل الحفظ."
+
+#. module: esy_clinic
+#: model:ir.model.fields,field_description:esy_clinic.field_esy_clinic_schedule__weekday
+msgid "يوم الأسبوع"
+msgstr "يوم الأسبوع"
+
+#. module: esy_clinic
+#: model:ir.model.fields,help:esy_clinic.field_esy_clinic_appointment__date_day
+msgid "يوم الموعد (UTC) — يُستخدم لمرشحات «اليوم» والطابور."
+msgstr "يوم الموعد (UTC) — يُستخدم لمرشحات «اليوم» والطابور."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.view_esy_clinic_service_form
+msgid ""
+"يُنشأ للخدمة تلقائيًا منتج خدمة في المحاسبة\n"
+"                            بنفس الاسم والسعر، وتُبنى فواتير الزيارات منه —\n"
+"                            فتظهر إيرادات العيادة في تقارير المحاسبة\n"
+"                            القياسية دون نظام موازٍ."
+msgstr ""
+"يُنشأ للخدمة تلقائيًا منتج خدمة في المحاسبة\n"
+"                            بنفس الاسم والسعر، وتُبنى فواتير الزيارات منه —\n"
+"                            فتظهر إيرادات العيادة في تقارير المحاسبة\n"
+"                            القياسية دون نظام موازٍ."
+
+#. module: esy_clinic
+#: model_terms:ir.ui.view,arch_db:esy_clinic.booking_page
+msgid ""
+"—\n"
+"                                الموعد:"
+msgstr ""
+"—\n"
+"                                الموعد:"

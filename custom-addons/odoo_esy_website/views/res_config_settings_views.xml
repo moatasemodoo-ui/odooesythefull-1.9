@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Owner-facing slots (owner rule 2026-11-30): every value he
+         has not decided yet is edited here, once, with no code
+         change. Empty = the website renders «غير محدد». Same
+         settings pattern as odoo_esy_brand (own app block + own
+         action and menu under Administration). -->
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.odoo_esy_website</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app string="موقع Odoo.ESY" name="odoo_esy_website" groups="base.group_system"
+                     logo="/odoo_esy_website/static/description/icon.png">
+                    <block title="قيم الموقع غير المحددة بعد" name="esy_website_slots">
+                        <setting id="esy_website_price_basic_setting" string="سعر الباقة الأساسية"
+                                 help="يظهر في صفحة الباقات. اتركه فارغًا ليظهر «غير محدد».">
+                            <field name="esy_website_price_basic" placeholder="غير محدد"/>
+                        </setting>
+                        <setting id="esy_website_price_commercial_setting" string="سعر الباقة التجارية"
+                                 help="يظهر في صفحة الباقات. اتركه فارغًا ليظهر «غير محدد».">
+                            <field name="esy_website_price_commercial" placeholder="غير محدد"/>
+                        </setting>
+                        <setting id="esy_website_price_full_setting" string="سعر الباقة الشاملة"
+                                 help="يظهر في صفحة الباقات. اتركه فارغًا ليظهر «غير محدد».">
+                            <field name="esy_website_price_full" placeholder="غير محدد"/>
+                        </setting>
+                        <setting id="esy_website_price_currency_setting" string="تسمية العملة بجانب الأسعار"
+                                 help="مثال: ريال / شهر. تظهر فقط بجانب الأسعار المعبّأة.">
+                            <field name="esy_website_price_currency" placeholder="مثال: ريال / شهر"/>
+                        </setting>
+                        <setting id="esy_website_public_number_setting" string="رقم التواصل العام للموقع"
+                                 help="رقم مبيعات مخصص للموقع فقط. ما دام فارغًا تظهر خانة «غير محدد» في صفحة التواصل ولا يظهر زر واتساب في الموقع. لا تدخل رقم النظام المربوط هنا أبدًا — قرار المالك: رقم النظام لا يُنشر.">
+                            <field name="esy_website_public_number" placeholder="غير محدد"/>
+                        </setting>
+                        <setting id="esy_website_requests_notify_user_setting" string="من يُنبَّه بطلبات الموقع الجديدة"
+                                 help="يصل هذا المستخدم نشاط تنبيه في الشريط العلوي عند كل طلب جديد من نماذج الموقع، وتُجمع كل الطلبات في إدارة علاقات العملاء ← «طلبات الموقع». اتركه فارغًا ليُنبَّه أول مستخدم إدارة.">
+                            <field name="esy_website_requests_notify_user_id"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+    <record id="action_esy_website_settings" model="ir.actions.act_window">
+        <field name="name">إعدادات موقع Odoo.ESY</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'odoo_esy_website', 'bin_size': False}</field>
+    </record>
+    <menuitem id="menu_esy_website_settings" name="موقع Odoo.ESY" parent="base.menu_administration"
+              action="action_esy_website_settings" groups="base.group_system" sequence="22"/>
+</odoo>

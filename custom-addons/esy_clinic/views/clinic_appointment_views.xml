@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_clinic_appointment_list" model="ir.ui.view">
+        <field name="name">esy.clinic.appointment.list</field>
+        <field name="model">esy.clinic.appointment</field>
+        <field name="arch" type="xml">
+            <list string="المواعيد" decoration-success="state == 'done'"
+                  decoration-muted="state == 'cancelled'"
+                  decoration-warning="state == 'arrived'"
+                  decoration-danger="state == 'no_show'"
+                  decoration-info="state == 'confirmed'">
+                <field name="date_start" string="التاريخ والوقت"/>
+                <field name="patient_id" string="المريض"/>
+                <field name="doctor_id" string="الطبيب"/>
+                <field name="duration" string="المدة"/>
+                <field name="is_walkin" string="بلا حجز" widget="boolean_toggle"/>
+                <field name="queue_no" string="الدور"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'done'"
+                       decoration-danger="state in ('cancelled', 'no_show')"
+                       decoration-warning="state == 'arrived'"
+                       decoration-info="state == 'confirmed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_appointment_form" model="ir.ui.view">
+        <field name="name">esy.clinic.appointment.form</field>
+        <field name="model">esy.clinic.appointment</field>
+        <field name="arch" type="xml">
+            <form string="موعد">
+                <header>
+                    <button name="action_confirm" type="object"
+                            string="تأكيد" class="btn-primary"
+                            invisible="state != 'booked'"/>
+                    <button name="action_arrive" type="object"
+                            string="تسجيل حضور" class="btn-primary"
+                            invisible="state not in ('booked', 'confirmed')"/>
+                    <button name="action_arrive_and_collect" type="object"
+                            string="حضور + تحصيل" class="btn-primary"
+                            invisible="state not in ('booked', 'confirmed') or not collect_at_arrival"/>
+                    <button name="action_open_visit" type="object"
+                            string="فتح زيارة" class="btn-primary"
+                            invisible="state not in ('arrived', 'done')"/>
+                    <button name="action_done" type="object"
+                            string="إكمال" class="btn-primary"
+                            invisible="state not in ('booked', 'confirmed', 'arrived')"/>
+                    <button name="action_no_show" type="object"
+                            string="لم يحضر"
+                            invisible="state not in ('booked', 'confirmed')"/>
+                    <button name="action_cancel" type="object"
+                            string="إلغاء الموعد"
+                            invisible="state in ('done', 'cancelled')"
+                            confirm="هل تريد إلغاء هذا الموعد؟"/>
+                    <button name="action_reset_booked" type="object"
+                            string="إعادة إلى محجوز"
+                            invisible="state == 'booked'"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="booked,confirmed,arrived,done,cancelled"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="patient_id"/>
+                            <field name="doctor_id"/>
+                            <field name="is_walkin"/>
+                        </group>
+                        <group>
+                            <field name="date_start"/>
+                            <field name="duration"/>
+                            <field name="date_end" readonly="1"/>
+                            <field name="queue_no" readonly="1"/>
+                            <field name="booking_note"/>
+                            <field name="followup_for_visit_id"
+                                   domain="[('patient_id', '=', patient_id), ('state', '=', 'done')]"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_appointment_search" model="ir.ui.view">
+        <field name="name">esy.clinic.appointment.search</field>
+        <field name="model">esy.clinic.appointment</field>
+        <field name="arch" type="xml">
+            <search string="بحث المواعيد">
+                <field name="patient_id" string="اسم المريض"/>
+                <field name="doctor_id" string="الطبيب"/>
+                <field name="name" string="الموعد"/>
+                <filter name="filter_booked" string="محجوز"
+                        domain="[('state', '=', 'booked')]"/>
+                <filter name="filter_confirmed" string="مؤكد"
+                        domain="[('state', '=', 'confirmed')]"/>
+                <filter name="filter_arrived" string="حضر"
+                        domain="[('state', '=', 'arrived')]"/>
+                <filter name="filter_done" string="مكتمل"
+                        domain="[('state', '=', 'done')]"/>
+                <filter name="filter_no_show" string="لم يحضر"
+                        domain="[('state', '=', 'no_show')]"/>
+                <filter name="filter_cancelled" string="ملغي"
+                        domain="[('state', '=', 'cancelled')]"/>
+                <separator/>
+                <filter name="filter_today" string="اليوم"
+                        domain="[('date_day', '=', context_today())]"/>
+                <filter name="filter_walkin" string="حضور بلا حجز"
+                        domain="[('is_walkin', '=', True)]"/>
+                <filter name="filter_upcoming" string="القادمة"
+                        domain="[('date_start', '&gt;=', context_today().strftime('%Y-%m-%d 00:00:00')), ('state', '!=', 'cancelled')]"/>
+                <group name="group_by">
+                    <filter name="group_doctor" string="الطبيب"
+                            context="{'group_by': 'doctor_id'}"/>
+                    <filter name="group_patient" string="المريض"
+                            context="{'group_by': 'patient_id'}"/>
+                    <filter name="group_state" string="الحالة"
+                            context="{'group_by': 'state'}"/>
+                    <filter name="group_day" string="اليوم"
+                            context="{'group_by': 'date_start:day'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_appointment_calendar" model="ir.ui.view">
+        <field name="name">esy.clinic.appointment.calendar</field>
+        <field name="model">esy.clinic.appointment</field>
+        <field name="arch" type="xml">
+            <calendar string="مواعيد العيادة" date_start="date_start"
+                      date_stop="date_end" color="doctor_id"
+                      quick_create="0">
+                <field name="patient_id"/>
+                <field name="doctor_id"/>
+                <field name="state"/>
+            </calendar>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_appointment" model="ir.actions.act_window">
+        <field name="name">المواعيد</field>
+        <field name="res_model">esy.clinic.appointment</field>
+        <field name="view_mode">list,form,calendar</field>
+        <field name="search_view_id" ref="view_esy_clinic_appointment_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">أنشئ أول موعد</p>
+            <p>احجز موعدًا لمريض مع طبيب؛ يمنع النظام تداخل مواعيد الطبيب نفسه.</p>
+        </field>
+    </record>
+    <!-- ===== Today's queue (مواعيد اليوم / طابوري) ===== -->
+    <record id="view_esy_clinic_appointment_today_list" model="ir.ui.view">
+        <field name="name">esy.clinic.appointment.today.list</field>
+        <field name="model">esy.clinic.appointment</field>
+        <field name="arch" type="xml">
+            <list string="طابور اليوم" default_order="queue_no, date_start"
+                  decoration-success="state == 'done'"
+                  decoration-muted="state == 'cancelled'"
+                  decoration-warning="state == 'arrived'"
+                  decoration-danger="state == 'no_show'"
+                  decoration-info="state == 'confirmed'">
+                <field name="queue_no" string="الدور"/>
+                <field name="patient_id" string="المريض"/>
+                <field name="doctor_id" string="الطبيب"/>
+                <field name="date_start" string="الوقت"/>
+                <field name="is_walkin" string="بلا حجز" widget="boolean_toggle"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'done'"
+                       decoration-danger="state in ('cancelled', 'no_show')"
+                       decoration-warning="state == 'arrived'"
+                       decoration-info="state == 'confirmed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_appointment_today" model="ir.actions.act_window">
+        <field name="name">مواعيد اليوم</field>
+        <field name="res_model">esy.clinic.appointment</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('date_day', '=', context_today())]</field>
+        <field name="search_view_id" ref="view_esy_clinic_appointment_search"/>
+        <field name="context">{'default_date_start': context_today().strftime('%Y-%m-%d 09:00:00')}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا مواعيد اليوم بعد</p>
+            <p>احجز موعدًا أو سجّل حضورًا مباشرًا؛ يظهر هنا طابور اليوم مرتبًا برقم الدور.</p>
+        </field>
+    </record>
+    <record id="action_esy_clinic_appointment_today_view_list"
+            model="ir.actions.act_window.view">
+        <field name="act_window_id" ref="action_esy_clinic_appointment_today"/>
+        <field name="view_id" ref="view_esy_clinic_appointment_today_list"/>
+        <field name="view_mode">list</field>
+        <field name="sequence">1</field>
+    </record>
+
+    <record id="action_esy_clinic_my_queue" model="ir.actions.act_window">
+        <field name="name">طابوري اليوم</field>
+        <field name="res_model">esy.clinic.appointment</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('date_day', '=', context_today()), ('doctor_id.user_id', '=', uid)]</field>
+        <field name="search_view_id" ref="view_esy_clinic_appointment_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">طابورك فارغ اليوم</p>
+            <p>تظهر هنا مواعيدك أنت اليوم مرتبة برقم الدور — يلزم ربط حسابك بطبيب من شاشة الأطباء.</p>
+        </field>
+    </record>
+    <record id="action_esy_clinic_my_queue_view_list"
+            model="ir.actions.act_window.view">
+        <field name="act_window_id" ref="action_esy_clinic_my_queue"/>
+        <field name="view_id" ref="view_esy_clinic_appointment_today_list"/>
+        <field name="view_mode">list</field>
+        <field name="sequence">1</field>
+    </record>
+</odoo>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Near-expiry board: quants carrying an expiration date,
+         bucketed by days left (expired / today / 1d / 2d / 7d / 30d /
+         later). -->
+    <record id="view_supermarket_expiry_tree" model="ir.ui.view">
+        <field name="name">supermarket.expiry.tree</field>
+        <field name="model">stock.quant</field>
+        <field name="arch" type="xml">
+            <list string="Near-Expiry Board" create="0" edit="0" delete="0">
+                <field name="product_id"/>
+                <field name="lot_id"/>
+                <field name="location_id"/>
+                <field name="quantity"/>
+                <field name="expiration_date"/>
+                <field name="supermarket_days_to_expiry"
+                       decoration-danger="supermarket_expiry_bucket == 'expired'"
+                       decoration-warning="supermarket_expiry_bucket in ('today', 'd1', 'd2', 'd7')"/>
+                <field name="supermarket_expiry_bucket"
+                       decoration-danger="supermarket_expiry_bucket == 'expired'"
+                       decoration-warning="supermarket_expiry_bucket in ('today', 'd1', 'd2', 'd7')"/>
+                <field name="supermarket_value_at_risk" sum="Total Value at Risk"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_supermarket_expiry_search" model="ir.ui.view">
+        <field name="name">supermarket.expiry.search</field>
+        <field name="model">stock.quant</field>
+        <field name="arch" type="xml">
+            <search string="Near-Expiry Board">
+                <field name="product_id"/>
+                <field name="lot_id"/>
+                <filter name="expired" string="Expired"
+                        domain="[('supermarket_expiry_bucket', '=', 'expired')]"/>
+                <filter name="today" string="Expires Today"
+                        domain="[('supermarket_expiry_bucket', '=', 'today')]"/>
+                <filter name="d1" string="Expires in 1 Day"
+                        domain="[('supermarket_expiry_bucket', '=', 'd1')]"/>
+                <filter name="d2" string="Expires in 2 Days"
+                        domain="[('supermarket_expiry_bucket', '=', 'd2')]"/>
+                <filter name="d7" string="Within 7 days"
+                        domain="[('supermarket_expiry_bucket', '=', 'd7')]"/>
+                <filter name="d30" string="Within 30 days"
+                        domain="[('supermarket_expiry_bucket', '=', 'd30')]"/>
+                <filter name="near_expiry" string="Near Expiry (30 Days)"
+                        domain="[('supermarket_expiry_bucket', 'in', ('expired', 'today', 'd1', 'd2', 'd7', 'd30'))]"/>
+                <group>
+                    <filter name="group_bucket" string="Expiry Bucket"
+                            context="{'group_by': 'supermarket_expiry_bucket'}"/>
+                    <filter name="group_product" string="Product"
+                            context="{'group_by': 'product_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_supermarket_expiry_board" model="ir.actions.act_window">
+        <field name="name">Near-Expiry Board</field>
+        <field name="res_model">stock.quant</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('lot_id', '!=', False), ('quantity', '&gt;', 0), ('location_id.usage', '=', 'internal'), ('use_expiration_date', '=', True), ('expiration_date', '!=', False)]</field>
+        <field name="context">{'search_default_near_expiry': 1}</field>
+    </record>
+</odoo>

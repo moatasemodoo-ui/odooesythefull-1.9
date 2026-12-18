@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <!--
+        The navbar Apps button goes straight to the launcher
+        (owner decision, 2026-11-28: «عند الضغط ينقلني الي index
+        الذي هي قايمه التطبيقات الثابته» — no dropdown at all).
+
+        History: on 2026-11-27 this extension restored core's compact
+        dropdown because minimalism_theme restyles the dropdown into
+        a full-screen app-grid overlay that opens ON TOP of the
+        current app («صفحة فوق صفحة»).  The owner has now superseded
+        that choice: OdooESY has exactly one apps page — the branded
+        launcher (mohammed_home_launcher, the home action) — so the
+        button navigates directly to it and no menu ever opens.
+
+        odoo_esy_brand depends on minimalism_theme, so this extension
+        is applied after minimalism's and wins: the whole Dropdown is
+        replaced by a plain button.  The button keeps the exact
+        classes core's Dropdown used to add to its toggler
+        (o-dropdown + dropdown-toggle): the core navbar entry styling
+        keys off .o_navbar_apps_menu .dropdown-toggle, and
+        .o-dropdown.dropdown-toggle::after is what suppresses the
+        Bootstrap caret — so the button's look is unchanged.
+
+        The click handler (onEsyAppsMenuClick, in
+        static/src/js/apps_menu_direct.js) loads the launcher client
+        action by its XMLID — never a numeric id.  The small-screen
+        branch of the template is left untouched: core already links
+        it to /odoo, i.e. the launcher.
+    -->
+    <t t-name="odoo_esy_brand.NavBarAppsMenu" t-inherit="web.NavBar.AppsMenu" t-inherit-mode="extension">
+        <xpath expr="//div[@class='o_navbar_apps_menu']/Dropdown" position="replace">
+            <button class="o-dropdown dropdown-toggle" data-hotkey="h" title="Home Menu" t-on-click="onEsyAppsMenuClick">
+                <i class="oi oi-apps"/>
+            </button>
+        </xpath>
+    </t>
+</templates>

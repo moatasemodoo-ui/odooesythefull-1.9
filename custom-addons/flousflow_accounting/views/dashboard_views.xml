@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of FlousFlow Accounting -->
+<odoo>
+    <record id="flousflow_dashboard_action" model="ir.actions.act_window">
+        <field name="name">Dashboard</field>
+        <field name="res_model">flousflow.account.dashboard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="context">{'create': False}</field>
+    </record>
+
+    <!-- The menu opens the dashboard through this server action so the
+         form lands on a persisted transient record (see action_open):
+         the embedded journal-card kanban buttons need real line ids. -->
+    <record id="flousflow_dashboard_server_action" model="ir.actions.server">
+        <field name="name">Dashboard</field>
+        <field name="model_id" ref="model_flousflow_account_dashboard"/>
+        <field name="state">code</field>
+        <field name="code">action = env['flousflow.account.dashboard'].action_open()</field>
+    </record>
+
+    <record id="flousflow_dashboard_view_form" model="ir.ui.view">
+        <field name="name">flousflow.account.dashboard.form</field>
+        <field name="model">flousflow.account.dashboard</field>
+        <field name="arch" type="xml">
+            <form string="Accounting Dashboard" create="false" edit="false" class="o_flousflow_accounting">
+                <header>
+                    <button name="action_refresh" type="object" string="Refresh"
+                            class="btn-primary"/>
+                    <field name="company_id" options="{'no_create': True}"/>
+                </header>
+                <sheet>
+                    <div class="row">
+                        <div class="col-4">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <div class="text-muted">Bank &amp; Cash</div>
+                                    <h3 class="mb-0"><field name="total_bank"/></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <div class="text-muted">Receivable</div>
+                                    <h3 class="mb-0"><field name="total_receivable"/></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <div class="text-muted">Payable</div>
+                                    <h3 class="mb-0"><field name="total_payable"/></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-3">
+                        <div class="col-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="text-muted">Income (YTD)</div>
+                                    <h3 class="mb-0 text-success"><field name="total_income"/></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="text-muted">Expenses (YTD)</div>
+                                    <h3 class="mb-0 text-danger"><field name="total_expense"/></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="text-muted">Net Profit (YTD)</div>
+                                    <h3 class="mb-0"><field name="net_profit"/></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-3">
+                        <div class="col-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="text-muted">Open Invoices</div>
+                                    <h3 class="mb-0"><field name="open_invoices_count"/></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="text-muted">Open Bills</div>
+                                    <h3 class="mb-0"><field name="open_bills_count"/></h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="text-muted">Overdue Invoices</div>
+                                    <h3 class="mb-0 text-warning"><field name="overdue_invoices_count"/></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ff-journals-section">
+                        <h4 class="ff-journals-title"><field name="journals_title"/></h4>
+                        <field name="journal_card_ids" nolabel="1">
+                            <kanban create="false" delete="false" quick_create="false" records_draggable="false">
+                                <templates>
+                                    <t t-name="card">
+                                        <div class="ff-journal-card">
+                                            <div class="ff-journal-head">
+                                                <span class="ff-journal-name"><field name="name"/></span>
+                                            </div>
+                                            <div class="ff-journal-main">
+                                                <div class="ff-journal-figures">
+                                                    <div class="ff-figure">
+                                                        <span class="ff-figure-label"><field name="balance_label"/></span>
+                                                        <span class="ff-figure-value"><field name="balance" widget="monetary"/></span>
+                                                    </div>
+                                                    <div class="ff-figure">
+                                                        <span class="ff-figure-label"><field name="activity_label"/></span>
+                                                        <span class="ff-figure-value"><field name="activity_30d" widget="monetary"/></span>
+                                                    </div>
+                                                </div>
+                                                <div class="ff-journal-actions">
+                                                    <button name="action_configure" type="object" class="btn ff-btn-plum"><field name="configure_label"/></button>
+                                                    <button name="action_transactions" type="object" class="btn ff-btn-plum"><field name="transactions_label"/></button>
+                                                </div>
+                                            </div>
+                                            <div class="ff-spark-wrap">
+                                                <field name="currency_id" invisible="1"/>
+                                                <field name="is_bank" invisible="1"/>
+                                                <field name="journal_id" invisible="1"/>
+                                                <field name="spark_svg" widget="html"/>
+                                            </div>
+                                        </div>
+                                    </t>
+                                </templates>
+                            </kanban>
+                        </field>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

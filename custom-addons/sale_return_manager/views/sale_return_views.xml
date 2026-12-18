@@ -1,0 +1,69 @@
+<odoo>
+    <record id="view_sale_return_list" model="ir.ui.view">
+        <field name="name">sale.return.list</field>
+        <field name="model">sale.return</field>
+        <field name="arch" type="xml">
+            <list decoration-success="state == 'done'">
+                <field name="name"/>
+                <field name="sale_order_id"/>
+                <field name="pos_order_id"/>
+                <field name="refund_pos_order_id"/>
+                <field name="partner_id"/>
+                <field name="user_id"/>
+                <field name="state"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_sale_return_form" model="ir.ui.view">
+        <field name="name">sale.return.form</field>
+        <field name="model">sale.return</field>
+        <field name="arch" type="xml">
+            <form string="Sales Return">
+                <header>
+                    <button name="action_process" type="object" string="Process Return" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_print_return" type="object" string="Print Return" invisible="state == 'draft'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group><field name="partner_id" readonly="state != 'draft'"/><field name="company_id" readonly="state != 'draft'"/><field name="sale_order_id"/><field name="pos_order_id" readonly="state != 'draft'"/><field name="refund_pos_order_id" readonly="state != 'draft'" invisible="not pos_order_id" domain="[('id', '!=', pos_order_id)]"/><field name="source_type"/><field name="user_id"/></group>
+                        <group>
+                            <button name="action_view_credit_notes" type="object" class="oe_stat_button" icon="fa-file-text-o">
+                                <field name="credit_note_count" widget="statinfo" string="Credit Notes"/>
+                            </button>
+                            <button name="action_view_pickings" type="object" class="oe_stat_button" icon="fa-truck">
+                                <field name="picking_count" widget="statinfo" string="Stock Operations"/>
+                            </button>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Return Lines">
+                            <field name="line_ids" readonly="state != 'draft'">
+                                <list editable="bottom">
+                                    <field name="company_id" column_invisible="True"/>
+                                    <field name="product_id" domain="[('sale_ok', '=', True)]" options="{'no_create': True}"/>
+                                    <field name="sale_line_id" domain="[('product_id', '=', product_id), ('order_id.partner_id', '=', parent.partner_id), ('order_id.company_id', '=', parent.company_id), ('order_id.state', 'in', ['sale', 'done']), ('qty_invoiced', '&gt;', 0)]" options="{'no_create': True}" invisible="parent.pos_order_id"/>
+                                    <field name="pos_order_line_id" domain="[('order_id', '=', parent.pos_order_id), ('product_id', '=', product_id)]" options="{'no_create': True}" invisible="not parent.pos_order_id"/>
+                                    <field name="sale_order_name" invisible="parent.pos_order_id"/>
+                                    <field name="pos_order_name" invisible="not parent.pos_order_id"/>
+                                    <field name="invoiced_qty" invisible="parent.pos_order_id"/>
+                                    <field name="returnable_qty"/>
+                                    <field name="return_qty"/>
+                                    <field name="return_type"/>
+                                    <field name="scrap_location_id" domain="[('usage', '=', 'inventory'), ('company_id', 'in', [False, company_id])]" invisible="return_type not in ['damaged', 'exchange']"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_sale_return" model="ir.actions.act_window">
+        <field name="name">Sales Returns</field>
+        <field name="res_model">sale.return</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem id="menu_sale_return" name="Sales Returns" parent="sale.sale_menu_root" action="action_sale_return" sequence="95" groups="sales_team.group_sale_salesman"/>
+</odoo>

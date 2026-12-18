@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_company_form_supermarket" model="ir.ui.view">
+        <field name="name">res.company.form.supermarket</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Supermarket" name="supermarket_settings">
+                    <group string="Store Profile">
+                        <field name="store_profile"/>
+                        <div>
+                            <button name="action_apply_store_profile"
+                                    type="object"
+                                    string="Apply Profile to Menus"
+                                    class="btn-primary"/>
+                            <span class="text-muted">Grocery mode hides the advanced menus (expiry, waste, replenishment, labels) from supermarket users — same data, simpler surface. Supermarket mode shows everything.</span>
+                        </div>
+                    </group>
+                    <group string="Pricing">
+                        <field name="supermarket_default_margin"/>
+                        <field name="supermarket_aden_factor"/>
+                    </group>
+                    <group string="Customer Credit">
+                        <field name="supermarket_credit_enforce"/>
+                    </group>
+                    <group string="Owner PIN">
+                        <div>
+                            <button name="action_set_owner_pin" type="object"
+                                    string="Set / Change Owner PIN"
+                                    class="btn-secondary"/>
+                            <span class="text-muted">The PIN unlocks profit figures on the dashboard for 30 minutes. Only its hash is stored.</span>
+                        </div>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_supermarket_store_settings" model="ir.actions.server">
+        <field name="name">Store Settings</field>
+        <field name="model_id" ref="base.model_res_company"/>
+        <field name="state">code</field>
+        <field name="code">action = {'type': 'ir.actions.act_window', 'name': 'Store Settings', 'res_model': 'res.company', 'res_id': env.company.id, 'view_mode': 'form', 'target': 'current', 'context': {'form_view_initial_mode': 'edit'}}</field>
+    </record>
+</odoo>

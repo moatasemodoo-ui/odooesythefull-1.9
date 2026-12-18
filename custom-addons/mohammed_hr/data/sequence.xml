@@ -1,0 +1,6 @@
+<odoo noupdate="1">
+  <record id="seq_mhr_loan" model="ir.sequence"><field name="name">سلف الموظفين</field><field name="code">mhr.loan</field><field name="prefix">ADV/%(year)s/</field><field name="padding">5</field></record>
+  <record id="seq_mhr_batch" model="ir.sequence"><field name="name">مسير الرواتب</field><field name="code">mhr.payroll.batch</field><field name="prefix">PAY/%(year)s/</field><field name="padding">4</field></record>
+  <record id="seq_mhr_payslip" model="ir.sequence"><field name="name">كشوف الرواتب</field><field name="code">mhr.payslip</field><field name="prefix">SLIP/%(year)s/</field><field name="padding">5</field></record>
+  <record id="seq_mhr_evaluation" model="ir.sequence"><field name="name">تقييمات الموظفين</field><field name="code">mhr.evaluation</field><field name="prefix">EVAL/%(year)s/</field><field name="padding">4</field></record>
+</odoo>

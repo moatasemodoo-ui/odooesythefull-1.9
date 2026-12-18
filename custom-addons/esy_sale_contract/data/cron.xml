@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="cron_esy_sale_contract_mark_expired" model="ir.cron">
+        <field name="name">Sales Contracts: mark expired contracts</field>
+        <field name="model_id" ref="model_esy_sale_contract"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_mark_expired()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <!-- Odoo 19 removed ir.cron.numbercall: crons now run forever by
+             default, which is what numbercall=-1 meant. -->
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

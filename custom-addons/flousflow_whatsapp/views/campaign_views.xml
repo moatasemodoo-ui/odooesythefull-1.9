@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_whatsapp_campaign_list" model="ir.ui.view">
+        <field name="name">flousflow.whatsapp.campaign.list</field>
+        <field name="model">flousflow.whatsapp.campaign</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="number_id"/>
+                <field name="template_id"/>
+                <field name="scheduled_at"/>
+                <field name="recipient_total"/>
+                <field name="count_delivered"/>
+                <field name="count_read"/>
+                <field name="count_failed"/>
+                <field name="state" widget="badge"
+                       decoration-info="state in ('scheduled', 'sending')"
+                       decoration-success="state == 'done'"
+                       decoration-danger="state == 'cancelled'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_whatsapp_campaign_form" model="ir.ui.view">
+        <field name="name">flousflow.whatsapp.campaign.form</field>
+        <field name="model">flousflow.whatsapp.campaign</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_build_audience" type="object"
+                            string="Build Audience" class="btn-secondary"
+                            invisible="state not in ('draft', 'scheduled')"
+                            groups="flousflow_whatsapp.group_whatsapp_supervisor"/>
+                    <button name="action_schedule" type="object"
+                            string="Schedule" class="btn-primary"
+                            invisible="state != 'draft'"
+                            groups="flousflow_whatsapp.group_whatsapp_supervisor"/>
+                    <button name="action_cancel" type="object" string="Cancel"
+                            invisible="state in ('done', 'cancelled')"/>
+                    <button name="action_reset_draft" type="object"
+                            string="Back to Draft"
+                            invisible="state not in ('scheduled', 'cancelled')"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,scheduled,sending,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="e.g. Eid promotion"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="number_id"/>
+                            <field name="template_id"/>
+                            <field name="company_id"/>
+                        </group>
+                        <group>
+                            <field name="scheduled_at"/>
+                            <field name="rate_per_minute"/>
+                        </group>
+                    </group>
+                    <group string="Audience">
+                        <group>
+                            <field name="partner_domain"/>
+                            <field name="tag_ids" widget="many2many_tags"/>
+                        </group>
+                        <group string="Delivery">
+                            <field name="recipient_total" readonly="1"/>
+                            <field name="count_pending" readonly="1"/>
+                            <field name="count_queued" readonly="1"/>
+                            <field name="count_sent" readonly="1"/>
+                            <field name="count_delivered" readonly="1"/>
+                            <field name="count_read" readonly="1"/>
+                            <field name="count_failed" readonly="1"/>
+                            <field name="count_excluded" readonly="1"/>
+                            <field name="delivery_rate" readonly="1"/>
+                            <field name="read_rate" readonly="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Template Variables">
+                            <field name="variable_ids">
+                                <list editable="bottom">
+                                    <field name="variable_number"/>
+                                    <field name="field_path"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Recipients">
+                            <field name="recipient_ids" readonly="1">
+                                <list>
+                                    <field name="partner_id"/>
+                                    <field name="phone"/>
+                                    <field name="state" widget="badge"
+                                           decoration-info="state in ('pending', 'queued')"
+                                           decoration-success="state in ('delivered', 'read')"
+                                           decoration-danger="state in ('failed', 'excluded')"/>
+                                    <field name="exclusion_reason"/>
+                                    <field name="send_error" optional="hide"/>
+                                    <field name="message_id" optional="hide"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_whatsapp_campaigns" model="ir.actions.act_window">
+        <field name="name">Campaigns</field>
+        <field name="res_model">flousflow.whatsapp.campaign</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_whatsapp_campaign_recipients" model="ir.actions.act_window">
+        <field name="name">Campaign Recipients</field>
+        <field name="res_model">flousflow.whatsapp.campaign.recipient</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

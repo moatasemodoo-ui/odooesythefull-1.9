@@ -1,0 +1,22 @@
+<odoo noupdate="1">
+    <record id="project_type_residential" model="construction.project.type"><field name="name">Residential</field><field name="code">RES</field></record>
+    <record id="project_type_commercial" model="construction.project.type"><field name="name">Commercial</field><field name="code">COM</field></record>
+    <record id="project_type_mixed" model="construction.project.type"><field name="name">Mixed Use</field><field name="code">MIX</field></record>
+    <record id="project_type_infrastructure" model="construction.project.type"><field name="name">Infrastructure</field><field name="code">INF</field></record>
+    <record id="unit_type_apartment" model="real.estate.unit.type"><field name="name">Apartment</field><field name="code">APT</field><field name="is_residential" eval="True"/></record>
+    <record id="unit_type_villa" model="real.estate.unit.type"><field name="name">Villa</field><field name="code">VIL</field><field name="is_residential" eval="True"/></record>
+    <record id="unit_type_office" model="real.estate.unit.type"><field name="name">Office</field><field name="code">OFF</field></record>
+    <record id="unit_type_shop" model="real.estate.unit.type"><field name="name">Shop</field><field name="code">SHP</field></record>
+    <record id="unit_type_warehouse" model="real.estate.unit.type"><field name="name">Warehouse</field><field name="code">WH</field></record>
+    <record id="unit_type_land" model="real.estate.unit.type"><field name="name">Land</field><field name="code">LAND</field></record>
+    <record id="cost_category_materials" model="construction.cost.category"><field name="name">Materials</field><field name="code">MAT</field></record>
+    <record id="cost_category_labor" model="construction.cost.category"><field name="name">Labor</field><field name="code">LAB</field></record>
+    <record id="cost_category_equipment" model="construction.cost.category"><field name="name">Equipment</field><field name="code">EQP</field></record>
+    <record id="cost_category_subcontract" model="construction.cost.category"><field name="name">Subcontractors</field><field name="code">SUB</field></record>
+    <record id="cost_category_permits" model="construction.cost.category"><field name="name">Permits and Design</field><field name="code">PER</field></record>
+    <record id="maintenance_category_plumbing" model="property.maintenance.category"><field name="name">Plumbing</field><field name="code">PLB</field></record>
+    <record id="maintenance_category_electrical" model="property.maintenance.category"><field name="name">Electrical</field><field name="code">ELE</field></record>
+    <record id="maintenance_category_hvac" model="property.maintenance.category"><field name="name">HVAC</field><field name="code">HVAC</field></record>
+    <record id="maintenance_category_civil" model="property.maintenance.category"><field name="name">Civil / Structural</field><field name="code">CIV</field></record>
+    <record id="maintenance_category_cleaning" model="property.maintenance.category"><field name="name">Cleaning</field><field name="code">CLN</field></record>
+</odoo>

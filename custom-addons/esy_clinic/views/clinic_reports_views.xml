@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ===== Revenue by doctor / service (visit lines) ===== -->
+    <record id="view_esy_clinic_visit_line_pivot" model="ir.ui.view">
+        <field name="name">esy.clinic.visit.line.pivot</field>
+        <field name="model">esy.clinic.visit.line</field>
+        <field name="arch" type="xml">
+            <pivot string="إيرادات العيادة" display_quantity="1">
+                <field name="doctor_id" type="row"/>
+                <field name="service_id" type="row"/>
+                <field name="quantity" type="measure"/>
+                <field name="price_subtotal" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_visit_line_graph" model="ir.ui.view">
+        <field name="name">esy.clinic.visit.line.graph</field>
+        <field name="model">esy.clinic.visit.line</field>
+        <field name="arch" type="xml">
+            <graph string="إيرادات العيادة" type="bar">
+                <field name="doctor_id"/>
+                <field name="price_subtotal" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_visit_line_list" model="ir.ui.view">
+        <field name="name">esy.clinic.visit.line.list</field>
+        <field name="model">esy.clinic.visit.line</field>
+        <field name="arch" type="xml">
+            <list string="سطور الخدمات">
+                <field name="visit_date" string="التاريخ"/>
+                <field name="patient_id" string="المريض"/>
+                <field name="doctor_id" string="الطبيب"/>
+                <field name="service_id" string="الخدمة"/>
+                <field name="quantity" string="الكمية"/>
+                <field name="price_unit" string="السعر"/>
+                <field name="price_subtotal" string="المجموع" sum="الإجمالي"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_report_revenue" model="ir.actions.act_window">
+        <field name="name">إيرادات العيادة</field>
+        <field name="res_model">esy.clinic.visit.line</field>
+        <field name="view_mode">pivot,graph,list</field>
+        <field name="domain">[('visit_state', '=', 'done')]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا إيرادات بعد</p>
+            <p>تظهر هنا مبالغ خدمات الزيارات المكتملة لكل طبيب وخدمة وفترة.</p>
+        </field>
+    </record>
+
+    <!-- ===== Daily collections (real accounting payments) ===== -->
+    <record id="view_esy_clinic_payment_pivot" model="ir.ui.view">
+        <field name="name">esy.clinic.payment.pivot</field>
+        <field name="model">account.payment</field>
+        <field name="arch" type="xml">
+            <pivot string="تحصيل العيادة">
+                <field name="create_uid" type="row"/>
+                <field name="journal_id" type="col"/>
+                <field name="amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_report_collections" model="ir.actions.act_window">
+        <field name="name">تحصيل اليوم</field>
+        <field name="res_model">account.payment</field>
+        <field name="view_mode">pivot,list,form</field>
+        <field name="domain">[('esy_clinic_visit_id', '!=', False), ('date', '=', context_today())]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا تحصيل اليوم بعد</p>
+            <p>مقبوضات اليوم من فواتير العيادة، لكل مستخدم وطريقة دفع — من المحاسبة مباشرة.</p>
+        </field>
+    </record>
+    <record id="action_esy_clinic_report_collections_view_pivot"
+            model="ir.actions.act_window.view">
+        <field name="act_window_id" ref="action_esy_clinic_report_collections"/>
+        <field name="view_id" ref="view_esy_clinic_payment_pivot"/>
+        <field name="view_mode">pivot</field>
+        <field name="sequence">1</field>
+    </record>
+
+    <!-- ===== Outstanding patient balances ===== -->
+    <record id="action_esy_clinic_report_balances" model="ir.actions.act_window">
+        <field name="name">أرصدة المرضى</field>
+        <field name="res_model">esy.clinic.patient</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('amount_due', '&gt;', 0)]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا أرصدة مستحقة</p>
+            <p>كل فواتير المرضى مسددة — تظهر هنا المبالغ المتبقية فقط.</p>
+        </field>
+    </record>
+
+    <!-- ===== Appointment movement (states per doctor) ===== -->
+    <record id="view_esy_clinic_appointment_pivot" model="ir.ui.view">
+        <field name="name">esy.clinic.appointment.pivot</field>
+        <field name="model">esy.clinic.appointment</field>
+        <field name="arch" type="xml">
+            <pivot string="حركة المواعيد">
+                <field name="doctor_id" type="row"/>
+                <field name="state" type="col"/>
+                <field name="duration" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_report_appointments" model="ir.actions.act_window">
+        <field name="name">حركة المواعيد</field>
+        <field name="res_model">esy.clinic.appointment</field>
+        <field name="view_mode">pivot,list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا مواعيد بعد</p>
+            <p>أعداد المواعيد وحالاتها (حضر/لم يحضر/ملغي) لكل طبيب — أساس نسب الإلغاء وعدم الحضور.</p>
+        </field>
+    </record>
+    <record id="action_esy_clinic_report_appointments_view_pivot"
+            model="ir.actions.act_window.view">
+        <field name="act_window_id" ref="action_esy_clinic_report_appointments"/>
+        <field name="view_id" ref="view_esy_clinic_appointment_pivot"/>
+        <field name="view_mode">pivot</field>
+        <field name="sequence">1</field>
+    </record>
+</odoo>

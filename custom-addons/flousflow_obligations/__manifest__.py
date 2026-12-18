@@ -1,0 +1,22 @@
+{
+    'name': 'FlousFlow Obligations',
+    'version': '19.0.2.0.0',
+    'category': 'Accounting/Accounting',
+    'summary': 'Track renewals, recurring expenses, due dates, manual fines and reminders',
+    'description': '''Manage company obligations across multiple companies. Track due dates, payments,
+manual fines, Odoo activities and optional WhatsApp webhook notifications.''',
+    'author': 'FlousFlow',
+    'license': 'LGPL-3',
+    'depends': ['base', 'mail', 'account', 'hr'],
+    'data': [
+        'security/ir.model.access.csv',
+        'security/obligation_security.xml',
+        'data/ir_cron.xml',
+        'views/obligation_views.xml',
+        'views/fine_views.xml',
+        'views/menu_views.xml',
+        'views/res_config_settings_views.xml',
+    ],
+    'application': True,
+    'installable': True,
+}

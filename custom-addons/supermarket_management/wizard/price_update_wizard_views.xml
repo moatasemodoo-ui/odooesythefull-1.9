@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_supermarket_price_update_form" model="ir.ui.view">
+        <field name="name">supermarket.price.update.form</field>
+        <field name="model">supermarket.price.update</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>Update Prices</h1>
+                    </div>
+                    <group>
+                        <field name="source_label" readonly="1"/>
+                        <field name="aden_factor"
+                               readonly="state == 'done'"/>
+                        <field name="state" invisible="1"/>
+                    </group>
+                    <field name="line_ids" readonly="state == 'done'">
+                        <list editable="bottom">
+                            <field name="product_id" readonly="1"/>
+                            <field name="old_cost"/>
+                            <field name="new_cost"/>
+                            <field name="margin_percent"/>
+                            <field name="old_price"/>
+                            <field name="new_price_sanaa"/>
+                            <field name="new_price_aden"/>
+                        </list>
+                    </field>
+                    <group string="Result Summary" invisible="state != 'done'">
+                        <field name="summary" readonly="1" nolabel="1"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_apply" type="object"
+                            string="Apply Prices" class="btn-primary"
+                            invisible="state == 'done'"/>
+                    <button string="Close" special="cancel"
+                            class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

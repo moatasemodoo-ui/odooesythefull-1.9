@@ -1,0 +1,254 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "A little less. A lot clearer."
+msgstr "أقل بقليل. أوضح بكثير."
+
+#. module: minimalism_theme
+#: model:ir.model.fields,field_description:minimalism_theme.field_res_config_settings__min_accent_preset
+#: model_terms:ir.ui.view,arch_db:minimalism_theme.res_config_settings_view_form
+msgid "Accent color"
+msgstr "لون التمييز"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/js/appearance_dialog.js:0
+msgid "Appearance"
+msgstr "المظهر"
+
+#. module: minimalism_theme
+#: model_terms:ir.ui.view,arch_db:minimalism_theme.res_config_settings_view_form
+msgid "Appearance for all users"
+msgstr "المظهر لكل المستخدمين"
+
+#. module: minimalism_theme
+#: model:ir.model.fields.selection,name:minimalism_theme.selection__res_config_settings__min_accent_preset__blue
+msgid "Blue"
+msgstr "أزرق"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid ""
+"Browser storage is unavailable. Changes last until this page is reloaded."
+msgstr "تخزين المتصفح غير متاح. تبقى التغييرات حتى إعادة تحميل هذه الصفحة."
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "Changes are saved for your user and database in this browser."
+msgstr "تُحفظ التغييرات لمستخدمك وقاعدة بياناتك في هذا المتصفح."
+
+#. module: minimalism_theme
+#: model:ir.model.fields,help:minimalism_theme.field_res_config_settings__min_accent_preset
+msgid ""
+"Choose a shared accent preset. Day/night surfaces, text contrast and status "
+"colors stay consistent."
+msgstr ""
+"اختر إعداد لون تمييز مشتركاً. تبقى أسطح النهار/الليل وتباين النص وألوان "
+"الحالات متسقة."
+
+#. module: minimalism_theme
+#: model_terms:ir.ui.view,arch_db:minimalism_theme.res_config_settings_view_form
+msgid ""
+"Choose the Enterprise Teal + Plum preset for cyan links and plum actions, "
+"for primary buttons, selected controls and active tabs. Save and reload Odoo"
+" to apply it for all users. Only Settings administrators can change this "
+"selection."
+msgstr ""
+"اختر إعداد «الأخضر المزرق + البرقوقي» المؤسسي للروابط السماوية والإجراءات "
+"البرقوقية، وللأزرار الأساسية وعناصر التحكم المختارة والتبويبات النشطة. احفظ "
+"وأعد تحميل Odoo لتطبيقه على كل المستخدمين. يمكن فقط لمسؤولي الإعدادات تغيير "
+"هذا الاختيار."
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "Comfortable"
+msgstr "مريح"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "Compact"
+msgstr "مدمج"
+
+#. module: minimalism_theme
+#: model:ir.model,name:minimalism_theme.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/js/theme_service.js:0
+msgid ""
+"Could not load the appearance styles. Your previous appearance is unchanged."
+" Please try again."
+msgstr "تعذر تحميل أنماط المظهر. مظهرك السابق لم يتغير. حاول مرة أخرى."
+
+#. module: minimalism_theme
+#: model:ir.model.fields,field_description:minimalism_theme.field_ir_http__display_name
+#: model:ir.model.fields,field_description:minimalism_theme.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "Done"
+msgstr "منفذ"
+
+#. module: minimalism_theme
+#: model_terms:ir.ui.view,arch_db:minimalism_theme.res_config_settings_view_form
+msgid ""
+"Each user switches day or night mode with the sun/moon button in the top "
+"bar. The accent preset works in both modes."
+msgstr ""
+"يبدّل كل مستخدم بين وضع النهار والليل بزر الشمس/القمر في الشريط العلوي. يعمل"
+" إعداد لون التمييز في كلا الوضعين."
+
+#. module: minimalism_theme
+#: model:ir.model.fields.selection,name:minimalism_theme.selection__res_config_settings__min_accent_preset__enterprise
+msgid "Enterprise Teal + Plum"
+msgstr "أخضر مزرق + برقوقي (مؤسسي)"
+
+#. module: minimalism_theme
+#: model:ir.model.fields.selection,name:minimalism_theme.selection__res_config_settings__min_accent_preset__green
+msgid "Green"
+msgstr "أخضر"
+
+#. module: minimalism_theme
+#: model:ir.model,name:minimalism_theme.model_ir_http
+msgid "HTTP Routing"
+msgstr "مسار HTTP"
+
+#. module: minimalism_theme
+#: model:ir.model.fields,field_description:minimalism_theme.field_ir_http__id
+#: model:ir.model.fields,field_description:minimalism_theme.field_res_config_settings__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "Loading appearance… Your open work will be kept."
+msgstr "جارٍ تحميل المظهر… سيُحفظ عملك المفتوح."
+
+#. module: minimalism_theme
+#: model:ir.ui.menu,name:minimalism_theme.menu_min_theme_settings
+#: model_terms:ir.ui.view,arch_db:minimalism_theme.res_config_settings_view_form
+msgid "Minimalism"
+msgstr "البساطة (Minimalism)"
+
+#. module: minimalism_theme
+#: model:ir.actions.act_window,name:minimalism_theme.action_min_theme_settings
+msgid "Minimalism Settings"
+msgstr "إعدادات البساطة"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "Minimalism · Odoo 19"
+msgstr "البساطة · Odoo 19"
+
+#. module: minimalism_theme
+#: model:ir.model.fields.selection,name:minimalism_theme.selection__res_config_settings__min_accent_preset__orange
+msgid "Orange"
+msgstr "برتقالي"
+
+#. module: minimalism_theme
+#: model_terms:ir.ui.view,arch_db:minimalism_theme.res_config_settings_view_form
+msgid "Personal appearance"
+msgstr "المظهر الشخصي"
+
+#. module: minimalism_theme
+#: model:ir.model.fields.selection,name:minimalism_theme.selection__res_config_settings__min_accent_preset__pink
+msgid "Pink"
+msgstr "وردي"
+
+#. module: minimalism_theme
+#: model:ir.model.fields.selection,name:minimalism_theme.selection__res_config_settings__min_accent_preset__purple
+msgid "Purple"
+msgstr "بنفسجي"
+
+#. module: minimalism_theme
+#: model:ir.model.fields.selection,name:minimalism_theme.selection__res_config_settings__min_accent_preset__red
+msgid "Red"
+msgstr "أحمر"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "Reset defaults"
+msgstr "إعادة تعيين الافتراضي"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/js/mode_toggle.js:0
+msgid "Switch to day mode"
+msgstr "التبديل إلى وضع النهار"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/js/mode_toggle.js:0
+msgid "Switch to night mode"
+msgstr "التبديل إلى وضع الليل"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "Table spacing"
+msgstr "تباعد الجداول"
+
+#. module: minimalism_theme
+#: model_terms:ir.ui.view,arch_db:minimalism_theme.res_config_settings_view_form
+msgid ""
+"The selected preset includes matching highlights and readable button labels."
+" Backgrounds, text, and success, warning and error colors retain their theme"
+" defaults."
+msgstr ""
+"يتضمن الإعداد المختار تمييزات متناسقة ونصوص أزرار مقروءة. تحتفظ الخلفيات "
+"والنصوص وألوان النجاح والتحذير والخطأ بقيم السمة الافتراضية."
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid ""
+"Theme colors are managed by your administrator in Settings → Minimalism."
+msgstr "يدير المسؤول ألوان السمة في الإعدادات ← البساطة."
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid "Use Minimalism theme"
+msgstr "استخدام سمة البساطة"
+
+#. module: minimalism_theme
+#. odoo-javascript
+#: code:addons/minimalism_theme/static/src/xml/appearance_dialog.xml:0
+msgid ""
+"Use the sun or moon button in the top bar to switch between day and night "
+"mode for yourself."
+msgstr ""
+"استخدم زر الشمس أو القمر في الشريط العلوي للتبديل بين وضعي النهار والليل "
+"لنفسك."
+
+#. module: minimalism_theme
+#: model:ir.model.fields.selection,name:minimalism_theme.selection__res_config_settings__min_accent_preset__yellow
+msgid "Yellow"
+msgstr "أصفر"

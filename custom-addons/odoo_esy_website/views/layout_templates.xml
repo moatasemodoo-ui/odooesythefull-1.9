@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ============================================================
+         Odoo.ESY site layout: replaces the stock website header and
+         footer on every page of the site (the module is installed
+         on public deployments only).
+         LOGO: final approved assets (owner concept A «Tile-e»,
+         2026-11-30) — logo-light.png on the light header,
+         logo-dark.png on the dark footer, favicon via
+         post_init_hook from static/img/favicon.ico.
+         ============================================================ -->
+    <template id="esy_layout" inherit_id="website.layout" name="Odoo.ESY Layout">
+        <xpath expr="//header" position="replace">
+            <header class="esy-header o_no_autohide_menu" id="top" data-name="Header" t-att-dir="'ltr' if esy_lang == 'en' else 'rtl'">
+                <nav class="navbar navbar-expand-lg esy-navbar">
+                    <div class="container">
+                        <a class="esy-brand" t-att-href="'/english' if esy_lang == 'en' else '/'">
+                            <img class="esy-brand-logo" src="/odoo_esy_website/static/img/logo-light.png" alt="Odoo.ESY" loading="eager"/>
+                        </a>
+                        <a class="btn esy-btn esy-btn-primary esy-mobile-cta d-lg-none" href="/demo"><span t-if="esy_lang == 'en'">Live Demo</span><span t-else="">عرض حي</span></a>
+                        <button class="navbar-toggler esy-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#esy_nav_collapse" aria-controls="esy_nav_collapse"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"/>
+                        </button>
+                        <div class="collapse navbar-collapse" id="esy_nav_collapse">
+                            <t t-if="esy_lang == 'en'">
+                                <ul class="navbar-nav top_menu esy-nav-list">
+                                    <li class="nav-item"><a class="nav-link" href="/english">Home</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/english/features">Features</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/english/sectors">Sectors</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/english/whatsapp">WhatsApp</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/english/ai">AI Assistant</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/english/packages">Packages</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/english/about">About</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/english/contact">Contact</a></li>
+                                </ul>
+                                <div class="esy-nav-actions">
+                                    <a class="esy-lang-switch" href="/">عربي</a>
+                                    <a class="esy-login-link" href="/web/login">Customer Login</a>
+                                    <a class="btn esy-btn esy-btn-primary" href="/demo">Request a Live Demo</a>
+                                </div>
+                            </t>
+                            <t t-else="">
+                                <ul class="navbar-nav top_menu esy-nav-list">
+                                    <li class="nav-item"><a class="nav-link" href="/">الرئيسية</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/features">المزايا</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/sectors">القطاعات</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/whatsapp">واتساب</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/ai">المساعد الذكي</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/packages">الباقات</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/about">من نحن</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="/contact">تواصل</a></li>
+                                </ul>
+                                <div class="esy-nav-actions">
+                                    <a class="esy-lang-switch" href="/english">English</a>
+                                    <a class="esy-login-link" href="/web/login">دخول العملاء</a>
+                                    <a class="btn esy-btn esy-btn-primary" href="/demo">اطلب عرضًا حيًا</a>
+                                </div>
+                            </t>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+        </xpath>
+        <xpath expr="//footer" position="replace">
+            <footer class="esy-footer" id="bottom" data-name="Footer" t-att-dir="'ltr' if esy_lang == 'en' else 'rtl'">
+                <div class="container">
+                    <div class="esy-footer-grid">
+                        <div class="esy-footer-brand">
+                            <a class="esy-brand esy-brand-light" t-att-href="'/english' if esy_lang == 'en' else '/'">
+                                <img class="esy-brand-logo" src="/odoo_esy_website/static/img/logo-dark.png" alt="Odoo.ESY" loading="eager"/>
+                            </a>
+                            <p t-if="esy_lang == 'en'" class="esy-footer-about">A fully-Arabic business management system for medium and growing companies: accounting, sales, inventory, people and WhatsApp in one place.</p>
+                            <p t-else="" class="esy-footer-about">نظام إدارة أعمال عربي من الأساس، للشركات المتوسطة والناشئة: محاسبة ومبيعات ومخزون وموظفون وواتساب في مكان واحد.</p>
+                        </div>
+                        <div class="esy-footer-col">
+                            <h5 t-if="esy_lang == 'en'">Explore</h5>
+                            <h5 t-else="">استكشف</h5>
+                            <ul>
+                                <li><a t-att-href="'/english/features' if esy_lang == 'en' else '/features'"><span t-if="esy_lang == 'en'">Features &amp; Apps</span><span t-else="">المزايا والتطبيقات</span></a></li>
+                                <li><a t-att-href="'/english/whatsapp' if esy_lang == 'en' else '/whatsapp'"><span t-if="esy_lang == 'en'">WhatsApp for Business</span><span t-else="">واتساب للأعمال</span></a></li>
+                                <li><a t-att-href="'/english/ai' if esy_lang == 'en' else '/ai'"><span t-if="esy_lang == 'en'">AI Assistant</span><span t-else="">المساعد الذكي</span></a></li>
+                                <li><a t-att-href="'/english/packages' if esy_lang == 'en' else '/packages'"><span t-if="esy_lang == 'en'">Packages</span><span t-else="">الباقات</span></a></li>
+                                <li><a href="/demo"><span t-if="esy_lang == 'en'">Request a Live Demo</span><span t-else="">اطلب عرضًا حيًا</span></a></li>
+                            </ul>
+                        </div>
+                        <div class="esy-footer-col">
+                            <h5 t-if="esy_lang == 'en'">Sectors</h5>
+                            <h5 t-else="">القطاعات</h5>
+                            <ul>
+                                <li><a t-att-href="'/english/sectors/carpentry' if esy_lang == 'en' else '/sectors/carpentry'"><span t-if="esy_lang == 'en'">Carpentry &amp; Furniture</span><span t-else="">المنجرة والأثاث</span></a></li>
+                                <li><a t-att-href="'/english/sectors/poultry' if esy_lang == 'en' else '/sectors/poultry'"><span t-if="esy_lang == 'en'">Poultry Farms</span><span t-else="">مزارع الدواجن</span></a></li>
+                                <li><a t-att-href="'/english/sectors/supermarket' if esy_lang == 'en' else '/sectors/supermarket'"><span t-if="esy_lang == 'en'">Supermarkets &amp; Retail</span><span t-else="">السوبرماركت والتجزئة</span></a></li>
+                                <li><a t-att-href="'/english/sectors/construction' if esy_lang == 'en' else '/sectors/construction'"><span t-if="esy_lang == 'en'">Construction &amp; Real Estate</span><span t-else="">الإنشاءات والعقارات</span></a></li>
+                                <li><a t-att-href="'/english/sectors/travel' if esy_lang == 'en' else '/sectors/travel'"><span t-if="esy_lang == 'en'">Travel &amp; Tourism</span><span t-else="">السفر والسياحة</span></a></li>
+                                <li><a t-att-href="'/english/sectors/procurement' if esy_lang == 'en' else '/sectors/procurement'"><span t-if="esy_lang == 'en'">Import &amp; Procurement</span><span t-else="">الاستيراد والمشتريات الخارجية</span></a></li>
+                            </ul>
+                        </div>
+                        <div class="esy-footer-col">
+                            <h5 t-if="esy_lang == 'en'">Contact</h5>
+                            <h5 t-else="">تواصل</h5>
+                            <t t-set="esy_slots" t-value="request.env['odoo_esy.website.public'].get_slots()"/>
+                            <ul>
+                                <li t-if="esy_slots.get('public_number')">
+                                    <span t-if="esy_lang == 'en'">Phone: </span><span t-else="">رقم التواصل: </span>
+                                    <t t-call="odoo_esy_website.contact_number_slot"/>
+                                </li>
+                                <li t-else="">
+                                    <span t-if="esy_lang == 'en'">Reach us via the <a href="/english/contact">contact page</a> or <a href="/demo">request a live demo</a></span>
+                                    <span t-else="">تواصل معنا عبر <a href="/contact">صفحة التواصل</a> أو <a href="/demo">اطلب عرضًا توضيحيًا</a></span>
+                                </li>
+                                <li><a t-att-href="'/english/contact' if esy_lang == 'en' else '/contact'"><span t-if="esy_lang == 'en'">Send us a message</span><span t-else="">أرسل لنا رسالة</span></a></li>
+                                <li><a href="/web/login"><span t-if="esy_lang == 'en'">Customer Login</span><span t-else="">دخول العملاء</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="esy-footer-bottom">
+                        <span>© Odoo.ESY</span>
+                        <span t-if="esy_lang == 'en'">Built on the open-source Odoo platform.</span>
+                        <span t-else="">مبني على منصة Odoo مفتوحة المصدر.</span>
+                    </div>
+                </div>
+            </footer>
+            <t t-call="odoo_esy_website.whatsapp_float"/>
+        </xpath>
+    </template>
+
+    <!-- Price slot: renders the owner-filled value, or «غير محدد»
+         while the parameter is empty (owner rule 2026-11-30).
+         Call with slot_key in {'price_basic','price_commercial','price_full'}. -->
+    <template id="price_slot" name="ESY Price Slot">
+        <t t-set="esy" t-value="request.env['odoo_esy.website.public'].get_slots()"/>
+        <span class="esy-price-value" t-if="esy.get(slot_key)"><span t-out="esy[slot_key]"/><span class="esy-price-currency" t-if="esy.get('currency')"> <span t-out="esy['currency']"/></span></span>
+        <span class="esy-price-empty" t-else=""><span t-if="esy_lang == 'en'">Not set yet</span><span t-else="">غير محدد</span></span>
+    </template>
+
+    <!-- Public contact-number slot: the number itself (linked to
+         WhatsApp) once the owner sets it, else «غير محدد». -->
+    <template id="contact_number_slot" name="ESY Contact Number Slot">
+        <t t-set="esy" t-value="request.env['odoo_esy.website.public'].get_slots()"/>
+        <a class="esy-contact-number" t-if="esy.get('public_number')" t-att-href="esy.get('whatsapp_url') or '#'" target="_blank" rel="noopener"><span class="o_force_ltr" t-out="esy['public_number']"/></a>
+        <span class="esy-price-empty" t-else=""><span t-if="esy_lang == 'en'">Not set yet</span><span t-else="">غير محدد</span></span>
+    </template>
+
+    <!-- Floating WhatsApp button: rendered ONLY when the owner has
+         set a public number. Never carries the system number. -->
+    <template id="whatsapp_float" name="ESY WhatsApp Float">
+        <t t-set="esy" t-value="request.env['odoo_esy.website.public'].get_slots()"/>
+        <a t-if="esy.get('whatsapp_url')" class="esy-wa-float" t-att-href="esy['whatsapp_url']"
+           target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fa fa-whatsapp"/>
+        </a>
+    </template>
+
+    <!-- WhatsApp CTA button (v2): links to wa.me with the section's
+         prefilled message once the owner sets a public number; while
+         unset it routes to the fallback page (/demo or /contact).
+         Call with wa_key, wa_label, wa_class, wa_fallback. -->
+    <template id="wa_button" name="ESY WhatsApp Button">
+        <t t-set="esy_wa" t-value="request.env['odoo_esy.website.public'].whatsapp_link(wa_key or 'general')"/>
+        <a t-if="esy_wa" t-att-href="esy_wa" target="_blank" rel="noopener" t-att-class="'btn esy-btn ' + (wa_class or 'esy-btn-ghost-light')"><i class="fa fa-whatsapp"/> <t t-out="wa_label"/></a>
+        <a t-else="" t-att-href="wa_fallback or '/contact'" t-att-class="'btn esy-btn ' + (wa_class or 'esy-btn-ghost-light')"><i class="fa fa-whatsapp"/> <t t-out="wa_label"/></a>
+    </template>
+
+    <!-- Shared closing call-to-action band. The WhatsApp button is
+         rendered ONLY when the owner has set a public number: while
+         unset it would fall back to /contact and duplicate the
+         «Contact Us» button next to it under a WhatsApp label
+         (specialist review, 2026-11-30). -->
+    <template id="cta_band" name="ESY CTA Band">
+        <section class="esy-cta-band">
+            <div class="container">
+                <div class="esy-cta-inner">
+                <div>
+                    <h2 t-if="esy_lang == 'en'">See the system working on data like yours</h2>
+                    <h2 t-else="">شاهد النظام يعمل على بيانات تشبه بياناتك</h2>
+                    <p t-if="esy_lang == 'en'">A 20-minute live demo, with no obligation. Ask us anything — we answer with the real system, not slides.</p>
+                    <p t-else="">عرض حي ٢٠ دقيقة، بلا أي التزام. اسألنا ما تشاء — نجيب بالنظام الحقيقي، لا بعروض تقديمية.</p>
+                </div>
+                <div class="esy-cta-actions">
+                    <a class="btn esy-btn esy-btn-light" href="/demo"><span t-if="esy_lang == 'en'">Request a Live Demo</span><span t-else="">اطلب عرضًا حيًا</span></a>
+                    <t t-set="esy_band" t-value="request.env['odoo_esy.website.public'].get_slots()"/>
+                    <t t-if="esy_band.get('whatsapp_url')">
+                        <t t-call="odoo_esy_website.wa_button">
+                            <t t-set="wa_key" t-value="'general_en' if esy_lang == 'en' else 'general'"/>
+                            <t t-set="wa_label" t-value="'WhatsApp Us' if esy_lang == 'en' else 'راسلنا واتساب'"/>
+                            <t t-set="wa_class" t-value="'esy-btn-ghost'"/>
+                            <t t-set="wa_fallback" t-value="'/english/contact' if esy_lang == 'en' else '/contact'"/>
+                        </t>
+                    </t>
+                    <a class="btn esy-btn esy-btn-ghost" t-att-href="'/english/contact' if esy_lang == 'en' else '/contact'"><span t-if="esy_lang == 'en'">Contact Us</span><span t-else="">تواصل معنا</span></a>
+                </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- Shared inner-page hero. Call with hero_title / hero_text. -->
+    <template id="page_hero" name="ESY Page Hero">
+        <section class="esy-page-hero">
+            <div class="container">
+                <h1 t-out="hero_title"/>
+                <p t-if="hero_text" t-out="hero_text"/>
+            </div>
+        </section>
+    </template>
+</odoo>

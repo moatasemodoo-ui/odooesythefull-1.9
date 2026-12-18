@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="esy_pos_receipt.EsyReceiptPreview">
+        <div class="esy-preview-frame">
+            <div class="esy-preview-caption">Live Preview</div>
+            <div class="esy-preview-paper">
+                <div t-att-class="'esy-receipt-copy ' + templateClass"
+                     t-att-style="copyStyle"
+                     t-att-data-design="data.design || 'customer'"
+                     dir="rtl">
+                    <!-- Logo -->
+                    <div t-if="showLogo" class="esy-logo">
+                        <img t-att-src="state.logoUrl" alt=""/>
+                    </div>
+                    <!-- Copy title -->
+                    <div class="esy-copy-title" t-att-style="titleStyle">
+                        <t t-esc="copyName"/>
+                        <t t-if="isSection and sectionName"> — <t t-esc="sectionName"/></t>
+                    </div>
+                    <!-- Header -->
+                    <div class="esy-receipt-head">
+                        <div class="esy-company" t-att-style="companyStyle">
+                            <t t-esc="companyLabel"/>
+                        </div>
+                        <div t-if="settings.header_text" class="esy-header-text">
+                            <t t-esc="settings.header_text"/>
+                        </div>
+                        <div class="esy-config">نقطة البيع</div>
+                        <div class="esy-order-ref">طلب 00042</div>
+                        <div class="esy-order-date">2026-12-02 20:30</div>
+                    </div>
+                    <!-- Lines -->
+                    <div class="esy-lines">
+                        <div t-if="!isKitchen" class="esy-lines-head"
+                             t-att-style="titleStyle">
+                            <span class="esy-line-name">الصنف</span>
+                            <span class="esy-line-qty">الكمية</span>
+                            <span class="esy-line-amount">المبلغ</span>
+                        </div>
+                        <t t-foreach="lines" t-as="line" t-key="line_index">
+                            <div class="esy-line">
+                                <span class="esy-line-name"><t t-esc="line.product"/></span>
+                                <span class="esy-line-qty">x <t t-esc="line.qty"/></span>
+                                <span t-if="!isKitchen" class="esy-line-amount">
+                                    <t t-esc="formatAmount(line.amount)"/>
+                                </span>
+                            </div>
+                        </t>
+                    </div>
+                    <!-- Totals -->
+                    <div t-if="!isKitchen" class="esy-totals" t-att-style="ruleStyle">
+                        <div class="esy-total-row">
+                            <span>المجموع الفرعي</span>
+                            <span><t t-esc="formatAmount(subtotal)"/></span>
+                        </div>
+                        <div t-if="settings.show_tax" class="esy-total-row">
+                            <span>الضريبة</span>
+                            <span><t t-esc="formatAmount(tax)"/></span>
+                        </div>
+                        <div class="esy-total-row esy-grand-total"
+                             t-att-style="grandTotalStyle">
+                            <span>الإجمالي</span>
+                            <span><t t-esc="formatAmount(total)"/></span>
+                        </div>
+                    </div>
+                    <!-- Payments -->
+                    <div t-if="showPayments" class="esy-payments">
+                        <div class="esy-pay-row">
+                            <span>نقدي</span>
+                            <span><t t-esc="formatAmount(total + 10.25)"/></span>
+                        </div>
+                        <div class="esy-pay-row">
+                            <span>الباقي</span>
+                            <span><t t-esc="formatAmount(10.25)"/></span>
+                        </div>
+                    </div>
+                    <!-- Footer text -->
+                    <div t-if="settings.footer_text" class="esy-footer-text">
+                        <t t-esc="settings.footer_text"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

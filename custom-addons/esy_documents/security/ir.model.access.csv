@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_folder_user,esy.document.folder user,model_esy_document_folder,esy_documents.group_esy_document_user,1,0,0,0
+access_folder_manager,esy.document.folder manager,model_esy_document_folder,esy_documents.group_esy_document_manager,1,1,1,1
+access_folder_system,esy.document.folder system,model_esy_document_folder,base.group_system,1,1,1,1
+access_tag_user,esy.document.tag user,model_esy_document_tag,esy_documents.group_esy_document_user,1,0,0,0
+access_tag_manager,esy.document.tag manager,model_esy_document_tag,esy_documents.group_esy_document_manager,1,1,1,1
+access_tag_system,esy.document.tag system,model_esy_document_tag,base.group_system,1,1,1,1
+access_document_user,esy.document user,model_esy_document,esy_documents.group_esy_document_user,1,1,1,1
+access_document_manager,esy.document manager,model_esy_document,esy_documents.group_esy_document_manager,1,1,1,1
+access_document_system,esy.document system,model_esy_document,base.group_system,1,1,1,1

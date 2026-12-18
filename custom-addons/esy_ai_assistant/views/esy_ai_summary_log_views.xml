@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_ai_summary_log_list" model="ir.ui.view">
+        <field name="name">esy.ai.summary.log.list</field>
+        <field name="model">esy.ai.summary.log</field>
+        <field name="arch" type="xml">
+            <list string="Daily WhatsApp Summaries" create="false" edit="false" delete="false">
+                <field name="run_date"/>
+                <field name="company_id"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'sent'"
+                       decoration-warning="state == 'skipped'"
+                       decoration-danger="state == 'failed'"/>
+                <field name="recipient_masked"/>
+                <field name="whatsapp_message_id"/>
+                <field name="note"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_ai_summary_log_form" model="ir.ui.view">
+        <field name="name">esy.ai.summary.log.form</field>
+        <field name="model">esy.ai.summary.log</field>
+        <field name="arch" type="xml">
+            <form string="Daily WhatsApp Summary" create="false" edit="false" delete="false">
+                <sheet>
+                    <group>
+                        <field name="run_date"/>
+                        <field name="company_id"/>
+                        <field name="state"/>
+                        <field name="recipient_masked"/>
+                        <field name="whatsapp_message_id"/>
+                        <field name="whatsapp_conversation_id"/>
+                        <field name="note"/>
+                    </group>
+                    <group string="Message">
+                        <field name="body" nolabel="1" readonly="1"/>
+                    </group>
+                    <group string="Error" invisible="not error">
+                        <field name="error" nolabel="1" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_ai_summary_log" model="ir.actions.act_window">
+        <field name="name">Daily Summary Log</field>
+        <field name="res_model">esy.ai.summary.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

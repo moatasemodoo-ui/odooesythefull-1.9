@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_backup_wizard_form" model="ir.ui.view">
+        <field name="name">esy.backup.wizard.form</field>
+        <field name="model">esy.backup.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <p class="text-muted">
+                        Creates a full backup (database + filestore) of the
+                        current database right now, using the settings below.
+                    </p>
+                    <group>
+                        <field name="backup_dir"/>
+                        <field name="retention"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_run_backup" type="object"
+                            string="Run Backup" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_backup_wizard" model="ir.actions.act_window">
+        <field name="name">Backup Now</field>
+        <field name="res_model">esy.backup.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

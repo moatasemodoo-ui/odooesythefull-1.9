@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!--
+    Odoo.Esy module icon — source file.
+    Generated PNG: static/description/icon.png (512x512, produced from
+    this design with Pillow; regenerate it if this SVG changes).
+    Palette (Phase 6 brand): navy #0F2A43 / #0B1F31 background,
+    emerald #0E7C66 orbit ring, gold #E9A426 satellite dot, white "E".
+    The ring is the "madar" (orbit): all business in one orbit.
+    The E is drawn geometrically (rectangles) so the icon needs no font.
+  -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F2A43"/>
+      <stop offset="1" stop-color="#0B1F31"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#0E7C66" stroke-width="26"/>
+  <circle cx="256" cy="88" r="22" fill="#E9A426"/>
+  <g fill="#FFFFFF">
+    <rect x="188" y="176" width="28" height="160"/>
+    <rect x="188" y="176" width="136" height="28"/>
+    <rect x="188" y="242" width="112" height="28"/>
+    <rect x="188" y="308" width="136" height="28"/>
+  </g>
+</svg>

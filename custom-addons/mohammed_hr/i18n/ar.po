@@ -1,0 +1,1785 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "<strong>الفترة:</strong>"
+msgstr "<strong>الفترة:</strong>"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "<strong>رقم الكشف:</strong>"
+msgstr "<strong>رقم الكشف:</strong>"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__absence_amount
+msgid "Absence Amount"
+msgstr "مبلغ الغياب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_needaction
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_needaction
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_needaction
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_needaction
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_exception_decoration
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_exception_decoration
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_exception_decoration
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_exception_decoration
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "تنسيق استثناء النشاط"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_state
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_state
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_state
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_state
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_type_icon
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_type_icon
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_type_icon
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_type_icon
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__amount
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_attachment_count
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_attachment_count
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_attachment_count
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_attachment_count
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_hr_attendance
+msgid "Attendance"
+msgstr "الحاضرين"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__balance
+msgid "Balance"
+msgstr "الرصيد"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__batch_id
+msgid "Batch"
+msgstr "الدفعة"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__company_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__company_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__company_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__create_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__create_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__create_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__create_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__create_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__create_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__create_uid
+msgid "Created by"
+msgstr "أُنشئ بواسطة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__create_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__create_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__create_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__create_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__create_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__create_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__create_date
+msgid "Created on"
+msgstr "أُنشئ في"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_employee__mhr_currency_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__currency_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__currency_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__currency_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__currency_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__date_from
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__date_from
+msgid "Date From"
+msgstr "من تاريخ"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__date_to
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__date_to
+msgid "Date To"
+msgstr "إلى تاريخ"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_attendance__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_leave__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_leave_type__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__display_name
+#: model:ir.model.fields,field_description:mohammed_hr.field_res_company__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__due_date
+msgid "Due Date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_hr_employee
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__employee_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__employee_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__employee_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__employee_id
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_mhr_loan
+msgid "Employee Advance / Loan"
+msgstr "سلفة / قرض موظف"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_mohammed_hr_evaluation
+msgid "Employee Evaluation"
+msgstr "تقييم موظف"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_mohammed_hr_evaluation_line
+msgid "Employee Evaluation Line"
+msgstr "بند تقييم موظف"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_mhr_payslip
+msgid "Employee Payslip"
+msgstr "كشف راتب موظف"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_mhr_adjustment
+msgid "Employee Penalty or Reward"
+msgstr "جزاء أو مكافأة موظف"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_follower_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_follower_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_follower_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_follower_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_partner_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_partner_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_partner_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_partner_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (شركاء)"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__activity_type_icon
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__activity_type_icon
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__activity_type_icon
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__activity_type_icon
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثال: fa-tasks"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__gross_amount
+msgid "Gross Amount"
+msgstr "المبلغ الإجمالي"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__has_message
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__has_message
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__has_message
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__has_message
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_attendance__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_employee__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_leave__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_leave_type__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__id
+#: model:ir.model.fields,field_description:mohammed_hr.field_res_company__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_exception_icon
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_exception_icon
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_exception_icon
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_exception_icon
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__activity_exception_icon
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__activity_exception_icon
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__activity_exception_icon
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__activity_exception_icon
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثنائي."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__message_needaction
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__message_needaction
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__message_needaction
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__message_needaction
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم التحديد، تتطلب الرسائل الجديدة انتباهك."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__message_has_error
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__message_has_sms_error
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__message_has_error
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__message_has_sms_error
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__message_has_error
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__message_has_sms_error
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__message_has_error
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__message_has_sms_error
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__message_has_error
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم التحديد، بعض الرسائل بها خطأ تسليم."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_is_follower
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_is_follower
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_is_follower
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_is_follower
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_is_follower
+msgid "Is Follower"
+msgstr "هو متابع"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__kind
+msgid "Kind"
+msgstr "النوع"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__write_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__write_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__write_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__write_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__write_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__write_uid
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__write_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__write_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__write_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__write_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__write_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__write_date
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__loan_id
+msgid "Loan"
+msgstr "قرض"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__loan_amount
+msgid "Loan Amount"
+msgstr "مبلغ القرض"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_mhr_loan_installment
+msgid "Loan Installment"
+msgstr "قسط سلفة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_has_error
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_has_error
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_has_error
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_has_error
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ تسليم الرسالة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: mohammed_hr
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_root
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_company_form_mhr
+msgid "Mohammed HR"
+msgstr "Mohammed HR"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__my_activity_date_deadline
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__my_activity_date_deadline
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__my_activity_date_deadline
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__my_activity_date_deadline
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__name
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__net_amount
+msgid "Net Amount"
+msgstr "المبلغ الصافي"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_calendar_event_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_calendar_event_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_calendar_event_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_calendar_event_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث التقويم للنشاط التالي"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_date_deadline
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_date_deadline
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_date_deadline
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_date_deadline
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_summary
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_summary
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_summary
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_summary
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_type_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_type_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_type_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_type_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_needaction_counter
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_needaction_counter
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_needaction_counter
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_needaction_counter
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_has_error_counter
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_has_error_counter
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_has_error_counter
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_has_error_counter
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__message_needaction_counter
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__message_needaction_counter
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__message_needaction_counter
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__message_needaction_counter
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__message_has_error_counter
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__message_has_error_counter
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__message_has_error_counter
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__message_has_error_counter
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل ذات خطأ التسليم"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__paid_by
+msgid "Paid By"
+msgstr "مدفوعة بواسطة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__paid_date
+msgid "Paid Date"
+msgstr "تاريخ الصرف"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_mhr_payroll_batch
+msgid "Payroll Batch"
+msgstr "مسير رواتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__payslip_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__payslip_id
+msgid "Payslip"
+msgstr "قسيمة الراتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__penalty_amount
+msgid "Penalty Amount"
+msgstr "مبلغ الجزاء"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__rating_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__rating_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__rating_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__rating_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__repayment_method
+msgid "Repayment Method"
+msgstr "طريقة السداد"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__activity_user_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__activity_user_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__activity_user_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__activity_user_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__reward_amount
+msgid "Reward Amount"
+msgstr "مبلغ المكافأة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__message_has_sms_error
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__message_has_sms_error
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__message_has_sms_error
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__message_has_sms_error
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ تسليم الرسائل النصية"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__state
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__state
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan_installment__state
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__state
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__activity_state
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__activity_state
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__activity_state
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__activity_state
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: مرّ تاريخ الاستحقاق\n"
+"اليوم: تاريخ النشاط اليوم\n"
+"مخطط: أنشطة مستقبلية."
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_hr_leave
+msgid "Time Off"
+msgstr "الإجازات"
+
+#. module: mohammed_hr
+#: model:ir.model,name:mohammed_hr.model_hr_leave_type
+msgid "Time Off Type"
+msgstr "نوع الإجازة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__total_net
+msgid "Total Net"
+msgstr "إجمالي الصافي"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__activity_exception_decoration
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__activity_exception_decoration
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__activity_exception_decoration
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__activity_exception_decoration
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع نشاط الاستثناء على السجل."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__website_message_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__website_message_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__website_message_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__website_message_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_adjustment__website_message_ids
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_loan__website_message_ids
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payroll_batch__website_message_ids
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__website_message_ids
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__website_message_ids
+msgid "Website communication history"
+msgstr "سجل التواصل عبر الموقع"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "| <strong>الموظف:</strong>"
+msgstr "| <strong>الموظف:</strong>"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/hr_documents.py:0
+msgid "أدخل عدد الأيام أو الساعات."
+msgstr "أدخل عدد الأيام أو الساعات."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/hr_documents.py:0
+msgid "أدخل مبلغاً وعدداً صحيحاً للأقساط."
+msgstr "أدخل مبلغاً وعدداً صحيحاً للأقساط."
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_leave_allocations
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_leave_allocations
+msgid "أرصدة الإجازات"
+msgstr "أرصدة الإجازات"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/evaluation.py:0
+msgid "أضف بنود التقييم قبل الإرسال."
+msgstr "أضف بنود التقييم قبل الإرسال."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__installment_ids
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_payslip_form
+msgid "أقساط السلف"
+msgstr "أقساط السلف"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_loan__repayment_method__flexible
+msgid "أقساط مرنة"
+msgstr "أقساط مرنة"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid ""
+"أكمل إعداد حساب مصروف الرواتب، الرواتب المستحقة، السلف، ودفتر اليومية في "
+"إعدادات الشركة."
+msgstr ""
+"أكمل إعداد حساب مصروف الرواتب، الرواتب المستحقة، السلف، ودفتر اليومية في "
+"إعدادات الشركة."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid "أنشئ كشوف الرواتب أولاً."
+msgstr "أنشئ كشوف الرواتب أولاً."
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_leave_types
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_leave_types
+msgid "أنواع الإجازات"
+msgstr "أنواع الإجازات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__unpaid_leave_days
+msgid "أيام الإجازة بدون أجر"
+msgstr "أيام الإجازة بدون أجر"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__attendance_late_days
+msgid "أيام التأخير"
+msgstr "أيام التأخير"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "أيام التأخير / مجموع دقائق التأخير"
+msgstr "أيام التأخير / مجموع دقائق التأخير"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__attendance_present_days
+msgid "أيام الحضور"
+msgstr "أيام الحضور"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_hr_leave__mhr_remaining_days
+msgid ""
+"أيام الرصيد المعتمد لهذا الموظف في هذا النوع مطروحاً منها الإجازات المعتمدة."
+" في طلب مسودة يظهر الرصيد المتاح قبل هذا الطلب، وفي طلب معتمد يظهر الرصيد "
+"بعد خصم هذا الطلب."
+msgstr ""
+"أيام الرصيد المعتمد لهذا الموظف في هذا النوع مطروحاً منها الإجازات المعتمدة."
+" في طلب مسودة يظهر الرصيد المتاح قبل هذا الطلب، وفي طلب معتمد يظهر الرصيد "
+"بعد خصم هذا الطلب."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__attendance_absence_days
+msgid ""
+"أيام العمل المتوقعة حسب تقويم الموظف خلال الفترة ناقص أيام الحضور. صفر عند "
+"غياب التقويم."
+msgstr ""
+"أيام العمل المتوقعة حسب تقويم الموظف خلال الفترة ناقص أيام الحضور. صفر عند "
+"غياب التقويم."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__attendance_absence_days
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "أيام الغياب (حسب الحضور)"
+msgstr "أيام الغياب (حسب الحضور)"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "أيام)"
+msgstr "أيام)"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__unpaid_leave_ids
+msgid "إجازات بدون أجر المحتسبة"
+msgstr "إجازات بدون أجر المحتسبة"
+
+#. module: mohammed_hr
+#: model:hr.leave.type,name:mohammed_hr.mhr_leave_type_unpaid
+msgid "إجازة بدون أجر"
+msgstr "إجازة بدون أجر"
+
+#. module: mohammed_hr
+#: model:hr.leave.type,name:mohammed_hr.mhr_leave_type_annual
+msgid "إجازة سنوية"
+msgstr "إجازة سنوية"
+
+#. module: mohammed_hr
+#: model:hr.leave.type,name:mohammed_hr.mhr_leave_type_sick
+msgid "إجازة مرضية"
+msgstr "إجازة مرضية"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "إجمالي المستحق"
+msgstr "إجمالي المستحق"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "إجمالي صافي كشوف الرواتب"
+msgstr "إجمالي صافي كشوف الرواتب"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_form
+msgid "إرسال للتقييم"
+msgstr "إرسال للتقييم"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_form
+msgid "إعادة كمسودة"
+msgstr "إعادة كمسودة"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_company_settings
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_company_settings
+msgid "إعدادات الحسابات"
+msgstr "إعدادات الحسابات"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_loan_form
+msgid "إغلاق"
+msgstr "إغلاق"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_form
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_loan_form
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_payslip_form
+msgid "إلغاء"
+msgstr "إلغاء"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__date_to
+msgid "إلى تاريخ"
+msgstr "إلى تاريخ"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_batch_form
+msgid "إنشاء كشوف الموظفين"
+msgstr "إنشاء كشوف الموظفين"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_adjustment_form
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_form
+msgid "اعتماد"
+msgstr "اعتماد"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_batch_form
+msgid "اعتماد المسير"
+msgstr "اعتماد المسير"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_loan_form
+msgid "اعتماد وإنشاء الأقساط"
+msgstr "اعتماد وإنشاء الأقساط"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_payslip_form
+msgid "اعتماد وإنشاء القيد"
+msgstr "اعتماد وإنشاء القيد"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_employee__mhr_leave_ids
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_leaves
+msgid "الإجازات"
+msgstr "الإجازات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__unpaid_leave_ids
+msgid "الإجازات المعتمدة بدون أجر التي احتُسب خصمها في هذا الكشف."
+msgstr "الإجازات المعتمدة بدون أجر التي احتُسب خصمها في هذا الكشف."
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_payslip_form
+msgid "الإجازات بدون أجر والحضور"
+msgstr "الإجازات بدون أجر والحضور"
+
+#. module: mohammed_hr
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_settings
+msgid "الإعدادات"
+msgstr "الإعدادات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__allowance
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "البدلات"
+msgstr "البدلات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_employee__mhr_monthly_allowance
+msgid "البدلات الشهرية"
+msgstr "البدلات الشهرية"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__name
+msgid "البيان"
+msgstr "البيان"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_payslip_form
+msgid "التسليم والقيود"
+msgstr "التسليم والقيود"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__notes
+msgid "التفاصيل"
+msgstr "التفاصيل"
+
+#. module: mohammed_hr
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_reports
+msgid "التقارير"
+msgstr "التقارير"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__grade
+msgid "التقدير"
+msgstr "التقدير"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__name
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__evaluation_id
+msgid "التقييم"
+msgstr "التقييم"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_evaluations
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_employee__mhr_evaluation_ids
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_evaluations
+msgid "التقييمات"
+msgstr "التقييمات"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "الجزاءات المالية"
+msgstr "الجزاءات المالية"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "الجزاءات والخصومات"
+msgstr "الجزاءات والخصومات"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_adjustments
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_company_form_mhr
+msgid "الجزاءات والمكافآت"
+msgstr "الجزاءات والمكافآت"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__state
+msgid "الحالة"
+msgstr "الحالة"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_attendances
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_attendance
+msgid "الحضور"
+msgstr "الحضور"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_employee_form_mhr_attendance
+msgid "الحضور والإجازات والتقييم"
+msgstr "الحضور والإجازات والتقييم"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__score
+msgid "الدرجة (0-5)"
+msgstr "الدرجة (0-5)"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__total_score
+msgid "الدرجة الإجمالية (0-5)"
+msgstr "الدرجة الإجمالية (0-5)"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/evaluation.py:0
+msgid "الدرجة يجب أن تكون بين 0 و 5."
+msgstr "الدرجة يجب أن تكون بين 0 و 5."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__wage
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "الراتب الأساسي"
+msgstr "الراتب الأساسي"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_employee__mhr_monthly_wage
+msgid "الراتب الشهري"
+msgstr "الراتب الشهري"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__unpaid_leave_amount
+msgid "الراتب الشهري / 30 × أيام الإجازة بدون أجر. يُخصم من صافي الراتب."
+msgstr "الراتب الشهري / 30 × أيام الإجازة بدون أجر. يُخصم من صافي الراتب."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_leave__mhr_remaining_days
+msgid "الرصيد المتبقي (أيام)"
+msgstr "الرصيد المتبقي (أيام)"
+
+#. module: mohammed_hr
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_payroll
+msgid "الرواتب"
+msgstr "الرواتب"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_payslip_graph
+msgid "الرواتب حسب الشهر"
+msgstr "الرواتب حسب الشهر"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_employee_form_mhr
+msgid "الرواتب والسلف"
+msgstr "الرواتب والسلف"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_attendance__mhr_expected_hours
+msgid "الساعات المتوقعة حسب التقويم"
+msgstr "الساعات المتوقعة حسب التقويم"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_loans
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_employee__mhr_loan_ids
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_advances
+msgid "السلف"
+msgstr "السلف"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_attendance__mhr_company_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_leave__mhr_company_id
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__company_id
+msgid "الشركة"
+msgstr "الشركة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_hr_attendance__mhr_late_minutes
+msgid ""
+"الفرق بين وقت الدخول الفعلي وأول وقت عمل في تقويم الموظف لذلك اليوم، "
+"بالدقائق. صفر عند الحضور في الوقت أو قبله."
+msgstr ""
+"الفرق بين وقت الدخول الفعلي وأول وقت عمل في تقويم الموظف لذلك اليوم، "
+"بالدقائق. صفر عند الحضور في الوقت أو قبله."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__installment_amount
+msgid "القسط الشهري"
+msgstr "القسط الشهري"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__amount
+msgid "المبلغ"
+msgstr "المبلغ"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__total_score
+msgid ""
+"المتوسط المرجح لدرجات البنود حسب أوزانها. صفر عند غياب البنود أو غياب "
+"الأوزان."
+msgstr ""
+"المتوسط المرجح لدرجات البنود حسب أوزانها. صفر عند غياب البنود أو غياب "
+"الأوزان."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__evaluator_id
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_search
+msgid "المقيّم"
+msgstr "المقيّم"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "المكافآت"
+msgstr "المكافآت"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__adjustment_ids
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_adjustments
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_payslip_form
+msgid "المكافآت والجزاءات"
+msgstr "المكافآت والجزاءات"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_form
+msgid "الملاحظات"
+msgstr "الملاحظات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__employee_id
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_search
+msgid "الموظف"
+msgstr "الموظف"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_employees
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__employee_ids
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_employees
+msgid "الموظفون"
+msgstr "الموظفون"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "الموظفون النشطون"
+msgstr "الموظفون النشطون"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__name
+msgid "الهدف / المعيار"
+msgstr "الهدف / المعيار"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__target
+msgid "الهدف المطلوب"
+msgstr "الهدف المطلوب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__weight
+msgid "الوزن (%)"
+msgstr "الوزن (%)"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/evaluation.py:0
+msgid "الوزن يجب أن يكون بين 0 و 100."
+msgstr "الوزن يجب أن يكون بين 0 و 100."
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "الوصول السريع"
+msgstr "الوصول السريع"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "بانتظار التسليم"
+msgstr "بانتظار التسليم"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "بتاريخ"
+msgstr "بتاريخ"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__line_ids
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_form
+msgid "بنود التقييم"
+msgstr "بنود التقييم"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_adjustment__kind__late
+msgid "تأخير"
+msgstr "تأخير"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_payslip_form
+msgid "تأكيد تسليم الراتب"
+msgstr "تأكيد تسليم الراتب"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/evaluation.py:0
+msgid "تاريخ النهاية يجب أن يكون بعد تاريخ البداية."
+msgstr "تاريخ النهاية يجب أن يكون بعد تاريخ البداية."
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "تحديث البيانات"
+msgstr "تحديث البيانات"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_payslip_pivot
+msgid "تحليل الرواتب"
+msgstr "تحليل الرواتب"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_loan_pivot
+msgid "تحليل السلف"
+msgstr "تحليل السلف"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_adjustment_pivot
+msgid "تحليل المكافآت والجزاءات"
+msgstr "تحليل المكافآت والجزاءات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_leave__mhr_deduct_from_salary
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_leave_type__mhr_deduct_from_salary
+msgid "تخصم من الراتب"
+msgstr "تخصم من الراتب"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_employee_form_mhr_attendance
+msgid "تسجيل دخول / خروج"
+msgstr "تسجيل دخول / خروج"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "تسليم الرواتب"
+msgstr "تسليم الرواتب"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid "تسليم راتب: %s"
+msgstr "تسليم راتب: %s"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__mhr_apply_unpaid_leave_deduction
+msgid "تطبيق خصم الإجازة بدون أجر"
+msgstr "تطبيق خصم الإجازة بدون أجر"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation_line__comment
+msgid "تعليق"
+msgstr "تعليق"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_report_payslips
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_report_payslips
+msgid "تقرير الرواتب"
+msgstr "تقرير الرواتب"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_report_loans
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_report_loans
+msgid "تقرير السلف والأرصدة"
+msgstr "تقرير السلف والأرصدة"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_report_adjustments
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_report_adjustments
+msgid "تقرير المكافآت والجزاءات"
+msgstr "تقرير المكافآت والجزاءات"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_report_payments
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_report_payments
+msgid "تقرير تسليم الرواتب"
+msgstr "تقرير تسليم الرواتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_payroll_batch__state__generated
+msgid "تم الإنشاء"
+msgstr "تم الإنشاء"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_payslip__state__paid
+msgid "تم التسليم"
+msgstr "تم التسليم"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "تم التسليم بواسطة:"
+msgstr "تم التسليم بواسطة:"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_loan__state__disbursed
+msgid "تم الصرف"
+msgstr "تم الصرف"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/attendance.py:0
+msgid "تم تسجيل الخروج لهذا السجل مسبقاً."
+msgstr "تم تسجيل الخروج لهذا السجل مسبقاً."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid "تم تسجيل تسليم الراتب بواسطة %s بتاريخ %s"
+msgstr "تم تسجيل تسليم الراتب بواسطة %s بتاريخ %s"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "جاري تحميل المؤشرات..."
+msgstr "جاري تحميل المؤشرات..."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__installment_ids
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_loan_form
+msgid "جدول الأقساط"
+msgstr "جدول الأقساط"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_adjustment__kind__penalty
+msgid "جزاء مالي"
+msgstr "جزاء مالي"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "حالة التسليم:"
+msgstr "حالة التسليم:"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "حالة الرواتب"
+msgstr "حالة الرواتب"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid "حدد الحساب الافتراضي لدفتر اليومية المستخدم في تسليم الرواتب."
+msgstr "حدد الحساب الافتراضي لدفتر اليومية المستخدم في تسليم الرواتب."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/hr_documents.py:0
+msgid "حدد الحساب الافتراضي لدفتر اليومية."
+msgstr "حدد الحساب الافتراضي لدفتر اليومية."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/evaluation.py:0
+msgid "حدد المقيّم قبل الإرسال."
+msgstr "حدد المقيّم قبل الإرسال."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid "حدد حساب الجزاءات في إعدادات Mohammed HR قبل اعتماد هذا الكشف."
+msgstr "حدد حساب الجزاءات في إعدادات Mohammed HR قبل اعتماد هذا الكشف."
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "حركات بانتظار الاعتماد"
+msgstr "حركات بانتظار الاعتماد"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_res_company__mhr_penalty_account_id
+msgid "حساب إيراد/تسوية الجزاءات"
+msgstr "حساب إيراد/تسوية الجزاءات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_res_company__mhr_salary_payable_account_id
+msgid "حساب رواتب مستحقة"
+msgstr "حساب رواتب مستحقة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_res_company__mhr_loan_account_id
+msgid "حساب سلف الموظفين"
+msgstr "حساب سلف الموظفين"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_res_company__mhr_salary_expense_account_id
+msgid "حساب مصروف الرواتب"
+msgstr "حساب مصروف الرواتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_res_company__mhr_reward_account_id
+msgid "حساب مصروف المكافآت"
+msgstr "حساب مصروف المكافآت"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_company_form_mhr
+msgid "حسابات الرواتب"
+msgstr "حسابات الرواتب"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "خصم إجازة بدون أجر ("
+msgstr "خصم إجازة بدون أجر ("
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__unpaid_leave_amount
+msgid "خصم الإجازة بدون أجر"
+msgstr "خصم الإجازة بدون أجر"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_res_company__mhr_payroll_journal_id
+msgid "دفتر يومية الرواتب"
+msgstr "دفتر يومية الرواتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_attendance__mhr_late_minutes
+msgid "دقائق التأخير"
+msgstr "دقائق التأخير"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "دقيقة"
+msgstr "دقيقة"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "رصيد السلف القائمة"
+msgstr "رصيد السلف القائمة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__name
+msgid "رقم السلفة"
+msgstr "رقم السلفة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_leave_type__mhr_payroll_code
+msgid "رمز الرواتب"
+msgstr "رمز الرواتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_hr_leave_type__mhr_payroll_code
+msgid ""
+"رمز مختصر لهذا النوع يستخدم عند ربط الإجازات بكشوف الرواتب، مثال: ANNUAL."
+msgstr ""
+"رمز مختصر لهذا النوع يستخدم عند ربط الإجازات بكشوف الرواتب، مثال: ANNUAL."
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "رواتب بانتظار التسليم"
+msgstr "رواتب بانتظار التسليم"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "سلفة مصروفة"
+msgstr "سلفة مصروفة"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "صافي الراتب"
+msgstr "صافي الراتب"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_loan_form
+msgid "صرف السلفة"
+msgstr "صرف السلفة"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_leaves
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_leave_requests
+msgid "طلبات الإجازة"
+msgstr "طلبات الإجازة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__attendance_late_days
+msgid ""
+"عدد أيام الحضور التي تجاوز فيها وقت الدخول بداية الدوام (mhr_late_minutes "
+"أكبر من صفر)."
+msgstr ""
+"عدد أيام الحضور التي تجاوز فيها وقت الدخول بداية الدوام (mhr_late_minutes "
+"أكبر من صفر)."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__installment_count
+msgid "عدد الأشهر"
+msgstr "عدد الأشهر"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__attendance_present_days
+msgid "عدد الأيام المميزة التي سجّل فيها الموظف دخولاً خلال فترة الكشف."
+msgstr "عدد الأيام المميزة التي سجّل فيها الموظف دخولاً خلال فترة الكشف."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__days
+msgid "عدد الأيام/الساعات"
+msgstr "عدد الأيام/الساعات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__mhr_apply_unpaid_leave_deduction
+msgid ""
+"عند تفعيله يُحتسب خصم الإجازة بدون أجر في هذا الكشف (الراتب الشهري / 30 × "
+"الأيام) للإجازات من الأنواع المفعّل فيها «تخصم من الراتب». عند إيقافه لا "
+"يُطبَّق أي خصم في هذا الكشف."
+msgstr ""
+"عند تفعيله يُحتسب خصم الإجازة بدون أجر في هذا الكشف (الراتب الشهري / 30 × "
+"الأيام) للإجازات من الأنواع المفعّل فيها «تخصم من الراتب». عند إيقافه لا "
+"يُطبَّق أي خصم في هذا الكشف."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_hr_leave__mhr_deduct_from_salary
+#: model:ir.model.fields,help:mohammed_hr.field_hr_leave_type__mhr_deduct_from_salary
+msgid ""
+"عند تفعيلها تعتبر أيام هذا النوع من الإجازات غير مدفوعة الأجر، ويُرجع إليها "
+"عند احتساب الرواتب."
+msgstr ""
+"عند تفعيلها تعتبر أيام هذا النوع من الإجازات غير مدفوعة الأجر، ويُرجع إليها "
+"عند احتساب الرواتب."
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_adjustment__kind__absence
+msgid "غياب"
+msgstr "غياب"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/hr_documents.py:0
+msgid ""
+"في السلفة المرنة، أدخل الأقساط يدوياً ويجب أن يساوي مجموعها مبلغ السلفة."
+msgstr ""
+"في السلفة المرنة، أدخل الأقساط يدوياً ويجب أن يساوي مجموعها مبلغ السلفة."
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_loan__repayment_method__fixed
+msgid "قسط ثابت"
+msgstr "قسط ثابت"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__accrual_move_id
+msgid "قيد استحقاق الراتب"
+msgstr "قيد استحقاق الراتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__payment_move_id
+msgid "قيد تسليم الراتب"
+msgstr "قيد تسليم الراتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__move_id
+msgid "قيد صرف السلفة"
+msgstr "قيد صرف السلفة"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/hr_documents.py:0
+msgid "قيمة الخصم لا يمكن أن تكون سالبة."
+msgstr "قيمة الخصم لا يمكن أن تكون سالبة."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_adjustment__deduction_amount
+msgid "قيمة خصم الغياب/التأخير"
+msgstr "قيمة خصم الغياب/التأخير"
+
+#. module: mohammed_hr
+#: model:ir.actions.report,name:mohammed_hr.action_report_mhr_payslip
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "كشف راتب الموظف"
+msgstr "كشف راتب الموظف"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_payslips
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_employee__mhr_payslip_ids
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payroll_batch__payslip_ids
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_payslips
+msgid "كشوف الرواتب"
+msgstr "كشوف الرواتب"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/hr_documents.py:0
+msgid "لا يمكن إغلاق السلفة قبل تسوية الرصيد المتبقي."
+msgstr "لا يمكن إغلاق السلفة قبل تسوية الرصيد المتبقي."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/evaluation.py:0
+msgid "لا يمكن إلغاء تقييم معتمد؛ أعد فتحه كمسودة أولاً إن لزم."
+msgstr "لا يمكن إلغاء تقييم معتمد؛ أعد فتحه كمسودة أولاً إن لزم."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/hr_documents.py:0
+msgid "لا يمكن إلغاء سلفة لها قيد مرحل؛ اعكس القيد أولاً."
+msgstr "لا يمكن إلغاء سلفة لها قيد مرحل؛ اعكس القيد أولاً."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid "لا يمكن إلغاء كشف مرتبط بقيود محاسبية؛ اعكس القيود أولاً."
+msgstr "لا يمكن إلغاء كشف مرتبط بقيود محاسبية؛ اعكس القيود أولاً."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid "لا يوجد موظفون لإنشاء المسير."
+msgstr "لا يوجد موظفون لإنشاء المسير."
+
+#. module: mohammed_hr
+#: model:ir.actions.client,name:mohammed_hr.action_mhr_dashboard
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_dashboard
+msgid "لوحة التحكم"
+msgstr "لوحة التحكم"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "لوحة تحكم الموارد البشرية"
+msgstr "لوحة تحكم الموارد البشرية"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "متابعة الموظفين والرواتب والسلف والمستحقات"
+msgstr "متابعة الموظفين والرواتب والسلف والمستحقات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__attendance_late_minutes
+msgid "مجموع mhr_late_minutes لكل تسجيلات الحضور خلال فترة الكشف."
+msgstr "مجموع mhr_late_minutes لكل تسجيلات الحضور خلال فترة الكشف."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/evaluation.py:0
+msgid "مجموع أوزان بنود التقييم لا يجوز أن يتجاوز 100."
+msgstr "مجموع أوزان بنود التقييم لا يجوز أن يتجاوز 100."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mhr_payslip__unpaid_leave_days
+msgid ""
+"مجموع أيام الإجازات المعتمدة بدون أجر المتداخلة مع فترة الكشف، بعد تنسيب "
+"الإجازات المتداخلة جزئياً."
+msgstr ""
+"مجموع أيام الإجازات المعتمدة بدون أجر المتداخلة مع فترة الكشف، بعد تنسيب "
+"الإجازات المتداخلة جزئياً."
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__attendance_late_minutes
+msgid "مجموع دقائق التأخير"
+msgstr "مجموع دقائق التأخير"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_hr_attendance__mhr_expected_hours
+msgid ""
+"مجموع ساعات العمل في تقويم الموظف ليوم الدخول. صفر في أيام العطل الأسبوعية "
+"أو عند غياب التقويم."
+msgstr ""
+"مجموع ساعات العمل في تقويم الموظف ليوم الدخول. صفر في أيام العطل الأسبوعية "
+"أو عند غياب التقويم."
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_adjustment__state__applied
+msgid "محتسب في الراتب"
+msgstr "محتسب في الراتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_loan_installment__state__deducted
+msgid "مخصوم من الراتب"
+msgstr "مخصوم من الراتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,help:mohammed_hr.field_mohammed_hr_evaluation__evaluator_id
+msgid "مدير الموظف المباشر افتراضياً، ويمكن تغييره."
+msgstr "مدير الموظف المباشر افتراضياً، ويمكن تغييره."
+
+#. module: mohammed_hr
+#: model:res.groups,name:mohammed_hr.group_mhr_manager
+msgid "مدير شؤون الموظفين"
+msgstr "مدير شؤون الموظفين"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_payslip__receipt_reference
+msgid "مرجع التسليم"
+msgstr "مرجع التسليم"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mohammed_hr_evaluation__state__submitted
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_search
+msgid "مرسل للتقييم"
+msgstr "مرسل للتقييم"
+
+#. module: mohammed_hr
+#: model:res.groups,name:mohammed_hr.group_mhr_user
+msgid "مسؤول شؤون الموظفين"
+msgstr "مسؤول شؤون الموظفين"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_loan_installment__state__pending
+msgid "مستحق"
+msgstr "مستحق"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "مسودات"
+msgstr "مسودات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_adjustment__state__draft
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_loan__state__draft
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_payroll_batch__state__draft
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_payslip__state__draft
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mohammed_hr_evaluation__state__draft
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_search
+msgid "مسودة"
+msgstr "مسودة"
+
+#. module: mohammed_hr
+#. odoo-javascript
+#: code:addons/mohammed_hr/static/src/xml/dashboard.xml:0
+msgid "مسير الرواتب"
+msgstr "مسير الرواتب"
+
+#. module: mohammed_hr
+#: model:ir.actions.act_window,name:mohammed_hr.action_mhr_batches
+#: model:ir.ui.menu,name:mohammed_hr.menu_mhr_batches
+msgid "مسيرات الرواتب"
+msgstr "مسيرات الرواتب"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_adjustment__state__approved
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_payroll_batch__state__confirmed
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_payslip__state__confirmed
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mohammed_hr_evaluation__state__validated
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.view_mhr_evaluation_search
+msgid "معتمد"
+msgstr "معتمد"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_loan__state__approved
+msgid "معتمدة"
+msgstr "معتمدة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_loan__state__closed
+msgid "مغلقة"
+msgstr "مغلقة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_adjustment__kind__reward
+msgid "مكافأة"
+msgstr "مكافأة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_payroll_batch__state__done
+msgid "مكتمل"
+msgstr "مكتمل"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mhr_loan__notes
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__notes
+msgid "ملاحظات"
+msgstr "ملاحظات"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_hr_attendance__mhr_note
+msgid "ملاحظة"
+msgstr "ملاحظة"
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "ملاحظة: لم يُطبَّق خصم الإجازة بدون أجر في هذا الكشف باختيار المستخدم."
+msgstr ""
+"ملاحظة: لم يُطبَّق خصم الإجازة بدون أجر في هذا الكشف باختيار المستخدم."
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_loan__state__cancel
+msgid "ملغاة"
+msgstr "ملغاة"
+
+#. module: mohammed_hr
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_adjustment__state__cancel
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mhr_payslip__state__cancel
+#: model:ir.model.fields.selection,name:mohammed_hr.selection__mohammed_hr_evaluation__state__cancel
+msgid "ملغى"
+msgstr "ملغى"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__date_from
+msgid "من تاريخ"
+msgstr "من تاريخ"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__improvements
+msgid "نقاط التحسين"
+msgstr "نقاط التحسين"
+
+#. module: mohammed_hr
+#: model:ir.model.fields,field_description:mohammed_hr.field_mohammed_hr_evaluation__strengths
+msgid "نقاط القوة"
+msgstr "نقاط القوة"
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/attendance.py:0
+msgid "وقت الخروج لا يمكن أن يكون قبل وقت الدخول."
+msgstr "وقت الخروج لا يمكن أن يكون قبل وقت الدخول."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/hr_documents.py:0
+msgid "يجب إدخال مبلغ أكبر من صفر."
+msgstr "يجب إدخال مبلغ أكبر من صفر."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid "يجب اعتماد كشف الراتب قبل تسجيل التسليم."
+msgstr "يجب اعتماد كشف الراتب قبل تسجيل التسليم."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/hr_documents.py:0
+msgid "يرجى إعداد حساب السلف ودفتر اليومية من إعدادات الشركة."
+msgstr "يرجى إعداد حساب السلف ودفتر اليومية من إعدادات الشركة."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/attendance.py:0
+msgid "يوجد تسجيل دخول مفتوح لهذا الموظف؛ سجّل الخروج أولاً."
+msgstr "يوجد تسجيل دخول مفتوح لهذا الموظف؛ سجّل الخروج أولاً."
+
+#. module: mohammed_hr
+#. odoo-python
+#: code:addons/mohammed_hr/models/payroll.py:0
+msgid "يوجد كشوف منشأة لهذا المسير بالفعل."
+msgstr "يوجد كشوف منشأة لهذا المسير بالفعل."
+
+#. module: mohammed_hr
+#: model_terms:ir.ui.view,arch_db:mohammed_hr.report_mhr_payslip
+msgid "يوم /"
+msgstr "يوم /"

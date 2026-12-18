@@ -1,0 +1,142 @@
+/* SPDX-License-Identifier: LGPL-3.0-or-later
+ * Odoo.Esy Brand — structural layer under the Design System.
+ *
+ * Odoo.Esy is an Arabic-first business-management system for small and
+ * medium companies: sales, accounting, inventory, WhatsApp and HR share
+ * the same data and customers; it runs in the cloud or on the client's
+ * own server; it is multi-company; and it grows by adding modules —
+ * never by editing Odoo core. This file is only a visual layer, so it
+ * honours all five points by construction: no data model, no record
+ * rule, no company logic, no external service and no core file is
+ * touched here. It only styles what Minimalism already renders.
+ *
+ * WHERE THE IDENTITY LIVES NOW (Enterprise-Look v2, 2026-11-28)
+ * ------------------------------------------------------------
+ * Every colour of the product — the Odoo Enterprise identity
+ * extracted pixel-by-pixel from the owner's reference screenshots —
+ * lives in static/src/css/design_system.css as --esy-ds-* tokens,
+ * which also re-anchor Minimalism's --min-* variables and own the
+ * topbar readability guarantee (the Round 13 mechanism: body-
+ * prefixed !important entry colours + the apps-grid-open guard +
+ * systray icon inheritance, recoloured to the measured chrome).
+ * The previous navy/emerald/gold identity that used to be defined
+ * in this file (Rounds 5-13) is DISCARDED in full: it contradicted
+ * the reference (a gradient/gold bar where the reference bar is
+ * flat). What remains here is colour-free structure: the font
+ * stack, the navbar brand weight, the app-grid label widening and
+ * the dropdown-menu card treatment (which reads the re-anchored
+ * --min-* variables, so it follows the tokens in both modes).
+ *
+ * Fonts — system stack only, no webfont download, no external CDN,
+ * so the identity renders identically in the cloud and on a local
+ * server (even offline):
+ *   "Segoe UI", Tahoma, "Noto Kufi Arabic", "Noto Naskh Arabic", sans-serif
+ *
+ * Why !important on the --min-* variables (in design_system.css):
+ * Minimalism applies its admin accent preset as INLINE styles on
+ * <body> (minimalism_theme/static/src/js/preferences.js,
+ * applyPreferences). Inline custom properties beat stylesheet rules,
+ * and only an !important stylesheet declaration overrides a
+ * non-!important inline one. While this module is installed the
+ * Settings -> Minimalism accent preset therefore has no visible
+ * effect — deliberate for one product identity. The clean alternative
+ * (an "esy" preset inside Minimalism) needs a change to the
+ * third-party theme and is documented in README.md, not done here.
+ */
+@media screen {
+    .o_web_client.o_min_theme {
+        /* D7 font system (UI-spec adoption): Roboto for Latin,
+           Noto Kufi Arabic for Arabic glyphs (per-character fallback —
+           Roboto carries no Arabic, so Arabic text resolves to Kufi).
+           Specialist-review fix 19.0.6.0.1: this older ELv2 rule used
+           to WIN over the D7 rule at the bottom of this file (higher
+           specificity: two classes vs body+class), silently keeping
+           Segoe UI first in the served bundle. Measured live before
+           the fix: body font-family = "Segoe UI", Tahoma, ... */
+        font-family: Roboto, "Noto Kufi Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+
+    /* Arabic text prefers a Kufi/Naskh-capable face when present. */
+    .o_web_client.o_min_theme:lang(ar) {
+        font-family: Roboto, "Noto Kufi Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+
+    /* Fallback tile for apps without an icon in the apps grid menu:
+       a quiet accent -> mauve gradient from the tokens (was the
+       discarded emerald -> gold). */
+    body.o_min_theme .o_min_app_grid_icon_fallback {
+        background: linear-gradient(145deg, var(--esy-ds-accent, #3e7c74), var(--esy-ds-mauve, #714060));
+    }
+
+    /* Navbar brand reads as the product name, not a generic label. */
+    .o_web_client.o_min_theme .o_main_navbar .o_menu_brand {
+        font-weight: 700;
+        letter-spacing: -0.01em;
+    }
+
+    /* Grid labels: Minimalism truncates them at 6.3rem with an
+       ellipsis ("Mohammed ...", "WhatsApp Co..."). Widen and
+       allow two lines so app names read in full, as they do on
+       the home screen. */
+    body.o_min_theme .o_min_app_grid_label {
+        width: 7.4rem;
+        white-space: normal;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+    }
+
+    /* Dropdown menus (user menu, company switcher, view
+       dropdowns): one card treatment on the theme's own
+       variables, so it follows light/dark automatically — soft
+       radius, theme border and shadow, rounded items with an
+       accent-soft hover. The navbar hover needs !important to
+       lift the topbar guarantee's transparent-item rule for the
+       hover state only; the resting state stays as the design
+       system left it. */
+    .o_web_client.o_min_theme .dropdown-menu {
+        border: 1px solid var(--min-border);
+        border-radius: 14px;
+        box-shadow: var(--min-shadow);
+        padding: 6px;
+    }
+    .o_web_client.o_min_theme .dropdown-menu .dropdown-item {
+        border-radius: 8px;
+    }
+    .o_web_client.o_min_theme .dropdown-menu .dropdown-item:hover,
+    .o_web_client.o_min_theme .dropdown-menu .dropdown-item:focus {
+        background: var(--min-accent-soft);
+        color: var(--min-ink);
+    }
+    .o_web_client.o_min_theme .o_main_navbar .dropdown-menu .dropdown-item:hover,
+    .o_web_client.o_min_theme .o_main_navbar .dropdown-menu .dropdown-item:focus {
+        background: var(--min-accent-soft) !important;
+        color: var(--min-ink) !important;
+    }
+
+    /* Stat buttons: icons and values carry the accent; labels stay
+       muted. (Round 12, kept: it reads the re-anchored variables,
+       so it follows the measured teal in both modes.) */
+    body.o_web_client.o_min_theme .o_form_view .oe_stat_button :is(i, .o_stat_value) {
+        color: var(--min-accent);
+    }
+}
+
+/* UI-spec adoption (19.0.6.0.0): D7 font system — Roboto for Latin,
+   Noto Kufi Arabic for Arabic, one stack for the whole product.
+   The Arabic face is BUNDLED in this module (@font-face below), so
+   it renders identically on every host, not only in our image. */
+@font-face {
+    font-family: "Noto Kufi Arabic";
+    src: url("/odoo_esy_brand/static/src/fonts/NotoKufiArabic-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Noto Kufi Arabic";
+    src: url("/odoo_esy_brand/static/src/fonts/NotoKufiArabic-Bold.ttf") format("truetype");
+    font-weight: 700;
+}
+body.o_web_client {
+    font-family: Roboto, "Noto Kufi Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+    font-size: 13.5px;
+}

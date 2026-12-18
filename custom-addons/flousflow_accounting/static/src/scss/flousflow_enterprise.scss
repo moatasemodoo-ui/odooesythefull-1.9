@@ -1,0 +1,634 @@
+/* =====================================================
+   FLOUSFLOW ACCOUNTING — FINANCIAL REPORTS EXPERIENCE
+   Odoo 19 Community — redesign 2026-11-25
+   One identity for every report page: a single deep-plum
+   banner with a teal accent, clean themed cards for the
+   options, and a banded results table. All surfaces use
+   Bootstrap theme variables so the page follows the app
+   theme (light or dark) instead of fighting it.
+   ===================================================== */
+
+.o_form_view.o_flousflow_accounting {
+    --ff-primary: var(--esy-ds-mauve, #714060);
+    --ff-primary-deep: var(--esy-ds-mauve-deep, #472a3d);
+    --ff-accent: var(--esy-ds-accent, #3e7c74);
+    --ff-accent-ring: color-mix(in srgb, var(--esy-ds-accent, #3e7c74) 18%, transparent);
+    --ff-plum-tint: color-mix(in srgb, var(--esy-ds-mauve, #714060) 10%, transparent);
+    --ff-plum-tint-strong: color-mix(in srgb, var(--esy-ds-mauve, #714060) 16%, transparent);
+
+    background: var(--bs-secondary-bg);
+    color: var(--bs-body-color);
+}
+
+/* ---------- Sheet ---------- */
+.o_form_view.o_flousflow_accounting .o_form_sheet_bg {
+    background: var(--bs-secondary-bg);
+}
+
+.o_form_view.o_flousflow_accounting .o_form_sheet {
+    max-width: 1560px;
+    width: calc(100% - 36px);
+    margin: 18px auto;
+    padding: 26px 28px;
+    background: var(--bs-body-bg);
+    border: 1px solid var(--bs-border-color);
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(16, 24, 40, .06);
+}
+
+/* ---------- Header / action buttons ---------- */
+.o_form_view.o_flousflow_accounting .o_form_statusbar,
+.o_form_view.o_flousflow_accounting .o_statusbar_buttons {
+    background: var(--bs-body-bg);
+}
+
+.o_form_view.o_flousflow_accounting .o_form_buttons_view button,
+.o_form_view.o_flousflow_accounting .o_statusbar_buttons button {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.o_form_view.o_flousflow_accounting .o_form_view_header {
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.o_form_view.o_flousflow_accounting button.btn-primary {
+    background: var(--ff-primary);
+    border-color: var(--ff-primary);
+}
+
+.o_form_view.o_flousflow_accounting button.btn-primary:hover,
+.o_form_view.o_flousflow_accounting button.btn-primary:focus {
+    background: var(--ff-primary-deep);
+    border-color: var(--ff-primary-deep);
+}
+
+.o_form_view.o_flousflow_accounting button.btn-secondary {
+    border-color: var(--bs-border-color);
+}
+
+/* ---------- Banner: the single identity band ---------- */
+.o_form_view.o_flousflow_accounting .flousflow-report-banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 22px;
+    margin: 0 0 20px;
+    border-radius: 14px;
+    border-inline-start: 4px solid var(--ff-accent);
+    background:
+        radial-gradient(560px 190px at 88% -40%, rgba(1, 126, 132, .38), rgba(1, 126, 132, 0) 62%),
+        linear-gradient(118deg, #33202e 0%, var(--esy-ds-mauve-deep, #472a3d) 58%, var(--esy-ds-mauve, #714060) 100%);
+    color: #fff;
+    box-shadow: 0 8px 22px rgba(46, 33, 56, .22);
+}
+
+.o_form_view.o_flousflow_accounting .flousflow-report-banner .ff-banner-icon {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .13);
+    border: 1px solid rgba(255, 255, 255, .22);
+    font-size: 20px;
+    color: #fff;
+}
+
+.o_form_view.o_flousflow_accounting .flousflow-report-banner h2 {
+    margin: 0 0 3px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: .01em;
+}
+
+.o_form_view.o_flousflow_accounting .flousflow-report-banner p {
+    margin: 0;
+    color: rgba(255, 255, 255, .78);
+    font-size: 12.5px;
+}
+
+/* ---------- Report title row (no longer a second banner) ---------- */
+.o_form_view.o_flousflow_accounting .oe_title {
+    position: relative;
+    padding: 2px 2px 12px;
+    margin-bottom: 18px;
+    background: none;
+    color: var(--bs-body-color);
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.o_form_view.o_flousflow_accounting .oe_title::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    inset-inline-start: 0;
+    width: 52px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--ff-accent);
+}
+
+.o_form_view.o_flousflow_accounting .oe_title h1,
+.o_form_view.o_flousflow_accounting .oe_title h1 span,
+.o_form_view.o_flousflow_accounting .oe_title h1 input,
+.o_form_view.o_flousflow_accounting .oe_title h1 select {
+    color: var(--bs-body-color) !important;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.o_form_view.o_flousflow_accounting .oe_title h3,
+.o_form_view.o_flousflow_accounting .oe_title .text-muted {
+    color: var(--bs-secondary-color) !important;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ---------- Option cards ---------- */
+.o_form_view.o_flousflow_accounting .o_group {
+    margin-bottom: 18px;
+}
+
+.o_form_view.o_flousflow_accounting .o_group:not(.o_inner_group) {
+    padding: 18px 20px;
+    border: 1px solid rgba(110, 122, 140, .35);
+    border-radius: 12px;
+    background: var(--bs-body-bg);
+    box-shadow: 0 1px 3px rgba(16, 24, 40, .05);
+}
+
+.o_form_view.o_flousflow_accounting .o_group .o_horizontal_separator {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 14px;
+    color: var(--bs-body-color);
+    font-weight: 700;
+    font-size: 13.5px;
+    letter-spacing: .01em;
+}
+
+.o_form_view.o_flousflow_accounting .o_group .o_horizontal_separator::before {
+    content: "";
+    flex: 0 0 auto;
+    width: 4px;
+    height: 15px;
+    border-radius: 2px;
+    background: var(--ff-accent);
+}
+
+/* ---------- Fields ---------- */
+.o_form_view.o_flousflow_accounting .o_form_label {
+    font-weight: 600;
+    font-size: 12.5px;
+    color: var(--bs-secondary-color);
+}
+
+/* Boxed inputs — v3 (user, 2026-11-25 21:56): v2's boxes were
+   technically present but invisible in light mode (white fill +
+   near-white theme border on a white card). The boxes now carry a
+   clearly visible frame and a slightly shaded fill, both derived
+   from theme values so they follow light/dark automatically:
+   --bs-tertiary-bg is a soft grey on light surfaces and a lifted
+   dark on dark surfaces, and the mid-grey rgba border reads on
+   both. !important because the theme's underline-style inputs
+   otherwise win on specificity. */
+.o_form_view.o_flousflow_accounting .o_field_widget .o_input,
+.o_form_view.o_flousflow_accounting .o_field_widget input,
+.o_form_view.o_flousflow_accounting .o_field_widget select,
+.o_form_view.o_flousflow_accounting .o_field_widget textarea,
+.o_form_view.o_flousflow_accounting .o_field_widget.o_field_many2many_tags {
+    border: 1px solid rgba(110, 122, 140, .55) !important;
+    border-radius: 10px !important;
+    background-color: rgba(110, 122, 140, .10) !important;
+    background-color: var(--bs-tertiary-bg) !important;
+    color: var(--bs-body-color);
+    padding-inline: 9px;
+    min-height: 34px;
+}
+
+/* The tags field draws its box on the wrapper — its inner input
+   must not draw a second one. */
+.o_form_view.o_flousflow_accounting .o_field_widget.o_field_many2many_tags .o_input,
+.o_form_view.o_flousflow_accounting .o_field_widget.o_field_many2many_tags input {
+    border: none !important;
+    background: transparent !important;
+    min-height: auto;
+}
+
+.o_form_view.o_flousflow_accounting .o_field_widget .o_input:focus,
+.o_form_view.o_flousflow_accounting .o_field_widget input:focus,
+.o_form_view.o_flousflow_accounting .o_field_widget select:focus,
+.o_form_view.o_flousflow_accounting .o_field_widget textarea:focus {
+    border-color: var(--ff-accent) !important;
+    background-color: var(--bs-body-bg) !important;
+    box-shadow: 0 0 0 3px var(--ff-accent-ring);
+    outline: none;
+}
+
+/* Tags */
+.o_form_view.o_flousflow_accounting .o_field_many2many_tags .badge {
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* Standalone separators (e.g. "Transactions") */
+.o_form_view.o_flousflow_accounting .o_horizontal_separator {
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+/* Notes */
+.o_form_view.o_flousflow_accounting textarea {
+    min-height: 70px;
+}
+
+/* ---------- Results table ---------- */
+.o_form_view.o_flousflow_accounting .flousflow-report-list {
+    border: 1px solid var(--bs-border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--bs-body-bg);
+}
+
+.o_form_view.o_flousflow_accounting .flousflow-report-list thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding: 11px 10px;
+    background: var(--ff-primary-deep);
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 700;
+    border-bottom: 2px solid var(--ff-accent);
+    white-space: nowrap;
+}
+
+.o_form_view.o_flousflow_accounting .flousflow-report-list tbody td {
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--bs-border-color);
+    vertical-align: middle;
+}
+
+.o_form_view.o_flousflow_accounting .flousflow-report-list tbody tr:nth-child(even) td {
+    background: rgba(127, 140, 160, .05);
+}
+
+.o_form_view.o_flousflow_accounting .flousflow-report-list tbody tr:hover td {
+    background: var(--ff-plum-tint);
+}
+
+/* Section rows (Odoo renders them with text-muted) */
+.o_form_view.o_flousflow_accounting .flousflow-report-list tr.text-muted td {
+    background: var(--ff-plum-tint-strong) !important;
+    color: var(--bs-body-color);
+    font-weight: 700;
+}
+
+/* Total rows (Odoo renders them with text-bf) */
+.o_form_view.o_flousflow_accounting .flousflow-report-list tr.text-bf td {
+    background: var(--ff-plum-tint);
+    font-weight: 700;
+    border-top: 2px solid rgba(113, 75, 103, .45);
+}
+
+.o_form_view.o_flousflow_accounting .flousflow-report-list tfoot {
+    background: var(--ff-plum-tint-strong);
+    font-weight: 700;
+}
+
+.o_form_view.o_flousflow_accounting .flousflow-report-list tfoot td {
+    border-top: 2px solid rgba(113, 75, 103, .5);
+    padding: 10px;
+}
+
+/* Browser print: the paper stands alone (the PDF button remains
+   the canonical export — this only cleans up Ctrl+P). */
+@media print {
+    .o_form_view.o_flousflow_accounting .flousflow-report-banner {
+        box-shadow: none;
+    }
+
+    .o_form_view.o_flousflow_accounting .o_form_sheet {
+        border: none;
+        box-shadow: none;
+        max-width: none;
+        width: 100%;
+        margin: 0;
+    }
+}
+
+/* Numeric columns */
+.o_form_view.o_flousflow_accounting .flousflow-report-list .o_list_number {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Row action buttons */
+.o_form_view.o_flousflow_accounting .flousflow-report-list .btn-link {
+    color: var(--ff-accent);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .o_form_view.o_flousflow_accounting .o_form_sheet {
+        width: calc(100% - 12px);
+        margin: 6px auto;
+        padding: 14px;
+    }
+
+    .o_form_view.o_flousflow_accounting .flousflow-report-banner {
+        padding: 14px 16px;
+    }
+
+    .o_form_view.o_flousflow_accounting .flousflow-report-banner h2 {
+        font-size: 17px;
+    }
+
+    .o_form_view.o_flousflow_accounting .oe_title h1,
+    .o_form_view.o_flousflow_accounting .oe_title h1 span,
+    .o_form_view.o_flousflow_accounting .oe_title h1 input,
+    .o_form_view.o_flousflow_accounting .oe_title h1 select {
+        font-size: 19px;
+    }
+}
+
+/* =========================================================
+   FLOUSFLOW ENTERPRISE REPORTS — OWL INTERFACE
+   (single copy — the block was previously duplicated 3x)
+   ========================================================= */
+
+.o_flousflow_owl {
+    padding: 24px;
+    min-height: 100%;
+    background: var(--bs-secondary-bg);
+    color: var(--bs-body-color);
+}
+
+.o_flousflow_owl .ff-report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.o_flousflow_owl .ff-report-header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--bs-body-color);
+}
+
+.o_flousflow_owl .ff-report-header p {
+    margin: 5px 0 0;
+    color: var(--bs-secondary-color);
+}
+
+.o_flousflow_owl .ff-report-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.o_flousflow_owl .ff-report-actions .btn {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.o_flousflow_owl .ff-report-actions .btn-primary {
+    background: var(--ff-primary);
+    border-color: var(--ff-primary);
+}
+
+.o_flousflow_owl .ff-report-actions .btn-primary:hover {
+    background: var(--ff-primary-deep);
+    border-color: var(--ff-primary-deep);
+}
+
+.o_flousflow_owl .ff-report-filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+    gap: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: var(--bs-body-bg);
+    border: 1px solid var(--bs-border-color);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(30, 40, 60, .05);
+}
+
+.o_flousflow_owl .ff-filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.o_flousflow_owl .ff-filter-field label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--bs-secondary-color);
+}
+
+.o_flousflow_owl .ff-filter-field .form-control,
+.o_flousflow_owl .ff-filter-field .form-select {
+    min-height: 40px;
+    border-color: var(--bs-border-color);
+    border-radius: 8px;
+    background: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
+
+.o_flousflow_owl .ff-report-table-wrap {
+    overflow: auto;
+    background: var(--bs-body-bg);
+    border: 1px solid var(--bs-border-color);
+    border-radius: 12px;
+}
+
+.o_flousflow_owl .ff-report-table {
+    min-width: 1250px;
+    margin: 0;
+    font-size: 13px;
+}
+
+.o_flousflow_owl .ff-report-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: 12px 10px;
+    background: var(--ff-primary-deep);
+    color: #fff;
+    font-weight: 700;
+    border-bottom: 2px solid var(--ff-accent);
+    white-space: nowrap;
+}
+
+.o_flousflow_owl .ff-report-table tbody td {
+    padding: 10px;
+    border-bottom: 1px solid var(--bs-border-color);
+    vertical-align: middle;
+}
+
+.o_flousflow_owl .ff-report-table tbody tr:nth-child(even) td {
+    background: rgba(127, 140, 160, .05);
+}
+
+.o_flousflow_owl .ff-report-table tbody tr:hover {
+    background: rgba(113, 75, 103, .08);
+}
+
+.o_flousflow_owl .ff-report-table .ff-total-row {
+    background: rgba(113, 75, 103, .12);
+    font-weight: 700;
+}
+
+.o_flousflow_owl .ff-report-table .ff-section-row {
+    background: rgba(113, 75, 103, .18);
+    font-weight: 700;
+}
+
+.o_flousflow_owl .ff-empty {
+    padding: 55px 15px !important;
+    color: var(--bs-secondary-color);
+}
+
+.o_flousflow_owl .ff-report-loading {
+    padding: 30px;
+    text-align: center;
+    color: var(--ff-primary);
+    font-weight: 600;
+}
+
+.o_flousflow_owl .ff-report-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 4px;
+    color: var(--bs-secondary-color);
+    font-size: 12px;
+}
+
+/* ---------- Dashboard journal cards (bank & cash, 2026-11-26) ----------
+   One card per journal: teal name, balance + last-30-days activity,
+   plum action buttons and a pale plum area sparkline of the balance
+   trend.  All surfaces use theme variables so cards follow light and
+   dark mode instead of hard-coding a white background. */
+.o_flousflow_accounting .ff-journals-section {
+    margin-top: 26px;
+}
+
+.o_flousflow_accounting .ff-journals-title {
+    color: var(--ff-accent);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.o_flousflow_accounting .o_kanban_renderer {
+    background: transparent;
+    padding: 0;
+}
+
+.o_flousflow_accounting .o_kanban_ungrouped {
+    gap: 14px;
+}
+
+.o_flousflow_accounting .o_kanban_record {
+    flex: 1 1 350px;
+    max-width: 480px;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.o_flousflow_accounting .ff-journal-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--bs-body-bg);
+    border: 1px solid var(--bs-border-color);
+    border-radius: 10px;
+    padding: 14px 16px 0;
+    overflow: hidden;
+}
+
+.o_flousflow_accounting .ff-journal-head {
+    margin-bottom: 10px;
+}
+
+.o_flousflow_accounting .ff-journal-name {
+    color: var(--ff-accent);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.o_flousflow_accounting .ff-journal-main {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.o_flousflow_accounting .ff-journal-figures {
+    display: flex;
+    gap: 26px;
+}
+
+.o_flousflow_accounting .ff-figure {
+    display: flex;
+    flex-direction: column;
+}
+
+.o_flousflow_accounting .ff-figure-label {
+    color: var(--ff-accent);
+    font-size: 12.5px;
+    margin-bottom: 2px;
+}
+
+.o_flousflow_accounting .ff-figure-value {
+    color: var(--bs-body-color);
+    font-size: 15px;
+    font-weight: 600;
+    direction: ltr;
+    unicode-bidi: embed;
+}
+
+.o_flousflow_accounting .ff-journal-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.o_flousflow_accounting .ff-btn-plum {
+    background: var(--ff-primary);
+    border: 1px solid var(--ff-primary);
+    color: #fff;
+    border-radius: 6px;
+    padding: 5px 14px;
+    font-size: 13.5px;
+    white-space: nowrap;
+}
+
+.o_flousflow_accounting .ff-btn-plum:hover,
+.o_flousflow_accounting .ff-btn-plum:focus {
+    background: var(--ff-primary-deep);
+    border-color: var(--ff-primary-deep);
+    color: #fff;
+}
+
+.o_flousflow_accounting .ff-spark-wrap {
+    margin: 12px -16px 0;
+    line-height: 0;
+}
+
+.o_flousflow_accounting .ff-spark {
+    width: 100%;
+    height: 84px;
+    display: block;
+}

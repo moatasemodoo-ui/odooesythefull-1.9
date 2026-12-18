@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_esy_report_sector_user,esy.report.sector user,model_esy_report_sector,base.group_user,1,0,0,0
+access_esy_report_sector_admin,esy.report.sector admin,model_esy_report_sector,odoo_esy_brand.group_apps_owner,1,1,1,1
+access_esy_report_entry_user,esy.report.entry user,model_esy_report_entry,base.group_user,1,0,0,0
+access_esy_report_entry_admin,esy.report.entry admin,model_esy_report_entry,odoo_esy_brand.group_apps_owner,1,1,1,1

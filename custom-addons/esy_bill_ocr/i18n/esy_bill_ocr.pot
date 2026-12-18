@@ -1,0 +1,636 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_bill_ocr
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 07:58+0000\n"
+"PO-Revision-Date: 2026-11-30 07:58+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"%s extracted line(s) were unreadable and are NOT on this review. Verify the "
+"paper bill, and tick «Create Anyway — Lines Were Dropped» only if the lines "
+"shown are the complete bill."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_line__tax_id
+msgid ""
+"Auto-matched from the printed rate when a purchase tax with the same rate "
+"exists; pick it manually otherwise."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__barcode
+msgid "Barcode (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_document__state__done
+msgid "Bill Created"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__invoice_date
+msgid "Bill Date"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__file
+msgid "Bill File (photo or PDF)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__invoice_number
+msgid "Bill Number (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid "Bill OCR #%s"
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"Choose the vendor, or tick «Create a New Vendor» if this vendor does not "
+"exist yet. The vendor is never guessed."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_document__partner_match__manual
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_line__product_match__manual
+msgid "Chosen manually"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__company_id
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__company_id
+msgid "Company"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__confirm_currency_mismatch
+msgid "Create Anyway — Currency Differs"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__confirm_incomplete_lines
+msgid "Create Anyway — Lines Were Dropped"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__confirm_totals_mismatch
+msgid "Create Anyway — Totals Differ"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Create Draft Bill"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__create_new_product
+msgid "Create a New Product"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__create_new_partner
+msgid "Create a New Vendor"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__bill_id
+msgid "Created Draft Bill"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__create_uid
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__create_date
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__currency_name
+msgid "Currency (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__name
+msgid "Description (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__display_name
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__document_id
+msgid "Document"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Draft Bill"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__dropped_lines
+msgid "Dropped Lines"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Extract with AI"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Extracted Header"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__line_ids
+msgid "Extracted Lines"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__filename
+msgid "Filename"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__id
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__id
+msgid "ID"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.actions.act_window,name:esy_bill_ocr.action_esy_bill_ocr_document
+#: model:ir.ui.menu,name:esy_bill_ocr.menu_esy_bill_ocr_document
+msgid "Import Supplier Bills (OCR)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__write_uid
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__write_date
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__line_total_extracted
+msgid "Line Total (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"Line «%s» carries a %s%% tax but no purchase tax is selected for it. Pick "
+"the matching tax on the line (create it in Accounting settings if it does "
+"not exist), or clear the rate if the bill has no tax."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"Line «%s» has a negative price. Correct it against the paper bill before "
+"confirming."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"Line «%s» has no product. Pick its product, or tick «Create a New Product» "
+"on that line — products are never created silently."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid "Line «%s» has no valid quantity."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"Line «%s» is printed with a %s%% tax but the selected tax is %s. Pick the "
+"tax that matches the printed rate — the figures on the bill must be the "
+"figures you reviewed."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Lines"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_document__dropped_lines
+msgid ""
+"Lines the reader returned without a usable description, quantity or price. "
+"They are NOT on the review — creating the bill without them needs your "
+"explicit confirmation below."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_document__partner_match__vat
+msgid "Matched by VAT"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_line__product_match__barcode
+msgid "Matched by barcode"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_document__partner_match__name
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_line__product_match__name
+msgid "Matched by name"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__uncertain
+msgid "Needs Check"
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid "New Vendor"
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"No Gemini API key is configured. Set it first in the AI Assistant settings "
+"(the same key the assistant uses), then try again."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"No bill date was read from the document. Enter the bill date manually before"
+" confirming — it is never defaulted to today."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_document__partner_match__none
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_line__product_match__none
+msgid "Not matched"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_line__create_new_product
+msgid ""
+"Only tick this if the product does not exist yet. It will be created from "
+"the printed name and barcode when you confirm — never automatically."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_document__create_new_partner
+msgid ""
+"Only tick this if the vendor does not exist yet. A new vendor will be "
+"created from the printed name and VAT when you confirm — never "
+"automatically."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__preview
+msgid "Preview"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__invoice_date_raw
+msgid "Printed Date (unreadable)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__product_id
+msgid "Product"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__product_match
+msgid "Product Match"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__tax_id
+msgid "Purchase Tax"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__quantity
+msgid "Quantity"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Raw Extraction"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__raw_response
+msgid "Raw Extraction (JSON)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Re-extract"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__name
+msgid "Reference"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Source File"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Source Image"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__state
+msgid "Status"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__subtotal_extracted
+msgid "Subtotal (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Supplier Bill Import"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_list
+msgid "Supplier Bill Imports"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model,name:esy_bill_ocr.model_esy_bill_ocr_document
+msgid "Supplier Bill OCR Document"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model,name:esy_bill_ocr.model_esy_bill_ocr_line
+msgid "Supplier Bill OCR Line"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__tax_total_extracted
+msgid "Tax (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__tax_rate
+msgid "Tax Rate % (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"The bill is printed in %s but the company currency is %s. Creating now would"
+" book the amounts AS-IS in %s. If that is not what you want, stop here; if "
+"it is, tick «Create Anyway — Currency Differs»."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_document__invoice_date_raw
+msgid ""
+"The date text exactly as returned when it could not be parsed. Enter the "
+"bill date manually before confirming."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"The file content is not a recognisable PNG/JPEG/WebP photo or PDF, whatever "
+"its name says. Upload the bill in one of those formats."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"The file is too large (%s MB). The limit is %s MB — photograph the bill "
+"again at a lower resolution or split the PDF."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.actions.act_window,help:esy_bill_ocr.action_esy_bill_ocr_document
+msgid ""
+"The image is sent to Google Gemini (the AI Assistant's key)\n"
+"                only when you press Extract. You review every figure, then\n"
+"                confirm to create a DRAFT vendor bill — nothing is posted\n"
+"                automatically, and no vendor or product is ever created\n"
+"                without your explicit tick."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_document__confirm_currency_mismatch
+msgid ""
+"The printed currency differs from the company currency. Ticking books the "
+"reviewed amounts AS-IS in the company currency — only do this if that is "
+"really what you want."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"The printed date «%s» could not be read. Enter the bill date manually before"
+" confirming."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_line__uncertain
+msgid ""
+"The reader flagged this line as not fully clear in the image — verify it "
+"against the source before confirming."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"The reviewed lines do not add up to the printed total. Correct the lines, or"
+" tick «Create Anyway — Totals Differ» only if you verified them against the "
+"paper bill yourself."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_document__preview
+msgid "The source image, shown beside the extracted data."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"The status and the created bill of an OCR document are managed by the "
+"extraction/creation actions and cannot be changed directly."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_line__tax_rate
+msgid "The tax rate printed for this line, if any."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_document__partner_id
+msgid ""
+"The vendor this bill belongs to. Matched automatically by exact VAT or exact"
+" name; pick or create explicitly otherwise."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid "There are no lines to bill."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid "This document already produced a bill."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid ""
+"This document is not waiting for bill creation (anymore). Reload the page — "
+"a bill may already have been created from it."
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid "This document no longer exists."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_document__confirm_totals_mismatch
+msgid ""
+"Tick only if you verified the lines against the paper bill yourself: their "
+"sum differs from the printed total."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_document__confirm_incomplete_lines
+msgid ""
+"Tick only if you verified the review lines are the complete bill despite the"
+" dropped unreadable lines."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_document__state__draft
+msgid "To Extract"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields.selection,name:esy_bill_ocr.selection__esy_bill_ocr_document__state__extracted
+msgid "To Review"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__total_extracted
+msgid "Total (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__totals_match
+msgid "Totals Reconcile"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,help:esy_bill_ocr.field_esy_bill_ocr_document__totals_match
+msgid ""
+"True when the lines plus their taxes add up to the total printed on the bill"
+" (within rounding)."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_line__price_unit
+msgid "Unit Price"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model_terms:ir.actions.act_window,help:esy_bill_ocr.action_esy_bill_ocr_document
+msgid "Upload a supplier bill photo or PDF and let the AI read it"
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid "Upload the bill photo or PDF first."
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__partner_id
+#: model_terms:ir.ui.view,arch_db:esy_bill_ocr.view_esy_bill_ocr_document_form
+msgid "Vendor"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__vendor_name
+msgid "Vendor (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__partner_match
+msgid "Vendor Match"
+msgstr ""
+
+#. module: esy_bill_ocr
+#: model:ir.model.fields,field_description:esy_bill_ocr.field_esy_bill_ocr_document__vendor_vat
+msgid "Vendor VAT (as printed)"
+msgstr ""
+
+#. module: esy_bill_ocr
+#. odoo-python
+#: code:addons/esy_bill_ocr/models/esy_bill_ocr_document.py:0
+msgid "supplier-bill"
+msgstr ""

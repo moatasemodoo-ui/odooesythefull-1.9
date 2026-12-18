@@ -1,0 +1,1174 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_saas_manager
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:47+0000\n"
+"PO-Revision-Date: 2026-12-10 22:47+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/package.py:0
+msgid "%(name)s (copy)"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "%(s)s — NOT installed (tick recorded; provision or Apply sectors)"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "%(s)s — installed"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"%(s)s — installed in the tenant but NOT ticked here (activation is one-way; "
+"removal needs the danger-zone confirmation)"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_package__max_users
+msgid "0 = unlimited. Enforced inside the tenant by esy_saas_agent."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.constraint,message:esy_saas_manager.constraint_esy_saas_sector_module_unique
+msgid "A module can appear only once in the sector catalogue."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_sector_form
+msgid ""
+"A sector module must NOT belong to any package —\n"
+"                        the two layers are kept disjoint on purpose, so\n"
+"                        package upgrades/downgrades never touch sector\n"
+"                        activations. Activation is one-way: it installs\n"
+"                        the module in the tenant; removal is a separate,\n"
+"                        explicitly confirmed operation on the tenant."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__sector_pending
+msgid ""
+"A ticked sector is not (yet) installed in the tenant according to the last "
+"sync."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Accounts"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__active
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__active
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_tenant__state__active
+msgid "Active"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_tenant__start_as__active
+msgid "Active (paid)"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Apply package (upgrade/downgrade)"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Apply sectors"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__module_count
+msgid "Apps"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__module_ids
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_package_form
+msgid "Apps in this package"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.package,description:esy_saas_manager.package_commercial
+msgid ""
+"Basic + WhatsApp Business, ZATCA e-invoicing, sales contracts, receipt "
+"books, per-warehouse sales."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__user_id
+msgid "By"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Cannot reach tenant at %(url)s: %(err)s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,description:esy_saas_manager.sector_carpentry
+msgid ""
+"Carpentry workshop: orders from quotations, production stages, material "
+"consumption, showroom stock and its own journals/wallet."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__name
+msgid "Client"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__admin_email
+msgid "Client admin email"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__admin_login
+msgid "Client admin login"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__code
+msgid "Code"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_package__module_names
+msgid ""
+"Comma- or newline-separated technical module names that make up this package"
+" (cumulative: include lower tiers)."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.package,description:esy_saas_manager.package_full
+msgid ""
+"Commercial + HR/payroll, executive dashboard, approvals, helpdesk, admin "
+"tools with automated backups, Telegram bot. Trials always run this package."
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Console state flipped to Expired (past grace)."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,description:esy_saas_manager.sector_construction
+msgid ""
+"Construction and real-estate companies: projects, contracts and progress "
+"billing."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__convert
+msgid "Convert trial"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Convert trial to paid"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"Copy the 'Provisioning command' from the tenant form and run it on the SaaS "
+"host, then click 'Mark provisioned / Sync'."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__create_uid
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__create_uid
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__create_uid
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__create_date
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__create_date
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__create_date
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Danger zone"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__db_name
+msgid "Database"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__renew_days
+msgid "Days added by the Renew action."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__days_remaining
+msgid "Days left"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__db_name
+msgid ""
+"Defaults to the subdomain; override only if the database was created under a"
+" different name."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__description
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__description
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_package_form
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_sector_form
+msgid "Description"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__sector_failed
+msgid ""
+"Details of the most recent failed sector activation on this tenant. Non-"
+"empty means the tenant is only PARTIALLY activated and needs attention; a "
+"fully successful 'Apply sectors' clears it."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__display_name
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__display_name
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__display_name
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__state__done
+msgid "Done"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_tenant__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,description:esy_saas_manager.sector_signature
+msgid ""
+"Drawn customer signature captured on sale orders and sales contracts. "
+"Installs its dependency esy_sale_contract into the tenant as well."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_tenant__state__expired
+msgid "Expired"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid ""
+"Expired (past the grace window): tenant users\n"
+"                        are blocked at login; the provider account\n"
+"                        still enters. Data is NOT deleted."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__expiring_soon
+msgid "Expiring soon"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__expiry_date
+msgid "Expiry Date"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "FAILED to install sector module %(m)s: %(e)s"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "FAILED to uninstall sector module %(m)s: %(e)s"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "FAILED to write the tenant-side sector set: %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__state__failed
+msgid "Failed"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__subdomain
+msgid ""
+"First DNS label: <subdomain>.<base domain>. The tenant database is named "
+"exactly like it."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__grace_days
+msgid "Grace Days"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__start_as
+msgid "How provisioning should start this tenant."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__confirm_downgrade
+msgid ""
+"I understand downgrade UNINSTALLS modules and deletes their data in the "
+"tenant"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__confirm_sector_removal
+msgid ""
+"I understand removing a sector UNINSTALLS its module and deletes its data in"
+" the tenant"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__id
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__id
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__id
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__id
+msgid "ID"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,description:esy_saas_manager.sector_procurement
+msgid "Importers: international purchasing with landed costs across borders."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__installed_modules
+msgid "Installed modules (synced)"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Installed modules: %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Kept (dependency of an active sector): %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"LAST APPLY FAILED — the tenant is only partially activated. See 'Last sector"
+" failure'."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__last_sync
+msgid "Last Sync"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__write_uid
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__write_uid
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__write_uid
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__write_date
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__write_date
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__write_date
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__sector_failed
+msgid "Last sector failure"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Mark provisioned / Sync"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__max_users
+msgid "Max internal users"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__module_name
+msgid "Module"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/sector.py:0
+msgid ""
+"Module %(m)s already belongs to a package — it cannot also be a sector add-"
+"on."
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Module %(m)s was not found in the tenant database."
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/package.py:0
+msgid ""
+"Module(s) %(m)s belong to the sector catalogue — they are activated per "
+"tenant and cannot join a package."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__module_names
+msgid "Modules"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__name
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__name
+msgid "Name"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"No provider password stored for this tenant. Run provisioning first (it "
+"prints the password once) and save it here."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__note
+msgid "Note"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__notes
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Notes"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.module.category,name:esy_saas_manager.module_category_saas
+msgid "OdooESY SaaS"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model,name:esy_saas_manager.model_esy_saas_operation
+msgid "OdooESY SaaS Operation Log"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model,name:esy_saas_manager.model_esy_saas_package
+msgid "OdooESY SaaS Package"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model,name:esy_saas_manager.model_esy_saas_sector
+msgid "OdooESY SaaS Sector Add-on"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model,name:esy_saas_manager.model_esy_saas_tenant
+msgid "OdooESY SaaS Tenant"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.actions.server,name:esy_saas_manager.cron_refresh_states_ir_actions_server
+msgid "OdooESY SaaS: refresh tenant states"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Only a trial tenant can be converted."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.actions.act_window,name:esy_saas_manager.action_operation
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__operation_ids
+#: model:ir.ui.menu,name:esy_saas_manager.menu_saas_operations
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_operation_list
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Operations"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__sector_ids
+msgid ""
+"Optional activity add-ons activated for THIS tenant on top of its package. "
+"Ticking a sector only records the intent: new tenants receive them at "
+"provisioning, existing tenants via 'Apply sectors'. Activation is one-way — "
+"unticking never uninstalls (see the removal confirmation in the danger "
+"zone)."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__package_id
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_package_form
+msgid "Package"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.constraint,message:esy_saas_manager.constraint_esy_saas_package_code_unique
+msgid "Package codes must be unique."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__downgrade
+msgid "Package downgrade"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Package set to %(p)s. NOT uninstalled (confirmation flag off): %(m)s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__upgrade
+msgid "Package upgrade"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.actions.act_window,name:esy_saas_manager.action_package
+#: model:ir.ui.menu,name:esy_saas_manager.menu_saas_packages
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_package_list
+msgid "Packages"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__provider_password
+msgid ""
+"Password of the provider account inside THIS tenant. Generated by "
+"provisioning, printed once, stored only here and in the operator's "
+"tenants/<tenant>.env file."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_package__module_ids
+msgid ""
+"Pick the apps included in this package. Sector apps are activated per tenant"
+" and cannot join a package."
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Post-apply sync failed: %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Post-package-change sync failed: %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,description:esy_saas_manager.sector_poultry
+msgid ""
+"Poultry farms: houses and flocks as cost centres, daily logs, feed "
+"conversion, vaccinations and live-bird sales."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__provider_login
+msgid "Provider Login"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"Provider authentication failed on tenant %(db)s (login %(login)s). Wrong "
+"password, or the tenant server is enforcing a block on this account."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__provider_password
+msgid "Provider password (in tenant)"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:res.groups,comment:esy_saas_manager.group_saas_admin
+msgid ""
+"Provider staff only. Full control of\n"
+"                SaaS tenants, packages and the stored per-tenant\n"
+"                provider passwords. NEVER assign to a client user —\n"
+"                this group belongs in the control database only."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__provision
+msgid "Provision"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Provision (CLI)…"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Provisioning (operator CLI on the SaaS host)"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__provision_command
+msgid "Provisioning command"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Provisioning is a host CLI action"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"Provisioning requested. Run on the SaaS host:\n"
+"%s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__reactivate
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Reactivate"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Reactivated to state %s."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__renew
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Renew"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__renew_days
+msgid "Renew Days"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Renewed by %(d)s days — new expiry %(e)s."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__provision_command
+msgid ""
+"Run on the SaaS host (operator only). Creates the database, loads Arabic "
+"first, installs the package + the agent, creates both admin accounts and "
+"prints a JSON summary including the provider password (once)."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:res.groups.privilege,name:esy_saas_manager.privilege_saas
+msgid "SaaS Administration"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:res.groups,name:esy_saas_manager.group_saas_admin
+msgid "SaaS Administrator"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.ui.menu,name:esy_saas_manager.menu_saas_root
+msgid "SaaS Manager"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__sector
+msgid "Sector activation"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Sector activation incomplete"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_sector_form
+msgid "Sector add-on"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.actions.act_window,name:esy_saas_manager.action_sector
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__sector_ids
+#: model:ir.ui.menu,name:esy_saas_manager.menu_saas_sectors
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_sector_list
+msgid "Sector add-ons"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Sector add-ons (per tenant, on top of the package)"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Sector modules already absent in the tenant (nothing to uninstall): %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Sector modules installed: %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Sector modules still NOT installed after apply: %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__sector_remove
+msgid "Sector removal"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__sector_status
+msgid "Sector status"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__sector_summary
+msgid "Sectors"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__sectors_synced
+msgid "Sectors (in tenant)"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__sector_pending
+msgid "Sectors pending"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__sequence
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Set a package first."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.package,description:esy_saas_manager.package_basic
+msgid ""
+"Small company: accounting, sales, purchases, inventory, physical count, "
+"sales returns."
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"Some sector changes failed on: %(t)s — the tenant(s) are flagged. Details in"
+" 'Last sector failure' and the operation log."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,description:esy_saas_manager.sector_payroll
+msgid ""
+"Standalone payroll runs and payslips. Installs its dependency mohammed_hr "
+"(HR) into the tenant as well."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__start_as
+msgid "Start As"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__start_date
+msgid "Start Date"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__state
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__state
+msgid "State"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__state_before_suspend
+msgid "State Before Suspend"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"Still installed but no longer ticked (activation is one-way; NOT removed — "
+"the removal confirmation flag is off): %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__subdomain
+msgid "Subdomain"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.constraint,message:esy_saas_manager.constraint_esy_saas_tenant_subdomain_unique
+msgid "Subdomains must be unique."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__summary
+msgid "Summary"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,description:esy_saas_manager.sector_supermarket
+msgid ""
+"Supermarkets and grocery stores: simple grocery mode, debt book, expiry and "
+"waste control, dual-region price updates."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__suspend
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Suspend"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_tenant__state__suspended
+msgid "Suspended"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"Suspended: tenant users are blocked at login; the provider account still "
+"enters. Data untouched."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_operation__type__sync
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Sync"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Sync the tenant first so the installed-module snapshot is known."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Synced from tenant"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Synced: state=%(s)s users=%(u)s modules=%(m)s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_package__code
+msgid "Technical code written into the tenant as esy_saas.plan."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_package_form
+msgid "Technical list (automatic)"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_sector__module_name
+msgid ""
+"Technical name of the add-on installed in the tenant database when this "
+"sector is activated."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__tenant_id
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid "Tenant"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Tenant verified live and marked %s."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.actions.act_window,name:esy_saas_manager.action_tenant
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_package__tenant_count
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_sector__tenant_count
+#: model:ir.ui.menu,name:esy_saas_manager.menu_saas_tenants
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_list
+msgid "Tenants"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,description:esy_saas_manager.sector_ai_assistant
+msgid ""
+"The AI assistant that answers in Arabic from the company's live numbers. "
+"Offered per tenant here instead of inside any package."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,help:esy_saas_manager.field_esy_saas_tenant__sectors_synced
+msgid ""
+"The esy_saas.sectors parameter read back from the tenant database at the "
+"last sync: the tenant-side record of its allowed sector set."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid ""
+"The last sector activation on this tenant\n"
+"                        FAILED (partially or fully) — see \"Last sector\n"
+"                        failure\" in the Sector add-ons section and the\n"
+"                        Operations tab before retrying."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model_terms:ir.ui.view,arch_db:esy_saas_manager.view_tenant_form
+msgid ""
+"This tenant expires within 7 days — contact the\n"
+"                        client before the read-only grace starts."
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid ""
+"This tenant is not provisioned yet: its ticked sectors are installed by the "
+"provisioning command shown on the form."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,description:esy_saas_manager.sector_travel
+msgid "Travel and tourism offices: bookings, trips and agency sales."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_tenant__state__trial
+msgid "Trial"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields.selection,name:esy_saas_manager.selection__esy_saas_tenant__start_as__trial
+msgid "Trial (14 days, full package)"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "Trial converted to a paid active subscription."
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_operation__type
+msgid "Type"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "UNINSTALLED modules (their tenant data was deleted): %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#. odoo-python
+#: code:addons/esy_saas_manager/models/tenant.py:0
+msgid "UNINSTALLED sector modules (their tenant data was deleted): %s"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:ir.model.fields,field_description:esy_saas_manager.field_esy_saas_tenant__user_count
+msgid "Users (synced)"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.package,name:esy_saas_manager.package_basic
+msgid "الأساسية — Basic"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,name:esy_saas_manager.sector_construction
+msgid "الإنشاءات والعقارات — Construction & Real Estate"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.package,name:esy_saas_manager.package_commercial
+msgid "التجارية — Commercial"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,name:esy_saas_manager.sector_signature
+msgid "التوقيع المرسوم — Drawn Signature"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,name:esy_saas_manager.sector_payroll
+msgid "الرواتب — Payroll"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,name:esy_saas_manager.sector_travel
+msgid "السفر والسياحة — Travel & Tourism"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,name:esy_saas_manager.sector_supermarket
+msgid "السوبرماركت والبقالات — Supermarkets & Grocery"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.package,name:esy_saas_manager.package_full
+msgid "الشاملة — Full"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,name:esy_saas_manager.sector_ai_assistant
+msgid "المساعد الذكي — AI Assistant"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,name:esy_saas_manager.sector_procurement
+msgid "المشتريات الدولية — International Procurement"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,name:esy_saas_manager.sector_carpentry
+msgid "المنجرة والأثاث — Carpentry & Furniture"
+msgstr ""
+
+#. module: esy_saas_manager
+#: model:esy.saas.sector,name:esy_saas_manager.sector_poultry
+msgid "مزارع الدواجن — Poultry Farms"
+msgstr ""

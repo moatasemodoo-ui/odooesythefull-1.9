@@ -1,0 +1,64 @@
+<odoo>
+    <record id="view_travel_booking_search" model="ir.ui.view">
+        <field name="name">travel.booking.search</field><field name="model">travel.booking</field>
+        <field name="arch" type="xml"><search string="Search Travel Bookings"><field name="name"/><field name="partner_id"/><field name="destination_id"/><field name="package_id"/><field name="departure_date"/><field name="salesperson_id"/><filter name="upcoming" string="Upcoming" domain="[('departure_date','&gt;=',context_today()),('state','not in',('cancelled','completed'))]"/><filter name="unpaid" string="Balance Due" domain="[('balance_due','&gt;',0)]"/><filter name="confirmed" string="Confirmed" domain="[('state','in',('confirmed','ticketed'))]"/><group><filter name="group_state" string="Status" context="{'group_by':'state'}"/><filter name="group_departure" string="Departure Month" context="{'group_by':'departure_date:month'}"/><filter name="group_destination" string="Destination" context="{'group_by':'destination_id'}"/><filter name="group_salesperson" string="Salesperson" context="{'group_by':'salesperson_id'}"/></group></search></field>
+    </record>
+    <record id="view_travel_booking_list" model="ir.ui.view">
+        <field name="name">travel.booking.list</field><field name="model">travel.booking</field>
+        <field name="arch" type="xml"><list string="Travel Bookings" decoration-muted="state == 'cancelled'" decoration-success="payment_state == 'paid'" decoration-warning="balance_due &gt; 0"><field name="name"/><field name="partner_id"/><field name="service_type_id"/><field name="destination_id"/><field name="departure_date"/><field name="return_date"/><field name="adult_count"/><field name="amount_untaxed" sum="Untaxed"/><field name="amount_total" sum="Total"/><field name="amount_paid" sum="Paid"/><field name="balance_due" sum="Balance"/><field name="state" widget="badge"/><field name="payment_state" widget="badge"/></list></field>
+    </record>
+    <record id="view_travel_booking_kanban" model="ir.ui.view">
+        <field name="name">travel.booking.kanban</field><field name="model">travel.booking</field>
+        <field name="arch" type="xml"><kanban default_group_by="state"><field name="name"/><field name="partner_id"/><field name="destination_id"/><field name="departure_date"/><field name="amount_untaxed"/><field name="balance_due"/><field name="currency_id"/><field name="state"/><templates><t t-name="card"><div class="oe_kanban_global_click"><strong><field name="partner_id"/></strong><div class="text-muted"><field name="name"/></div><div><field name="destination_id"/> · <field name="departure_date"/></div><div class="mt-2"><span>Total: </span><field name="amount_untaxed" widget="monetary"/></div><div><span>Due: </span><field name="balance_due" widget="monetary"/></div><footer><field name="state" widget="badge"/></footer></div></t></templates></kanban></field>
+    </record>
+    <record id="view_travel_booking_calendar" model="ir.ui.view">
+        <field name="name">travel.booking.calendar</field><field name="model">travel.booking</field>
+        <field name="arch" type="xml"><calendar string="Travel Departures" date_start="departure_date" date_stop="return_date" color="state" mode="month"><field name="name"/><field name="partner_id"/><field name="destination_id"/></calendar></field>
+    </record>
+    <record id="view_travel_booking_form" model="ir.ui.view">
+        <field name="name">travel.booking.form</field><field name="model">travel.booking</field>
+        <field name="arch" type="xml">
+            <form string="Travel Booking">
+                <header>
+                    <button name="action_make_quote" type="object" string="Prepare Quote" class="oe_highlight" invisible="state != 'draft'"/>
+                    <button name="action_confirm" type="object" string="Confirm Booking" class="oe_highlight" invisible="state not in ('draft','quote')"/>
+                    <button name="action_mark_ticketed" type="object" string="Mark Ticketed" invisible="state != 'confirmed'"/>
+                    <button name="action_complete" type="object" string="Complete" invisible="state not in ('confirmed','ticketed')"/>
+                    <button name="action_cancel" type="object" string="Cancel" invisible="state in ('cancelled','completed')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,quote,confirmed,ticketed,completed"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_create_invoice" type="object" class="oe_stat_button" icon="fa-file-text-o" invisible="invoice_id"><span class="o_stat_text">Create Invoice</span></button>
+                        <button name="action_open_invoice" type="object" class="oe_stat_button" icon="fa-file-text-o" invisible="not invoice_id"><field name="invoice_count" widget="statinfo" string="Invoice"/></button>
+                        <button name="action_view_visas" type="object" class="oe_stat_button" icon="fa-id-card-o"><field name="visa_count" widget="statinfo" string="Visas"/></button>
+                        <button name="action_open_carrier_wallet" type="object" class="oe_stat_button" icon="fa-credit-card" invisible="not carrier_id"><field name="carrier_wallet_balance" widget="statinfo" string="Wallet Balance"/></button>
+                    </div>
+                    <div class="oe_title"><label for="name"/><h1><field name="name"/></h1></div>
+                    <group>
+                        <group string="Customer and Trip"><field name="partner_id"/><field name="service_type_id"/><field name="carrier_id" invisible="not has_transport"/><field name="has_transport" invisible="1"/><field name="package_id"/><field name="destination_id"/><field name="booking_source_id"/></group>
+                        <group string="Schedule and Team"><field name="booking_date"/><field name="departure_date"/><field name="return_date"/><field name="salesperson_id"/><field name="company_id" groups="base.group_multi_company"/></group>
+                    </group>
+                    <group string="Travelers and Amounts">
+                        <group><field name="adult_count"/><field name="child_count"/><field name="infant_count"/></group>
+                        <group><field name="currency_id"/><field name="amount_untaxed" readonly="1"/><field name="amount_tax" readonly="1"/><field name="amount_total" readonly="1"/><field name="amount_paid" readonly="1"/><field name="balance_due" readonly="1"/><field name="payment_state" widget="badge" readonly="1"/></group>
+                    </group>
+                    <notebook>
+                        <page string="Services and Pricing"><field name="line_ids"><list editable="bottom"><field name="sequence" widget="handle"/><field name="service_type_id"/><field name="product_id"/><field name="description"/><field name="quantity"/><field name="unit_price"/><field name="discount"/><field name="tax_ids" widget="many2many_tags"/><field name="subtotal" readonly="1"/></list></field></page>
+                        <page string="Travelers"><field name="traveler_ids"><list editable="bottom"><field name="name"/><field name="gender"/><field name="birthdate"/><field name="nationality_id"/><field name="passport_number"/><field name="passport_country_id"/><field name="passport_expiry_date"/></list></field></page>
+                        <page string="Flights"><field name="flight_segment_ids"><list editable="bottom"><field name="sequence" widget="handle"/><field name="airline_id"/><field name="airline_name"/><field name="flight_number"/><field name="origin_id"/><field name="destination_id"/><field name="departure_datetime"/><field name="arrival_datetime"/><field name="booking_reference"/><field name="seat_number"/><field name="baggage_allowance"/><field name="status"/></list></field></page>
+                        <page string="Hotels"><field name="hotel_reservation_ids"><list editable="bottom"><field name="hotel_id"/><field name="hotel_name"/><field name="city"/><field name="checkin_date"/><field name="checkout_date"/><field name="nights" readonly="1"/><field name="room_type"/><field name="room_count"/><field name="meal_plan"/><field name="confirmation_number"/><field name="state"/></list></field></page>
+                        <page string="Visas"><field name="visa_ids"><list editable="bottom"><field name="name"/><field name="traveler_id"/><field name="country_id"/><field name="visa_type"/><field name="application_date"/><field name="appointment_date"/><field name="expiry_date"/><field name="state" widget="badge"/></list></field></page>
+                        <page string="Payments"><field name="payment_ids"><list editable="bottom"><field name="payment_date"/><field name="method"/><field name="amount"/><field name="reference"/><field name="state" widget="badge"/><field name="notes"/></list></field></page>
+                        <page string="Documents"><field name="attachment_ids" widget="many2many_binary"/></page>
+                        <page string="Customer Notes"><field name="customer_notes"/></page>
+                        <page string="Internal Notes"><field name="internal_notes"/></page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="action_travel_bookings" model="ir.actions.act_window"><field name="name">Bookings</field><field name="res_model">travel.booking</field><field name="view_mode">kanban,list,calendar,form</field><field name="search_view_id" ref="view_travel_booking_search"/><field name="context">{'search_default_upcoming': 1}</field></record>
+    <record id="action_travel_payments" model="ir.actions.act_window"><field name="name">Booking Payments</field><field name="res_model">travel.booking.payment</field><field name="view_mode">list,form</field></record>
+</odoo>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_clinic_visit_list" model="ir.ui.view">
+        <field name="name">esy.clinic.visit.list</field>
+        <field name="model">esy.clinic.visit</field>
+        <field name="arch" type="xml">
+            <list string="الزيارات" decoration-success="state == 'done'">
+                <field name="ref" string="الرقم"/>
+                <field name="date" string="التاريخ"/>
+                <field name="patient_id" string="المريض"/>
+                <field name="doctor_id" string="الطبيب"/>
+                <field name="visit_type" string="النوع" widget="badge"
+                       decoration-info="visit_type == 'followup'"/>
+                <field name="followup_date" string="العودة المخططة"/>
+                <field name="followup_satisfied" string="تمت العودة"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'done'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_visit_form" model="ir.ui.view">
+        <field name="name">esy.clinic.visit.form</field>
+        <field name="model">esy.clinic.visit</field>
+        <field name="arch" type="xml">
+            <form string="زيارة">
+                <header>
+                    <button name="action_done" type="object"
+                            string="إكمال الزيارة" class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_cashier_collect" type="object"
+                            string="إنشاء فاتورة وتحصيل" class="btn-primary"
+                            invisible="state != 'done' or invoice_id"/>
+                    <button name="action_open_invoice" type="object"
+                            string="الفاتورة"
+                            invisible="not invoice_id"/>
+                    <button name="action_book_followup" type="object"
+                            string="حجز عودة"
+                            invisible="state != 'done'"/>
+                    <button name="action_create_followup_visit" type="object"
+                            string="فتح مراجعة الآن"
+                            invisible="state != 'done'"/>
+                    <button name="action_reopen" type="object"
+                            string="إعادة فتح"
+                            invisible="state != 'done'"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="patient_id"/>
+                            <field name="doctor_id"/>
+                            <field name="appointment_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="date"/>
+                            <field name="visit_type"/>
+                            <field name="origin_visit_id" readonly="1"
+                                   invisible="visit_type != 'followup'"/>
+                            <field name="followup_date"/>
+                        </group>
+                    </group>
+                    <group string="تنبيه طبي"
+                           invisible="not patient_allergies and not patient_chronic">
+                        <field name="patient_allergies" readonly="1"
+                               invisible="not patient_allergies"/>
+                        <field name="patient_chronic" readonly="1"
+                               invisible="not patient_chronic"/>
+                    </group>
+                    <group string="الكشف">
+                        <field name="complaint" nolabel="1"
+                               placeholder="الشكوى الرئيسية…"/>
+                    </group>
+                    <group string="العلامات الحيوية">
+                        <group>
+                            <field name="bp"/>
+                            <field name="temperature"/>
+                        </group>
+                        <group>
+                            <field name="pulse"/>
+                            <field name="weight"/>
+                        </group>
+                    </group>
+                    <group string="رأي الطبيب"
+                           groups="esy_clinic.group_esy_clinic_doctor,esy_clinic.group_esy_clinic_manager">
+                        <field name="diagnosis" nolabel="1"
+                               placeholder="التشخيص…"/>
+                        <field name="notes" nolabel="1"
+                               placeholder="ملاحظات الطبيب…"/>
+                    </group>
+                    <notebook>
+                        <page string="الخدمات والفوترة" name="billing">
+                            <field name="line_ids">
+                                <list editable="bottom">
+                                    <field name="service_id"/>
+                                    <field name="quantity"/>
+                                    <field name="price_unit"/>
+                                    <field name="price_subtotal"/>
+                                </list>
+                            </field>
+                            <group>
+                                <group>
+                                    <field name="amount_subtotal" readonly="1"/>
+                                    <field name="discount_percent"
+                                           groups="esy_clinic.group_esy_clinic_manager"/>
+                                    <field name="amount_total" readonly="1"/>
+                                </group>
+                                <group>
+                                    <field name="invoice_id" readonly="1"/>
+                                    <field name="amount_paid" readonly="1"/>
+                                    <field name="amount_residual" readonly="1"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="الوصفات" name="prescriptions"
+                              groups="esy_clinic.group_esy_clinic_doctor,esy_clinic.group_esy_clinic_manager">
+                            <field name="prescription_ids">
+                                <list>
+                                    <field name="date"/>
+                                    <field name="name"/>
+                                </list>
+                                <form>
+                                    <group>
+                                        <field name="date"/>
+                                    </group>
+                                    <field name="line_ids">
+                                        <list editable="bottom">
+                                            <field name="medicine_id"/>
+                                            <field name="dose"/>
+                                            <field name="frequency"/>
+                                            <field name="duration"/>
+                                            <field name="note"/>
+                                        </list>
+                                    </field>
+                                    <group>
+                                        <field name="note"
+                                               placeholder="تعليمات إضافية…"/>
+                                    </group>
+                                </form>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_visit_search" model="ir.ui.view">
+        <field name="name">esy.clinic.visit.search</field>
+        <field name="model">esy.clinic.visit</field>
+        <field name="arch" type="xml">
+            <search string="بحث الزيارات">
+                <field name="patient_id" string="المريض"/>
+                <field name="doctor_id" string="الطبيب"/>
+                <field name="ref" string="رقم الزيارة"/>
+                <filter name="filter_first" string="كشف"
+                        domain="[('visit_type', '=', 'first')]"/>
+                <filter name="filter_followup" string="مراجعة"
+                        domain="[('visit_type', '=', 'followup')]"/>
+                <filter name="filter_done" string="مكتملة"
+                        domain="[('state', '=', 'done')]"/>
+                <filter name="filter_due" string="عودات مستحقة"
+                        domain="[('followup_date', '!=', False), ('followup_date', '&lt;=', context_today()), ('followup_satisfied', '=', False), ('state', '=', 'done')]"/>
+                <group name="group_by">
+                    <filter name="group_doctor" string="الطبيب"
+                            context="{'group_by': 'doctor_id'}"/>
+                    <filter name="group_patient" string="المريض"
+                            context="{'group_by': 'patient_id'}"/>
+                    <filter name="group_type" string="النوع"
+                            context="{'group_by': 'visit_type'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_visit" model="ir.actions.act_window">
+        <field name="name">الزيارات</field>
+        <field name="res_model">esy.clinic.visit</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_esy_clinic_visit_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا زيارات بعد</p>
+            <p>تُفتح الزيارة من موعد «حضر» بزر «فتح زيارة»، أو تُنشأ مباشرة من هنا.</p>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_followup_due" model="ir.actions.act_window">
+        <field name="name">عودات مستحقة</field>
+        <field name="res_model">esy.clinic.visit</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('followup_date', '!=', False), ('followup_date', '&lt;=', context_today()), ('followup_satisfied', '=', False), ('state', '=', 'done')]</field>
+        <field name="search_view_id" ref="view_esy_clinic_visit_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا عودات مستحقة</p>
+            <p>تظهر هنا الزيارات التي حدّد الطبيب لها تاريخ عودة وحلّ التاريخ ولم يرجع المريض بعد — للاتصال به واستدعائه.</p>
+        </field>
+    </record>
+</odoo>

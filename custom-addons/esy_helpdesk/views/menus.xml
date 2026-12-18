@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_helpdesk_root" name="Helpdesk" sequence="40"
+              groups="flousflow_whatsapp.group_whatsapp_agent"
+              web_icon="esy_helpdesk,static/description/icon.png"/>
+    <menuitem id="menu_helpdesk_tickets" name="Tickets"
+              parent="menu_helpdesk_root" action="action_helpdesk_tickets"
+              sequence="10"/>
+    <menuitem id="menu_helpdesk_configuration" name="Configuration"
+              parent="menu_helpdesk_root" sequence="90"
+              groups="flousflow_whatsapp.group_whatsapp_admin"/>
+    <menuitem id="menu_helpdesk_stages" name="Stages"
+              parent="menu_helpdesk_configuration" action="action_helpdesk_stages"
+              sequence="10"/>
+    <menuitem id="menu_helpdesk_sla" name="SLA Policies"
+              parent="menu_helpdesk_configuration" action="action_helpdesk_sla_policies"
+              sequence="20"/>
+</odoo>

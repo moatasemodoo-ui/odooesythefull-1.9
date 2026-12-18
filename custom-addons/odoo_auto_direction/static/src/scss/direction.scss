@@ -1,0 +1,134 @@
+/* Arabic RTL - Odoo 19 Community
+ *
+ * Phase 7 fix — the dead o_rtl mechanism:
+ * BEFORE: every rule below was scoped to html:has(body.o_rtl), but no
+ * code anywhere added the class o_rtl to <body>, so NONE of these
+ * rules ever matched. auto_direction.js only set the dir attribute.
+ * AFTER (both halves implemented, either alone would fix it):
+ *   1. This stylesheet now keys off html[dir="rtl"] directly — the
+ *      attribute auto_direction.js already sets from user.lang.
+ *   2. auto_direction.js now ALSO adds/removes body.o_rtl / body.o_ltr,
+ *      so any other CSS/JS still checking for o_rtl keeps working.
+ * The :lang(ar) rules in minimalism_theme/static/src/css/theme.css
+ * remain a second, independent RTL layer; both now agree.
+ *
+ * Phase 8 — the chrome lock: the navbar, the control panel and the
+ * search view were not covered by the content rules and were left to
+ * Minimalism's fragile body.o_min_theme:lang(ar) layer; they are now
+ * under the same !important lock, keyed off html[dir] / body.o_rtl.
+ *
+ * Phase 9 — rtl:ignore hardening (the deepest root cause):
+ * Odoo's asset pipeline generates the Arabic (RTL) variant of every
+ * CSS bundle by running the compiled CSS through rtlcss, which SWAPS
+ * direction values (ltr <-> rtl) and text-align values (left <->
+ * right) as it goes. Every rule in this file is already keyed to a
+ * specific direction (html[dir="rtl"] / html[dir="ltr"]), so a swapped
+ * value inverts the rule's intent: in the Arabic bundle,
+ * "direction: rtl" arrived at the browser as "direction: ltr" and
+ * actively forced the chrome back to LTR — while the English bundle
+ * kept the values as written and worked. That asymmetry is exactly
+ * the live symptom (Arabic mirrored, English fine, one correct
+ * Arabic screen whenever the unflipped variant was served).
+ * Therefore EVERY direction/text-align declaration in this file is
+ * preceded by an rtl:ignore control comment: this file is the
+ * direction authority and must be byte-identical in both variants.
+ * Physical properties elsewhere in the product (margin-left,
+ * border-right, ...) need no such protection — rtlcss flipping them
+ * per variant is precisely their correct behaviour.
+ */
+
+/* Root lock: the document and its body follow html[dir] alone, so no
+ * core or theme rule that sets direction on body can outvote the
+ * user's language. */
+html[dir="rtl"],
+html[dir="rtl"] body {
+    /* rtl:ignore */
+    direction: rtl !important;
+}
+
+html[dir="ltr"],
+html[dir="ltr"] body {
+    /* rtl:ignore */
+    direction: ltr !important;
+}
+
+/* Main containers mirror when the document direction is RTL. */
+html[dir="rtl"] .o_web_client,
+html[dir="rtl"] .o_web_client .o_action_manager,
+html[dir="rtl"] .o_web_client .o_content,
+html[dir="rtl"] .o_web_client .o_form_view,
+html[dir="rtl"] .o_web_client .o_list_view,
+html[dir="rtl"] .o_web_client .o_list_table,
+html[dir="rtl"] .o_web_client .o_kanban_view {
+    /* rtl:ignore */
+    direction: rtl !important;
+}
+
+html[dir="rtl"] .o_form_view,
+html[dir="rtl"] .o_list_view,
+html[dir="rtl"] .o_list_table,
+html[dir="rtl"] .o_content {
+    /* rtl:ignore */
+    text-align: right !important;
+}
+
+/* Form labels and fields */
+html[dir="rtl"] .o_form_view .o_group,
+html[dir="rtl"] .o_form_view .o_inner_group,
+html[dir="rtl"] .o_form_view .o_wrap_field {
+    /* rtl:ignore */
+    direction: rtl !important;
+}
+
+/* List table columns */
+html[dir="rtl"] .o_list_view table,
+html[dir="rtl"] .o_list_view th,
+html[dir="rtl"] .o_list_view td {
+    /* rtl:ignore */
+    direction: rtl !important;
+    /* rtl:ignore */
+    text-align: right !important;
+}
+
+/* Chrome lock (Phase 8): navbar, control panel and search view follow
+ * the same signals — the html dir attribute and the body.o_rtl class —
+ * never the theme's :lang() layer. */
+html[dir="rtl"] .o_main_navbar,
+html[dir="rtl"] .o_control_panel,
+html[dir="rtl"] .o_searchview,
+body.o_rtl .o_main_navbar,
+body.o_rtl .o_control_panel,
+body.o_rtl .o_searchview {
+    /* rtl:ignore */
+    direction: rtl !important;
+}
+
+html[dir="ltr"] .o_main_navbar,
+html[dir="ltr"] .o_control_panel,
+html[dir="ltr"] .o_searchview,
+body.o_ltr .o_main_navbar,
+body.o_ltr .o_control_panel,
+body.o_ltr .o_searchview {
+    /* rtl:ignore */
+    direction: ltr !important;
+}
+
+/* Minimal navbar while the app grid is open.
+ * NOTE (out of scope, left untouched): this block belongs to the
+ * Minimalism app grid, not to direction; it lives here historically
+ * and should move to minimalism_theme in a later cleanup. */
+body:has(.o_min_app_grid_menu) .o_main_navbar {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+body:has(.o_min_app_grid_menu) .o_main_navbar .o_menu_brand,
+body:has(.o_min_app_grid_menu) .o_main_navbar .o_menu_sections {
+    display: none !important;
+}
+
+body:has(.o_min_app_grid_menu) .o_main_navbar .o_navbar_apps_menu,
+body:has(.o_min_app_grid_menu) .o_main_navbar .o_menu_systray {
+    visibility: visible !important;
+}

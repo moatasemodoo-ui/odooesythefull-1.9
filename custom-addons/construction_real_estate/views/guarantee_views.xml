@@ -1,0 +1,31 @@
+<odoo>
+    <record id="view_construction_guarantee_letter_list" model="ir.ui.view">
+        <field name="name">construction.guarantee.letter.list</field><field name="model">construction.guarantee.letter</field>
+        <field name="arch" type="xml"><list string="Guarantee Letters" decoration-danger="is_expired" decoration-muted="state == 'released'">
+            <field name="name"/><field name="direction"/><field name="guarantee_type"/><field name="partner_id"/>
+            <field name="project_id"/><field name="contract_id"/><field name="bank_name"/><field name="amount" sum="Total Amount"/>
+            <field name="expiry_date"/><field name="days_remaining"/><field name="state" widget="badge"/><field name="is_expired" column_invisible="True"/>
+        </list></field>
+    </record>
+    <record id="view_construction_guarantee_letter_search" model="ir.ui.view">
+        <field name="name">construction.guarantee.letter.search</field><field name="model">construction.guarantee.letter</field>
+        <field name="arch" type="xml"><search string="Guarantee Letters">
+            <field name="name"/><field name="partner_id"/><field name="project_id"/><field name="contract_id"/><field name="bank_name"/>
+            <filter name="active" string="Active" domain="[('state','=','active')]"/><filter name="draft" string="Draft" domain="[('state','=','draft')]"/>
+            <filter name="released" string="Released" domain="[('state','=','released')]"/>
+            <group><filter name="group_type" string="Guarantee Type" context="{'group_by':'guarantee_type'}"/><filter name="group_project" string="Project" context="{'group_by':'project_id'}"/><filter name="group_state" string="Status" context="{'group_by':'state'}"/></group>
+        </search></field>
+    </record>
+    <record id="view_construction_guarantee_letter_form" model="ir.ui.view">
+        <field name="name">construction.guarantee.letter.form</field><field name="model">construction.guarantee.letter</field>
+        <field name="arch" type="xml"><form string="Guarantee Letter">
+            <header><button name="action_activate" type="object" string="Activate Guarantee" class="oe_highlight" invisible="state != 'draft'"/><button name="action_release" type="object" string="Release Guarantee" invisible="state != 'active'"/><field name="state" widget="statusbar" statusbar_visible="draft,active,released"/></header>
+            <sheet><div class="oe_title"><label for="name"/><h1><field name="name"/></h1></div>
+                <group><group string="Guarantee Details"><field name="direction"/><field name="guarantee_type"/><field name="partner_id"/><field name="amount"/><field name="bank_name"/><field name="bank_reference"/></group>
+                    <group string="Project and Validity"><field name="project_id"/><field name="contract_id"/><field name="issue_date"/><field name="expiry_date"/><field name="days_remaining" readonly="1"/><field name="company_id" groups="base.group_multi_company"/></group></group>
+                <group><field name="notes" placeholder="Notes and conditions..."/></group>
+            </sheet><chatter/>
+        </form></field>
+    </record>
+    <record id="action_construction_guarantee_letters" model="ir.actions.act_window"><field name="name">Guarantee Letters</field><field name="res_model">construction.guarantee.letter</field><field name="view_mode">list,form</field><field name="search_view_id" ref="view_construction_guarantee_letter_search"/></record>
+</odoo>

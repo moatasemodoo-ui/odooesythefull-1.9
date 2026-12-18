@@ -1,0 +1,1465 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* supermarket_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 22:16+0000\n"
+"PO-Revision-Date: 2026-12-03 22:16+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/pos_order.py:0
+msgid "%(product)s x %(qty)s — %(amount)s %(currency)s"
+msgstr "%(product)s × %(qty)s — %(amount)s %(currency)s"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_company_form_supermarket
+msgid ""
+"<span class=\"text-muted\">Grocery mode hides the advanced menus (expiry, "
+"waste, replenishment, labels) from supermarket users — same data, simpler "
+"surface. Supermarket mode shows everything.</span>"
+msgstr ""
+"<span class=\"text-muted\">وضع البقالة يخفي القوائم المتقدمة (الصلاحية، "
+"التلف، إعادة التموين، الملصقات) عن مستخدمي السوبر ماركت — نفس البيانات "
+"بواجهة أبسط. وضع السوبر ماركت يُظهر كل شيء.</span>"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid ""
+"<span class=\"text-muted\">Hidden — profit figures are visible to the owner "
+"only, after entering the PIN.</span>"
+msgstr ""
+"<span class=\"text-muted\">مخفي — أرقام الأرباح تظهر للمالك فقط بعد إدخال "
+"الرقم السري.</span>"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_company_form_supermarket
+msgid ""
+"<span class=\"text-muted\">The PIN unlocks profit figures on the dashboard "
+"for 30 minutes. Only its hash is stored.</span>"
+msgstr ""
+"<span class=\"text-muted\">الرقم السري يفتح أرقام الأرباح في لوحة المتابعة "
+"لمدة 30 دقيقة. يُخزَّن مشفّراً (هاش) فقط.</span>"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_supermarket_waste_record__reason
+msgid "A reason is mandatory: untracked shrinkage is how stores leak money."
+msgstr "السبب إلزامي: الهالك غير الموثّق هو باب تسرّب أموال المتجر."
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_company__supermarket_aden_factor
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__aden_factor
+msgid "Aden Price Factor"
+msgstr "معامل أسعار عدن"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_supermarket_price_update__aden_factor
+msgid "Aden prices = Sanaa prices × this factor."
+msgstr "أسعار عدن = أسعار صنعاء × هذا المعامل."
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_res_company__supermarket_aden_factor
+msgid ""
+"Aden-zone prices are computed as Sanaa prices multiplied by this exchange-"
+"rate factor."
+msgstr "تُحسب أسعار منطقة عدن بضرب أسعار صنعاء في معامل سعر الصرف هذا."
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_partner_form_supermarket
+msgid "Aging"
+msgstr "أعمار الديون"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_product_template_form_supermarket
+msgid "Aisle 3 — Shelf B"
+msgstr "الممر 3 — الرف B"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__supermarket_price_update__state__done
+msgid "Applied"
+msgstr "مُطبَّق"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_price_update_form
+msgid "Apply Prices"
+msgstr "تطبيق الأسعار"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_company_form_supermarket
+msgid "Apply Profile to Menus"
+msgstr "تطبيق الملف على القوائم"
+
+#. module: supermarket_management
+#: model:res.groups,comment:supermarket_management.group_supermarket_full
+msgid ""
+"Assigned automatically by the store profile (Supermarket mode). Revoked in "
+"Grocery (Baqala) mode."
+msgstr ""
+"تُسند تلقائياً حسب ملف المتجر (وضع السوبر ماركت)، وتُلغى في وضع البقالة."
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid "Attention"
+msgstr "تنبيه"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_warehouse_orderpoint__supermarket_below_min
+msgid "Below Minimum"
+msgstr "أقل من الحد الأدنى"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_company__supermarket_credit_enforce
+msgid "Block Credit Sales Over the Limit"
+msgstr "حظر البيع بالآجل فوق الحد"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__supermarket_waste_record__reason__broken
+msgid "Broken"
+msgstr "مكسور"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_debt_reminder_form
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_pin_set_form
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_pin_verify_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_price_update_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_set__company_id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_set__confirm_pin
+msgid "Confirm PIN"
+msgstr "تأكيد الرقم السري"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: supermarket_management
+#: model:ir.actions.server,name:supermarket_management.server_action_supermarket_create_po
+msgid "Create Draft PO (Supermarket)"
+msgstr "إنشاء مسودة طلب شراء (سوبر ماركت)"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__create_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_debt_reminder__create_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_set__create_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_verify__create_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__create_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__create_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__create_uid
+msgid "Created by"
+msgstr "أنشأه"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__create_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_debt_reminder__create_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_set__create_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_verify__create_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__create_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__create_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_partner_form_supermarket
+msgid "Credit at the Store"
+msgstr "البيع بالآجل في المتجر"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/account_move.py:0
+msgid ""
+"Credit limit exceeded for %(name)s: the current balance is %(balance)s and "
+"this invoice (%(amount)s) would raise it over the limit of %(limit)s. "
+"Collect part of the debt first, or raise the limit on the customer card."
+msgstr ""
+"تم تجاوز حد الائتمان لـ %(name)s: الرصيد الحالي %(balance)s وهذه الفاتورة "
+"(%(amount)s) سترفعه فوق الحد %(limit)s. حصّل جزءاً من الدين أولاً، أو ارفع "
+"الحد في بطاقة العميل."
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__currency_id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_partner__supermarket_debt_current
+#: model:ir.model.fields,field_description:supermarket_management.field_res_users__supermarket_debt_current
+msgid "Current (up to 30 days)"
+msgstr "حالي (حتى 30 يوماً)"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_debt_reminder__partner_id
+msgid "Customer"
+msgstr "العميل"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_company_form_supermarket
+msgid "Customer Credit"
+msgstr "ائتمان العميل"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__total_debt
+msgid "Customers Owe Us"
+msgstr "ديون مستحقة على العملاء"
+
+#. module: supermarket_management
+#: model:res.groups,comment:supermarket_management.group_supermarket_user
+msgid ""
+"Daily supermarket work: dashboard, products and shelves, expiry board, waste"
+" entry."
+msgstr ""
+"عمل السوبر ماركت اليومي: لوحة المتابعة، المنتجات والرفوف، لوحة الصلاحية، "
+"إدخال التلف."
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__supermarket_waste_record__reason__damaged
+msgid "Damaged"
+msgstr "تالف"
+
+#. module: supermarket_management
+#: model:ir.actions.act_window,name:supermarket_management.action_supermarket_dashboard
+msgid "Dashboard"
+msgstr "لوحة المتابعة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/pos_order.py:0
+msgid "Date: %(date)s"
+msgstr "التاريخ: %(date)s"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_quant__supermarket_days_to_expiry
+msgid "Days to Expiry"
+msgstr "الأيام حتى الانتهاء"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_stock_quant__supermarket_days_to_expiry
+msgid "Days until the lot expires (negative once expired)."
+msgstr "الأيام المتبقية حتى انتهاء التشغيلة (سالبة بعد الانتهاء)."
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_partner__supermarket_debt_balance
+#: model:ir.model.fields,field_description:supermarket_management.field_res_users__supermarket_debt_balance
+msgid "Debt Balance"
+msgstr "رصيد الدين"
+
+#. module: supermarket_management
+#: model:ir.actions.act_window,name:supermarket_management.action_supermarket_debt_book
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_partner_tree
+msgid "Debt Book"
+msgstr "دفتر الديون"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_partner__supermarket_currency_id
+#: model:ir.model.fields,field_description:supermarket_management.field_res_users__supermarket_currency_id
+msgid "Debt Currency"
+msgstr "عملة الدين"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_company__supermarket_default_margin
+msgid "Default Sale Margin %"
+msgstr "هامش البيع الافتراضي %"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_res_company__supermarket_default_margin
+msgid ""
+"Default margin used by the price-update wizard when a product category has "
+"no margin of its own."
+msgstr ""
+"الهامش الافتراضي الذي يستخدمه معالج تحديث الأسعار عندما لا يكون لتصنيف "
+"المنتج هامش خاص به."
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_supermarket_waste_record__uom_id
+msgid "Default unit of measure used for all stock operations."
+msgstr "وحدة القياس الافتراضية لكل عمليات المخزون."
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_account_move__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_pos_order__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_product_category__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_product_template__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_res_company__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_res_partner__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_picking__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_quant__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_warehouse_orderpoint__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_debt_reminder__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_set__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_verify__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__display_name
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__supermarket_price_update__state__draft
+#: model:ir.model.fields.selection,name:supermarket_management.selection__supermarket_waste_record__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/stock_orderpoint.py:0
+msgid "Draft Purchase Orders"
+msgstr "مسودات طلبات الشراء"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+msgid "Enter Owner PIN"
+msgstr "إدخال الرقم السري للمالك"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_supermarket_dashboard__today_profit
+msgid ""
+"Estimated: POS sales excluding tax minus the standard cost of the goods "
+"sold. Zero while hidden."
+msgstr ""
+"تقديري: مبيعات نقطة البيع بدون الضريبة ناقص التكلفة القياسية للبضاعة "
+"المباعة. صفر أثناء الإخفاء."
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__stock_quant__supermarket_expiry_bucket__expired
+#: model:ir.model.fields.selection,name:supermarket_management.selection__supermarket_waste_record__reason__expired
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__stock_quant__supermarket_expiry_bucket__today
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+msgid "Expires Today"
+msgstr "ينتهي اليوم"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__stock_quant__supermarket_expiry_bucket__d1
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+msgid "Expires in 1 Day"
+msgstr "ينتهي بعد يوم"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__stock_quant__supermarket_expiry_bucket__d2
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+msgid "Expires in 2 Days"
+msgstr "ينتهي بعد يومين"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__expiring_count
+msgid "Expiring Within 7 Days (lots)"
+msgstr "تنتهي خلال 7 أيام (تشغيلات)"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_quant__supermarket_expiry_bucket
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+msgid "Expiry Bucket"
+msgstr "فئة الصلاحية"
+
+#. module: supermarket_management
+#: model:res.groups,comment:supermarket_management.group_supermarket_manager
+msgid ""
+"Full supermarket management: waste approval, replenishment and purchase "
+"suggestions, price labels."
+msgstr ""
+"إدارة السوبر ماركت الكاملة: اعتماد التلف، إعادة التموين واقتراحات الشراء، "
+"ملصقات الأسعار."
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__res_company__store_profile__grocery
+msgid "Grocery (Baqala)"
+msgstr "بقالة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_res_company__store_profile
+msgid ""
+"Grocery mode shows only the simple supermarket menus (POS, products, debt "
+"book, simple stock, short dashboard) for the same data. Supermarket mode "
+"shows everything."
+msgstr ""
+"وضع البقالة يُظهر قوائم السوبر ماركت البسيطة فقط (نقطة البيع، المنتجات، دفتر"
+" الديون، المخزون البسيط، لوحة مختصرة) لنفس البيانات. وضع السوبر ماركت يُظهر "
+"كل شيء."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_company.py:0
+msgid ""
+"Grocery profile applied: supermarket users now see only the simple menu set "
+"(%(count)s user(s) updated). No data was changed."
+msgstr ""
+"تم تطبيق ملف البقالة: مستخدمو السوبر ماركت يرون الآن مجموعة القوائم البسيطة "
+"فقط (تم تحديث %(count)s مستخدم). لم تتغير أي بيانات."
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_product_product__supermarket_has_expiry
+#: model:ir.model.fields,field_description:supermarket_management.field_product_template__supermarket_has_expiry
+msgid "Has Expiry Date"
+msgstr "له تاريخ انتهاء"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_account_move__id
+#: model:ir.model.fields,field_description:supermarket_management.field_pos_order__id
+#: model:ir.model.fields,field_description:supermarket_management.field_product_category__id
+#: model:ir.model.fields,field_description:supermarket_management.field_product_template__id
+#: model:ir.model.fields,field_description:supermarket_management.field_purchase_order__id
+#: model:ir.model.fields,field_description:supermarket_management.field_res_company__id
+#: model:ir.model.fields,field_description:supermarket_management.field_res_partner__id
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_picking__id
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_quant__id
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_warehouse_orderpoint__id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_debt_reminder__id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_set__id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_verify__id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_warehouse_orderpoint__supermarket_last_price
+msgid "Last Purchase Price"
+msgstr "آخر سعر شراء"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__write_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_debt_reminder__write_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_set__write_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_verify__write_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__write_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__write_uid
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__write_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_debt_reminder__write_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_set__write_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_verify__write_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__write_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__write_date
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__write_date
+msgid "Last Updated on"
+msgstr "آخر تاريخ تحديث"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__stock_quant__supermarket_expiry_bucket__later
+msgid "Later"
+msgstr "لاحقاً"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__line_ids
+msgid "Lines"
+msgstr "البنود"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__lot_id
+msgid "Lot"
+msgstr "التشغيلة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__low_stock_count
+msgid "Low Stock Products"
+msgstr "منتجات منخفضة المخزون"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__margin_percent
+msgid "Margin %"
+msgstr "الهامش %"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_product_category__supermarket_margin_percent
+msgid ""
+"Margin applied by the price-update wizard for products in this category. "
+"Zero falls back to the company default margin."
+msgstr ""
+"الهامش الذي يطبّقه معالج تحديث الأسعار على منتجات هذا التصنيف. الصفر يعني "
+"استخدام هامش الشركة الافتراضي."
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_res_partner__supermarket_credit_limit
+#: model:ir.model.fields,help:supermarket_management.field_res_users__supermarket_credit_limit
+msgid ""
+"Maximum debt this customer may carry at the store. Zero means no limit has "
+"been set."
+msgstr ""
+"أقصى دين يمكن أن يتحمّله هذا العميل لدى المتجر. الصفر يعني عدم تعيين حد."
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_debt_reminder__message
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_stock_warehouse_orderpoint
+msgid "Minimum Inventory Rule"
+msgstr "قاعدة الحد الأدنى للمخزون"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_search
+msgid "Month"
+msgstr "الشهر"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+msgid "Near Expiry (30 Days)"
+msgstr "قرب الانتهاء (٣٠ يومًا)"
+
+#. module: supermarket_management
+#: model:ir.actions.act_window,name:supermarket_management.action_supermarket_expiry_board
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_tree
+msgid "Near-Expiry Board"
+msgstr "لوحة قرب انتهاء الصلاحية"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/supermarket_waste.py:0
+msgid "New"
+msgstr "جديد"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__new_price_aden
+msgid "New Aden Price"
+msgstr "سعر عدن الجديد"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__new_cost
+msgid "New Cost"
+msgstr "التكلفة الجديدة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_set__new_pin
+msgid "New PIN"
+msgstr "الرقم السري الجديد"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__new_price_sanaa
+msgid "New Sanaa Price"
+msgstr "سعر صنعاء الجديد"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/pin_wizards.py:0
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+msgid ""
+"No owner PIN has been set yet. A supermarket manager sets it from the store "
+"settings."
+msgstr ""
+"لم يتم تعيين رقم سري للمالك بعد. يعيّنه مدير السوبر ماركت من إعدادات المتجر."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/price_update_wizard.py:0
+msgid "No product lines were found in the source document."
+msgstr "لم يتم العثور على بنود منتجات في المستند المصدر."
+
+#. module: supermarket_management
+#: model_terms:ir.actions.act_window,help:supermarket_management.action_supermarket_replenishment
+msgid "No reordering rules yet"
+msgstr "لا توجد قواعد إعادة طلب بعد"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/stock_orderpoint.py:0
+msgid "None of the selected lines is below its minimum quantity."
+msgstr "لا يوجد أي بند من البنود المحددة تحت حدّه الأدنى."
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__note
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_form
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__old_cost
+msgid "Old Cost"
+msgstr "التكلفة القديمة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__old_price
+msgid "Old Sale Price"
+msgstr "سعر البيع القديم"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_company.py:0
+#: code:addons/supermarket_management/wizard/pin_wizards.py:0
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+msgid "Only supermarket managers can set the owner PIN."
+msgstr "مديرو السوبر ماركت فقط يمكنهم تعيين الرقم السري للمالك."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/account_move.py:0
+#: code:addons/supermarket_management/models/purchase_order.py:0
+#: code:addons/supermarket_management/wizard/price_update_wizard.py:0
+msgid "Only supermarket managers can update prices."
+msgstr "مديرو السوبر ماركت فقط يمكنهم تحديث الأسعار."
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid "Open Debt Book"
+msgstr "فتح دفتر الديون"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid "Open Expiry Board"
+msgstr "فتح لوحة الصلاحية"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_partner.py:0
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_partner_form_supermarket
+msgid "Open Invoices"
+msgstr "الفواتير المفتوحة"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_debt_reminder_form
+msgid "Open in WhatsApp"
+msgstr "الفتح في واتساب"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_res_partner__supermarket_debt_balance
+#: model:ir.model.fields,help:supermarket_management.field_res_users__supermarket_debt_balance
+msgid ""
+"Open receivable balance from posted customer invoices (the accounting ledger"
+" is the single source of truth — no parallel debt ledger is kept)."
+msgstr ""
+"رصيد الذمم المفتوح من فواتير العملاء المرحّلة (دفتر المحاسبة هو المصدر "
+"الوحيد للحقيقة — لا يوجد دفتر ديون موازٍ)."
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__supermarket_waste_record__reason__other
+msgid "Other"
+msgstr "أخرى"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_partner__supermarket_over_limit
+#: model:ir.model.fields,field_description:supermarket_management.field_res_users__supermarket_over_limit
+msgid "Over Credit Limit"
+msgstr "متجاوز حد الائتمان"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_partner__supermarket_debt_30
+#: model:ir.model.fields,field_description:supermarket_management.field_res_users__supermarket_debt_30
+msgid "Overdue 31–60 Days"
+msgstr "متأخر 31–60 يوماً"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_partner__supermarket_debt_60
+#: model:ir.model.fields,field_description:supermarket_management.field_res_users__supermarket_debt_60
+msgid "Overdue Over 60 Days"
+msgstr "متأخر أكثر من 60 يوماً"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/pin_wizards.py:0
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_pin_verify__pin
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_company_form_supermarket
+msgid "Owner PIN"
+msgstr "الرقم السري للمالك"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid "Owner Profit (PIN protected)"
+msgstr "أرباح المالك (محمية برقم سري)"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_partner.py:0
+msgid ""
+"Peace be upon you %(name)s, a friendly reminder from %(store)s: your current"
+" balance is %(balance)s %(currency)s. Thank you for shopping with us."
+msgstr ""
+"السلام عليكم %(name)s، تذكير ودي من %(store)s: رصيدكم الحالي %(balance)s "
+"%(currency)s. شكراً لتسوقكم معنا."
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_pos_order
+msgid "Point of Sale Orders"
+msgstr "طلبات نقطة البيع"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_warehouse_orderpoint__supermarket_supplier_id
+msgid "Preferred Supplier"
+msgstr "المورّد المفضّل"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_supermarket_price_update_line
+msgid "Price Update Line"
+msgstr "بند تحديث الأسعار"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/account_move.py:0
+msgid "Price updates start from a vendor bill."
+msgstr "يبدأ تحديث الأسعار من فاتورة مورّد."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/price_update_wizard.py:0
+msgid "Prices Updated"
+msgstr "تم تحديث الأسعار"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_company_form_supermarket
+msgid "Pricing"
+msgstr "التسعير"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_product_template
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__product_id
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__product_id
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_search
+msgid "Product"
+msgstr "المنتج"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/stock_orderpoint.py:0
+msgid "Product %(name)s has no supplier. Add one on the product card first."
+msgstr "المنتج %(name)s ليس له مورّد. أضف مورّداً في بطاقة المنتج أولاً."
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_product_category
+msgid "Product Category"
+msgstr "تصنيف المنتج"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__profit_visible
+msgid "Profit Visible"
+msgstr "الأرباح ظاهرة"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_purchase_order
+msgid "Purchase Order"
+msgstr "طلب الشراء"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__qty
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_supermarket_waste_record__cost_amount
+msgid "Quantity multiplied by the product cost at validation time."
+msgstr "الكمية مضروبة في تكلفة المنتج وقت الاعتماد."
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_stock_quant__supermarket_value_at_risk
+msgid ""
+"Quantity on hand multiplied by the product cost (standard price). Computed "
+"in Python because the standard price is not a plain SQL column."
+msgstr ""
+"الكمية المتوفرة مضروبة في تكلفة المنتج (السعر القياسي). تُحسب ببايثون لأن "
+"السعر القياسي ليس عمود SQL عادياً."
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_stock_warehouse_orderpoint__supermarket_qty_to_order
+msgid "Quantity that brings stock back to the maximum level."
+msgstr "الكمية التي تعيد المخزون إلى الحد الأقصى."
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_stock_quant
+msgid "Quants"
+msgstr "كميات المخزون"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__reason
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_search
+msgid "Reason"
+msgstr "السبب"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/pos_order.py:0
+msgid "Receipt %(ref)s"
+msgstr "إيصال %(ref)s"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/stock_picking.py:0
+msgid ""
+"Receiving is blocked: the following products are marked as having an expiry "
+"date, but a received lot is missing or has no expiration date: %s. Set the "
+"expiration date on the lot and try again."
+msgstr ""
+"تم منع الاستلام: المنتجات التالية مُعلَّمة بأن لها تاريخ انتهاء، لكن توجد "
+"دفعة مستلمة مفقودة أو بلا تاريخ انتهاء: %s. عيّن تاريخ الانتهاء على الدفعة "
+"ثم حاول مجددًا."
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__user_id
+msgid "Recorded By"
+msgstr "سجّله"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__name
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: supermarket_management
+#: model:ir.actions.act_window,name:supermarket_management.action_supermarket_replenishment
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_orderpoint_tree
+msgid "Replenishment Board"
+msgstr "لوحة إعادة التموين"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__summary
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_price_update_form
+msgid "Result Summary"
+msgstr "ملخص النتيجة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__scrap_id
+msgid "Scrap Move"
+msgstr "حركة الإتلاف"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_pos_order_form_supermarket
+msgid "Send Receipt by WhatsApp"
+msgstr "إرسال الإيصال عبر واتساب"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_company_form_supermarket
+msgid "Set / Change Owner PIN"
+msgstr "تعيين / تغيير الرقم السري للمالك"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_company.py:0
+msgid "Set Owner PIN"
+msgstr "تعيين الرقم السري للمالك"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_pin_set_form
+msgid "Set PIN"
+msgstr "تعيين الرقم السري"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_supermarket_pin_set
+msgid "Set Supermarket Owner PIN"
+msgstr "تعيين الرقم السري لمالك السوبر ماركت"
+
+#. module: supermarket_management
+#: model_terms:ir.actions.act_window,help:supermarket_management.action_supermarket_replenishment
+msgid ""
+"Set minimum and maximum quantities on products (reordering rules) and the "
+"board will suggest what to buy, from whom, and at which last price."
+msgstr ""
+"عيّن الحدين الأدنى والأقصى على المنتجات (قواعد إعادة الطلب) وستقترح اللوحة "
+"ما يجب شراؤه، ومن أي مورّد، وبأي آخر سعر."
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_product_product__supermarket_shelf
+#: model:ir.model.fields,field_description:supermarket_management.field_product_template__supermarket_shelf
+msgid "Shelf / Aisle"
+msgstr "الرف / الممر"
+
+#. module: supermarket_management
+#: model:ir.actions.report,name:supermarket_management.action_report_product_labels
+msgid "Shelf Price Labels"
+msgstr "ملصقات أسعار الرفوف"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_pin_verify_form
+msgid "Show Profit"
+msgstr "إظهار الأرباح"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid "Show Profit (Enter PIN)"
+msgstr "إظهار الأرباح (إدخال الرقم السري)"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__source_label
+msgid "Source Document"
+msgstr "المستند المصدر"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__location_id
+msgid "Source Location"
+msgstr "الموقع المصدر"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__state
+msgid "Status"
+msgstr "الحالة"
+
+#. module: supermarket_management
+#: model:ir.actions.act_window,name:supermarket_management.action_supermarket_stock_simple
+msgid "Stock"
+msgstr "المخزون"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_partner_form_supermarket
+msgid "Store Debt"
+msgstr "ديون المتجر"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_company.py:0
+#: model:ir.model.fields,field_description:supermarket_management.field_res_company__store_profile
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_company_form_supermarket
+msgid "Store Profile"
+msgstr "ملف المتجر"
+
+#. module: supermarket_management
+#: model:ir.actions.server,name:supermarket_management.action_supermarket_store_settings
+msgid "Store Settings"
+msgstr "إعدادات المتجر"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_warehouse_orderpoint__supermarket_qty_to_order
+msgid "Suggested Qty"
+msgstr "الكمية المقترحة"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__res_company__store_profile__supermarket
+#: model:res.groups.privilege,name:supermarket_management.privilege_supermarket
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_company_form_supermarket
+msgid "Supermarket"
+msgstr "سوبر ماركت"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_res_partner__supermarket_credit_limit
+#: model:ir.model.fields,field_description:supermarket_management.field_res_users__supermarket_credit_limit
+msgid "Supermarket Credit Limit"
+msgstr "حد ائتمان السوبر ماركت"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/pin_wizards.py:0
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+#: model:ir.model,name:supermarket_management.model_supermarket_dashboard
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid "Supermarket Dashboard"
+msgstr "لوحة متابعة السوبر ماركت"
+
+#. module: supermarket_management
+#: model:res.groups,name:supermarket_management.group_supermarket_full
+msgid "Supermarket Full Mode"
+msgstr "الوضع الكامل للسوبر ماركت"
+
+#. module: supermarket_management
+#: model:ir.module.category,name:supermarket_management.module_category_supermarket
+msgid "Supermarket Management"
+msgstr "إدارة السوبر ماركت"
+
+#. module: supermarket_management
+#: model:res.groups,name:supermarket_management.group_supermarket_manager
+msgid "Supermarket Manager"
+msgstr "مدير السوبر ماركت"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_product_category__supermarket_margin_percent
+msgid "Supermarket Sale Margin %"
+msgstr "هامش بيع السوبر ماركت %"
+
+#. module: supermarket_management
+#: model:res.groups,name:supermarket_management.group_supermarket_user
+msgid "Supermarket User"
+msgstr "مستخدم السوبر ماركت"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_supermarket_waste_record
+msgid "Supermarket Waste & Shrinkage Record"
+msgstr "سجل تلف وهالك السوبر ماركت"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_company.py:0
+msgid ""
+"Supermarket profile applied: the full menu set is now visible to %(count)s "
+"supermarket user(s)."
+msgstr ""
+"تم تطبيق ملف السوبر ماركت: مجموعة القوائم الكاملة ظاهرة الآن لـ %(count)s من"
+" مستخدمي السوبر ماركت."
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_pin_set_form
+msgid ""
+"The PIN is stored only as a hash. It unlocks the\n"
+"                        profit figures on the dashboard for 30 minutes."
+msgstr ""
+"يُخزَّن الرقم السري مشفّراً (هاش) فقط. يفتح أرقام الأرباح في لوحة المتابعة "
+"لمدة 30 دقيقة."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/pin_wizards.py:0
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+msgid "The PIN must be at least 4 characters."
+msgstr "يجب أن يكون الرقم السري 4 أحرف على الأقل."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/pin_wizards.py:0
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+msgid ""
+"The owner PIN has been set. Profit figures on the dashboard now require it."
+msgstr ""
+"تم تعيين الرقم السري للمالك. أرقام الأرباح في لوحة المتابعة تتطلبه الآن."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/pin_wizards.py:0
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+msgid "The two PIN entries do not match."
+msgstr "إدخالا الرقم السري غير متطابقين."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/supermarket_waste.py:0
+msgid "The waste quantity must be greater than zero."
+msgstr "يجب أن تكون كمية التلف أكبر من صفر."
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__supermarket_waste_record__reason__theft_loss
+msgid "Theft / Loss"
+msgstr "سرقة / فقد"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/price_update_wizard.py:0
+msgid "These prices were already applied."
+msgstr "تم تطبيق هذه الأسعار مسبقاً."
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_search
+msgid "This Month"
+msgstr "هذا الشهر"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_partner.py:0
+msgid ""
+"This customer has no phone number. Add a mobile or phone number on the "
+"customer card first."
+msgstr ""
+"هذا العميل ليس لديه رقم هاتف. أضف رقم جوال أو هاتف في بطاقة العميل أولاً."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/pos_order.py:0
+msgid ""
+"This order has no customer with a phone number. Set a customer with a mobile"
+" number on the order first."
+msgstr ""
+"هذا الطلب ليس فيه عميل برقم هاتف. عيّن عميلاً برقم جوال على الطلب أولاً."
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid "Today"
+msgstr "اليوم"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__today_profit
+msgid "Today's Estimated Profit"
+msgstr "الربح التقديري لليوم"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__today_orders
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid "Today's Orders"
+msgstr "طلبات اليوم"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__today_sales
+msgid "Today's Sales"
+msgstr "مبيعات اليوم"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__top_products
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_dashboard_form
+msgid "Top Sellers This Week"
+msgstr "الأكثر مبيعاً هذا الأسبوع"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_partner_tree
+msgid "Total Debt"
+msgstr "إجمالي الديون"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_tree
+msgid "Total Value at Risk"
+msgstr "إجمالي القيمة المعرّضة للخطر"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_tree
+msgid "Total Waste Cost"
+msgstr "إجمالي تكلفة التلف"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/pos_order.py:0
+msgid "Total: %(amount)s %(currency)s"
+msgstr "الإجمالي: %(amount)s %(currency)s"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_stock_picking
+msgid "Transfer"
+msgstr "تحويل"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__uom_id
+msgid "Unit"
+msgstr "الوحدة"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_price_update_form
+msgid "Update Prices"
+msgstr "تحديث الأسعار"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/account_move.py:0
+msgid "Update Prices from Bill"
+msgstr "تحديث الأسعار من الفاتورة"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/purchase_order.py:0
+msgid "Update Prices from Purchase Order"
+msgstr "تحديث الأسعار من طلب الشراء"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_supermarket_price_update
+msgid "Update Prices from Supplier Document"
+msgstr "تحديث الأسعار من مستند المورّد"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_move_form_supermarket
+msgid "Update Prices from This Bill"
+msgstr "تحديث الأسعار من هذه الفاتورة"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_purchase_order_form_supermarket
+msgid "Update Prices from This Order"
+msgstr "تحديث الأسعار من هذا الطلب"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_form
+msgid "Validate (Scrap Stock)"
+msgstr "اعتماد (إتلاف المخزون)"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__supermarket_waste_record__state__done
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_search
+msgid "Validated"
+msgstr "مُعتمد"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__expiring_value
+msgid "Value Expiring Within 7 Days"
+msgstr "قيمة ما ينتهي خلال 7 أيام"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_quant__supermarket_value_at_risk
+msgid "Value at Risk"
+msgstr "القيمة المعرّضة للخطر"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_supermarket_pin_verify
+msgid "Verify Supermarket Owner PIN"
+msgstr "التحقق من الرقم السري لمالك السوبر ماركت"
+
+#. module: supermarket_management
+#: model:ir.actions.act_window,name:supermarket_management.action_supermarket_waste
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_form
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_search
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_waste_tree
+msgid "Waste & Shrinkage"
+msgstr "التلف والهالك"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_waste_record__cost_amount
+msgid "Waste Cost"
+msgstr "تكلفة التلف"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__month_waste_cost
+msgid "Waste Cost This Month"
+msgstr "تكلفة التلف هذا الشهر"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_dashboard__month_waste_qty
+msgid "Waste Quantity This Month"
+msgstr "كمية التلف هذا الشهر"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_partner.py:0
+#: model:ir.model,name:supermarket_management.model_supermarket_debt_reminder
+msgid "WhatsApp Debt Reminder"
+msgstr "تذكير دين عبر واتساب"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_debt_reminder__phone
+msgid "WhatsApp Number"
+msgstr "رقم واتساب"
+
+#. module: supermarket_management
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_partner_form_supermarket
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_partner_tree
+msgid "WhatsApp Reminder"
+msgstr "تذكير واتساب"
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_res_company__supermarket_credit_enforce
+msgid ""
+"When enabled, confirming a customer invoice that would push the customer "
+"over their supermarket credit limit is blocked. When disabled, the limit "
+"stays visible in the debt book with over-limit highlighting only."
+msgstr ""
+"عند التفعيل، يُحظر ترحيل فاتورة عميل ترفع العميل فوق حد ائتمان السوبر ماركت."
+" عند التعطيل، يبقى الحد ظاهراً في دفتر الديون مع تمييز المتجاوزين فقط."
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_product_product__supermarket_has_expiry
+#: model:ir.model.fields,help:supermarket_management.field_product_template__supermarket_has_expiry
+msgid ""
+"When set, receiving this product from a supplier is blocked unless every "
+"received lot carries an expiration date."
+msgstr ""
+"عند تفعيله، يُمنع استلام هذا المنتج من المورد ما لم تحمل كل دفعة مستلمة "
+"تاريخ انتهاء."
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_product_product__supermarket_shelf
+#: model:ir.model.fields,help:supermarket_management.field_product_template__supermarket_shelf
+msgid ""
+"Where this product sits in the store, e.g. “Aisle 3 — Shelf B”. Used by "
+"staff to find and restock products quickly."
+msgstr ""
+"مكان هذا المنتج في المتجر، مثال: «الممر 3 — الرف B». يستخدمه الموظفون لإيجاد"
+" المنتجات وإعادة تعبئة الرفوف بسرعة."
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__stock_quant__supermarket_expiry_bucket__d30
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+msgid "Within 30 days"
+msgstr "خلال 30 يوماً"
+
+#. module: supermarket_management
+#: model:ir.model.fields.selection,name:supermarket_management.selection__stock_quant__supermarket_expiry_bucket__d7
+#: model_terms:ir.ui.view,arch_db:supermarket_management.view_supermarket_expiry_search
+msgid "Within 7 days"
+msgstr "خلال 7 أيام"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_supermarket_price_update_line__wizard_id
+msgid "Wizard"
+msgstr "المعالج"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/wizard/pin_wizards.py:0
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+msgid "Wrong PIN. Profit figures stay hidden."
+msgstr "رقم سري خاطئ. تبقى أرقام الأرباح مخفية."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/supermarket_dashboard.py:0
+msgid "date_order"
+msgstr "تاريخ الطلب"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/stock_orderpoint.py:0
+msgid "id"
+msgstr "المعرف"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/res_partner.py:0
+msgid "partner_id"
+msgstr "الشريك"
+
+#. module: supermarket_management
+#: model:product.pricelist,name:supermarket_management.pricelist_sanaa
+msgid "أسعار صنعاء"
+msgstr "أسعار صنعاء"
+
+#. module: supermarket_management
+#: model:product.pricelist,name:supermarket_management.pricelist_aden
+msgid "أسعار عدن"
+msgstr "أسعار عدن"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_root
+msgid "إدارة السوبر ماركت"
+msgstr "إدارة السوبر ماركت"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_settings
+msgid "إعدادات المتجر"
+msgstr "إعدادات المتجر"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_replenish
+msgid "اقتراحات الشراء"
+msgstr "اقتراحات الشراء"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_config
+msgid "الإعدادات"
+msgstr "الإعدادات"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_waste
+msgid "التلف والهالك"
+msgstr "التلف والهالك"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_expiry
+msgid "الصلاحية وقرب الانتهاء"
+msgstr "الصلاحية وقرب الانتهاء"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_stock
+msgid "المخزون"
+msgstr "المخزون"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_products
+msgid "المنتجات"
+msgstr "المنتجات"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_debt
+msgid "دفتر الديون"
+msgstr "دفتر الديون"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_pos
+msgid "طلبات نقطة البيع"
+msgstr "طلبات نقطة البيع"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_dashboard
+msgid "لوحة المتابعة"
+msgstr "لوحة المتابعة"
+
+#. module: supermarket_management
+#: model:ir.ui.menu,name:supermarket_management.menu_supermarket_labels
+msgid "ملصقات الأسعار"
+msgstr "ملصقات الأسعار"
+
+#. module: supermarket_management
+#: model:ir.model,website_form_label:supermarket_management.model_res_partner
+msgid "Create a Customer"
+msgstr "إنشاء عميل"
+
+#. module: supermarket_management
+#: model:ir.model.fields,field_description:supermarket_management.field_stock_move_line__supermarket_expiry_required
+msgid "Expiry Date Required"
+msgstr "تاريخ الانتهاء مطلوب"
+
+#. module: supermarket_management
+#: model:ir.model,name:supermarket_management.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "حركات المنتج (سطر حركة المخزون)"
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/stock_picking.py:0
+msgid ""
+"Receiving is blocked: the following products are marked as having an expiry "
+"date, but the lot or its expiration date was not entered: %s. Open the "
+"detailed operations, enter the lot and the expiration date, then validate "
+"again."
+msgstr ""
+"تم منع الاستلام: المنتجات التالية مُعلَّمة بأن لها تاريخ انتهاء، لكن لم تُدخل "
+"الدفعة أو تاريخ انتهائها: %s. افتح العمليات التفصيلية وأدخل الدفعة وتاريخ "
+"الانتهاء ثم اعتمد مجددًا."
+
+#. module: supermarket_management
+#. odoo-python
+#: code:addons/supermarket_management/models/product_template.py:0
+msgid ""
+"This product is marked as having an expiry date, so lot tracking cannot be "
+"removed. Untick \"Has Expiry Date\" first."
+msgstr ""
+"هذا المنتج مُعلَّم بأن له تاريخ انتهاء، فلا يمكن إزالة تتبع الدفعات. ألغِ "
+"تحديد «له تاريخ انتهاء» أولًا."
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_stock_move_line__supermarket_expiry_required
+msgid ""
+"True when the product is marked as having an expiry date (supermarket flag "
+"or core \"Use Expiration Date\"): on a supplier receipt the lot and its "
+"expiration date must be entered before validating."
+msgstr ""
+"يكون صحيحًا عندما يكون المنتج مُعلَّمًا بأن له تاريخ انتهاء (علامة السوبر "
+"ماركت أو علامة النظام «تاريخ انتهاء صلاحية الاستخدام»): في الاستلام من "
+"المورد يجب إدخال الدفعة وتاريخ انتهائها قبل الاعتماد."
+
+#. module: supermarket_management
+#: model:ir.model.fields,help:supermarket_management.field_product_product__supermarket_has_expiry
+#: model:ir.model.fields,help:supermarket_management.field_product_template__supermarket_has_expiry
+msgid ""
+"When set, this product is tracked by lot and uses expiration dates, and "
+"receiving it from a supplier is blocked until a lot and its expiration date "
+"are entered on the receipt."
+msgstr ""
+"عند تحديده يُتتبع هذا المنتج بالدفعات وتُستخدم تواريخ الانتهاء، ويُمنع "
+"استلامه من المورد حتى تُدخل الدفعة وتاريخ انتهائها في الاستلام."
+
+#. module: supermarket_management
+msgid "Supermarket Sector Installed"
+msgstr "قطاع السوبرماركت مثبّت"

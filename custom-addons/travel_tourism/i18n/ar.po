@@ -1,0 +1,2448 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* travel_tourism
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 00:01+0000\n"
+"PO-Revision-Date: 2026-12-04 00:01+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_carrier_wallet.py:0
+msgid "%s Wallet"
+msgstr "محفظة %s"
+
+#. module: travel_tourism
+#: model:ir.actions.report,print_report_name:travel_tourism.action_report_travel_booking
+msgid "'Travel Booking - %s' % (object.name)"
+msgstr "'حجز سفر - %s' % (object.name)"
+
+#. module: travel_tourism
+#: model:ir.actions.report,print_report_name:travel_tourism.action_report_visa_application
+msgid "'Visa - %s' % (object.name)"
+msgstr "'تأشيرة - %s' % (object.name)"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "<span class=\"o_stat_text\">Create Invoice</span>"
+msgstr "<span class=\"o_stat_text\">إنشاء فاتورة</span>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_kanban
+msgid "<span>Due: </span>"
+msgstr "<span>المستحق: </span>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_kanban
+msgid "<span>Total: </span>"
+msgstr "<span>الإجمالي: </span>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "<strong>Application Number:</strong>"
+msgstr "<strong>رقم الطلب:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "<strong>Application:</strong>"
+msgstr "<strong>الطلب:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "<strong>Appointment:</strong>"
+msgstr "<strong>الموعد:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Balance Due:</strong>"
+msgstr "<strong>الرصيد المستحق:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "<strong>Booking:</strong>"
+msgstr "<strong>الحجز:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "<strong>Country:</strong>"
+msgstr "<strong>الدولة:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Customer Notes:</strong>"
+msgstr "<strong>ملاحظات العميل:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Customer:</strong>"
+msgstr "<strong>العميل:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Date:</strong>"
+msgstr "<strong>التاريخ:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Departure:</strong>"
+msgstr "<strong>المغادرة:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Destination:</strong>"
+msgstr "<strong>الوجهة:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Package:</strong>"
+msgstr "<strong>الباقة:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Paid:</strong>"
+msgstr "<strong>المدفوع:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Return:</strong>"
+msgstr "<strong>العودة:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "<strong>Status:</strong>"
+msgstr "<strong>الحالة:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Subtotal:</strong>"
+msgstr "<strong>المجموع الفرعي:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Total:</strong>"
+msgstr "<strong>الإجمالي:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "<strong>Traveler:</strong>"
+msgstr "<strong>المسافر:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "<strong>Travelers:</strong>"
+msgstr "<strong>المسافرون:</strong>"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "<strong>Visa Type:</strong>"
+msgstr "<strong>نوع التأشيرة:</strong>"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "A booking must include at least one traveler."
+msgstr "يجب أن يتضمن الحجز مسافراً واحداً على الأقل."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "A hotel reservation must include at least one room."
+msgstr "يجب أن يتضمن حجز الفندق غرفة واحدة على الأقل."
+
+#. module: travel_tourism
+#: model:ir.model.constraint,message:travel_tourism.constraint_travel_carrier_wallet_travel_carrier_wallet_uniq
+msgid "A wallet already exists for this carrier in this company."
+msgstr "توجد محفظة مسجلة لشركة النقل هذه في شركتك مسبقًا."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_carrier_wallet.py:0
+msgid "A wallet movement amount cannot be zero."
+msgstr "لا يمكن أن يكون مبلغ حركة المحفظة صفرًا."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__account_payment_id
+msgid "Account Payment"
+msgstr "دفعة محاسبية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_needaction
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_needaction
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_needaction
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__active
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__active
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__active
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__active
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Active Trips"
+msgstr "الرحلات النشطة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__activity_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__activity_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__activity_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__activity_exception_decoration
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__activity_exception_decoration
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__activity_exception_decoration
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "تنسيق استثناء النشاط"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__activity_state
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__activity_state
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__activity_state
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__activity_type_icon
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__activity_type_icon
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__activity_type_icon
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "Add at least one service before creating an invoice."
+msgstr "أضف خدمة واحدة على الأقل قبل إنشاء فاتورة."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "Add at least one service before preparing a quote."
+msgstr "أضف خدمة واحدة على الأقل قبل إعداد عرض السعر."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__adult_count
+msgid "Adult Count"
+msgstr "عدد البالغين"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_service_type__service_kind__air
+#: model:travel.service.type,name:travel_tourism.travel_service_air
+msgid "Air Ticket"
+msgstr "تذكرة طيران"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__airline_id
+msgid "Airline"
+msgstr "شركة الطيران"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__airline_name
+msgid "Airline Name"
+msgstr "اسم شركة الطيران"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__meal_plan__all
+msgid "All Inclusive"
+msgstr "شامل كل شيء"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "All bookings"
+msgstr "كل الحجوزات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__amount
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__amount
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__amount_paid
+msgid "Amount Paid"
+msgstr "المبلغ المدفوع"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__amount_tax
+msgid "Amount Tax"
+msgstr "مبلغ الضريبة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__amount_total
+msgid "Amount Total"
+msgstr "الإجمالي"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__amount_untaxed
+msgid "Amount Untaxed"
+msgstr "المبلغ بدون ضريبة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Applicant"
+msgstr "المتقدم للوظيفة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__application_date
+msgid "Application Date"
+msgstr "تاريخ الطلب"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__attachment_ids
+msgid "Application Documents"
+msgstr "مستندات الطلب"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__application_number
+msgid "Application Number"
+msgstr "رقم الطلب"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "Application form and appointment confirmation"
+msgstr "نموذج الطلب وتأكيد الموعد"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__state__appointment
+msgid "Appointment Booked"
+msgstr "تم حجز الموعد"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__appointment_date
+msgid "Appointment Date"
+msgstr "تاريخ الموعد"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Approve"
+msgstr "اعتماد"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__state__approved
+msgid "Approved"
+msgstr "معتمد"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Arrival"
+msgstr "الوصول"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__arrival_datetime
+msgid "Arrival Datetime"
+msgstr "تاريخ ووقت الوصول"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__assigned_user_id
+msgid "Assigned User"
+msgstr "المستخدم المعيّن"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_attachment_count
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_attachment_count
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_attachment_count
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__baggage_allowance
+msgid "Baggage Allowance"
+msgstr "وزن الأمتعة المسموح"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__balance
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_list
+msgid "Balance"
+msgstr "الرصيد"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__balance_due
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_search
+msgid "Balance Due"
+msgstr "الرصيد المستحق"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_payment__method__bank
+msgid "Bank Transfer"
+msgstr "تحويل بنكي"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__birthdate
+msgid "Birthdate"
+msgstr "تاريخ الميلاد"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Book Appointment"
+msgstr "حجز موعد"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__booked_seats
+msgid "Booked Seats"
+msgstr "المقاعد المحجوزة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__booking_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__booking_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__booking_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__booking_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__booking_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__booking_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__booking_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__booking_id
+msgid "Booking"
+msgstr "الحجز"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "Booking %s"
+msgstr "الحجز %s"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_carrier_wallet_line__line_type__commission
+msgid "Booking Commission"
+msgstr "عمولة حجز"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__booking_date
+msgid "Booking Date"
+msgstr "تاريخ الحجز"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_carrier_wallet_line__line_type__booking_draw
+msgid "Booking Draw"
+msgstr "خصم حجز"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_payments
+msgid "Booking Payments"
+msgstr "دفعات الحجز"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__booking_reference
+msgid "Booking Reference"
+msgstr "مرجع الحجز"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.res_config_settings_view_form_travel
+msgid "Booking Rules"
+msgstr "قواعد الحجز"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__booking_source_id
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_source_form
+msgid "Booking Source"
+msgstr "مصدر الحجز"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_booking_source
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_sources
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_source_list
+msgid "Booking Sources"
+msgstr "مصادر الحجوزات"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_booking_report
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_booking_analysis
+msgid "Booking and Sales Analysis"
+msgstr "تحليل الحجوزات والمبيعات"
+
+#. module: travel_tourism
+#: model:ir.model.constraint,message:travel_tourism.constraint_travel_booking_travel_booking_name_company_uniq
+msgid "Booking reference must be unique per company."
+msgstr "يجب أن يكون مرجع الحجز فريداً لكل شركة."
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_bookings
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_bookings
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_package_form
+msgid "Bookings"
+msgstr "الحجوزات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_graph
+msgid "Bookings by Month"
+msgstr "الحجوزات حسب الشهر"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Bookings, travelers, visas and service delivery at a glance"
+msgstr "الحجوزات والمسافرون والتأشيرات وتقديم الخدمات في لمحة واحدة"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__meal_plan__breakfast
+msgid "Breakfast"
+msgstr "الفطور"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__visa_type__business
+msgid "Business"
+msgstr "أعمال"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_topup_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__cancellation_terms
+msgid "Cancellation Terms"
+msgstr "شروط الإلغاء"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking__state__cancelled
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_flight_segment__status__cancelled
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__state__cancelled
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__state__cancelled
+msgid "Cancelled"
+msgstr "ملغي"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__capacity
+msgid "Capacity"
+msgstr "السعة"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_setup.py:0
+msgid "Capacity cannot be negative."
+msgstr "لا يمكن أن تكون السعة سالبة."
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_payment__method__card
+msgid "Card"
+msgstr "البطاقة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__carrier_id
+msgid "Carrier"
+msgstr "شركة النقل"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+#: code:addons/travel_tourism/models/travel_carrier_wallet.py:0
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_form
+msgid "Carrier Wallet"
+msgstr "محفظة شركة النقل"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__carrier_wallet_balance
+msgid "Carrier Wallet Balance"
+msgstr "رصيد محفظة شركة النقل"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_carrier_wallet_line
+msgid "Carrier Wallet Movement"
+msgstr "حركة محفظة شركة نقل"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_carrier_wallets
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_carrier_wallets
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_list
+msgid "Carrier Wallets"
+msgstr "محافظ شركات النقل"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_carrier_wallet.py:0
+msgid ""
+"Carrier wallet movements cannot be deleted. Record a reversal movement "
+"instead."
+msgstr "لا يمكن حذف حركات محفظة شركة النقل. سجّل حركة عكسية بدلًا من ذلك."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_carrier_wallet.py:0
+msgid ""
+"Carrier wallet movements cannot be modified. Record a reversal movement "
+"instead."
+msgstr "لا يمكن تعديل حركات محفظة شركة النقل. سجّل حركة عكسية بدلًا من ذلك."
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_payment__method__cash
+msgid "Cash"
+msgstr "نقدي"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_flight_segment__status__changed
+msgid "Changed"
+msgstr "تم التعديل"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__state__checked_in
+msgid "Checked In"
+msgstr "تم تسجيل الوصول"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__state__checked_out
+msgid "Checked Out"
+msgstr "تم تسجيل المغادرة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__checkin_date
+msgid "Checkin Date"
+msgstr "تاريخ تسجيل الوصول"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__checkout_date
+msgid "Checkout Date"
+msgstr "تاريخ تسجيل المغادرة"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_payment__method__cheque
+msgid "Cheque"
+msgstr "شيك"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__child_count
+msgid "Child Count"
+msgstr "عدد الأطفال"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__city
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__city
+msgid "City"
+msgstr "المدينة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_package_form
+msgid "Close Package"
+msgstr "إغلاق الباقة"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_tour_package__state__closed
+msgid "Closed"
+msgstr "مغلق"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__code
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__code
+msgid "Code"
+msgstr "الكود"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__commission_rate
+msgid "Commission Rate (%)"
+msgstr "نسبة العمولة (%)"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "Commission on booking %s"
+msgstr "عمولة الحجز %s"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__company_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Complete"
+msgstr "مكتمل"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking__state__completed
+msgid "Completed"
+msgstr "مكتملة"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات"
+
+#. module: travel_tourism
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_configuration
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_topup_form
+msgid "Confirm"
+msgstr "تأكيد"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Confirm Booking"
+msgstr "تأكيد الحجز"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__confirmation_number
+msgid "Confirmation Number"
+msgstr "رقم التأكيد"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking__state__confirmed
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_flight_segment__status__confirmed
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__state__confirmed
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_search
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__country_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__country_id
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_search
+msgid "Country"
+msgstr "الدولة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__create_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__create_uid
+msgid "Created by"
+msgstr "أُنشئ بواسطة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__create_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__create_date
+msgid "Created on"
+msgstr "أُنشئ في"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__currency_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__currency_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__currency_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__currency_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__currency_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__currency_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__currency_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__partner_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__customer_id
+msgid "Customer"
+msgstr "العميل"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "Customer Invoice"
+msgstr "فاتورة العميل"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__customer_notes
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Customer Notes"
+msgstr "ملاحظات العميل"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Customer and Trip"
+msgstr "العميل والرحلة"
+
+#. module: travel_tourism
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_dashboard
+msgid "Dashboard"
+msgstr "لوحة المعلومات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.res_config_settings_view_form_travel
+msgid "Days ahead used by the visa expiry dashboard alert."
+msgstr "الأيام المستقبلية المستخدمة في تنبيه انتهاء التأشيرات بلوحة المعلومات."
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.res_config_settings_view_form_travel
+msgid "Default Booking Deposit"
+msgstr "عربون الحجز الافتراضي"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_res_config_settings__travel_default_deposit_percent
+msgid "Default Booking Deposit (%)"
+msgstr "عربون الحجز الافتراضي (%)"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Departure"
+msgstr "مغادرة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__departure_date
+msgid "Departure Date"
+msgstr "تاريخ المغادرة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__departure_datetime
+msgid "Departure Datetime"
+msgstr "تاريخ ووقت المغادرة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_search
+msgid "Departure Month"
+msgstr "شهر المغادرة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__description
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__description
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Description"
+msgstr "البيان"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__destination_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__destination_id
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_search
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_destination_form
+msgid "Destination"
+msgstr "الوجهة"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_destination
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_destinations
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_destination_list
+msgid "Destinations"
+msgstr "الوجهات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__discount
+msgid "Discount"
+msgstr "خصم"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__display_name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid ""
+"Document requirements vary by destination and visa category. Confirm the "
+"latest official requirements before submission."
+msgstr "تختلف متطلبات المستندات حسب الوجهة وفئة التأشيرة. تأكد من أحدث المتطلبات الرسمية قبل التقديم."
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Documents"
+msgstr "المستندات"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__state__documents
+msgid "Documents Review"
+msgstr "مراجعة المستندات"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking__state__draft
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_payment__state__draft
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_tour_package__state__draft
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__duration_days
+msgid "Duration Days"
+msgstr "المدة بالأيام"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__email
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__end_date
+msgid "End Date"
+msgstr "تاريخ النهاية"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_carrier_wallet.py:0
+msgid "Enter an amount greater than zero."
+msgstr "أدخل مبلغًا أكبر من الصفر."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_visa.py:0
+msgid "Enter the visa issue and expiry dates before approval."
+msgstr "أدخل تاريخي إصدار وانتهاء التأشيرة قبل الاعتماد."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__excludes
+msgid "Excludes"
+msgstr "لا يشمل"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_expiring_visas
+msgid "Expiring Passports and Visas"
+msgstr "جوازات وتأشيرات قاربت على الانتهاء"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_search
+msgid "Expiring in 60 Days"
+msgstr "تنتهي خلال 60 يوماً"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__expiry_date
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_traveler_search
+msgid "Expiry Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_search
+msgid "Expiry Month"
+msgstr "شهر الانتهاء"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__fee
+msgid "Fee"
+msgstr "رسوم"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_traveler__gender__female
+msgid "Female"
+msgstr "أنثى"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "Financial evidence and insurance"
+msgstr "إثبات مالي وتأمين"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Flight"
+msgstr "رحلة جوية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__flight_number
+msgid "Flight Number"
+msgstr "رقم الرحلة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Flight Schedule"
+msgstr "جدول الرحلات الجوية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__flight_segment_ids
+msgid "Flight Segments"
+msgstr "مقاطع الرحلة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Flights"
+msgstr "الرحلات الجوية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_follower_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_follower_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_follower_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_partner_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_partner_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_partner_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (شركاء)"
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__activity_type_icon
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__activity_type_icon
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__activity_type_icon
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثال: fa-tasks"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__origin_id
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "From"
+msgstr "من"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__meal_plan__full
+msgid "Full Board"
+msgstr "إقامة كاملة"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_tour_package__state__full
+msgid "Fully Booked"
+msgstr "محجوز بالكامل"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__gender
+msgid "Gender"
+msgstr "الجنس"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__meal_plan__half
+msgid "Half Board"
+msgstr "نصف إقامة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__has_message
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__has_message
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__has_message
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__hotel_id
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_service_type__service_kind__hotel
+#: model:travel.service.type,name:travel_tourism.travel_service_hotel
+msgid "Hotel"
+msgstr "فندق"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__hotel_name
+msgid "Hotel Name"
+msgstr "اسم الفندق"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__hotel_reservation_ids
+msgid "Hotel Reservations"
+msgstr "حجوزات الفنادق"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "Hotel check-out must be after check-in."
+msgstr "يجب أن تكون مغادرة الفندق بعد الوصول."
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Hotels"
+msgstr "فنادق"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_res_config_settings__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__activity_exception_icon
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__activity_exception_icon
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__activity_exception_icon
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__activity_exception_icon
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__activity_exception_icon
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__activity_exception_icon
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثنائي."
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__message_needaction
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__message_needaction
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__message_needaction
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم التحديد، تتطلب الرسائل الجديدة انتباهك."
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__message_has_error
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__message_has_sms_error
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__message_has_error
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__message_has_sms_error
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__message_has_error
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__message_has_sms_error
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__message_has_error
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم التحديد، بعض الرسائل بها خطأ تسليم."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__includes
+msgid "Includes"
+msgstr "يشمل"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__has_transport
+msgid "Includes Land Transport"
+msgstr "يشمل نقلًا بريًا"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__infant_count
+msgid "Infant Count"
+msgstr "عدد الرضع"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__internal_notes
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_package_form
+msgid "Internal Notes"
+msgstr "ملاحظات داخلية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__invoice_id
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Invoice"
+msgstr "الفاتورة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__invoice_count
+msgid "Invoice Count"
+msgstr "عدد الفواتير"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__invoice_state
+msgid "Invoice Payment Status"
+msgstr "حالة دفع الفاتورة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_is_follower
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_is_follower
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_is_follower
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_is_follower
+msgid "Is Follower"
+msgstr "هو متابع"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__issue_date
+msgid "Issue Date"
+msgstr "تاريخ الإصدار"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__carrier_id
+msgid "Land Transport Carrier"
+msgstr "شركة النقل البري"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_carrier_wallet
+msgid "Land Transport Carrier Wallet"
+msgstr "محفظة شركة النقل البري"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__write_uid
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__write_date
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__supplier_id
+msgid "Local Operator"
+msgstr "المشغّل المحلي"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__airport_code
+msgid "Main Airport Code"
+msgstr "رمز المطار الرئيسي"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_traveler__gender__male
+msgid "Male"
+msgstr "ذكر"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Manage bookings"
+msgstr "إدارة الحجوزات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Mark Ticketed"
+msgstr "تأكيد إصدار التذكرة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__meal_plan
+msgid "Meal Plan"
+msgstr "خطة الوجبات"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__visa_type__medical
+msgid "Medical"
+msgstr "طبية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_has_error
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_has_error
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_has_error
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ تسليم الرسالة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__method
+msgid "Method"
+msgstr "الطريقة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_res_config_settings__travel_min_passport_validity_months
+msgid "Minimum Passport Validity (Months)"
+msgstr "الحد الأدنى لصلاحية الجواز (أشهر)"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.res_config_settings_view_form_travel
+msgid ""
+"Minimum remaining passport validity checked when confirming a trip, when an "
+"expiry date is entered."
+msgstr "الحد الأدنى لصلاحية الجواز المتبقية التي تُفحص عند تأكيد رحلة إذا أُدخل تاريخ انتهاء."
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_form
+msgid "Movements"
+msgstr "الحركات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__my_activity_date_deadline
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__my_activity_date_deadline
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__my_activity_date_deadline
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__name
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__name
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Name"
+msgstr "الاسم"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__nationality_id
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_traveler_search
+msgid "Nationality"
+msgstr "الجنسية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__activity_date_deadline
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__activity_date_deadline
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__activity_date_deadline
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__activity_summary
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__activity_summary
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__activity_summary
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__activity_type_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__activity_type_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__activity_type_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__nights
+msgid "Nights"
+msgstr "الليالي"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "No upcoming departures are scheduled."
+msgstr "لا مغادرات قادمة مجدولة."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid ""
+"No wallet exists for the carrier \"%s\" yet. Create a wallet for this "
+"carrier first (Travel & Tourism > Operations > Carrier Wallets), then "
+"confirm the booking."
+msgstr "لا توجد محفظة لشركة النقل \"%s\" بعد. أنشئ محفظة لشركة النقل هذه أولًا (السفريات والسياحة > العمليات > محافظ شركات النقل)، ثم أكّد الحجز."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__note
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__note
+msgid "Note"
+msgstr "ملاحظة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__notes
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__notes
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__notes
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__notes
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__notes
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_needaction_counter
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_needaction_counter
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_needaction_counter
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_has_error_counter
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_has_error_counter
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_has_error_counter
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__message_needaction_counter
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__message_needaction_counter
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__message_needaction_counter
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__message_has_error_counter
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__message_has_error_counter
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__message_has_error_counter
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل ذات خطأ التسليم"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_payment__method__online
+msgid "Online"
+msgstr "عبر الإنترنت"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Open Bookings"
+msgstr "الحجوزات المفتوحة"
+
+#. module: travel_tourism
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_operations
+msgid "Operations"
+msgstr "العمليات"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_payment__method__other
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_traveler__gender__other
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_service_type__service_kind__other
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__visa_type__other
+msgid "Other"
+msgstr "غير ذلك"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__package_id
+msgid "Package"
+msgstr "الطرد"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_package_form
+msgid "Package Details"
+msgstr "تفاصيل الباقة"
+
+#. module: travel_tourism
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_packages
+msgid "Packages"
+msgstr "الباقات السياحية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__paid
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking__payment_state__paid
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_payment__state__paid
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_list
+msgid "Paid"
+msgstr "مدفوعة"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking__payment_state__partial
+msgid "Partially Paid"
+msgstr "مسدد جزئياً"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__passport_country_id
+msgid "Passport Country"
+msgstr "دولة الجواز"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Passport Expiry"
+msgstr "انتهاء الجواز"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__passport_expiry_date
+msgid "Passport Expiry Date"
+msgstr "تاريخ انتهاء الجواز"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_expiring_passports
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_expiring
+msgid "Passport Expiry Review"
+msgstr "مراجعة انتهاء جوازات السفر"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_traveler_search
+msgid "Passport Expiry Set"
+msgstr "تاريخ انتهاء الجواز مُدخل"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__passport_issue_date
+msgid "Passport Issue Date"
+msgstr "تاريخ إصدار الجواز"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__passport_number
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Passport Number"
+msgstr "رقم الجواز"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.res_config_settings_view_form_travel
+msgid "Passport Validity Check"
+msgstr "فحص صلاحية الجواز"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__attachment_ids
+msgid "Passport and Documents"
+msgstr "الجواز والمستندات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_traveler_form
+msgid "Passport and Travel Documents"
+msgstr "الجواز ومستندات السفر"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "Passport and copies"
+msgstr "الجواز وصور عنه"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Passports Near Expiry"
+msgstr "جوازات قاربت على الانتهاء"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__payment_date
+msgid "Payment Date"
+msgstr "تاريخ الدفع"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__payment_state
+msgid "Payment State"
+msgstr "حالة الدفع"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "Payment amount must be greater than zero."
+msgstr "يجب أن يكون مبلغ الدفع أكبر من صفر."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__payment_ids
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_payments
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Payments"
+msgstr "المدفوعات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_search
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__commission_rate
+msgid ""
+"Percentage of every booking draw that the carrier grants back to the agency "
+"as commission credit."
+msgstr "النسبة المئوية من كل خصم حجز تمنحها شركة النقل للوكالة رصيدَ عمولة."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_traveler__phone
+#: model:travel.booking.source,name:travel_tourism.travel_booking_source_phone
+msgid "Phone"
+msgstr "هاتف"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "Photographs"
+msgstr "صور شخصية"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_flight_segment__status__planned
+msgid "Planned"
+msgstr "المخطط"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Prepare Quote"
+msgstr "إعداد عرض سعر"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__price_per_adult
+msgid "Price Per Adult"
+msgstr "السعر للبالغ"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__price_per_child
+msgid "Price Per Child"
+msgstr "السعر للطفل"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_package_form
+msgid "Publish"
+msgstr "نشر"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_tour_package__state__published
+msgid "Published"
+msgstr "تم النشر"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Published packages"
+msgstr "الباقات المنشورة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Qty"
+msgstr "الكمية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__quantity
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Quick Access"
+msgstr "وصول سريع"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking__state__quote
+msgid "Quoted"
+msgstr "تم عرض السعر"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__attachment_ids
+msgid "Receipts"
+msgstr "الإيصالات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__reference
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Reject"
+msgstr "رفض"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__state__rejected
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__rejection_reason
+msgid "Rejection Reason"
+msgstr "سبب الرفض"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Rejection and Notes"
+msgstr "الرفض والملاحظات"
+
+#. module: travel_tourism
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_reports
+msgid "Reports"
+msgstr "التقارير"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__state__requested
+msgid "Requested"
+msgstr "مطلوب"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "Required Documents Checklist"
+msgstr "قائمة المستندات المطلوبة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__activity_user_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__activity_user_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__activity_user_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__return_date
+msgid "Return Date"
+msgstr "تاريخ العودة"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_carrier_wallet_line__line_type__reversal
+msgid "Reversal"
+msgstr "حركة عكسية"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "Reversal of booking %s"
+msgstr "عكس الحجز %s"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "Reverse or cancel the posted invoice before cancelling this booking."
+msgstr "اعكس الفاتورة المرحّلة أو ألغها قبل إلغاء هذا الحجز."
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking_payment__state__reversed
+msgid "Reversed"
+msgstr "معكوس"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__reversal_of_id
+msgid "Reverses Movement"
+msgstr "يعكس الحركة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__room_count
+msgid "Room Count"
+msgstr "عدد الغرف"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_hotel_reservation__meal_plan__room
+msgid "Room Only"
+msgstr "غرفة فقط"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__room_type
+msgid "Room Type"
+msgstr "نوع الغرفة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__message_has_sms_error
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__message_has_sms_error
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__message_has_sms_error
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ تسليم الرسائل النصية"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Sales and booking reports"
+msgstr "تقارير المبيعات والحجوزات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__salesperson_id
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_search
+msgid "Salesperson"
+msgstr "مسؤول المبيعات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Schedule and Team"
+msgstr "الجدول والفريق"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_search
+msgid "Search Travel Bookings"
+msgstr "بحث حجوزات السفر"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_search
+msgid "Search Visa Applications"
+msgstr "بحث طلبات التأشيرات"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__seat_number
+msgid "Seat Number"
+msgstr "رقم المقعد"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__seats_available
+msgid "Seats Available"
+msgstr "المقاعد المتاحة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__sequence
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_source__sequence
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__sequence
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__sequence
+msgid "Sequence"
+msgstr "الترتيب"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Service"
+msgstr "خدمة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_service_type__service_kind
+msgid "Service Kind"
+msgstr "نوع الخدمة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__product_id
+msgid "Service Product"
+msgstr "منتج خدمة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__service_type_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__service_type_id
+msgid "Service Type"
+msgstr "نوع الخدمة"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_service_type
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_service_types
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_service_type_list
+msgid "Service Types"
+msgstr "أنواع الخدمات"
+
+#. module: travel_tourism
+#: model:ir.model.constraint,message:travel_tourism.constraint_travel_service_type_travel_service_code_company_uniq
+msgid "Service code must be unique per company."
+msgstr "يجب أن يكون رمز الخدمة فريداً لكل شركة."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__line_ids
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Services"
+msgstr "الخدمات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Services and Pricing"
+msgstr "الخدمات والأسعار"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_carrier_wallet_line__line_type__settlement
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_carrier_wallet_topup__line_type__settlement
+msgid "Settlement"
+msgstr "تسوية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet_line__amount
+msgid ""
+"Signed amount: positive increases the wallet balance, negative decreases it."
+msgstr "مبلغ موقّع: الموجب يزيد رصيد المحفظة والسالب ينقصه."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__start_date
+msgid "Start Date"
+msgstr "تاريخ البداية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__state
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_payment__state
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_hotel_reservation__state
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__state
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__status
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_search
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__activity_state
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__activity_state
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__activity_state
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr "الحالة بناءً على الأنشطة\nمتأخر: مرّ تاريخ الاستحقاق\nاليوم: تاريخ النشاط اليوم\nمخطط: أنشطة مستقبلية."
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__visa_type__student
+msgid "Student"
+msgstr "طالب"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Submit"
+msgstr "تقديم"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__state__submitted
+msgid "Submitted"
+msgstr "مقدم"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__subtotal
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Subtotal"
+msgstr "المجموع الفرعي"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.res_config_settings_view_form_travel
+msgid ""
+"Suggested first deposit percentage when creating a payment from a booking."
+msgstr "نسبة العربون الأول المقترحة عند إنشاء دفعة من حجز."
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__balance
+msgid ""
+"Sum of all ledger movements. A negative balance means the agency owes the "
+"carrier (bookings made on credit)."
+msgstr "مجموع كل حركات السجل. الرصيد السالب يعني أن الوكالة مدينة لشركة النقل (حجوزات بالآجل)."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__tax_ids
+msgid "Taxes"
+msgstr "الضرائب"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_form
+msgid "Terms and Balance"
+msgstr "الشروط والرصيد"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_carrier_wallet.py:0
+msgid "The commission rate must be between 0 and 100."
+msgstr "يجب أن تكون نسبة العمولة بين 0 و100."
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__carrier_id
+msgid ""
+"The land-transport company this booking is placed with. Confirming the "
+"booking draws its transport amount from this carrier's wallet."
+msgstr "شركة النقل البري التي يُحجز لديها هذا الحجز. تأكيد الحجز يخصم مبلغ النقل من محفظة هذه الشركة."
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__carrier_id
+msgid "The land-transport company this wallet belongs to."
+msgstr "شركة النقل البري التي تخصها هذه المحفظة."
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet_line__reversal_of_id
+msgid "The original movement this reversal cancels."
+msgstr "الحركة الأصلية التي تلغيها هذه الحركة العكسية."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_setup.py:0
+msgid "The package end date must be on or after the start date."
+msgstr "يجب أن يكون تاريخ انتهاء الباقة في تاريخ بدايتها أو بعده."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "The return date must be on or after the departure date."
+msgstr "يجب أن يكون تاريخ العودة في تاريخ المغادرة أو بعده."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "The selected tour package does not have enough seats for this booking."
+msgstr "الباقة السياحية المختارة لا تحتوي مقاعد كافية لهذا الحجز."
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid ""
+"These travelers’ passports do not meet the configured validity period: %s"
+msgstr "جوازات هؤلاء المسافرين لا تستوفي فترة الصلاحية المضبوطة: %s"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid ""
+"This booking includes land transport. Select the land transport carrier "
+"before confirming."
+msgstr "هذا الحجز يشمل نقلًا بريًا. اختر شركة النقل البري قبل التأكيد."
+
+#. module: travel_tourism
+#: model:ir.model.constraint,message:travel_tourism.constraint_travel_destination_travel_destination_unique
+msgid "This destination already exists."
+msgstr "هذه الوجهة موجودة مسبقاً."
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking__state__ticketed
+msgid "Ticketed"
+msgstr "تم إصدار التذكرة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_destination__timezone
+msgid "Timezone"
+msgstr "المنطقة الزمنية"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_flight_segment__destination_id
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "To"
+msgstr "إلى"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_form
+msgid "Top Up Balance"
+msgstr "شحن الرصيد"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_carrier_wallet.py:0
+#: model:ir.model,name:travel_tourism.model_travel_carrier_wallet_topup
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_topup_form
+msgid "Top Up Carrier Wallet"
+msgstr "شحن محفظة شركة النقل"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_carrier_wallet_line__line_type__topup
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_carrier_wallet_topup__line_type__topup
+msgid "Top-up"
+msgstr "شحن رصيد"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_list
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_form
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_line_list
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_list
+msgid "Total Balance"
+msgstr "الرصيد الإجمالي"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Total Bookings"
+msgstr "إجمالي الحجوزات"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_service_type__service_kind__tour
+#: model:travel.service.type,name:travel_tourism.travel_service_tour
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_package_form
+msgid "Tour Package"
+msgstr "باقة سياحية"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_packages
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_package_list
+msgid "Tour Packages"
+msgstr "الباقات السياحية"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Tour packages"
+msgstr "الباقات السياحية"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__visa_type__tourist
+msgid "Tourist"
+msgstr "سياحية"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__visa_type__transit
+msgid "Transit"
+msgstr "العبور"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_service_type__service_kind__transport
+#: model:travel.service.type,name:travel_tourism.travel_service_transport
+msgid "Transport"
+msgstr "نقل"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_root
+#: model_terms:ir.ui.view,arch_db:travel_tourism.res_config_settings_view_form_travel
+msgid "Travel & Tourism"
+msgstr "السفر والسياحة"
+
+#. module: travel_tourism
+#: model:travel.booking.source,name:travel_tourism.travel_booking_source_partner
+msgid "Travel Agent / Partner"
+msgstr "وكيل سفر / شريك"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_booking
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Travel Booking"
+msgstr "حجز سفر"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Travel Booking / Itinerary"
+msgstr "حجز سفر / برنامج رحلة"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_booking_payment
+msgid "Travel Booking Payment"
+msgstr "دفعة حجز سفر"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_booking_line
+msgid "Travel Booking Service Line"
+msgstr "سطر خدمة حجز سفر"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_booking_source
+msgid "Travel Booking Source"
+msgstr "مصدر حجز السفر"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_list
+msgid "Travel Bookings"
+msgstr "حجوزات السفر"
+
+#. module: travel_tourism
+#: model:ir.actions.client,name:travel_tourism.action_travel_dashboard
+msgid "Travel Dashboard"
+msgstr "لوحة معلومات السفر"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_calendar
+msgid "Travel Departures"
+msgstr "مغادرات السفر"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_destination
+msgid "Travel Destination"
+msgstr "وجهة سفر"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__attachment_ids
+msgid "Travel Documents"
+msgstr "مستندات السفر"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_flight_segment
+msgid "Travel Flight Segment"
+msgstr "مقطع رحلة جوية"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_hotel_reservation
+msgid "Travel Hotel Reservation"
+msgstr "حجز فندق"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_service_type__service_kind__insurance
+#: model:travel.service.type,name:travel_tourism.travel_service_insurance
+msgid "Travel Insurance"
+msgstr "تأمين سفر"
+
+#. module: travel_tourism
+#: model:ir.actions.report,name:travel_tourism.action_report_travel_booking
+msgid "Travel Itinerary / Booking"
+msgstr "برنامج رحلة / حجز"
+
+#. module: travel_tourism
+#: model:res.groups,name:travel_tourism.group_travel_manager
+msgid "Travel Operations Manager"
+msgstr "مدير عمليات السفر"
+
+#. module: travel_tourism
+#: model:res.groups,name:travel_tourism.group_travel_user
+msgid "Travel Operations User"
+msgstr "مستخدم عمليات السفر"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_pivot
+msgid "Travel Sales and Booking Analysis"
+msgstr "تحليل مبيعات وحجوزات السفر"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_service_type
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_service_type_form
+msgid "Travel Service Type"
+msgstr "نوع خدمة سفر"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_tour_package
+msgid "Travel Tour Package"
+msgstr "باقة سياحية"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_visa_application
+msgid "Travel Visa Application"
+msgstr "طلب تأشيرة سفر"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "Travel itinerary and accommodation"
+msgstr "برنامج الرحلة والإقامة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__traveler_id
+msgid "Traveler"
+msgstr "مسافر"
+
+#. module: travel_tourism
+#: model:ir.model,name:travel_tourism.model_travel_booking_traveler
+msgid "Traveler on Booking"
+msgstr "مسافر في حجز"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__traveler_ids
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Travelers"
+msgstr "المسافرون"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Travelers and Amounts"
+msgstr "المسافرون والمبالغ"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__line_type
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__line_type
+msgid "Type"
+msgstr "النوع"
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__activity_exception_decoration
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__activity_exception_decoration
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__activity_exception_decoration
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع نشاط الاستثناء على السجل."
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking_line__unit_price
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_booking_document
+msgid "Unit Price"
+msgstr "سعر الوحدة"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_booking__payment_state__unpaid
+msgid "Unpaid"
+msgstr "غير مدفوعة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_list
+msgid "Untaxed"
+msgstr "Untaxed"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_search
+msgid "Upcoming"
+msgstr "قادمة"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Upcoming Departures"
+msgstr "المغادرات القادمة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Validity and Fees"
+msgstr "الصلاحية والرسوم"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_service_type__service_kind__visa
+#: model:travel.service.type,name:travel_tourism.travel_service_visa
+msgid "Visa"
+msgstr "تأشيرة"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_visa_report
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_visa_analysis
+msgid "Visa Analysis"
+msgstr "تحليل التأشيرات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Visa Application"
+msgstr "طلب تأشيرة"
+
+#. module: travel_tourism
+#: model:ir.actions.report,name:travel_tourism.action_report_visa_application
+#: model_terms:ir.ui.view,arch_db:travel_tourism.report_travel_visa_document
+msgid "Visa Application Checklist"
+msgstr "قائمة متطلبات طلب التأشيرة"
+
+#. module: travel_tourism
+#. odoo-javascript
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_visas
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__visa_ids
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_visas
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_list
+msgid "Visa Applications"
+msgstr "طلبات التأشيرات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_pivot
+msgid "Visa Applications Analysis"
+msgstr "تحليل طلبات التأشيرات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_graph
+msgid "Visa Applications by Country"
+msgstr "طلبات التأشيرات حسب الدولة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__visa_count
+msgid "Visa Count"
+msgstr "عدد التأشيرات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_visa_form
+msgid "Visa Details"
+msgstr "تفاصيل التأشيرة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.res_config_settings_view_form_travel
+msgid "Visa Expiry Reminder"
+msgstr "تذكير بانتهاء التأشيرة"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_res_config_settings__travel_remind_visa_expiry_days
+msgid "Visa Expiry Reminder (Days)"
+msgstr "تذكير انتهاء التأشيرة (أيام)"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__visa_type
+msgid "Visa Type"
+msgstr "نوع التأشيرة"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_visa.py:0
+msgid "Visa expiry date must be on or after its issue date."
+msgstr "يجب أن يكون انتهاء التأشيرة في تاريخ إصدارها أو بعده."
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Visa tracking"
+msgstr "تتبع التأشيرات"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Visas"
+msgstr "التأشيرات"
+
+#. module: travel_tourism
+#. odoo-javascript
+#: code:addons/travel_tourism/static/src/xml/dashboard.xml:0
+msgid "Visas Near Expiry"
+msgstr "تأشيرات قاربت على الانتهاء"
+
+#. module: travel_tourism
+#: model:travel.booking.source,name:travel_tourism.travel_booking_source_walkin
+msgid "Walk-in"
+msgstr "حضور مباشر"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_line__wallet_id
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet_topup__wallet_id
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_form
+msgid "Wallet"
+msgstr "المحفظة"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_booking_form
+msgid "Wallet Balance"
+msgstr "رصيد المحفظة"
+
+#. module: travel_tourism
+#: model:ir.actions.act_window,name:travel_tourism.action_travel_carrier_wallet_lines
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__line_ids
+#: model:ir.ui.menu,name:travel_tourism.menu_travel_wallet_lines
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_form
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_carrier_wallet_line_list
+msgid "Wallet Movements"
+msgstr "حركات المحفظة"
+
+#. module: travel_tourism
+#: model:travel.booking.source,name:travel_tourism.travel_booking_source_website
+msgid "Website"
+msgstr "الموقع الإلكتروني"
+
+#. module: travel_tourism
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_booking__website_message_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_carrier_wallet__website_message_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_tour_package__website_message_ids
+#: model:ir.model.fields,field_description:travel_tourism.field_travel_visa_application__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: travel_tourism
+#: model:ir.model.fields,help:travel_tourism.field_travel_booking__website_message_ids
+#: model:ir.model.fields,help:travel_tourism.field_travel_carrier_wallet__website_message_ids
+#: model:ir.model.fields,help:travel_tourism.field_travel_tour_package__website_message_ids
+#: model:ir.model.fields,help:travel_tourism.field_travel_visa_application__website_message_ids
+msgid "Website communication history"
+msgstr "سجل التواصل عبر الموقع"
+
+#. module: travel_tourism
+#: model:ir.model.fields.selection,name:travel_tourism.selection__travel_visa_application__visa_type__work
+msgid "Work"
+msgstr "العمل"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "booking_id"
+msgstr "الحجز"
+
+#. module: travel_tourism
+#. odoo-python
+#: code:addons/travel_tourism/models/travel_booking.py:0
+msgid "carrier_id"
+msgstr "شركة النقل"
+
+#. module: travel_tourism
+#: model_terms:ir.ui.view,arch_db:travel_tourism.view_travel_package_kanban
+msgid "seats available"
+msgstr "مقاعد متاحة"

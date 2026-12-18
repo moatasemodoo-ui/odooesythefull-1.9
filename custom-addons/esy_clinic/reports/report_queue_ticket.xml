@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_esy_clinic_queue_ticket" model="report.paperformat">
+        <field name="name">قسيمة دور العيادة (A6)</field>
+        <field name="default" eval="False"/>
+        <field name="format">A6</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">6</field>
+        <field name="margin_bottom">6</field>
+        <field name="margin_left">6</field>
+        <field name="margin_right">6</field>
+        <field name="dpi">90</field>
+    </record>
+
+    <record id="action_report_esy_clinic_queue_ticket" model="ir.actions.report">
+        <field name="name">قسيمة الدور</field>
+        <field name="model">esy.clinic.appointment</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">esy_clinic.report_queue_ticket</field>
+        <field name="report_file">esy_clinic.report_queue_ticket</field>
+        <field name="paperformat_id" ref="paperformat_esy_clinic_queue_ticket"/>
+        <field name="binding_model_id" ref="model_esy_clinic_appointment"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_queue_ticket">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="appt">
+                <div class="page" style="text-align: center; font-family: sans-serif;">
+                    <h3 style="margin-bottom: 2px;">
+                        <t t-esc="appt.env.company.name"/>
+                    </h3>
+                    <div style="font-size: 12px;">قسيمة دور — عيادة</div>
+                    <hr/>
+                    <div style="font-size: 14px;">المريض</div>
+                    <div style="font-size: 20px; font-weight: bold;">
+                        <t t-esc="appt.patient_id.name"/>
+                    </div>
+                    <div style="font-size: 12px; margin-top: 4px;">
+                        رقم الملف: <t t-esc="appt.patient_id.file_no or '—'"/>
+                    </div>
+                    <div style="font-size: 14px; margin-top: 10px;">رقم الدور</div>
+                    <div style="font-size: 64px; font-weight: bold; line-height: 1;">
+                        <t t-esc="appt.queue_no or '—'"/>
+                    </div>
+                    <div style="font-size: 14px; margin-top: 8px;">
+                        الطبيب: <t t-esc="appt.doctor_id.name"/>
+                    </div>
+                    <div style="font-size: 13px;">
+                        <span t-field="appt.date_start"/>
+                    </div>
+                    <hr/>
+                    <div style="font-size: 11px;">
+                        يرجى الاحتفاظ بالقسيمة حتى النداء على رقمك.
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

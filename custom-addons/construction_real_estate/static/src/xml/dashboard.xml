@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="construction_real_estate.Dashboard">
+        <main class="o_construction_dashboard">
+            <header class="o_construction_dashboard_header"><div><span class="o_construction_eyebrow">إدارة المشاريع والعقارات</span><h1>لوحة قيادة المقاولات</h1><p>نظرة عامة على المشاريع والوحدات والعقود وعمليات الموقع</p></div><button class="btn btn-outline-secondary" t-on-click="refresh"><i class="fa fa-refresh me-1"/> تحديث اللوحة</button></header>
+            <div t-if="state.error" class="alert alert-warning">تعذر تحميل بعض المؤشرات. تحقق من صلاحيات المستخدم.</div>
+            <div t-if="state.loading" class="o_construction_loading"><i class="fa fa-spinner fa-spin me-2"/> جارٍ تحميل المؤشرات...</div>
+            <t t-else="">
+                <section class="o_construction_kpis">
+                    <button class="o_construction_kpi teal" t-on-click="() => open('construction_real_estate.action_construction_projects')"><span>المشاريع</span><strong t-esc="state.counts.projects || 0"/><i class="fa fa-building"/></button>
+                    <button class="o_construction_kpi blue" t-on-click="() => open('construction_real_estate.action_real_estate_units')"><span>الوحدات المتاحة</span><strong t-esc="state.counts.availableUnits || 0"/><i class="fa fa-home"/></button>
+                    <button class="o_construction_kpi purple" t-on-click="() => open('construction_real_estate.action_real_estate_contracts')"><span>العقود النشطة</span><strong t-esc="state.counts.activeContracts || 0"/><i class="fa fa-file-text-o"/></button>
+                    <button class="o_construction_kpi orange" t-on-click="() => open('construction_real_estate.action_construction_guarantee_letters')"><span>خطابات ضمان سارية</span><strong t-esc="state.counts.activeGuarantees || 0"/><i class="fa fa-shield"/></button>
+                </section>
+                <section class="o_construction_panels">
+                    <article class="o_construction_panel"><div class="o_construction_panel_heading"><h2>متابعة التشغيل</h2><i class="fa fa-tasks"/></div>
+                        <button class="o_construction_queue" t-on-click="() => open('construction_real_estate.action_construction_projects')"><span>مشاريع تحت التنفيذ</span><b t-esc="state.counts.activeProjects || 0"/></button>
+                        <button class="o_construction_queue" t-on-click="() => open('construction_real_estate.action_property_maintenance')"><span>طلبات الصيانة المفتوحة</span><b t-esc="state.counts.pendingMaintenance || 0"/></button>
+                        <button class="o_construction_queue" t-on-click="() => open('construction_real_estate.action_construction_guarantee_letters')"><span>خطابات ضمان مسودة</span><b t-esc="state.counts.draftGuarantees || 0"/></button>
+                    </article>
+                    <article class="o_construction_panel"><div class="o_construction_panel_heading"><h2>الوصول السريع</h2><i class="fa fa-bolt"/></div>
+                        <div class="o_construction_shortcuts">
+                            <button t-on-click="() => open('construction_real_estate.action_construction_projects')"><i class="fa fa-building"/> المشاريع</button>
+                            <button t-on-click="() => open('construction_real_estate.action_construction_cost_items')"><i class="fa fa-cubes"/> التكاليف والمواد</button>
+                            <button t-on-click="() => open('construction_real_estate.action_real_estate_contracts')"><i class="fa fa-file-text-o"/> العقود</button>
+                            <button t-on-click="() => open('construction_real_estate.action_construction_guarantee_letters')"><i class="fa fa-shield"/> خطابات الضمان</button>
+                            <button t-on-click="() => open('construction_real_estate.action_property_maintenance')"><i class="fa fa-wrench"/> الصيانة</button>
+                            <button t-on-click="() => open('construction_real_estate.action_construction_cost_report')"><i class="fa fa-bar-chart"/> تقارير التكاليف</button>
+                        </div>
+                    </article>
+                </section>
+                <section class="o_construction_progress_panel"><div><h2>ملخص تقدم المشاريع</h2><p>تابع حالة التنفيذ وافتح قائمة المشاريع للتفاصيل</p></div><button class="btn btn-primary" t-on-click="() => open('construction_real_estate.action_construction_projects')">عرض المشاريع <i class="fa fa-arrow-left ms-1"/></button></section>
+            </t>
+        </main>
+    </t>
+</templates>

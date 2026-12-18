@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        White label (owner order 2026-11-30, brand 19.0.5.10.0):
+        every "Powered by Odoo" surface that server-rendered pages
+        and outgoing mail still carried, replaced with the Odoo.ESY
+        brand line. All changes are template inheritances — no core
+        file is modified.
+
+        1. web.login_layout: the login page footer's odoo.com anchor
+           ("Powered by Odoo", utm_medium=auth) becomes a plain
+           Odoo.ESY line. The neighbouring "Manage Databases" link is
+           untouched here; the database pages themselves are closed
+           server-side on production (list_db=False).
+    -->
+    <template id="login_layout_esy" name="Odoo.Esy Login Layout"
+              inherit_id="web.login_layout">
+        <xpath expr="//a[@href='https://www.odoo.com?utm_source=db&amp;utm_medium=auth']"
+               position="replace">
+            <span>Odoo.ESY</span>
+        </xpath>
+    </template>
+
+    <!--
+        2. web.brand_promotion: the frontend layout's copyright bar
+           ("Powered by [Odoo logo]" — used by portal pages, website
+           pages and website error pages alike, since website.layout
+           inherits portal.frontend_layout which calls this template)
+           becomes a plain Odoo.ESY line. Priority 99 so this runs
+           AFTER website's own brand_promotion inheritance (which
+           retargets the inner t-call and would fail to find it if
+           the promotion div were replaced first); the whole div is
+           replaced, so website's added "- Create a free website"
+           message goes with it.
+    -->
+    <template id="brand_promotion_esy" name="Odoo.Esy Brand Promotion"
+              inherit_id="web.brand_promotion" priority="99">
+        <xpath expr="//div[hasclass('o_brand_promotion')]" position="replace">
+            <div class="o_brand_promotion"><span>Odoo.ESY</span></div>
+        </xpath>
+    </template>
+
+    <!--
+        3. The two outgoing-mail layouts (mail.mail_notification_layout
+           and mail.mail_notification_light): their "Powered by Odoo"
+           footer (utm_medium=email) becomes an Odoo.ESY line. The
+           optional Unfollow link that shared the line is preserved
+           verbatim.
+    -->
+    <template id="mail_notification_layout_esy"
+              name="Odoo.Esy Mail Notification Layout"
+              inherit_id="mail.mail_notification_layout">
+        <xpath expr="//div[@t-if='show_footer'][@style='color: #555555; font-size:11px;']"
+               position="replace">
+            <div t-if="show_footer" style="color: #555555; font-size:11px;">
+                Odoo.ESY
+                <span t-if="show_unfollow" id="mail_unfollow">
+                    | <a href="/mail/unfollow" style="text-decoration:none; color:#555555;">Unfollow</a>
+                </span>
+            </div>
+        </xpath>
+    </template>
+
+    <template id="mail_notification_light_esy"
+              name="Odoo.Esy Mail Notification Light Layout"
+              inherit_id="mail.mail_notification_light">
+        <xpath expr="//td[a[@href='https://www.odoo.com?utm_source=db&amp;utm_medium=email']]"
+               position="replace">
+            <td align="center" style="min-width: 590px;">
+                Odoo.ESY
+                <span t-if="show_unfollow" id="mail_unfollow">
+                    | <a href="/mail/unfollow" style="text-decoration:none; color:#555555;">Unfollow</a>
+                </span>
+            </td>
+        </xpath>
+    </template>
+
+    <!--
+        4. portal.portal_record_sidebar ("Powered by" + Odoo logo
+           image in the portal record pages' sidebar) is NOT here:
+           portal loads after this module, so a data record cannot
+           reference its template on a fresh install. That
+           inheritance is created by the registry hook in
+           models/whitelabel.py instead, once every module's data
+           exists.
+    -->
+</odoo>

@@ -1,0 +1,830 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_payroll
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 17:04+0000\n"
+"PO-Revision-Date: 2026-11-29 17:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_payroll
+#: model:ir.actions.report,print_report_name:esy_payroll.action_report_payslip
+msgid "'Payslip - %s' % (object.employee_id.name or '')"
+msgstr ""
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "<strong>Company</strong>"
+msgstr "<strong>الشركة</strong>"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "<strong>Employee</strong>"
+msgstr "<strong>الموظف</strong>"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "<strong>Net Pay</strong>"
+msgstr "<strong>صافي الراتب</strong>"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "<strong>Period</strong>"
+msgstr "<strong>الفترة</strong>"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "<strong>Status</strong>"
+msgstr "<strong>الحالة</strong>"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "<strong>Total Deductions</strong>"
+msgstr "<strong>إجمالي الاستقطاعات</strong>"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "<strong>Total Earnings</strong>"
+msgstr "<strong>إجمالي الاستحقاقات</strong>"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "A paid run cannot be cancelled."
+msgstr "لا يمكن إلغاء مسير مدفوع."
+
+#. module: esy_payroll
+#: model:ir.model.constraint,message:esy_payroll.constraint_esy_payroll_run_period_company_unique
+msgid "A payroll run already exists for this company and period."
+msgstr "يوجد مسير رواتب لهذه الشركة وهذه الفترة مسبقًا."
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_res_company__esy_payroll_payable_account_id
+msgid "Account credited with the net amount owed to employees."
+msgstr "الحساب الذي يُرحَّل إليه صافي المبلغ المستحق للموظفين."
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_res_company__esy_payroll_deduction_account_id
+msgid ""
+"Account credited with the total deductions withheld from employees (taxes, "
+"insurance, loans...). Falls back to the salaries payable account when empty."
+msgstr ""
+"الحساب الذي تُرحَّل إليه إجمالي الاستقطاعات المحتجزة من الموظفين (ضرائب، "
+"تأمينات، سلف...). يعود إلى حساب الرواتب المستحقة عند تركه فارغًا."
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_res_company__esy_payroll_expense_account_id
+msgid "Account debited with the gross salaries on payroll confirmation."
+msgstr "الحساب الذي يُرحَّل عليه إجمالي الرواتب عند اعتماد المسير."
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_run_form
+msgid "Accounting"
+msgstr "المحاسبة"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__active
+msgid "Active"
+msgstr "مفعّل"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__amount
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__amount
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: esy_payroll
+#: model:ir.model.constraint,message:esy_payroll.constraint_esy_payroll_contract_employee_company_unique
+msgid "An employee can have only one payroll contract per company."
+msgstr "لا يمكن أن يكون للموظف أكثر من عقد راتب واحد في الشركة نفسها."
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__04
+msgid "April"
+msgstr "أبريل"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_contract_form
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__08
+msgid "August"
+msgstr "أغسطس"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_run_form
+msgid "Back to Draft"
+msgstr "عودة إلى مسودة"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_contract.py:0
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_payslip_line__origin__wage
+msgid "Basic Wage"
+msgstr "الراتب الأساسي"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__calc_type
+msgid "Calculation"
+msgstr "طريقة الحساب"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_run_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__state__cancelled
+msgid "Cancelled"
+msgstr "ملغي"
+
+#. module: esy_payroll
+#: model:ir.model,name:esy_payroll.model_res_company
+msgid "Companies"
+msgstr "الشركات"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__company_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__company_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__company_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__company_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_run_form
+msgid "Confirm & Create Entry"
+msgstr "اعتماد وإنشاء القيد"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__state__confirmed
+msgid "Confirmed"
+msgstr "معتمد"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__contract_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__contract_id
+msgid "Contract"
+msgstr "العقد"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_payslip_line__origin__allowance
+msgid "Contract Allowance"
+msgstr "بدل من العقد"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_payslip_line__origin__deduction
+msgid "Contract Deduction"
+msgstr "استقطاع من العقد"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__contract_line_id
+msgid "Contract Line"
+msgstr "سطر العقد"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__create_uid
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__create_uid
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__create_uid
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__create_uid
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__create_date
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__create_date
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__create_date
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__create_date
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_esy_payroll_run__deduction_account_id
+msgid ""
+"Credited with the total deductions. Falls back to the salaries payable "
+"account when empty."
+msgstr ""
+"يُرحَّل إليه إجمالي الاستقطاعات. يعود إلى حساب الرواتب المستحقة عند تركه "
+"فارغًا."
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__currency_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__currency_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__currency_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__currency_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__12
+msgid "December"
+msgstr "ديسمبر"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_contract_line__kind__deduction
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_payslip_line__kind__deduction
+msgid "Deduction"
+msgstr "استقطاع"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__deduction_amount
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "Deductions"
+msgstr "الاستقطاعات"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__deduction_account_id
+msgid "Deductions Account"
+msgstr "حساب الاستقطاعات"
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_res_company__esy_payroll_journal_id
+msgid "Default journal used for the payroll accrual entry."
+msgstr "اليومية الافتراضية المستخدمة لقيد استحقاق الرواتب."
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "Description"
+msgstr "الوصف"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__display_name
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__display_name
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__display_name
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__display_name
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__display_name
+#: model:ir.model.fields,field_description:esy_payroll.field_res_company__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_contract_line__kind__earning
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_payslip_line__kind__earning
+msgid "Earning"
+msgstr "استحقاق"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "Earnings"
+msgstr "الاستحقاقات"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__employee_id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__employee_id
+msgid "Employee"
+msgstr "الموظف"
+
+#. module: esy_payroll
+#: model:ir.ui.menu,name:esy_payroll.menu_esy_payroll_root
+msgid "Employee Payroll"
+msgstr "رواتب الموظفين"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "Employee Signature"
+msgstr "توقيع الموظف"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__date_end
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__02
+msgid "February"
+msgstr "فبراير"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_contract_line__calc_type__fixed
+msgid "Fixed Amount"
+msgstr "مبلغ ثابت"
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_esy_payroll_contract_line__calc_type
+msgid ""
+"Fixed amount, or a percentage of the wage / gross. Percentages are fully "
+"configurable: no statutory rate is built into the system."
+msgstr ""
+"مبلغ ثابت، أو نسبة مئوية من الراتب / الإجمالي. النسب قابلة للضبط بالكامل: لا"
+" توجد أي نسبة قانونية مدمجة في النظام."
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_esy_payroll_contract__monthly_wage
+msgid "Fixed monthly basic wage for this employee."
+msgstr "الراتب الأساسي الشهري الثابت لهذا الموظف."
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__date_from
+msgid "From"
+msgstr "من"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_run_form
+msgid "Generate Payslips"
+msgstr "توليد الكشوف"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "Generate the payslips before confirming the run."
+msgstr "ولّد الكشوف قبل اعتماد المسير."
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__gross_amount
+msgid "Gross"
+msgstr "الإجمالي"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_contract_line__percent_base__gross
+msgid "Gross Earnings"
+msgstr "إجمالي الاستحقاقات"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__id
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__id
+#: model:ir.model.fields,field_description:esy_payroll.field_res_company__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__01
+msgid "January"
+msgstr "يناير"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__journal_id
+msgid "Journal"
+msgstr "اليومية"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__move_id
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__07
+msgid "July"
+msgstr "يوليو"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__06
+msgid "June"
+msgstr "يونيو"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__write_uid
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__write_uid
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__write_uid
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__write_uid
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__write_date
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__write_date
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__write_date
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__write_date
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_payslip_line__origin__manual
+msgid "Manual"
+msgstr "يدوي"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__03
+msgid "March"
+msgstr "مارس"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_run_form
+msgid "Mark as Paid"
+msgstr "تعليم كمدفوع"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__05
+msgid "May"
+msgstr "مايو"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__month
+msgid "Month"
+msgstr "الشهر"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__monthly_wage
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_contract_line__percent_base__wage
+msgid "Monthly Wage"
+msgstr "الراتب الشهري"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__name
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__name
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__name
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__name
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__net_amount
+msgid "Net"
+msgstr "الصافي"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "Net salaries payable — %(name)s"
+msgstr "صافي رواتب مستحقة — %(name)s"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__note
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__note
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__note
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_contract_form
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_run_form
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__11
+msgid "November"
+msgstr "نوفمبر"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__10
+msgid "October"
+msgstr "أكتوبر"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "Only a cancelled run can go back to draft."
+msgstr "فقط المسير الملغي يمكن إعادته إلى مسودة."
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "Only a confirmed run can be marked as paid."
+msgstr "فقط المسير المعتمد يمكن تعليمه كمدفوع."
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "Only a draft run can be confirmed."
+msgstr "فقط المسير في حالة مسودة يمكن اعتماده."
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_esy_payroll_run__payment_journal_id
+msgid ""
+"Optional reference: the bank/cash journal the salaries were paid from. "
+"Recording the payment itself stays in Accounting."
+msgstr ""
+"مرجع اختياري: يومية البنك/الصندوق التي دُفعت منها الرواتب. يبقى تسجيل الدفع "
+"نفسه في المحاسبة."
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__origin
+msgid "Origin"
+msgstr "المصدر"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__state__paid
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__paid_date
+msgid "Payment Date"
+msgstr "تاريخ الدفع"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__payment_journal_id
+msgid "Payment Journal"
+msgstr "يومية الدفع"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "Payroll %(month)s/%(year)s"
+msgstr "رواتب %(month)s/%(year)s"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_company_form_esy_payroll
+msgid "Payroll (OdooESY)"
+msgstr "الرواتب (OdooESY)"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_company_form_esy_payroll
+msgid "Payroll Accounts"
+msgstr "حسابات الرواتب"
+
+#. module: esy_payroll
+#: model:ir.model,name:esy_payroll.model_esy_payroll_contract
+msgid "Payroll Contract"
+msgstr "عقد الراتب"
+
+#. module: esy_payroll
+#: model:ir.model,name:esy_payroll.model_esy_payroll_contract_line
+msgid "Payroll Contract Line"
+msgstr "سطر عقد الراتب"
+
+#. module: esy_payroll
+#: model:ir.actions.act_window,name:esy_payroll.action_esy_payroll_contracts
+#: model:ir.ui.menu,name:esy_payroll.menu_esy_payroll_contracts
+msgid "Payroll Contracts"
+msgstr "عقود الرواتب"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_res_company__esy_payroll_deduction_account_id
+msgid "Payroll Deductions Account"
+msgstr "حساب استقطاعات الرواتب"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_res_company__esy_payroll_journal_id
+msgid "Payroll Journal"
+msgstr "يومية الرواتب"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "Payroll Officer"
+msgstr "مسؤول الرواتب"
+
+#. module: esy_payroll
+#: model:ir.model,name:esy_payroll.model_esy_payroll_run
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__run_id
+msgid "Payroll Run"
+msgstr "مسير الرواتب"
+
+#. module: esy_payroll
+#: model:ir.actions.act_window,name:esy_payroll.action_esy_payroll_runs
+#: model:ir.ui.menu,name:esy_payroll.menu_esy_payroll_runs
+msgid "Payroll Runs"
+msgstr "مسيرات الرواتب"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "Payroll deductions — %(name)s"
+msgstr "استقطاعات الرواتب — %(name)s"
+
+#. module: esy_payroll
+#: model:ir.actions.report,name:esy_payroll.action_report_payslip
+#: model:ir.model,name:esy_payroll.model_esy_payroll_payslip
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__payslip_id
+#: model_terms:ir.ui.view,arch_db:esy_payroll.report_payslip_document
+msgid "Payslip"
+msgstr "كشف راتب"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__payslip_count
+msgid "Payslip Count"
+msgstr "عدد الكشوف"
+
+#. module: esy_payroll
+#: model:ir.model,name:esy_payroll.model_esy_payroll_payslip_line
+msgid "Payslip Line"
+msgstr "سطر كشف الراتب"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__line_ids
+msgid "Payslip Lines"
+msgstr "سطور كشف الراتب"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_payslip.py:0
+msgid "Payslip lines cannot be modified once the run is %(state)s."
+msgstr "لا يمكن تعديل سطور الكشف بعد أن يصبح المسير بحالة %(state)s."
+
+#. module: esy_payroll
+#: model:ir.actions.act_window,name:esy_payroll.action_esy_payroll_payslips
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__payslip_ids
+#: model:ir.ui.menu,name:esy_payroll.menu_esy_payroll_payslips
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_run_form
+msgid "Payslips"
+msgstr "كشوف الرواتب"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "Payslips can only be generated on a draft run."
+msgstr "يمكن توليد الكشوف فقط على مسير بحالة مسودة."
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_payslip.py:0
+msgid ""
+"Payslips of a %(state)s run cannot be modified. Only draft runs are "
+"editable."
+msgstr ""
+"لا يمكن تعديل كشوف مسير بحالة %(state)s. فقط المسيرات بحالة مسودة قابلة "
+"للتعديل."
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_contract_line__calc_type__percent
+msgid "Percentage"
+msgstr "نسبة مئوية"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__percent_base
+msgid "Percentage Base"
+msgstr "أساس النسبة"
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_esy_payroll_contract_line__rate
+msgid ""
+"Percentage used when the calculation is a percentage. Set the rate your "
+"company applies (tax, insurance...); the default is zero."
+msgstr ""
+"النسبة المستخدمة عندما تكون طريقة الحساب نسبة مئوية. ضع النسبة التي تطبقها "
+"شركتك (ضريبة، تأمينات...)؛ الافتراضي صفر."
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_payslip_form
+msgid "Print Payslip"
+msgstr "طباعة الكشف"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__rate
+msgid "Rate (%)"
+msgstr "النسبة (%)"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__allowance_line_ids
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_contract_form
+msgid "Recurring Allowances"
+msgstr "البدلات المتكررة"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__deduction_line_ids
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_contract_form
+msgid "Recurring Deductions"
+msgstr "الاستقطاعات المتكررة"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__payable_account_id
+#: model:ir.model.fields,field_description:esy_payroll.field_res_company__esy_payroll_payable_account_id
+msgid "Salaries Payable Account"
+msgstr "حساب الرواتب المستحقة"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "Salaries — %(name)s"
+msgstr "الرواتب — %(name)s"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__expense_account_id
+#: model:ir.model.fields,field_description:esy_payroll.field_res_company__esy_payroll_expense_account_id
+msgid "Salary Expense Account"
+msgstr "حساب مصروف الرواتب"
+
+#. module: esy_payroll
+#: model:ir.model.fields.selection,name:esy_payroll.selection__esy_payroll_run__month__09
+msgid "September"
+msgstr "سبتمبر"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__sequence
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid ""
+"Set the %(fields)s on the run (or in the company payroll settings) before "
+"confirming."
+msgstr "عيّن %(fields)s على المسير (أو في إعدادات رواتب الشركة) قبل الاعتماد."
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract__date_start
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip__state
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__state
+msgid "Status"
+msgstr "الحالة"
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_esy_payroll_contract__date_start
+msgid ""
+"The contract generates payslips for periods ending on or after this date. "
+"Empty means no start limit."
+msgstr ""
+"يولّد العقد كشوفًا للفترات المنتهية في هذا التاريخ أو بعده. تركه فارغًا يعني"
+" بلا حد بداية."
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_esy_payroll_contract__date_end
+msgid ""
+"The contract generates payslips for periods starting on or before this date."
+" Empty means no end limit."
+msgstr ""
+"يولّد العقد كشوفًا للفترات التي تبدأ في هذا التاريخ أو قبله. تركه فارغًا "
+"يعني بلا حد نهاية."
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "This run cannot be cancelled."
+msgstr "لا يمكن إلغاء هذا المسير."
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__date_to
+msgid "To"
+msgstr "إلى"
+
+#. module: esy_payroll
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_contract_list
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_payslip_list
+#: model_terms:ir.ui.view,arch_db:esy_payroll.view_esy_payroll_run_list
+msgid "Total"
+msgstr "المجموع"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__total_deduction
+msgid "Total Deductions"
+msgstr "إجمالي الاستقطاعات"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__total_gross
+msgid "Total Gross"
+msgstr "الإجمالي العام"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__total_net
+msgid "Total Net"
+msgstr "الصافي العام"
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_contract_line__kind
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_payslip_line__kind
+msgid "Type"
+msgstr "النوع"
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_esy_payroll_contract_line__amount
+msgid "Used when the calculation is a fixed amount."
+msgstr "يُستخدم عندما تكون طريقة الحساب مبلغًا ثابتًا."
+
+#. module: esy_payroll
+#: model:ir.model.fields,help:esy_payroll.field_esy_payroll_contract_line__percent_base
+msgid ""
+"What the percentage applies to: the monthly wage, or the gross earnings of "
+"the payslip."
+msgstr "ما تُطبَّق عليه النسبة: الراتب الشهري، أو إجمالي استحقاقات الكشف."
+
+#. module: esy_payroll
+#: model:ir.model.fields,field_description:esy_payroll.field_esy_payroll_run__year
+msgid "Year"
+msgstr "السنة"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "journal"
+msgstr "اليومية"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "salaries payable account"
+msgstr "حساب الرواتب المستحقة"
+
+#. module: esy_payroll
+#. odoo-python
+#: code:addons/esy_payroll/models/payroll_run.py:0
+msgid "salary expense account"
+msgstr "حساب مصروف الرواتب"

@@ -1,0 +1,614 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Activate"
+msgstr "تفعيل"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__active
+#: model:ir.model.fields.selection,name:esy_sale_contract.selection__esy_sale_contract__state__active
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_search
+msgid "Active"
+msgstr "نشط"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "تنسيق استثناء النشاط"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Add at least one contract line before activating."
+msgstr "أضف بنداً واحداً على الأقل قبل التفعيل."
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields.selection,name:esy_sale_contract.selection__esy_sale_contract__state__cancelled
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_search
+msgid "Cancelled"
+msgstr "ملغى"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__company_id
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: esy_sale_contract
+#: model:ir.model,name:esy_sale_contract.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__contract_id
+msgid "Contract"
+msgstr "العقد"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_res_partner__contract_count
+#: model:ir.model.fields,field_description:esy_sale_contract.field_res_users__contract_count
+msgid "Contract Count"
+msgstr "عدد العقود"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__line_ids
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Contract Lines"
+msgstr "بنود العقد"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__name
+msgid "Contract Number"
+msgstr "رقم العقد"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__contract_type
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_search
+msgid "Contract Type"
+msgstr "نوع العقد"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__amount_total
+msgid "Contract Value"
+msgstr "قيمة العقد"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Contract end date must be after the start date."
+msgstr "يجب أن يكون تاريخ نهاية العقد بعد تاريخ البداية."
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Contract line quantity must be positive."
+msgstr "يجب أن تكون كمية بند العقد موجبة."
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Contract line unit price cannot be negative."
+msgstr "لا يمكن أن يكون سعر وحدة بند العقد سالباً."
+
+#. module: esy_sale_contract
+#: model:ir.model.constraint,message:esy_sale_contract.constraint_esy_sale_contract_contract_name_company_unique
+msgid "Contract number must be unique per company."
+msgstr "يجب أن يكون رقم العقد فريداً لكل شركة."
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Contract value cannot be negative."
+msgstr "لا يمكن أن تكون قيمة العقد سالبة."
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Contract value must be positive before activating."
+msgstr "يجب أن تكون قيمة العقد موجبة قبل التفعيل."
+
+#. module: esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Create Quotation"
+msgstr "إنشاء عرض سعر"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Create quotations only from an active contract."
+msgstr "أنشئ عروض الأسعار من عقد نشط فقط."
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__create_uid
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__create_uid
+msgid "Created by"
+msgstr "أُنشئ بواسطة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__create_date
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__create_date
+msgid "Created on"
+msgstr "أُنشئ في"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__currency_id
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__partner_id
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_search
+msgid "Customer"
+msgstr "العميل"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__name
+msgid "Description"
+msgstr "الوصف"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__display_name
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__display_name
+#: model:ir.model.fields,field_description:esy_sale_contract.field_res_partner__display_name
+#: model:ir.model.fields,field_description:esy_sale_contract.field_sale_order__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields.selection,name:esy_sale_contract.selection__esy_sale_contract__state__draft
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_search
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__date_end
+msgid "End Date"
+msgstr "تاريخ النهاية"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields.selection,name:esy_sale_contract.selection__esy_sale_contract__state__expired
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_search
+msgid "Expired"
+msgstr "منتهي"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (شركاء)"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة Font Awesome مثال: fa-tasks"
+
+#. module: esy_sale_contract
+#: model:ir.model,name:esy_sale_contract.model_esy_sale_contract
+msgid "General Sales Contract"
+msgstr "عقد مبيعات عام"
+
+#. module: esy_sale_contract
+#: model:ir.model,name:esy_sale_contract.model_esy_sale_contract_line
+msgid "General Sales Contract Line"
+msgstr "بند عقد مبيعات عام"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_sale_order__contract_id
+msgid "General sales contract this quotation / order belongs to."
+msgstr "عقد المبيعات العام الذي ينتمي إليه عرض السعر / أمر البيع هذا."
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__has_message
+msgid "Has Message"
+msgstr "لديه رسالة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__id
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__id
+#: model:ir.model.fields,field_description:esy_sale_contract.field_res_partner__id
+#: model:ir.model.fields,field_description:esy_sale_contract.field_sale_order__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط استثنائي."
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم التحديد، تتطلب الرسائل الجديدة انتباهك."
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__message_has_error
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم التحديد، بعض الرسائل بها خطأ تسليم."
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__invoice_count
+msgid "Invoice Count"
+msgstr "عدد الفواتير"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__amount_invoiced
+msgid "Invoiced Amount"
+msgstr "المبلغ المفوتر"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__invoice_ids
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Invoices"
+msgstr "الفواتير"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_is_follower
+msgid "Is Follower"
+msgstr "هو متابع"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__write_uid
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__write_date
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__date_end
+msgid "Leave empty for an open-ended contract."
+msgstr "اتركه فارغاً لعقد مفتوح المدة."
+
+#. module: esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Linked Documents"
+msgstr "المستندات المرتبطة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields.selection,name:esy_sale_contract.selection__esy_sale_contract__contract_type__maintenance
+msgid "Maintenance"
+msgstr "صيانة"
+
+#. module: esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Mark Expired"
+msgstr "تعليم كمنتهي"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ تسليم الرسالة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "حدث التقويم للنشاط التالي"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__notes
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل ذات خطأ التسليم"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Only a cancelled contract can be reset to draft."
+msgstr "لا يمكن إعادة إلى مسودة إلا عقد ملغى."
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Only a draft contract can be activated."
+msgstr "لا يمكن تفعيل إلا عقد في حالة مسودة."
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Only a draft or active contract can be cancelled."
+msgstr "لا يمكن إلغاء إلا عقد في حالة مسودة أو نشط."
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Only an active contract can be marked as expired."
+msgstr "لا يمكن تعليم عقد كمنتهي إلا إذا كان نشطاً."
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__order_count
+msgid "Order Count"
+msgstr "عدد الأوامر"
+
+#. module: esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Orders / Quotations"
+msgstr "الأوامر / عروض الأسعار"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__product_uom_qty
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "Quotation"
+msgstr "عرض سعر"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__rating_ids
+msgid "Ratings"
+msgstr "التقييمات"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__amount_remaining
+msgid "Remaining Amount"
+msgstr "المبلغ المتبقي"
+
+#. module: esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Reset to Draft"
+msgstr "إعادة إلى مسودة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ تسليم الرسائل النصية"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields.selection,name:esy_sale_contract.selection__esy_sale_contract__contract_type__sale
+msgid "Sales"
+msgstr "مبيعات"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_sale_order__contract_id
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Sales Contract"
+msgstr "عقد مبيعات"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/res_partner.py:0
+#: model:ir.actions.act_window,name:esy_sale_contract.action_esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_res_partner__contract_ids
+#: model:ir.model.fields,field_description:esy_sale_contract.field_res_users__contract_ids
+#: model:ir.ui.menu,name:esy_sale_contract.menu_esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_list
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_partner_form_inherit_esy_sale_contract
+msgid "Sales Contracts"
+msgstr "عقود المبيعات"
+
+#. module: esy_sale_contract
+#: model:ir.actions.server,name:esy_sale_contract.cron_esy_sale_contract_mark_expired_ir_actions_server
+msgid "Sales Contracts: mark expired contracts"
+msgstr "عقود المبيعات: تمييز العقود المنتهية"
+
+#. module: esy_sale_contract
+#: model:ir.model,name:esy_sale_contract.model_sale_order
+msgid "Sales Order"
+msgstr "أمر بيع"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__order_ids
+msgid "Sales Orders / Quotations"
+msgstr "أوامر البيع / عروض الأسعار"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__user_id
+msgid "Salesperson"
+msgstr "مندوب المبيعات"
+
+#. module: esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_search
+msgid "Search Sales Contracts"
+msgstr "بحث في عقود المبيعات"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields.selection,name:esy_sale_contract.selection__esy_sale_contract__contract_type__service
+msgid "Service"
+msgstr "خدمة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__date_start
+msgid "Start Date"
+msgstr "تاريخ البداية"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__state
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: مرّ تاريخ الاستحقاق\n"
+"اليوم: تاريخ النشاط اليوم\n"
+"مخطط: أنشطة مستقبلية."
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__price_subtotal
+msgid "Subtotal"
+msgstr "المجموع الفرعي"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields.selection,name:esy_sale_contract.selection__esy_sale_contract__contract_type__supply
+msgid "Supply / Framework"
+msgstr "توريد / إطاري"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__terms
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Terms and Conditions"
+msgstr "الشروط والأحكام"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع نشاط الاستثناء على السجل."
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract_line__price_unit
+msgid "Unit Price"
+msgstr "سعر الوحدة"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,field_description:esy_sale_contract.field_esy_sale_contract__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: esy_sale_contract
+#: model:ir.model.fields,help:esy_sale_contract.field_esy_sale_contract__website_message_ids
+msgid "Website communication history"
+msgstr "سجل التواصل عبر الموقع"
+
+#. module: esy_sale_contract
+#: model_terms:ir.ui.view,arch_db:esy_sale_contract.view_esy_sale_contract_form
+msgid "Write the contract terms here..."
+msgstr "اكتب شروط العقد هنا..."
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "contract_id"
+msgstr "العقد"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/esy_sale_contract.py:0
+msgid "id"
+msgstr "المعرف"
+
+#. module: esy_sale_contract
+#. odoo-python
+#: code:addons/esy_sale_contract/models/res_partner.py:0
+msgid "partner_id"
+msgstr "partner_id"

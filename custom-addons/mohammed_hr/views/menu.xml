@@ -1,0 +1,30 @@
+<odoo>
+ <record id="action_mhr_dashboard" model="ir.actions.client"><field name="name">لوحة التحكم</field><field name="tag">mohammed_hr.dashboard</field></record>
+ <menuitem id="menu_mhr_root" name="Mohammed HR" sequence="35" action="action_mhr_dashboard" groups="mohammed_hr.group_mhr_user" web_icon="mohammed_hr,static/description/icon.png"/>
+ <!-- Round 7: root menu now carries its home action (the dashboard). Odoo 19
+      drops action-less root menus from the app grid AND from Ctrl+K
+      (computeAppsAndMenuItems skips menus without actionID), and any
+      navigation that fails to resolve an action falls back to the first
+      app (Discuss/OdooBot) — the same defect fixed for WhatsApp in
+      flousflow_whatsapp (commit 7c6db36d). Requires -u mohammed_hr. -->
+ <menuitem id="menu_mhr_dashboard" name="لوحة التحكم" parent="menu_mhr_root" action="action_mhr_dashboard" sequence="1" groups="mohammed_hr.group_mhr_user"/>
+ <menuitem id="menu_mhr_employees" name="الموظفون" parent="menu_mhr_root" action="action_mhr_employees" sequence="5" groups="mohammed_hr.group_mhr_user"/>
+ <menuitem id="menu_mhr_payroll" name="الرواتب" parent="menu_mhr_root" sequence="10" groups="mohammed_hr.group_mhr_user"/>
+ <menuitem id="menu_mhr_attendance" name="الحضور" parent="menu_mhr_root" action="action_mhr_attendances" sequence="12" groups="mohammed_hr.group_mhr_user"/>
+ <menuitem id="menu_mhr_leaves" name="الإجازات" parent="menu_mhr_root" sequence="14" groups="mohammed_hr.group_mhr_user"/>
+ <menuitem id="menu_mhr_leave_requests" name="طلبات الإجازة" parent="menu_mhr_leaves" action="action_mhr_leaves" sequence="10"/>
+ <menuitem id="menu_mhr_leave_allocations" name="أرصدة الإجازات" parent="menu_mhr_leaves" action="action_mhr_leave_allocations" sequence="20"/>
+ <menuitem id="menu_mhr_leave_types" name="أنواع الإجازات" parent="menu_mhr_leaves" action="action_mhr_leave_types" sequence="30"/>
+ <menuitem id="menu_mhr_evaluations" name="التقييمات" parent="menu_mhr_root" action="action_mhr_evaluations" sequence="16" groups="mohammed_hr.group_mhr_user"/>
+ <menuitem id="menu_mhr_batches" name="مسيرات الرواتب" parent="menu_mhr_payroll" action="action_mhr_batches" sequence="10"/>
+ <menuitem id="menu_mhr_payslips" name="كشوف الرواتب" parent="menu_mhr_payroll" action="action_mhr_payslips" sequence="20"/>
+ <menuitem id="menu_mhr_advances" name="السلف" parent="menu_mhr_root" action="action_mhr_loans" sequence="20" groups="mohammed_hr.group_mhr_user"/>
+ <menuitem id="menu_mhr_adjustments" name="المكافآت والجزاءات" parent="menu_mhr_root" action="action_mhr_adjustments" sequence="30" groups="mohammed_hr.group_mhr_user"/>
+ <menuitem id="menu_mhr_reports" name="التقارير" parent="menu_mhr_root" sequence="40" groups="mohammed_hr.group_mhr_user"/>
+ <menuitem id="menu_mhr_report_payslips" name="تقرير الرواتب" parent="menu_mhr_reports" action="action_mhr_report_payslips" sequence="10"/>
+ <menuitem id="menu_mhr_report_loans" name="تقرير السلف والأرصدة" parent="menu_mhr_reports" action="action_mhr_report_loans" sequence="20"/>
+ <menuitem id="menu_mhr_report_adjustments" name="تقرير المكافآت والجزاءات" parent="menu_mhr_reports" action="action_mhr_report_adjustments" sequence="30"/>
+ <menuitem id="menu_mhr_report_payments" name="تقرير تسليم الرواتب" parent="menu_mhr_reports" action="action_mhr_report_payments" sequence="40"/>
+ <menuitem id="menu_mhr_settings" name="الإعدادات" parent="menu_mhr_root" sequence="90" groups="base.group_system"/>
+ <menuitem id="menu_mhr_company_settings" name="إعدادات الحسابات" parent="menu_mhr_settings" action="action_mhr_company_settings" sequence="10" groups="base.group_system"/>
+</odoo>

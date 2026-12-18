@@ -1,0 +1,109 @@
+<odoo>
+    <record id="view_flousflow_obligation_list" model="ir.ui.view">
+        <field name="name">flousflow.smart.obligation.list</field>
+        <field name="model">flousflow.smart.obligation</field>
+        <field name="arch" type="xml">
+            <list string="الالتزامات" decoration-danger="state == 'overdue'" decoration-warning="state == 'due'" decoration-success="state == 'paid'">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="expense_account_id"/>
+                <field name="due_date"/>
+                <field name="reminder_date"/>
+                <field name="amount" sum="الإجمالي"/>
+                <field name="paid_amount"/>
+                <field name="remaining_amount"/>
+                <field name="state" widget="badge"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_flousflow_obligation_form" model="ir.ui.view">
+        <field name="name">flousflow.smart.obligation.form</field>
+        <field name="model">flousflow.smart.obligation</field>
+        <field name="arch" type="xml">
+            <form string="إدارة الالتزام">
+                <header>
+                    <button name="action_create_next" type="object" string="إنشاء الاستحقاق التالي" class="btn-primary" invisible="recurrence == 'none' or next_obligation_id"/>
+                    <button name="action_mark_cancel" type="object" string="إلغاء الالتزام" invisible="state == 'cancel' or state == 'paid'"/>
+                    <button name="action_reset_draft" type="object" string="إعادة فتح" invisible="state != 'cancel'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,upcoming,due,overdue,partial,paid"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="مثال: إيجار المكتب - الربع الأول"/></h1>
+                    </div>
+                    <group>
+                        <group string="بيانات الالتزام">
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="partner_id"/>
+                            <field name="expense_account_id"/>
+                            <field name="move_id"/>
+                            <field name="payable_line_id"/>
+                        </group>
+                        <group string="التواريخ والتنبيهات">
+                            <field name="start_date"/>
+                            <field name="end_date"/>
+                            <field name="due_date"/>
+                            <field name="reminder_days"/>
+                            <field name="reminder_date" readonly="1"/>
+                            <field name="last_reminder_date" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="القيمة والتكرار">
+                        <group>
+                            <field name="amount"/>
+                            <field name="currency_id"/>
+                        </group>
+                        <group>
+                            <field name="recurrence"/>
+                            <field name="next_obligation_id" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="متابعة السداد">
+                        <field name="paid_amount" readonly="1"/>
+                        <field name="remaining_amount" readonly="1"/>
+                    </group>
+                    <group>
+                        <field name="notes" placeholder="ملاحظات إضافية..."/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_flousflow_obligation_search" model="ir.ui.view">
+        <field name="name">flousflow.smart.obligation.search</field>
+        <field name="model">flousflow.smart.obligation</field>
+        <field name="arch" type="xml">
+            <search string="بحث الالتزامات">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="expense_account_id"/>
+                <field name="move_id"/>
+                <filter string="المستحقة" name="due" domain="[('state', '=', 'due')]"/>
+                <filter string="المتأخرة" name="overdue" domain="[('state', '=', 'overdue')]"/>
+                <filter string="المسددة جزئياً" name="partial" domain="[('state', '=', 'partial')]"/>
+                <filter string="المسددة" name="paid" domain="[('state', '=', 'paid')]"/>
+                
+                    <filter string="حساب المصروف" name="group_account" context="{'group_by': 'expense_account_id'}"/>
+                    <filter string="الشريك" name="group_partner" context="{'group_by': 'partner_id'}"/>
+                    <filter string="الحالة" name="group_state" context="{'group_by': 'state'}"/>
+                    <filter string="الشركة" name="group_company" context="{'group_by': 'company_id'}"/>
+                </search>
+        </field>
+    </record>
+
+    <record id="action_flousflow_obligations" model="ir.actions.act_window">
+        <field name="name">الالتزامات والتذكيرات</field>
+        <field name="res_model">flousflow.smart.obligation</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_flousflow_obligation_search"/>
+        <field name="context">{}</field>
+    </record>
+
+    <menuitem id="menu_flousflow_obligations_root" name="FlousFlow الالتزامات" parent="account.menu_finance" sequence="85" groups="account.group_account_user"/>
+    <menuitem id="menu_flousflow_obligations" name="الالتزامات والتذكيرات" parent="menu_flousflow_obligations_root" action="action_flousflow_obligations" sequence="10" groups="account.group_account_user"/>
+</odoo>

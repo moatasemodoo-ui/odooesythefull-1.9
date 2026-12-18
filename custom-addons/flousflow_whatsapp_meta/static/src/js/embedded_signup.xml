@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+    <t t-name="flousflow_whatsapp_meta.EmbeddedSignup" owl="1">
+        <div class="o_ff_meta_signup p-4">
+            <h3>Connect WhatsApp via Meta</h3>
+            <p class="text-muted">
+                This opens Meta's Embedded Signup dialog. Sign in with the
+                Meta account that owns the WhatsApp Business Account, pick
+                the business and phone number, and Odoo links the Meta
+                credentials to the WhatsApp number automatically.
+            </p>
+            <div t-if="state.loading" class="text-muted">
+                <i class="fa fa-spinner fa-spin me-2"/>Loading Meta settings…
+            </div>
+            <div t-if="!state.loading and state.error" class="alert alert-danger" role="alert">
+                <t t-esc="state.error"/>
+            </div>
+            <div t-if="!state.loading and state.connectedPhone" class="alert alert-success" role="alert">
+                WhatsApp account <strong t-esc="state.connectedPhone"/> connected successfully.
+            </div>
+            <div class="d-flex gap-2">
+                <button t-if="!state.loading and !state.connectedPhone"
+                        class="btn btn-primary"
+                        t-on-click="launchSignup"
+                        t-att-disabled="state.launching or !settings">
+                    <i t-att-class="state.launching ? 'fa fa-spinner fa-spin me-1' : 'fa fa-whatsapp me-1'"/>
+                    <t t-esc="signupButtonLabel()"/>
+                </button>
+                <button t-if="state.connectedPhone and state.numberId"
+                        class="btn btn-outline-secondary"
+                        t-on-click="openNumber">
+                    Open the WhatsApp number
+                </button>
+            </div>
+            <p class="text-muted mt-3">
+                <small>
+                    Meta requires a public HTTPS address for this server
+                    before webhooks can be connected. A purely local
+                    address cannot complete the signup.
+                </small>
+            </p>
+        </div>
+    </t>
+</templates>

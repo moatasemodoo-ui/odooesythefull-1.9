@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_flock" model="ir.actions.report">
+        <field name="name">Flock Closing Report</field>
+        <field name="model">poultry.flock</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">poultry_farm.report_flock</field>
+        <field name="report_file">poultry_farm.report_flock</field>
+        <field name="print_report_name">'Flock - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_poultry_flock"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_flock">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2>Flock Closing Report — <span t-field="o.name"/></h2>
+                        <table class="table table-sm">
+                            <tr>
+                                <td><strong>House:</strong>
+                                    <span t-field="o.house_id"/></td>
+                                <td><strong>Type:</strong>
+                                    <span t-field="o.flock_type"/></td>
+                                <td><strong>Breed:</strong>
+                                    <span t-field="o.breed"/></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Placement Date:</strong>
+                                    <span t-field="o.placement_date"/></td>
+                                <td><strong>Close Date:</strong>
+                                    <span t-field="o.close_date"/></td>
+                                <td><strong>Age (days):</strong>
+                                    <span t-field="o.age_days"/></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Supplier:</strong>
+                                    <span t-field="o.supplier_id"/></td>
+                                <td><strong>Status:</strong>
+                                    <span t-field="o.state"/></td>
+                                <td><strong>Company:</strong>
+                                    <span t-field="o.company_id"/></td>
+                            </tr>
+                        </table>
+
+                        <h3>Flock Summary</h3>
+                        <table class="table table-sm table-bordered">
+                            <tbody>
+                                <tr>
+                                    <td>Chicks Placed</td>
+                                    <td class="text-end"><span t-field="o.initial_count"/></td>
+                                    <td>Total Mortality</td>
+                                    <td class="text-end"><span t-field="o.mortality_total"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Birds Sold</td>
+                                    <td class="text-end"><span t-field="o.sold_count"/></td>
+                                    <td>Birds Remaining</td>
+                                    <td class="text-end"><span t-field="o.current_birds"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Mortality %</td>
+                                    <td class="text-end"><t t-out="'%.2f' % o.mortality_pct"/>%</td>
+                                    <td>Livability %</td>
+                                    <td class="text-end"><t t-out="'%.2f' % o.livability_pct"/>%</td>
+                                </tr>
+                                <tr>
+                                    <td>Total Feed (kg)</td>
+                                    <td class="text-end"><t t-out="'%.1f' % o.feed_total_kg"/></td>
+                                    <td>Latest Avg Weight (kg)</td>
+                                    <td class="text-end"><t t-out="'%.3f' % o.latest_avg_weight_kg"/></td>
+                                </tr>
+                                <tr>
+                                    <td>FCR</td>
+                                    <td class="text-end"><t t-out="'%.2f' % o.fcr"/></td>
+                                    <td>EPEF</td>
+                                    <td class="text-end"><t t-out="'%.0f' % o.epef"/></td>
+                                </tr>
+                                <tr t-if="o.flock_type == 'layer'">
+                                    <td>Eggs Collected</td>
+                                    <td class="text-end"><span t-field="o.egg_total"/></td>
+                                    <td>Hen-Day %</td>
+                                    <td class="text-end"><t t-out="'%.1f' % o.hen_day_pct"/>%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <h3>Cost Breakdown</h3>
+                        <table class="table table-sm table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Item</th>
+                                    <th class="text-end">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Chicks</td>
+                                    <td class="text-end"><span t-field="o.chick_cost"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Feed</td>
+                                    <td class="text-end"><span t-field="o.feed_cost"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Medications</td>
+                                    <td class="text-end"><span t-field="o.med_cost"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Vaccinations</td>
+                                    <td class="text-end"><span t-field="o.vacc_cost"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Water</td>
+                                    <td class="text-end"><span t-field="o.water_cost"/></td>
+                                </tr>
+                                <tr t-foreach="o.expense_ids" t-as="e">
+                                    <td>
+                                        <span t-field="e.expense_type"/> —
+                                        <span t-field="e.date"/>
+                                        <t t-if="e.note">(<span t-field="e.note"/>)</t>
+                                    </td>
+                                    <td class="text-end"><span t-field="e.amount"/></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Total Cost</strong></td>
+                                    <td class="text-end"><strong><span t-field="o.total_cost"/></strong></td>
+                                </tr>
+                                <tr>
+                                    <td>Cost per Bird Placed</td>
+                                    <td class="text-end"><t t-out="'%.2f' % o.cost_per_bird"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Cost per kg Sold</td>
+                                    <td class="text-end"><t t-out="'%.2f' % o.cost_per_kg"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <h3>Sales</h3>
+                        <table class="table table-sm table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Customer</th>
+                                    <th class="text-end">Birds</th>
+                                    <th class="text-end">Weight (kg)</th>
+                                    <th class="text-end">Price / kg</th>
+                                    <th class="text-end">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="o.sale_ids" t-as="s">
+                                    <td><span t-field="s.date"/></td>
+                                    <td><span t-field="s.partner_id"/></td>
+                                    <td class="text-end"><span t-field="s.count"/></td>
+                                    <td class="text-end"><t t-out="'%.1f' % s.weight_kg"/></td>
+                                    <td class="text-end"><t t-out="'%.2f' % s.price_per_kg"/></td>
+                                    <td class="text-end"><span t-field="s.amount"/></td>
+                                </tr>
+                                <tr t-if="not o.sale_ids">
+                                    <td colspan="6">No live bird sales recorded.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <h3>Result</h3>
+                        <table class="table table-sm table-bordered">
+                            <tbody>
+                                <tr>
+                                    <td>Total Revenue</td>
+                                    <td class="text-end"><span t-field="o.revenue_total"/></td>
+                                </tr>
+                                <tr>
+                                    <td>Total Cost</td>
+                                    <td class="text-end"><span t-field="o.total_cost"/></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Profit / (Loss)</strong></td>
+                                    <td class="text-end">
+                                        <strong><span t-field="o.profit"/></strong>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

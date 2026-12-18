@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ===== Prescriptions (الوصفات) ===== -->
+    <record id="view_esy_clinic_prescription_list" model="ir.ui.view">
+        <field name="name">esy.clinic.prescription.list</field>
+        <field name="model">esy.clinic.prescription</field>
+        <field name="arch" type="xml">
+            <list string="الوصفات">
+                <field name="date" string="التاريخ"/>
+                <field name="patient_id" string="المريض"/>
+                <field name="doctor_id" string="الطبيب"/>
+                <field name="visit_id" string="الزيارة"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_prescription_form" model="ir.ui.view">
+        <field name="name">esy.clinic.prescription.form</field>
+        <field name="model">esy.clinic.prescription</field>
+        <field name="arch" type="xml">
+            <form string="وصفة طبية">
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="visit_id"/>
+                            <field name="patient_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="doctor_id" readonly="1"/>
+                            <field name="date"/>
+                        </group>
+                    </group>
+                    <field name="line_ids">
+                        <list editable="bottom">
+                            <field name="medicine_id"/>
+                            <field name="dose"/>
+                            <field name="frequency"/>
+                            <field name="duration"/>
+                            <field name="note"/>
+                        </list>
+                    </field>
+                    <group>
+                        <field name="note" placeholder="تعليمات إضافية…"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_prescription" model="ir.actions.act_window">
+        <field name="name">الوصفات</field>
+        <field name="res_model">esy.clinic.prescription</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">لا وصفات بعد</p>
+            <p>تُكتب الوصفة من داخل الزيارة، وتُطبع من زر الطباعة في نموذجها.</p>
+        </field>
+    </record>
+
+    <!-- ===== Medicines (أدوية العيادة) ===== -->
+    <record id="view_esy_clinic_medicine_list" model="ir.ui.view">
+        <field name="name">esy.clinic.medicine.list</field>
+        <field name="model">esy.clinic.medicine</field>
+        <field name="arch" type="xml">
+            <list string="أدوية العيادة">
+                <field name="name" string="اسم الدواء"/>
+                <field name="line_count" string="مرات الوصف"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_medicine_form" model="ir.ui.view">
+        <field name="name">esy.clinic.medicine.form</field>
+        <field name="model">esy.clinic.medicine</field>
+        <field name="arch" type="xml">
+            <form string="دواء">
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="اسم الدواء"/></h1>
+                    </div>
+                    <group>
+                        <field name="line_count" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_medicine" model="ir.actions.act_window">
+        <field name="name">أدوية العيادة</field>
+        <field name="res_model">esy.clinic.medicine</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">القائمة فارغة</p>
+            <p>تُبنى القائمة من الاستخدام: أي دواء يُكتب في وصفة يُحفظ هنا للاختيار السريع لاحقًا.</p>
+        </field>
+    </record>
+</odoo>

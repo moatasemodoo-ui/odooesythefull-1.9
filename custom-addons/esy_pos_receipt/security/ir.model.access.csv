@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+esy_pos_receipt_copy_user,POS Receipt Copy: user,model_esy_pos_receipt_copy,base.group_user,1,0,0,0
+esy_pos_receipt_copy_manager,POS Receipt Copy: manager,model_esy_pos_receipt_copy,point_of_sale.group_pos_manager,1,1,1,1
+esy_pos_receipt_copy_system,POS Receipt Copy: admin,model_esy_pos_receipt_copy,base.group_system,1,1,1,1

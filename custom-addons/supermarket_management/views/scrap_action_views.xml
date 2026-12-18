@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Supermarket waste validates through a real stock.scrap (origin
+         WST/...), which is the correct stock mechanism. The shared
+         scrap-orders action (shown under Manufacturing as scrap orders)
+         must not list supermarket waste: exclude WST origins there.
+         Waste stays visible in the supermarket waste screens/reports. -->
+    <record id="stock.action_stock_scrap" model="ir.actions.act_window">
+        <field name="domain">[('origin', 'not like', 'WST/%')]</field>
+    </record>
+</odoo>

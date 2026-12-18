@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="esy_move_hover_preview.Field">
+        <span class="esy-move-preview-btn badge text-bg-secondary"
+              t-on-mouseenter="onMouseEnter" t-on-mouseleave="onMouseLeave"
+              t-att-title="labelHoverTitle"><t t-esc="labelPreview"/></span>
+    </t>
+    <t t-name="esy_move_hover_preview.Popover">
+        <div class="esy-move-preview-popover p-3">
+            <div class="d-flex justify-content-between align-items-start">
+                <div>
+                    <div class="text-muted small"><t t-esc="props.labels.reference"/>: <t t-esc="props.entry.ref"/></div>
+                    <div class="text-muted small"><t t-esc="props.labels.accountingDate"/>: <t t-esc="props.entry.date"/></div>
+                    <div class="text-muted small"><t t-esc="props.labels.journal"/>: <t t-esc="props.entry.journal"/></div>
+                </div>
+                <h4 class="mb-0"><t t-esc="props.entry.name"/></h4>
+            </div>
+            <table class="table table-sm mt-2 mb-1">
+                <thead><tr><th><t t-esc="props.labels.account"/></th><th><t t-esc="props.labels.partner"/></th><th><t t-esc="props.labels.label"/></th><th><t t-esc="props.labels.debit"/></th><th><t t-esc="props.labels.credit"/></th></tr></thead>
+                <tbody>
+                    <tr t-foreach="props.entry.lines" t-as="line" t-key="line_index">
+                        <td><t t-esc="line.account"/></td>
+                        <td><t t-esc="line.partner"/></td>
+                        <td><t t-esc="line.name"/></td>
+                        <td><t t-esc="line.debit"/></td>
+                        <td><t t-esc="line.credit"/></td>
+                    </tr>
+                    <tr class="fw-bold"><td colspan="3"><t t-esc="props.labels.total"/></td><td><t t-esc="props.entry.totalDebit"/></td><td><t t-esc="props.entry.totalCredit"/></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </t>
+</templates>

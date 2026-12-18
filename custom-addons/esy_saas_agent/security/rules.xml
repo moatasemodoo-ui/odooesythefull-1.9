@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- A company manager sees/manages only users of their own
+             companies, and never the system-owner account. -->
+        <record id="rule_res_users_company_manager" model="ir.rule">
+            <field name="name">Company manager: own company users only</field>
+            <field name="model_id" ref="base.model_res_users"/>
+            <field name="groups" eval="[(4, ref('group_company_manager'))]"/>
+            <field name="domain_force">[('company_ids', 'in', company_ids)]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="False"/>
+        </record>
+    </data>
+</odoo>

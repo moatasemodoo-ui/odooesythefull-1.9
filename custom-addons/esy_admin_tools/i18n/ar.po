@@ -1,0 +1,388 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__action
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_log_search
+msgid "Action"
+msgstr "الإجراء"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: esy_admin_tools
+#: model:ir.ui.menu,name:esy_admin_tools.menu_esy_admin_tools_root
+msgid "Admin Tools"
+msgstr "أدوات الإدارة"
+
+#. module: esy_admin_tools
+#: model:ir.actions.act_window,name:esy_admin_tools.action_esy_audit_log
+#: model:ir.ui.menu,name:esy_admin_tools.menu_esy_audit_log
+msgid "Audit Log"
+msgstr "سجل التدقيق"
+
+#. module: esy_admin_tools
+#: model:ir.actions.act_window,name:esy_admin_tools.action_esy_audit_rule
+#: model:ir.ui.menu,name:esy_admin_tools.menu_esy_audit_rules
+msgid "Audit Rules"
+msgstr "قواعد التدقيق"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup_wizard__backup_dir
+msgid "Backup Directory"
+msgstr "مجلد النسخ الاحتياطي"
+
+#. module: esy_admin_tools
+#: model:ir.actions.act_window,name:esy_admin_tools.action_esy_backup_wizard
+#: model:ir.ui.menu,name:esy_admin_tools.menu_esy_backup_now
+msgid "Backup Now"
+msgstr "نسخ احتياطي الآن"
+
+#. module: esy_admin_tools
+#: model:ir.actions.act_window,name:esy_admin_tools.action_esy_backup
+#: model:ir.ui.menu,name:esy_admin_tools.menu_esy_backups
+msgid "Backups"
+msgstr "النسخ الاحتياطية"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup_wizard__retention
+msgid "Backups to Keep"
+msgstr "عدد النسخ المحفوظة"
+
+#. module: esy_admin_tools
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_backup_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields.selection,name:esy_admin_tools.selection__esy_audit_log__action__write
+msgid "Changed"
+msgstr "تم التعديل"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__changes
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_log_form
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_log_search
+msgid "Changes"
+msgstr "التغييرات"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields.selection,name:esy_admin_tools.selection__esy_audit_log__action__create
+msgid "Created"
+msgstr "تم الإنشاء"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__create_uid
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__create_uid
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__create_uid
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup_wizard__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__create_date
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__create_date
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__create_date
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup_wizard__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: esy_admin_tools
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_backup_wizard_form
+msgid ""
+"Creates a full backup (database + filestore) of the\n"
+"                        current database right now, using the settings below."
+msgstr ""
+"ينشئ نسخة احتياطية كاملة (قاعدة البيانات + مخزن الملفات) من قاعدة البيانات "
+"الحالية الآن، باستخدام الإعدادات أدناه."
+
+#. module: esy_admin_tools
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_log_search
+msgid "Creations"
+msgstr "عمليات الإنشاء"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__db_name
+msgid "Database"
+msgstr "قاعدة البيانات"
+
+#. module: esy_admin_tools
+#. odoo-python
+#: code:addons/esy_admin_tools/wizard/backup_wizard.py:0
+msgid "Database Backup"
+msgstr "نسخة احتياطية لقاعدة البيانات"
+
+#. module: esy_admin_tools
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_log_form
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_log_list
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_backup_form
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_backup_list
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields.selection,name:esy_admin_tools.selection__esy_audit_log__action__unlink
+msgid "Deleted"
+msgstr "تم الحذف"
+
+#. module: esy_admin_tools
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_log_search
+msgid "Deletions"
+msgstr "عمليات الحذف"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,help:esy_admin_tools.field_esy_backup_wizard__backup_dir
+msgid "Directory on the server where backup files are stored."
+msgstr "المجلد على الخادم حيث تُحفظ ملفات النسخ الاحتياطي."
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__display_name
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__display_name
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__display_name
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup_wizard__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields.selection,name:esy_admin_tools.selection__esy_backup__state__done
+msgid "Done"
+msgstr "تم"
+
+#. module: esy_admin_tools
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_backup_form
+msgid "Download"
+msgstr "تنزيل"
+
+#. module: esy_admin_tools
+#: model:ir.model,name:esy_admin_tools.model_esy_audit_log
+msgid "ESY Audit Log Entry"
+msgstr "قيد سجل تدقيق ESY"
+
+#. module: esy_admin_tools
+#: model:ir.model,name:esy_admin_tools.model_esy_audit_rule
+msgid "ESY Audit Rule"
+msgstr "قاعدة تدقيق ESY"
+
+#. module: esy_admin_tools
+#: model:ir.model,name:esy_admin_tools.model_esy_backup_wizard
+msgid "ESY Backup Now"
+msgstr "ESY: نسخ احتياطي الآن"
+
+#. module: esy_admin_tools
+#: model:ir.model,name:esy_admin_tools.model_esy_backup
+msgid "ESY Database Backup"
+msgstr "نسخة ESY الاحتياطية لقاعدة البيانات"
+
+#. module: esy_admin_tools
+#: model:ir.actions.server,name:esy_admin_tools.cron_esy_backup_daily_ir_actions_server
+msgid "ESY: Daily Database Backup"
+msgstr "ESY: النسخ الاحتياطي اليومي لقاعدة البيانات"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields.selection,name:esy_admin_tools.selection__esy_backup__state__failed
+msgid "Failed"
+msgstr "فشل"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__name
+msgid "File Name"
+msgstr "اسم الملف"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__file_path
+msgid "File Path"
+msgstr "مسار الملف"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__id
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__id
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__id
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup_wizard__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__write_uid
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__write_uid
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__write_uid
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__write_date
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__write_date
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__write_date
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup_wizard__write_date
+msgid "Last Updated on"
+msgstr "تاريخ آخر تحديث"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,help:esy_admin_tools.field_esy_audit_rule__field_ids
+msgid "Leave empty to track every stored field of the model."
+msgstr "اتركه فارغًا لتتبع كل حقل مخزّن في النموذج."
+
+#. module: esy_admin_tools
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_rule_form
+msgid ""
+"Leave the field list empty to track every stored\n"
+"                            field of the model. Models using chatter tracking\n"
+"                            keep their history as usual; this rule adds the\n"
+"                            administrator-owned audit trail."
+msgstr ""
+"اترك قائمة الحقول فارغة لتتبع كل حقل مخزّن في النموذج. النماذج التي تستخدم "
+"تتبع المحادثة تحتفظ بسجلها كالمعتاد؛ تضيف هذه القاعدة مسار التدقيق الخاص "
+"بالمسؤول."
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__log
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_backup_form
+msgid "Log"
+msgstr "السجل"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__track_write
+msgid "Log Changes"
+msgstr "تسجيل التعديلات"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__track_create
+msgid "Log Creation"
+msgstr "تسجيل الإنشاء"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__track_unlink
+msgid "Log Deletion"
+msgstr "تسجيل الحذف"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields.selection,name:esy_admin_tools.selection__esy_backup__origin__manual
+msgid "Manual"
+msgstr "يدوي"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__model_name
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__model_id
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_log_search
+msgid "Model"
+msgstr "النموذج"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__model_name
+msgid "Model Technical Name"
+msgstr "الاسم التقني للنموذج"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,help:esy_admin_tools.field_esy_backup_wizard__retention
+msgid "Older successful backups of this database are deleted."
+msgstr "تُحذف النسخ الاحتياطية الناجحة الأقدم من هذه القاعدة."
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__origin
+msgid "Origin"
+msgstr "المصدر"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__res_name
+msgid "Record"
+msgstr "السجل"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__res_id
+msgid "Record ID"
+msgstr "معرّف السجل"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__rule_id
+msgid "Rule"
+msgstr "القاعدة"
+
+#. module: esy_admin_tools
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_backup_wizard_form
+msgid "Run Backup"
+msgstr "تشغيل النسخ الاحتياطي"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields.selection,name:esy_admin_tools.selection__esy_backup__origin__cron
+msgid "Scheduled"
+msgstr "مجدولة"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__size_display
+msgid "Size"
+msgstr "الحجم"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__size_bytes
+msgid "Size (bytes)"
+msgstr "الحجم (بايت)"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_backup__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: esy_admin_tools
+#. odoo-python
+#: code:addons/esy_admin_tools/wizard/backup_wizard.py:0
+msgid "The backup failed: %s"
+msgstr "فشل النسخ الاحتياطي: %s"
+
+#. module: esy_admin_tools
+#. odoo-python
+#: code:addons/esy_admin_tools/models/backup.py:0
+msgid "The backup file is empty."
+msgstr "ملف النسخ الاحتياطي فارغ."
+
+#. module: esy_admin_tools
+#: model:ir.model.constraint,message:esy_admin_tools.constraint_esy_audit_rule_model_unique
+msgid "There is already an audit rule for this model."
+msgstr "توجد قاعدة تدقيق لهذا النموذج بالفعل."
+
+#. module: esy_admin_tools
+#. odoo-python
+#: code:addons/esy_admin_tools/models/backup.py:0
+msgid "This backup file is no longer available."
+msgstr "ملف النسخ الاحتياطي هذا لم يعد متاحًا."
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_rule__field_ids
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_rule_form
+msgid "Tracked Fields"
+msgstr "الحقول المتتبعة"
+
+#. module: esy_admin_tools
+#: model:ir.model.fields,field_description:esy_admin_tools.field_esy_audit_log__user_id
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_log_search
+msgid "User"
+msgstr "المستخدم"
+
+#. module: esy_admin_tools
+#: model_terms:ir.ui.view,arch_db:esy_admin_tools.view_esy_audit_rule_form
+msgid "e.g. Partner changes"
+msgstr "مثال: تغييرات الشركاء"
+
+#. module: esy_admin_tools
+#. odoo-python
+#: code:addons/esy_admin_tools/wizard/backup_wizard.py:0
+msgid "unknown error"
+msgstr "خطأ غير معروف"

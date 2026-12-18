@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form_inherit_esy_signature" model="ir.ui.view">
+        <field name="name">sale.order.form.esy.signature</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_confirm_esy_signature" type="object" string="Confirm Signature" invisible="esy_signature_state == 'signed'"/>
+                <button name="action_clear_esy_signature" type="object" string="Clear Signature" invisible="esy_signature_state == 'unsigned'"/>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <group string="Customer Signature">
+                    <field name="esy_signature_state" widget="badge"/>
+                    <field name="signature" widget="signature"/>
+                    <field name="signed_by"/>
+                    <field name="signed_on"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

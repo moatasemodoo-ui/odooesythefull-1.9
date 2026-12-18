@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_payroll_contract_list" model="ir.ui.view">
+        <field name="name">esy.payroll.contract.list</field>
+        <field name="model">esy.payroll.contract</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="employee_id"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="monthly_wage" sum="Total"/>
+                <field name="date_start"/>
+                <field name="date_end"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_payroll_contract_form" model="ir.ui.view">
+        <field name="name">esy.payroll.contract.form</field>
+        <field name="model">esy.payroll.contract</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived"
+                            bg_color="bg-danger"
+                            invisible="active"/>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="employee_id"/>
+                            <field name="company_id"
+                                   groups="base.group_multi_company"/>
+                            <field name="monthly_wage"/>
+                        </group>
+                        <group>
+                            <field name="date_start"/>
+                            <field name="date_end"/>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Recurring Allowances">
+                            <field name="allowance_line_ids">
+                                <list editable="bottom">
+                                    <field name="kind" column_invisible="1"/>
+                                    <field name="name"/>
+                                    <field name="calc_type"/>
+                                    <field name="amount"
+                                           invisible="calc_type != 'fixed'"/>
+                                    <field name="rate"
+                                           invisible="calc_type != 'percent'"/>
+                                    <field name="percent_base"
+                                           invisible="calc_type != 'percent'"/>
+                                    <field name="sequence"
+                                           widget="handle"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Recurring Deductions">
+                            <field name="deduction_line_ids">
+                                <list editable="bottom">
+                                    <field name="kind" column_invisible="1"/>
+                                    <field name="name"/>
+                                    <field name="calc_type"/>
+                                    <field name="amount"
+                                           invisible="calc_type != 'fixed'"/>
+                                    <field name="rate"
+                                           invisible="calc_type != 'percent'"/>
+                                    <field name="percent_base"
+                                           invisible="calc_type != 'percent'"/>
+                                    <field name="sequence"
+                                           widget="handle"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Notes">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_payroll_contracts" model="ir.actions.act_window">
+        <field name="name">Payroll Contracts</field>
+        <field name="res_model">esy.payroll.contract</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

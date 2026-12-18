@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <!-- The AppearanceButton template (the topbar sliders button)
+         was removed in 19.0.6.0.3 together with its component: the
+         dialog below is now opened from the user menu instead (see
+         static/src/js/user_menu.js). -->
+    <t t-name="odoo_esy_brand.AppearanceDialog">
+        <Dialog title="title" size="'md'" bodyClass="'o_esy_appearance'">
+            <p class="small text-muted">
+                These settings are saved for your user only and are restored
+                every time you sign in, on any device.
+            </p>
+
+            <fieldset class="mb-4">
+                <legend class="fs-6 fw-bold mb-2">Day / night mode</legend>
+                <div class="d-flex flex-wrap gap-4">
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_mode" value="auto"
+                            t-on-change="setMode"/>
+                        Follow device
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_mode" value="light"
+                            t-att-checked="!isDark" t-on-change="setMode"/>
+                        Day mode
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_mode" value="dark"
+                            t-att-checked="isDark" t-on-change="setMode"/>
+                        Night mode
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset class="mb-4">
+                <legend class="fs-6 fw-bold mb-2">Icon size</legend>
+                <div class="d-flex flex-wrap gap-4">
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_icon_size" value="small"
+                            t-att-checked="prefs.esy_icon_size === 'small'" t-on-change="setSize"/>
+                        Small
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_icon_size" value="medium"
+                            t-att-checked="prefs.esy_icon_size === 'medium'" t-on-change="setSize"/>
+                        Medium
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_icon_size" value="large"
+                            t-att-checked="prefs.esy_icon_size === 'large'" t-on-change="setSize"/>
+                        Large
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset class="mb-4">
+                <legend class="fs-6 fw-bold mb-2">App tile size</legend>
+                <div class="d-flex flex-wrap gap-4">
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_tile_size" value="small"
+                            t-att-checked="prefs.esy_tile_size === 'small'" t-on-change="setSize"/>
+                        Small
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_tile_size" value="medium"
+                            t-att-checked="prefs.esy_tile_size === 'medium'" t-on-change="setSize"/>
+                        Medium
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_tile_size" value="large"
+                            t-att-checked="prefs.esy_tile_size === 'large'" t-on-change="setSize"/>
+                        Large
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset class="mb-4">
+                <legend class="fs-6 fw-bold mb-2">App name size</legend>
+                <div class="d-flex flex-wrap gap-4">
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_name_size" value="small"
+                            t-att-checked="prefs.esy_name_size === 'small'" t-on-change="setSize"/>
+                        Small
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_name_size" value="medium"
+                            t-att-checked="prefs.esy_name_size === 'medium'" t-on-change="setSize"/>
+                        Medium
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_name_size" value="large"
+                            t-att-checked="prefs.esy_name_size === 'large'" t-on-change="setSize"/>
+                        Large
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset class="mb-4">
+                <legend class="fs-6 fw-bold mb-2">Spacing between apps</legend>
+                <div class="d-flex flex-wrap gap-4">
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_spacing" value="compact"
+                            t-att-checked="prefs.esy_spacing === 'compact'" t-on-change="setSize"/>
+                        Compact
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_spacing" value="comfortable"
+                            t-att-checked="prefs.esy_spacing === 'comfortable'" t-on-change="setSize"/>
+                        Comfortable
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_spacing" value="wide"
+                            t-att-checked="prefs.esy_spacing === 'wide'" t-on-change="setSize"/>
+                        Wide
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset class="mb-4">
+                <legend class="fs-6 fw-bold mb-2">App icon size — slider (48–96 px)</legend>
+                <div class="d-flex align-items-center gap-3">
+                    <input type="range" class="form-range flex-grow-1" min="48" max="96" step="1"
+                        t-att-value="prefs.esy_icon_px" t-on-input="setIconPx"/>
+                    <span class="small text-muted"><t t-esc="prefs.esy_icon_px"/> px</span>
+                </div>
+            </fieldset>
+
+            <fieldset class="mb-4">
+                <legend class="fs-6 fw-bold mb-2">Launcher background</legend>
+                <div class="d-flex flex-wrap gap-4 mb-2">
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_launcher_bg_mode" value="gradient"
+                            t-att-checked="prefs.esy_launcher_bg_mode === 'gradient'" t-on-change="setBgMode"/>
+                        Mauve gradient
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_launcher_bg_mode" value="color"
+                            t-att-checked="prefs.esy_launcher_bg_mode === 'color'" t-on-change="setBgMode"/>
+                        Colour
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_launcher_bg_mode" value="image"
+                            t-att-checked="prefs.esy_launcher_bg_mode === 'image'" t-on-change="setBgMode"/>
+                        Image
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="radio" name="esy_launcher_bg_mode" value="hidden"
+                            t-att-checked="prefs.esy_launcher_bg_mode === 'hidden'" t-on-change="setBgMode"/>
+                        Hidden
+                    </label>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-3">
+                    <label class="d-flex align-items-center gap-2">
+                        Background colour
+                        <input type="color" t-att-value="prefs.esy_launcher_bg_color" t-on-change="setBgColor"/>
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        Background image
+                        <input type="file" accept="image/*" t-on-change="setBgImage"/>
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset class="mb-4">
+                <legend class="fs-6 fw-bold mb-2">App icon card</legend>
+                <div class="d-flex flex-wrap align-items-center gap-4">
+                    <label class="d-flex align-items-center gap-2">
+                        <input type="checkbox" t-att-checked="prefs.esy_tile_show" t-on-change="setTileShow"/>
+                        Show card
+                    </label>
+                    <label class="d-flex align-items-center gap-2">
+                        Card colour
+                        <input type="color" t-att-value="prefs.esy_tile_color || '#ffffff'" t-on-change="setTileColor"/>
+                    </label>
+                    <label class="d-flex align-items-center gap-2 flex-grow-1">
+                        Opacity
+                        <input type="range" class="form-range flex-grow-1" min="0" max="100" step="5"
+                            t-att-value="prefs.esy_tile_opacity" t-on-input="setTileOpacity"/>
+                        <span class="small text-muted"><t t-esc="prefs.esy_tile_opacity"/>%</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset class="mb-0">
+                <legend class="fs-6 fw-bold mb-2">Apps per row</legend>
+                <div class="d-flex align-items-center gap-3">
+                    <input type="number" class="form-control w-auto" min="0" max="12" step="1"
+                        t-att-value="prefs.esy_launcher_columns" t-on-change="setColumns"/>
+                    <span class="small text-muted">0 = automatic, based on screen width</span>
+                </div>
+            </fieldset>
+        </Dialog>
+    </t>
+</templates>

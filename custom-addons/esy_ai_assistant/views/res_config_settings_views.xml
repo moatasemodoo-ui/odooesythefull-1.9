@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- IMPORTANT: priority MUST stay above the core settings view (16).
+         Odoo picks the default form view for res.config.settings by
+         (priority, name, id). This view is a second PRIMARY form view for
+         that model, and with the default priority 16 its name
+         ("esy...") sorts before the core view ("res..."), so it hijacked
+         the default view: every res.config.settings action without an
+         explicit view_id — including the core Settings app — opened the
+         AI Assistant form instead of the general Settings. Priority 100
+         keeps this dedicated page reachable ONLY through its own action
+         (which sets view_id explicitly) and never as the default. -->
+    <record id="view_esy_ai_assistant_settings" model="ir.ui.view">
+        <field name="name">esy.ai.assistant.settings</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <form string="AI Assistant Settings">
+                <header>
+                    <button name="action_esy_ai_assistant_test_connection" type="object"
+                            string="Test Connection" class="btn-primary"/>
+                </header>
+                <sheet>
+                    <group string="Google Gemini">
+                        <field name="esy_ai_assistant_api_key" password="True"/>
+                        <field name="esy_ai_assistant_model"/>
+                    </group>
+                    <group string="Daily WhatsApp Summary">
+                        <field name="esy_ai_assistant_daily_summary_enabled"/>
+                        <field name="esy_ai_assistant_daily_summary_number"
+                               placeholder="+967700000000"/>
+                        <field name="esy_ai_assistant_daily_summary_hour" widget="float_time"/>
+                        <div class="alert alert-info" role="alert" colspan="2">
+                            <p>Every morning the manager receives ONE WhatsApp message with yesterday's invoices, today's confirmed orders, cash/bank/wallet balances, the top unpaid debts and low-stock alerts — sent from the connected WhatsApp number.</p>
+                            <p>The feature is OFF and sends nothing until it is enabled here AND a manager number is set. Every send, skip and failure is recorded under AI Assistant → Daily Summary Log.</p>
+                            <p><strong>Privacy note:</strong> the summary is delivered as a conversation on the connected number's primary team — team members who can open that team's inbox can read it. It contains company balances and the largest customer debts, so make sure that team's membership is appropriate.</p>
+                        </div>
+                    </group>
+                    <group string="How to get a free API key">
+                        <div class="alert alert-info" role="alert">
+                            <p>1. Open Google AI Studio and sign in with a Google account.</p>
+                            <p>2. Create a free API key and paste it in the field above, then save.</p>
+                            <p>3. Press "Test Connection" to check that the key works.</p>
+                            <p>The free plan has a daily usage limit; if the team needs more, the key can be upgraded later without changing the assistant.</p>
+                        </div>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

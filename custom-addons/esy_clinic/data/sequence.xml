@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="seq_esy_clinic_patient" model="ir.sequence">
+        <field name="name">رقم ملف المريض</field>
+        <field name="code">esy.clinic.patient</field>
+        <field name="prefix">CL-</field>
+        <field name="padding">4</field>
+        <field name="number_increment">1</field>
+    </record>
+
+    <record id="seq_esy_clinic_visit" model="ir.sequence">
+        <field name="name">رقم الزيارة</field>
+        <field name="code">esy.clinic.visit</field>
+        <field name="prefix">V-</field>
+        <field name="padding">4</field>
+        <field name="number_increment">1</field>
+    </record>
+</odoo>

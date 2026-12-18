@@ -1,0 +1,21 @@
+<odoo>
+    <record id="action_travel_dashboard" model="ir.actions.client"><field name="name">Travel Dashboard</field><field name="tag">travel_tourism.dashboard</field></record>
+    <record id="action_travel_expiring_passports" model="ir.actions.act_window"><field name="name">Passport Expiry Review</field><field name="res_model">travel.booking.traveler</field><field name="view_mode">list,form</field><field name="domain">[('passport_expiry_date','!=',False)]</field></record>
+    <menuitem id="menu_travel_root" name="Travel &amp; Tourism" sequence="35" action="action_travel_dashboard" groups="travel_tourism.group_travel_user" web_icon="travel_tourism,static/description/icon.png"/>
+    <menuitem id="menu_travel_dashboard" name="Dashboard" parent="menu_travel_root" action="action_travel_dashboard" sequence="1" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_operations" name="Operations" parent="menu_travel_root" sequence="10" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_bookings" name="Bookings" parent="menu_travel_operations" action="action_travel_bookings" sequence="1" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_visas" name="Visa Applications" parent="menu_travel_operations" action="action_travel_visas" sequence="2" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_expiring" name="Passport Expiry Review" parent="menu_travel_operations" action="action_travel_expiring_passports" sequence="3" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_packages" name="Packages" parent="menu_travel_operations" action="action_travel_packages" sequence="4" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_payments" name="Payments" parent="menu_travel_operations" action="action_travel_payments" sequence="5" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_carrier_wallets" name="Carrier Wallets" parent="menu_travel_operations" action="action_travel_carrier_wallets" sequence="6" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_wallet_lines" name="Wallet Movements" parent="menu_travel_operations" action="action_travel_carrier_wallet_lines" sequence="7" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_reports" name="Reports" parent="menu_travel_root" sequence="20" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_booking_analysis" name="Booking and Sales Analysis" parent="menu_travel_reports" action="action_travel_booking_report" sequence="1" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_visa_analysis" name="Visa Analysis" parent="menu_travel_reports" action="action_travel_visa_report" sequence="2" groups="travel_tourism.group_travel_user"/>
+    <menuitem id="menu_travel_configuration" name="Configuration" parent="menu_travel_root" sequence="90" groups="travel_tourism.group_travel_manager"/>
+    <menuitem id="menu_travel_destinations" name="Destinations" parent="menu_travel_configuration" action="action_travel_destination" sequence="1" groups="travel_tourism.group_travel_manager"/>
+    <menuitem id="menu_travel_service_types" name="Service Types" parent="menu_travel_configuration" action="action_travel_service_type" sequence="2" groups="travel_tourism.group_travel_manager"/>
+    <menuitem id="menu_travel_sources" name="Booking Sources" parent="menu_travel_configuration" action="action_travel_booking_source" sequence="3" groups="travel_tourism.group_travel_manager"/>
+</odoo>

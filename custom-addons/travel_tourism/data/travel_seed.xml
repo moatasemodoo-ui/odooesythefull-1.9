@@ -1,0 +1,12 @@
+<odoo noupdate="1">
+    <record id="travel_service_air" model="travel.service.type"><field name="name">Air Ticket</field><field name="code">AIR</field><field name="service_kind">air</field></record>
+    <record id="travel_service_hotel" model="travel.service.type"><field name="name">Hotel</field><field name="code">HOTEL</field><field name="service_kind">hotel</field></record>
+    <record id="travel_service_visa" model="travel.service.type"><field name="name">Visa</field><field name="code">VISA</field><field name="service_kind">visa</field></record>
+    <record id="travel_service_tour" model="travel.service.type"><field name="name">Tour Package</field><field name="code">TOUR</field><field name="service_kind">tour</field></record>
+    <record id="travel_service_transport" model="travel.service.type"><field name="name">Transport</field><field name="code">TRANS</field><field name="service_kind">transport</field></record>
+    <record id="travel_service_insurance" model="travel.service.type"><field name="name">Travel Insurance</field><field name="code">INS</field><field name="service_kind">insurance</field></record>
+    <record id="travel_booking_source_walkin" model="travel.booking.source"><field name="name">Walk-in</field></record>
+    <record id="travel_booking_source_website" model="travel.booking.source"><field name="name">Website</field></record>
+    <record id="travel_booking_source_phone" model="travel.booking.source"><field name="name">Phone</field></record>
+    <record id="travel_booking_source_partner" model="travel.booking.source"><field name="name">Travel Agent / Partner</field></record>
+</odoo>

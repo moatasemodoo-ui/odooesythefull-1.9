@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_esy_clinic_patient_list" model="ir.ui.view">
+        <field name="name">esy.clinic.patient.list</field>
+        <field name="model">esy.clinic.patient</field>
+        <field name="arch" type="xml">
+            <list string="المرضى">
+                <field name="file_no" string="رقم الملف"/>
+                <field name="name" string="اسم المريض"/>
+                <field name="phone" string="رقم الهاتف"/>
+                <field name="birth_date" string="تاريخ الميلاد"/>
+                <field name="age" string="العمر"/>
+                <field name="gender" string="الجنس"/>
+                <field name="amount_due" string="رصيد مستحق"/>
+                <field name="appointment_count" string="عدد المواعيد"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_esy_clinic_patient_form" model="ir.ui.view">
+        <field name="name">esy.clinic.patient.form</field>
+        <field name="model">esy.clinic.patient</field>
+        <field name="arch" type="xml">
+            <form string="مريض">
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_appointments" type="object"
+                                class="oe_stat_button" icon="fa-calendar">
+                            <field name="appointment_count" widget="statinfo"
+                                   string="المواعيد"/>
+                        </button>
+                        <button name="action_open_visits" type="object"
+                                class="oe_stat_button" icon="fa-stethoscope">
+                            <field name="visit_count" widget="statinfo"
+                                   string="الزيارات"/>
+                        </button>
+                        <button name="action_open_statement" type="object"
+                                class="oe_stat_button" icon="fa-money">
+                            <field name="amount_due" widget="statinfo"
+                                   string="مستحق"/>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="اسم المريض"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="file_no"/>
+                            <field name="phone"/>
+                        </group>
+                        <group>
+                            <field name="birth_date"/>
+                            <field name="age" readonly="1"/>
+                            <field name="gender"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="المواعيد" name="appointments">
+                            <field name="appointment_ids">
+                                <list>
+                                    <field name="date_start"/>
+                                    <field name="doctor_id"/>
+                                    <field name="state" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="الزيارات السابقة" name="visits">
+                            <field name="visit_ids">
+                                <list>
+                                    <field name="date"/>
+                                    <field name="doctor_id"/>
+                                    <field name="visit_type" widget="badge"/>
+                                    <field name="state" widget="badge"/>
+                                    <field name="followup_date"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="السجل الطبي" name="medical"
+                              groups="esy_clinic.group_esy_clinic_doctor,esy_clinic.group_esy_clinic_manager">
+                            <group>
+                                <field name="allergies"
+                                       placeholder="حساسية معروفة…"/>
+                                <field name="chronic_diseases"
+                                       placeholder="أمراض مزمنة…"/>
+                            </group>
+                        </page>
+                        <page string="المرفقات" name="attachments">
+                            <field name="attachment_ids"
+                                   widget="many2many_binary"
+                                   string="تحاليل وأشعة وتقارير"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_esy_clinic_patient" model="ir.actions.act_window">
+        <field name="name">المرضى</field>
+        <field name="res_model">esy.clinic.patient</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

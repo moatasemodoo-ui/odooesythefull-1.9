@@ -1,0 +1,12 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_carpentry_order,carpentry.order,model_carpentry_order,base.group_user,1,1,1,1
+access_carpentry_order_line,carpentry.order.line,model_carpentry_order_line,base.group_user,1,1,1,1
+access_carpentry_order_material,carpentry.order.material,model_carpentry_order_material,base.group_user,1,1,1,1
+access_carpentry_payment,carpentry.payment,model_carpentry_payment,base.group_user,1,1,1,1
+access_carpentry_task,carpentry.task,model_carpentry_task,base.group_user,1,1,1,1
+access_carpentry_stage,carpentry.stage,model_carpentry_stage,base.group_user,1,1,1,1
+access_carpentry_worker,carpentry.worker,model_carpentry_worker,base.group_user,1,1,1,1
+access_carpentry_material,carpentry.material,model_carpentry_material,base.group_user,1,1,1,1
+access_carpentry_material_move,carpentry.material.move,model_carpentry_material_move,base.group_user,1,1,1,1
+access_carpentry_off_day,carpentry.off.day,model_carpentry_off_day,base.group_user,1,1,1,1
+access_carpentry_holiday,carpentry.holiday,model_carpentry_holiday,base.group_user,1,1,1,1

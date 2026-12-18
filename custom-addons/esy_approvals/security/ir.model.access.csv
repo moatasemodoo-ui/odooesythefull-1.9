@@ -1,0 +1,12 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_esy_approval_category_user,esy.approval.category user read,model_esy_approval_category,base.group_user,1,0,0,0
+access_esy_approval_category_admin,esy.approval.category admin,model_esy_approval_category,base.group_system,1,1,1,1
+access_esy_approval_category_step_user,esy.approval.category.step user read,model_esy_approval_category_step,base.group_user,1,0,0,0
+access_esy_approval_category_step_admin,esy.approval.category.step admin,model_esy_approval_category_step,base.group_system,1,1,1,1
+access_esy_approval_request_user,esy.approval.request user,model_esy_approval_request,base.group_user,1,1,1,0
+access_esy_approval_request_admin,esy.approval.request admin,model_esy_approval_request,base.group_system,1,1,1,1
+access_esy_approval_request_line_user,esy.approval.request.line user,model_esy_approval_request_line,base.group_user,1,1,1,0
+access_esy_approval_request_line_admin,esy.approval.request.line admin,model_esy_approval_request_line,base.group_system,1,1,1,1
+access_esy_payment_request_user,esy.payment.request user,model_esy_payment_request,base.group_user,1,1,1,0
+access_esy_payment_request_admin,esy.payment.request admin,model_esy_payment_request,base.group_system,1,1,1,1
+access_esy_approval_reject_wizard_user,esy.approval.reject.wizard user,model_esy_approval_reject_wizard,base.group_user,1,1,1,0

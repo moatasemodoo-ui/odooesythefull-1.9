@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_flousflow_obligation_user,flousflow.obligation user,model_flousflow_obligation,base.group_user,1,1,1,0
+access_flousflow_obligation_payment_user,flousflow.obligation.payment user,model_flousflow_obligation_payment,base.group_user,1,1,1,0
+access_flousflow_obligation_fine_user,flousflow.obligation.fine user,model_flousflow_obligation_fine,base.group_user,1,1,1,0

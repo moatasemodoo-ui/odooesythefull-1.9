@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_account_move_additional_costs" model="ir.ui.view">
+        <field name="name">account.move.additional.costs</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <field name="esy_additional_costs_loaded" invisible="1"/>
+                <button name="action_open_additional_costs_wizard" type="object"
+                        string="إضافة التكاليف الإضافية" class="btn-primary"
+                        invisible="move_type != 'in_invoice' or state == 'cancel' or esy_additional_costs_loaded"
+                        groups="purchase.group_purchase_user,account.group_account_user"/>
+            </xpath>
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button type="object" name="action_view_additional_cost_operations"
+                        class="oe_stat_button" icon="fa-calculator"
+                        invisible="esy_additional_cost_count == 0">
+                    <field name="esy_additional_cost_count" widget="statinfo"
+                           string="التكاليف الإضافية"/>
+                </button>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,948 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_saas_billing
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 11:48+0000\n"
+"PO-Revision-Date: 2026-11-30 11:48+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "%(t)s — %(p)s (%(per)s)"
+msgstr "%(t)s — %(p)s (%(per)s)"
+
+#. module: esy_saas_billing
+#: model:ir.model.constraint,message:esy_saas_billing.constraint_esy_saas_subscription_period_period_key_unique
+msgid "A subscription can only claim each billing period once."
+msgstr "لا يمكن للاشتراك أن يطالب بفترة فوترة إلا مرة واحدة."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_needaction
+msgid "Action Needed"
+msgstr "يلزم إجراء"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid "Activate"
+msgstr "تفعيل"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription__state__active
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_tenant__billing_state__active
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_search
+msgid "Active"
+msgstr "نشط"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid ""
+"After an invoice's due date, the tenant keeps working for this many days; "
+"past it, non-payment escalates (expiry pulled back to the paid-through date,"
+" then the agent's read-only grace and block ladder)."
+msgstr ""
+"بعد تاريخ استحقاق الفاتورة، يواصل العميل العمل هذا العدد من الأيام؛ وبعده "
+"يتصعّد عدم الدفع (يُسحب الانتهاء راجعًا إلى تاريخ المدفوع حتى، ثم يبدأ سلم "
+"الوكيل: سماح للقراءة فقط ثم الحظر)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription__period_type__annual
+msgid "Annual"
+msgstr "سنوي"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid "Basic price"
+msgstr "سعر الأساسية"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__amount
+msgid "Billed amount"
+msgstr "المبلغ المفوتر"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_tenant__billing_state
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_operation__type__billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_tenant_form_billing
+msgid "Billing"
+msgstr "الفوترة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__partner_id
+msgid "Billing contact"
+msgstr "جهة اتصال الفوترة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_res_config_settings__esy_billing_currency
+msgid "Billing currency (code)"
+msgstr "عملة الفوترة (الرمز)"
+
+#. module: esy_saas_billing
+#: model:ir.actions.act_window,name:esy_saas_billing.action_period
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__period_ids
+#: model:ir.ui.menu,name:esy_saas_billing.menu_saas_periods
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_period_list
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid "Billing periods"
+msgstr "فترات الفوترة"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "Billing run failed: %s"
+msgstr "فشل تشغيل الفوترة: %s"
+
+#. module: esy_saas_billing
+#: model:ir.actions.act_window,name:esy_saas_billing.action_billing_settings
+#: model:ir.ui.menu,name:esy_saas_billing.menu_saas_billing_settings
+msgid "Billing settings"
+msgstr "إعدادات الفوترة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_tenant__billing_summary
+msgid "Billing summary"
+msgstr "ملخص الفوترة"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "Billing sync FAILED (expiry %(e)s not pushed to the tenant): %(err)s"
+msgstr "فشلت مزامنة الفوترة (لم يُدفع الانتهاء %(e)s إلى العميل): %(err)s"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "Billing sync: tenant expiry set to %s."
+msgstr "مزامنة الفوترة: ضُبط انتهاء العميل إلى %s."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Billing: ESCALATED — an invoice is unpaid past the %(g)s-day grace. The "
+"tenant's expiry is pulled back to %(e)s; the tenant agent's read-only grace "
+"/ block ladder now applies. Register the payment and re-run billing to "
+"restore."
+msgstr ""
+"الفوترة: تم التصعيد — توجد فاتورة غير مدفوعة تجاوزت مهلة %(g)s يوم. سُحب "
+"انتهاء العميل راجعًا إلى %(e)s؛ ويُطبّق الآن سلم الوكيل (سماح القراءة فقط / "
+"الحظر). سجّل الدفعة وأعد تشغيل الفوترة للاستعادة."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Billing: NO INVOICE created for %(t)s, period %(start)s → %(end)s — the "
+"price for package '%(pkg)s' is not set (parameter "
+"esy_saas_billing.price_%(code)s is empty). Set the price and re-run billing;"
+" nothing was advanced or charged."
+msgstr ""
+"الفوترة: لم تُنشأ فاتورة لـ%(t)s، الفترة %(start)s ← %(end)s — سعر الباقة "
+"«%(pkg)s» غير مضبوط (المعامل esy_saas_billing.price_%(code)s فارغ). اضبط "
+"السعر وأعد تشغيل الفوترة؛ لم يُقدّم شيء ولم يُحصّل شيء."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Billing: draft invoice %(inv)s created for period %(start)s → %(end)s — "
+"%(amount)s %(cur)s."
+msgstr ""
+"الفوترة: أُنشئت مسودة الفاتورة %(inv)s للفترة %(start)s ← %(end)s — "
+"%(amount)s %(cur)s."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "Billing: escalation cleared — expiry restored to %(e)s."
+msgstr "الفوترة: أُزيل التصعيد — أُعيد الانتهاء إلى %(e)s."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Billing: invoice for %(t)s, period %(start)s could not be created: %(e)s"
+msgstr "الفوترة: تعذّر إنشاء فاتورة %(t)s للفترة %(start)s: %(e)s"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Billing: the invoice for period %(start)s no longer exists (deleted); the "
+"period returned to pending and will be re-invoiced."
+msgstr ""
+"الفوترة: فاتورة الفترة %(start)s لم تعد موجودة (حُذفت)؛ عادت الفترة إلى "
+"الانتظار وستُفوتر من جديد."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Billing: the invoice for period %(start)s was cancelled by the provider; the"
+" period returned to pending and will be re-invoiced on the next run."
+msgstr ""
+"الفوترة: ألغى المزوّد فاتورة الفترة %(start)s؛ عادت الفترة إلى الانتظار "
+"وستُفوتر في التشغيل التالي."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Billing: the payment covering period %(start)s no longer settles invoice "
+"%(inv)s (payment state: %(ps)s); the period is unpaid again."
+msgstr ""
+"الفوترة: الدفعة التي كانت تغطي الفترة %(start)s لم تعد تسوّي الفاتورة "
+"%(inv)s (حالة الدفع: %(ps)s)؛ الفترة غير مدفوعة مجددًا."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__blocked_reason
+msgid "Blocked reason"
+msgstr "سبب التعطّل"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid "Cancel subscription"
+msgstr "إلغاء الاشتراك"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid ""
+"Cancel this subscription? Billing will stop managing the tenant's expiry "
+"(the tenant itself is NOT touched)."
+msgstr ""
+"إلغاء هذا الاشتراك؟ ستتوقف الفوترة عن إدارة انتهاء العميل (العميل نفسه لا "
+"يُلمس)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription__state__cancelled
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription_period__state__cancelled
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_tenant__billing_state__cancelled
+msgid "Cancelled"
+msgstr "ملغي"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid "Commercial price"
+msgstr "سعر التجارية"
+
+#. module: esy_saas_billing
+#: model:ir.model,name:esy_saas_billing.model_res_config_settings
+msgid "Config Settings"
+msgstr "إعدادات التهيئة"
+
+#. module: esy_saas_billing
+#: model_terms:ir.actions.act_window,help:esy_saas_billing.action_subscription
+msgid ""
+"Create one subscription per tenant. Prices come from\n"
+"                the billing parameters (SaaS Manager -&gt; Billing\n"
+"                settings): while a package's price is unset, its\n"
+"                periods produce no invoice — only a visible\n"
+"                \"price not set\" event."
+msgstr ""
+"أنشئ اشتراكًا واحدًا لكل عميل. الأسعار تأتي من معاملات الفوترة (مدير SaaS ← "
+"إعدادات الفوترة): ما دام سعر باقة غير مضبوط، لا تنتج فتراتها أي فاتورة — فقط"
+" حدث مرئي «السعر غير مضبوط»."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__create_uid
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__create_uid
+msgid "Created by"
+msgstr "أنشأه"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__create_date
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid "Currency code"
+msgstr "رمز العملة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_res_config_settings__esy_billing_currency
+msgid ""
+"Currency code for subscription invoices (e.g. USD). Empty = the provider "
+"company's own currency."
+msgstr ""
+"رمز عملة فواتير الاشتراكات (مثال: USD). فارغ = عملة شركة المزوّد نفسها."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__current_period_label
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid "Current period"
+msgstr "الفترة الحالية"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__date_end
+msgid "Date End"
+msgstr "تاريخ النهاية"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__date_start
+msgid "Date Start"
+msgstr "تاريخ البداية"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_res_config_settings__esy_billing_grace_days
+msgid ""
+"Days after an invoice's due date before non-payment escalates (the tenant's "
+"expiry is pulled back to the paid-through date and the agent's ladder "
+"engages)."
+msgstr ""
+"عدد الأيام بعد تاريخ استحقاق الفاتورة قبل تصعيد عدم الدفع (يُسحب انتهاء "
+"العميل راجعًا إلى تاريخ المدفوع حتى ويبدأ سلم الوكيل)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_operation__display_name
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__display_name
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__display_name
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_tenant__display_name
+#: model:ir.model.fields,field_description:esy_saas_billing.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription__state__draft
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_tenant__billing_state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__due_date
+msgid "Due Date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid ""
+"Empty / 0 = not decided yet: Basic periods create NO invoice, only a visible"
+" 'price not set' event."
+msgstr ""
+"فارغ / 0 = لم يُحسم بعد: فترات الأساسية لا تنشئ أي فاتورة، فقط حدث مرئي "
+"«السعر غير مضبوط»."
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid "Empty = the provider company's currency."
+msgstr "فارغ = عملة شركة المزوّد."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_tenant__billing_state__escalated
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_search
+msgid "Escalated"
+msgstr "مُصعّد"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription__state__escalated
+msgid "Escalated (tenant expiry pulled back)"
+msgstr "مُصعّد (سُحب انتهاء العميل راجعًا)"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__escalated_date
+msgid "Escalated on"
+msgstr "تاريخ التصعيد"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid ""
+"Escalated: an invoice is unpaid past the\n"
+"                        payment grace, so this tenant's expiry was\n"
+"                        pulled back to its paid-through date — the\n"
+"                        tenant agent's read-only grace / login block\n"
+"                        ladder now applies. Register the payment on\n"
+"                        the invoice, then \"Run billing now\" to\n"
+"                        restore the tenant."
+msgstr ""
+"مُصعّد: توجد فاتورة غير مدفوعة تجاوزت مهلة الدفع، فسُحب انتهاء هذا العميل "
+"راجعًا إلى تاريخ مدفوعه حتى — ويُطبّق الآن سلم الوكيل (سماح القراءة فقط / "
+"حظر الدخول). سجّل الدفعة على الفاتورة، ثم «تشغيل الفوترة الآن» لاستعادة "
+"العميل."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription_period__date_end
+msgid "Exclusive end: the period covers [date_start, date_end)."
+msgstr "نهاية حصرية: الفترة تغطي [تاريخ البداية، تاريخ النهاية)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__synced_expiry
+msgid "Expiry synced to tenant"
+msgstr "الانتهاء المزامَن إلى العميل"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_follower_ids
+msgid "Followers"
+msgstr "المتابِعون"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابِعون (الشركاء)"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid "Full price"
+msgstr "سعر الشاملة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_operation__id
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__id
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__id
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_tenant__id
+#: model:ir.model.fields,field_description:esy_saas_billing.field_res_config_settings__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا عُلّم، تتطلب الرسائل الجديدة انتباهك."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__message_has_error
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا عُلّم، توجد رسائل بها خطأ في التسليم."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__invoice_id
+msgid "Invoice"
+msgstr "الفاتورة"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "Invoice %(inv)s created for period %(start)s (%(amount)s %(cur)s)."
+msgstr "أُنشئت الفاتورة %(inv)s للفترة %(start)s (%(amount)s %(cur)s)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__invoice_payment_state
+msgid "Invoice payment"
+msgstr "دفع الفاتورة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__invoice_total
+msgid "Invoice total"
+msgstr "إجمالي الفاتورة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription_period__state__invoiced
+msgid "Invoiced"
+msgstr "مُفوتَر"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_is_follower
+msgid "Is Follower"
+msgstr "هو متابِع"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__write_uid
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__write_date
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__paid_through
+msgid ""
+"Last covered day of the latest fully paid period. Empty means no period has "
+"been paid yet."
+msgstr ""
+"آخر يوم مغطى من أحدث فترة مدفوعة بالكامل. فارغ يعني أنه لم تُدفع أي فترة "
+"بعد."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__last_invoice_id
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid "Last invoice"
+msgstr "آخر فاتورة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__last_invoice_state
+msgid "Last invoice payment"
+msgstr "دفع آخر فاتورة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__sync_error
+msgid "Last tenant-sync error"
+msgstr "آخر خطأ مزامنة مع العميل"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_res_config_settings__esy_billing_price_basic
+msgid ""
+"Leave empty / 0 while the price is undecided: no invoice is generated for "
+"Basic subscriptions, and the gap is logged on each subscription."
+msgstr ""
+"اتركه فارغًا / 0 ما دام السعر غير محسوم: لا تُنشأ فاتورة لاشتراكات الأساسية،"
+" وتُسجّل الفجوة على كل اشتراك."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription__period_type__monthly
+msgid "Monthly"
+msgstr "شهري"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__next_due_date
+msgid "Next due"
+msgstr "الاستحقاق التالي"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"No income account exists for company %(c)s — configure the provider "
+"company's chart of accounts first."
+msgstr ""
+"لا يوجد حساب إيراد للشركة %(c)s — هيّئ دليل حسابات شركة المزوّد أولًا."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "No invoice has been created yet."
+msgstr "لم تُنشأ أي فاتورة بعد."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"No sales journal exists for company %(c)s — configure the provider company's"
+" accounting first."
+msgstr "لا يوجد دفتر مبيعات للشركة %(c)s — هيّئ محاسبة شركة المزوّد أولًا."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_tenant__billing_state__none
+msgid "No subscription"
+msgstr "لا اشتراك"
+
+#. module: esy_saas_billing
+#: model_terms:ir.actions.act_window,help:esy_saas_billing.action_subscription
+msgid "No subscription yet"
+msgstr "لا اشتراك بعد"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__sync_error
+msgid ""
+"Non-empty means the tenant could not be reached at the last sync; the run "
+"retries on its next pass."
+msgstr ""
+"وجود قيمة يعني تعذّر الوصول إلى العميل عند آخر مزامنة؛ يعيد التشغيل المحاولة"
+" في مروره التالي."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراء"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل ذات خطأ التسليم"
+
+#. module: esy_saas_billing
+#: model:ir.model,name:esy_saas_billing.model_esy_saas_subscription_period
+msgid "OdooESY SaaS Billing Period"
+msgstr "فترة فوترة OdooESY SaaS"
+
+#. module: esy_saas_billing
+#: model:ir.model,name:esy_saas_billing.model_esy_saas_operation
+msgid "OdooESY SaaS Operation Log"
+msgstr "سجل عمليات OdooESY SaaS"
+
+#. module: esy_saas_billing
+#: model:ir.model,name:esy_saas_billing.model_esy_saas_subscription
+msgid "OdooESY SaaS Subscription"
+msgstr "اشتراك OdooESY SaaS"
+
+#. module: esy_saas_billing
+#: model:ir.model,name:esy_saas_billing.model_esy_saas_tenant
+msgid "OdooESY SaaS Tenant"
+msgstr "عميل OdooESY SaaS"
+
+#. module: esy_saas_billing
+#: model:ir.actions.server,name:esy_saas_billing.cron_billing_daily_ir_actions_server
+msgid "OdooESY SaaS billing: daily run"
+msgstr "فوترة OdooESY SaaS: التشغيل اليومي"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "OdooESY subscription — %(pkg)s (%(per)s), %(start)s to %(end)s"
+msgstr "اشتراك OdooESY — %(pkg)s (%(per)s)، %(start)s إلى %(end)s"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "Only a draft subscription can be activated."
+msgstr "لا يمكن تفعيل إلا اشتراك في حالة مسودة."
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_tenant_form_billing
+msgid "Open / create subscription"
+msgstr "فتح / إنشاء اشتراك"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription__state__overdue
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_tenant__billing_state__overdue
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_search
+msgid "Overdue"
+msgstr "متأخر"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__package_id
+msgid "Package"
+msgstr "الباقة"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid "Package prices (per billing period)"
+msgstr "أسعار الباقات (لكل فترة فوترة)"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription__last_invoice_state__paid
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription_period__state__paid
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__paid_through
+msgid "Paid through"
+msgstr "مدفوع حتى"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid "Payment discipline"
+msgstr "انضباط الدفع"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_res_config_settings__esy_billing_grace_days
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid "Payment grace (days)"
+msgstr "مهلة الدفع (أيام)"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription_period__state__pending
+msgid "Pending (no invoice)"
+msgstr "بانتظار (لا فاتورة)"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__period_key
+msgid "Period Key"
+msgstr "مفتاح الفترة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__period_type
+msgid "Period Type"
+msgstr "نوع الفترة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_res_config_settings__esy_billing_price_basic
+msgid "Price — Basic (per period)"
+msgstr "السعر — الأساسية (لكل فترة)"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_res_config_settings__esy_billing_price_commercial
+msgid "Price — Commercial (per period)"
+msgstr "السعر — التجارية (لكل فترة)"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_res_config_settings__esy_billing_price_full
+msgid "Price — Full (per period)"
+msgstr "السعر — الشاملة (لكل فترة)"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__company_id
+msgid "Provider company"
+msgstr "شركة المزوّد"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid "Run billing now"
+msgstr "تشغيل الفوترة الآن"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "خطأ في تسليم الرسائل النصية"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.res_config_settings_view_form_billing
+msgid "SaaS Billing"
+msgstr "فوترة SaaS"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "SaaS billing contact for tenant %s (created by esy_saas_billing)."
+msgstr "جهة اتصال فوترة SaaS للعميل %s (أنشأتها esy_saas_billing)."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "SaaS subscription %s"
+msgstr "اشتراك SaaS %s"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription_period__amount
+msgid ""
+"Snapshot of the price parameter used for this period's invoice (0 while no "
+"invoice exists)."
+msgstr ""
+"لقطة من معامل السعر المستخدم لفاتورة هذه الفترة (0 ما دامت لا توجد فاتورة)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__start_date
+msgid "Start Date"
+msgstr "تاريخ البداية"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__start_date
+msgid "Start of the first billing period."
+msgstr "بداية أول فترة فوترة."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__next_due_date
+msgid ""
+"Start of the next period that still needs an invoice (or of the period "
+"currently blocked on a missing price)."
+msgstr ""
+"بداية الفترة التالية التي ما زالت تحتاج فاتورة (أو الفترة المتعطّلة حاليًا "
+"بسبب سعر مفقود)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__state
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__state
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_search
+msgid "State"
+msgstr "الحالة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__name
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__subscription_id
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid "Subscription"
+msgstr "الاشتراك"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Subscription %(s)s has invoiced periods and cannot be deleted — cancel it "
+"instead, so the billing history stays auditable."
+msgstr ""
+"الاشتراك %(s)s له فترات مُفوتَرة ولا يمكن حذفه — ألغه بدلًا من ذلك، لتبقى "
+"سجلات الفوترة قابلة للتدقيق."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid "Subscription activated: %(pkg)s, %(per)s, from %(start)s."
+msgstr "فُعّل الاشتراك: %(pkg)s، %(per)s، من %(start)s."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Subscription cancelled. Billing no longer manages this tenant's expiry — "
+"manage it from the tenant form (Renew / Suspend)."
+msgstr ""
+"أُلغي الاشتراك. لم تعد الفوترة تدير انتهاء هذا العميل — أدِره من نموذج "
+"العميل (تجديد / إيقاف)."
+
+#. module: esy_saas_billing
+#: model:ir.actions.act_window,name:esy_saas_billing.action_subscription
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_tenant__subscription_ids
+#: model:ir.ui.menu,name:esy_saas_billing.menu_saas_subscriptions
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_list
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_search
+msgid "Subscriptions"
+msgstr "الاشتراكات"
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_search
+msgid "Sync failed"
+msgstr "فشلت المزامنة"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__tenant_id
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription_period__tenant_id
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_search
+msgid "Tenant"
+msgstr "العميل"
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"Tenant %(t)s already has a live subscription (%(s)s). Cancel it before "
+"creating another."
+msgstr "للعميل %(t)s اشتراك حي أصلًا (%(s)s). ألغه قبل إنشاء آخر."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"The %(f)s of subscription %(s)s cannot be changed once billing periods exist"
+" — the period schedule is built on them. Cancel this subscription and create"
+" a new one instead."
+msgstr ""
+"لا يمكن تغيير %(f)s للاشتراك %(s)s بعد وجود فترات فوترة — جدول الفترات مبني "
+"عليها. ألغِ هذا الاشتراك وأنشئ واحدًا جديدًا بدلًا منه."
+
+#. module: esy_saas_billing
+#. odoo-python
+#: code:addons/esy_saas_billing/models/subscription.py:0
+msgid ""
+"The billing currency parameter esy_saas_billing.currency is set to '%(c)s', "
+"which is not a known currency. Fix the parameter (or clear it to use the "
+"company currency)."
+msgstr ""
+"معامل عملة الفوترة esy_saas_billing.currency مضبوط على «%(c)s»، وهي عملة غير"
+" معروفة. صحّح المعامل (أو امسحه لاستخدام عملة الشركة)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__synced_expiry
+msgid ""
+"The esy_saas.expiry_date value last VERIFIED in the tenant database by the "
+"billing sync (read back on every run, re-pushed whenever it drifts)."
+msgstr ""
+"قيمة esy_saas.expiry_date آخر ما تحققت منه مزامنة الفوترة في قاعدة بيانات "
+"العميل (تُقرأ راجعًا في كل تشغيل، وتُعاد دفعها كلما انحرفت)."
+
+#. module: esy_saas_billing
+#: model_terms:ir.ui.view,arch_db:esy_saas_billing.view_subscription_form
+msgid ""
+"The last tenant sync failed — the expiry\n"
+"                        below was NOT pushed into the tenant\n"
+"                        database. The run retries automatically.\n"
+"                        Error:"
+msgstr ""
+"فشلت آخر مزامنة مع العميل — لم يُدفع الانتهاء أدناه إلى قاعدة بيانات العميل."
+" يعيد التشغيل المحاولة تلقائيًا. الخطأ:"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__package_id
+msgid ""
+"The package this subscription bills. Its code selects the price parameter "
+"(esy_saas_billing.price_<code>)."
+msgstr ""
+"الباقة التي يفوترها هذا الاشتراك. رمزها يختار معامل السعر "
+"(esy_saas_billing.price_<code>)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription_period__due_date
+msgid ""
+"The period's invoice is due on this date (billing in advance: the period "
+"start)."
+msgstr "فاتورة الفترة مستحقة في هذا التاريخ (فوترة مقدمًا: بداية الفترة)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__company_id
+msgid ""
+"The provider company the period invoices are issued from (the control "
+"database's own company)."
+msgstr ""
+"شركة المزوّد التي تُصدر فواتير الفترات منها (شركة قاعدة التحكم نفسها)."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__partner_id
+msgid ""
+"The tenant's contact on the PROVIDER's books: period invoices are issued to "
+"this partner. Auto-created at activation, stamped ref=saas:<subdomain> so it"
+" is always found again — and never confused with another tenant's or "
+"customer's partner."
+msgstr ""
+"جهة اتصال العميل في دفاتر المزوّد: تُصدر فواتير الفترات إلى هذا الشريك. "
+"تُنشأ تلقائيًا عند التفعيل، ومختومة ref=saas:<subdomain> لتُوجد دائمًا من "
+"جديد — ولا تُخلط أبدًا مع شريك عميل أو زبون آخر."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_operation__type
+msgid "Type"
+msgstr "النوع"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription_period__period_key
+msgid ""
+"Unique claim key of this period inside its subscription (the period start, "
+"ISO format). The database constraint on (subscription, period_key) is what "
+"makes double-invoicing a period impossible."
+msgstr ""
+"مفتاح المطالبة الفريد لهذه الفترة داخل اشتراكها (بداية الفترة، بصيغة ISO). "
+"قيد قاعدة البيانات على (الاشتراك، مفتاح الفترة) هو ما يجعل فوترة الفترة "
+"مرتين مستحيلة."
+
+#. module: esy_saas_billing
+#: model:ir.model.fields.selection,name:esy_saas_billing.selection__esy_saas_subscription__last_invoice_state__unpaid
+msgid "Unpaid"
+msgstr "غير مدفوع"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,field_description:esy_saas_billing.field_esy_saas_subscription__website_message_ids
+msgid "Website Messages"
+msgstr "رسائل الموقع"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription__website_message_ids
+msgid "Website communication history"
+msgstr "سجل مراسلات الموقع"
+
+#. module: esy_saas_billing
+#: model:ir.model.fields,help:esy_saas_billing.field_esy_saas_subscription_period__blocked_reason
+msgid ""
+"Why this period has no invoice yet (a missing price or a provider accounting"
+" configuration gap). The matching event is posted on the subscription "
+"exactly once per distinct reason."
+msgstr ""
+"لماذا لا توجد فاتورة لهذه الفترة بعد (سعر مفقود أو فجوة في تهيئة محاسبة "
+"المزوّد). يُنشر الحدث المطابق على الاشتراك مرة واحدة بالضبط لكل سبب مميز."

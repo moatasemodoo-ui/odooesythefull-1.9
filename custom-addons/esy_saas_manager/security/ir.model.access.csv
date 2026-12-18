@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_esy_saas_package_admin,esy.saas.package saas admin,model_esy_saas_package,esy_saas_manager.group_saas_admin,1,1,1,1
+access_esy_saas_sector_admin,esy.saas.sector saas admin,model_esy_saas_sector,esy_saas_manager.group_saas_admin,1,1,1,1
+access_esy_saas_tenant_admin,esy.saas.tenant saas admin,model_esy_saas_tenant,esy_saas_manager.group_saas_admin,1,1,1,1
+access_esy_saas_operation_admin,esy.saas.operation saas admin,model_esy_saas_operation,esy_saas_manager.group_saas_admin,1,1,1,0
+access_ir_module_module_saas_admin,ir.module.module saas admin read,base.model_ir_module_module,esy_saas_manager.group_saas_admin,1,0,0,0

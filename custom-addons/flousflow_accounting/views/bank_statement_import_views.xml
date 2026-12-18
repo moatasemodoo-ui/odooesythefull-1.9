@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of FlousFlow Accounting -->
+<odoo>
+    <record id="flousflow_bank_statement_import_view_form" model="ir.ui.view">
+        <field name="name">flousflow.bank.statement.import.form</field>
+        <field name="model">flousflow.bank.statement.import</field>
+        <field name="arch" type="xml">
+            <form string="Import Bank Statement">
+                <sheet>
+                    <div class="oe_title">
+                        <h1>Import Bank Statement</h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="journal_id" options="{'no_create': True}"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="statement_name"/>
+                        </group>
+                        <group>
+                            <field name="file" filename="filename"/>
+                            <field name="filename" invisible="1"/>
+                        </group>
+                    </group>
+                    <group string="Automatic Matching">
+                        <group>
+                            <field name="auto_reconcile"/>
+                            <field name="min_score" invisible="not auto_reconcile"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="alert">
+                        CSV or XLSX with a header row: Date, Reference (or
+                        Description), Amount — or separate Debit/Credit
+                        columns — and an optional Partner column. Imported
+                        lines with exactly one exact-amount match can be
+                        reconciled automatically; everything else stays
+                        open for the manual reconciliation session.
+                    </div>
+                    <group string="Result" invisible="not statement_id">
+                        <field name="statement_id" readonly="1"/>
+                        <field name="imported_count" readonly="1"/>
+                        <field name="matched_count" readonly="1"/>
+                        <field name="result_text" readonly="1" nolabel="1"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_import" type="object" string="Import"
+                            class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="flousflow_bank_statement_import_action" model="ir.actions.act_window">
+        <field name="name">Import Bank Statement</field>
+        <field name="res_model">flousflow.bank.statement.import</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

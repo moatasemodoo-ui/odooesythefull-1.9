@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_esy_audit_rule_admin,esy.audit.rule admin,model_esy_audit_rule,base.group_system,1,1,1,1
+access_esy_audit_log_admin,esy.audit.log admin read,model_esy_audit_log,base.group_system,1,0,0,0
+access_esy_backup_admin,esy.backup admin,model_esy_backup,base.group_system,1,0,0,1
+access_esy_backup_wizard_admin,esy.backup.wizard admin,model_esy_backup_wizard,base.group_system,1,1,1,0

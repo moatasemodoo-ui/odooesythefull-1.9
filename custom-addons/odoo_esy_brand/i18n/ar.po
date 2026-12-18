@@ -1,0 +1,365 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 00:00+0000\n"
+"PO-Revision-Date: 2026-11-24 00:00+0000\n"
+"Last-Translator: OdooESY Ready build\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: odoo_esy_brand
+msgid "Odoo.Esy Brand"
+msgstr "هوية Odoo.Esy"
+
+#. module: odoo_esy_brand
+msgid ""
+"Odoo.Esy product identity: emerald/navy palette and Arabic-first typography "
+"over Minimalism"
+msgstr "هوية منتج Odoo.Esy: لوحة زمردي/كحلي وخطوط عربية أولاً فوق Minimalism"
+
+#. module: odoo_esy_brand
+msgid "Arabic-first business management for small and medium companies"
+msgstr "إدارة أعمال عربية أولاً للشركات الصغيرة والمتوسطة"
+
+#. module: odoo_esy_brand
+msgid "Odoo.Esy"
+msgstr "Odoo.Esy"
+
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,field_description:odoo_esy_brand.field_res_users__esy_icon_size
+msgid "Icon Size"
+msgstr "حجم الأيقونات"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,field_description:odoo_esy_brand.field_res_users__esy_tile_size
+msgid "App Tile Size"
+msgstr "حجم مربعات التطبيقات"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,field_description:odoo_esy_brand.field_res_users__esy_name_size
+msgid "App Name Size"
+msgstr "حجم أسماء التطبيقات"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,field_description:odoo_esy_brand.field_res_users__esy_spacing
+msgid "App Spacing"
+msgstr "المسافات بين التطبيقات"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,field_description:odoo_esy_brand.field_res_users__esy_launcher_columns
+msgid "Apps per Row"
+msgstr "عدد التطبيقات في الصف"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,help:odoo_esy_brand.field_res_users__esy_icon_size
+msgid "Size of the app icons on the home app launcher."
+msgstr "حجم أيقونات التطبيقات في لوحة التطبيقات الرئيسية."
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,help:odoo_esy_brand.field_res_users__esy_tile_size
+msgid "Size of the app tiles (width and height) on the home app launcher."
+msgstr "حجم مربعات التطبيقات (العرض والارتفاع) في لوحة التطبيقات الرئيسية."
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,help:odoo_esy_brand.field_res_users__esy_name_size
+msgid "Font size of the app names under the launcher icons."
+msgstr "حجم خط أسماء التطبيقات أسفل الأيقونات."
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,help:odoo_esy_brand.field_res_users__esy_spacing
+msgid "Horizontal and vertical spacing between app tiles on the launcher."
+msgstr "المسافات الأفقية والعمودية بين مربعات التطبيقات."
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,help:odoo_esy_brand.field_res_users__esy_launcher_columns
+msgid "Number of apps in each launcher row. Leave 0 for automatic layout based on the screen width."
+msgstr "عدد التطبيقات في كل صف. اتركه 0 للتوزيع التلقائي حسب عرض الشاشة."
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_icon_size__small
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_tile_size__small
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_name_size__small
+msgid "Small"
+msgstr "صغير"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_icon_size__medium
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_tile_size__medium
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_name_size__medium
+msgid "Medium"
+msgstr "متوسط"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_icon_size__large
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_tile_size__large
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_name_size__large
+msgid "Large"
+msgstr "كبير"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_spacing__compact
+msgid "Compact"
+msgstr "مدمجة"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_spacing__comfortable
+msgid "Comfortable"
+msgstr "مريحة"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields.selection,name:odoo_esy_brand.selection__res_users__esy_spacing__wide
+msgid "Wide"
+msgstr "واسعة"
+
+#. module: odoo_esy_brand
+#: model:ir.ui.view,arch_db:odoo_esy_brand.view_users_form_simple_modif_appearance
+msgid "Appearance — App Launcher"
+msgstr "المظهر — لوحة التطبيقات"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/js/appearance.js:0
+msgid "Appearance"
+msgstr "المظهر"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/js/appearance.js:0
+msgid "Appearance — app sizes and theme"
+msgstr "المظهر — أحجام التطبيقات والثيم"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/js/user_menu.js:0
+msgid "Appearance Settings"
+msgstr "إعدادات المظهر"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/js/appearance.js:0
+msgid "Could not save your appearance settings. Your previous settings were restored."
+msgstr "تعذّر حفظ إعدادات المظهر، وتمت استعادة إعداداتك السابقة."
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid ""
+"These settings are saved for your user only and are restored\n"
+"                every time you sign in, on any device."
+msgstr "تُحفظ هذه الإعدادات لمستخدمك فقط، وتُستعاد في كل مرة تسجّل فيها الدخول، على أي جهاز."
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid "Day / night mode"
+msgstr "الوضع النهاري / الليلي"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid "Day mode"
+msgstr "الوضع النهاري"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid "Night mode"
+msgstr "الوضع الليلي"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid "Icon size"
+msgstr "حجم الأيقونات"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid "App tile size"
+msgstr "حجم مربعات التطبيقات"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid "App name size"
+msgstr "حجم أسماء التطبيقات"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid "Spacing between apps"
+msgstr "المسافات بين التطبيقات"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid "Apps per row"
+msgstr "عدد التطبيقات في الصف"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/xml/appearance.xml:0
+msgid "0 = automatic, based on screen width"
+msgstr "0 = تلقائي، حسب عرض الشاشة"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/js/global_search.js:0
+msgid "Customers"
+msgstr "العملاء"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/js/global_search.js:0
+msgid "Sales Orders"
+msgstr "أوامر البيع"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/js/global_search.js:0
+msgid "Products"
+msgstr "المنتجات"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/js/global_search.js:0
+msgid "Invoices"
+msgstr "الفواتير"
+
+#. module: odoo_esy_brand
+#. odoo-javascript
+#: code:addons/odoo_esy_brand/static/src/js/user_menu.js:0
+msgid "My Package"
+msgstr "باقتي"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,field_description:odoo_esy_brand.field_res_config_settings__esy_portal_url
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.res_config_settings_view_form
+msgid "Our Website URL (My Package Button)"
+msgstr "رابط موقعنا (زر باقتي)"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,help:odoo_esy_brand.field_res_config_settings__esy_portal_url
+msgid "Address opened by the «My Package» item in the user menu. Keep an internal path (for example /odoo) to stay inside the system, or paste your full website address (https://...) to open it in a new tab."
+msgstr "العنوان الذي يفتحه بند «باقتي» في قائمة المستخدم. أبقِ مسارًا داخليًا (مثل /odoo) للبقاء داخل النظام، أو الصق عنوان موقعك الكامل (https://...) ليفتح في تبويب جديد."
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.res_config_settings_view_form
+msgid "My Package Button"
+msgstr "زر باقتي"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.res_config_settings_view_form
+msgid "The «My Package» item in the user menu opens this address. An internal path (for example /odoo) stays inside the system in the same tab; a full https:// address opens your website in a new tab."
+msgstr "بند «باقتي» في قائمة المستخدم يفتح هذا العنوان. المسار الداخلي (مثل /odoo) يبقى داخل النظام في التبويب نفسه، والعنوان الكامل https:// يفتح موقعك في تبويب جديد."
+
+#. module: odoo_esy_brand
+#: model:ir.actions.act_window,name:odoo_esy_brand.action_esy_brand_settings
+msgid "Odoo.Esy Settings"
+msgstr "إعدادات Odoo.Esy"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,field_description:odoo_esy_brand.field_res_users__esy_force_password_change
+msgid "Force Password Change on First Login"
+msgstr "فرض تغيير كلمة المرور عند أول دخول"
+
+#. module: odoo_esy_brand
+#: model:ir.model.fields,help:odoo_esy_brand.field_res_users__esy_force_password_change
+msgid "When set, this user must change their password at the next login before any application opens. Set automatically for new users and when an administrator sets a user's password through the Change Password action; cleared automatically once the user changes the password."
+msgstr "عند تفعيله، يجب على هذا المستخدم تغيير كلمة مروره عند تسجيل الدخول التالي قبل أن يفتح أي تطبيق. يُفعَّل تلقائيًا للمستخدمين الجدد وعندما يضبط المسؤول كلمة مرور مستخدم من إجراء «تغيير كلمة المرور»، ويُلغى تلقائيًا بمجرد أن يغيّر المستخدم كلمة مروره."
+
+#. module: odoo_esy_brand
+#. odoo-python
+#: code:addons/odoo_esy_brand/models/res_users.py:0
+msgid "The password must be more than 8 characters long."
+msgstr "يجب أن تكون كلمة المرور أكثر من ٨ أحرف."
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.login_username_or_email
+msgid "Username or email"
+msgstr "اسم المستخدم أو البريد الإلكتروني"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.login_username_or_email
+msgid "Enter your username or email"
+msgstr "أدخل اسم المستخدم أو البريد الإلكتروني"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.login_username_or_email
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.force_password_change
+msgid "Enter your password"
+msgstr "أدخل كلمة المرور"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.view_users_simple_form_force_password
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.view_users_form_force_password
+msgid "Login Security"
+msgstr "أمان تسجيل الدخول"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.force_password_change
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.change_password_own_form_policy_hint
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.change_password_wizard_form_policy_hint
+msgid "Password: more than 8 characters"
+msgstr "كلمة المرور: أكثر من ٨ أحرف"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.force_password_change
+msgid "Change your password"
+msgstr "غيّر كلمة المرور"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.force_password_change
+msgid "For your protection, change the temporary password you received."
+msgstr "لحمايتك، غيّر كلمة المرور المؤقتة التي استلمتها."
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.force_password_change
+msgid "New password"
+msgstr "كلمة المرور الجديدة"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.force_password_change
+msgid "Confirm new password"
+msgstr "تأكيد كلمة المرور الجديدة"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.force_password_change
+msgid "Save and continue"
+msgstr "حفظ والمتابعة"
+
+#. module: odoo_esy_brand
+#: model_terms:ir.ui.view,arch_db:odoo_esy_brand.force_password_change
+msgid "Log out"
+msgstr "تسجيل الخروج"
+
+#. module: odoo_esy_brand
+#. odoo-python
+#: code:addons/odoo_esy_brand/controllers/force_password_change.py:0
+msgid "Please enter a new password."
+msgstr "من فضلك أدخل كلمة مرور جديدة."
+
+#. module: odoo_esy_brand
+#. odoo-python
+#: code:addons/odoo_esy_brand/controllers/force_password_change.py:0
+msgid "The new password and its confirmation must be identical."
+msgstr "يجب أن تتطابق كلمة المرور الجديدة مع تأكيدها."
+
+#. module: odoo_esy_brand
+#. odoo-python
+#: code:addons/odoo_esy_brand/controllers/force_password_change.py:0
+msgid "The new password must be different from the current password."
+msgstr "يجب أن تختلف كلمة المرور الجديدة عن كلمة المرور الحالية."
+
+#. module: odoo_esy_brand
+#. odoo-python
+#: code:addons/odoo_esy_brand/models/res_partner.py:0
+msgid "The phone number must not exceed nine digits."
+msgstr "رقم الهاتف يجب ألا يزيد عن تسعة أرقام"

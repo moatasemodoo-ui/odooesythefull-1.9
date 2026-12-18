@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Homepage meta (the homepage page itself stays the core
+         record; its body is our home_ar template inheritance). -->
+    <record id="website.homepage_page" model="website.page">
+        <field name="website_meta_title">Odoo.ESY — نظام إدارة أعمال عربي متكامل</field>
+        <field name="website_meta_description">Odoo.ESY: محاسبة ومبيعات ومخزون وموظفون وواتساب مدمج ومساعد ذكي وقطاعات متخصصة — للشركات المتوسطة والناشئة في اليمن والمنطقة.</field>
+    </record>
+
+    <!-- ================= Arabic pages ================= -->
+    <record id="page_features_rec" model="website.page">
+        <field name="name">المزايا والتطبيقات</field>
+        <field name="url">/features</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_features"/>
+        <field name="website_meta_title">المزايا والتطبيقات | Odoo.ESY</field>
+        <field name="website_meta_description">تطبيقات Odoo.ESY الحقيقية: المحاسبة والتقارير المالية والمبيعات والمخزون ونقطة البيع والموظفون والرواتب والاعتمادات والمستندات ومكتب المساعدة.</field>
+    </record>
+    <record id="page_whatsapp_rec" model="website.page">
+        <field name="name">واتساب للأعمال</field>
+        <field name="url">/whatsapp</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_whatsapp"/>
+        <field name="website_meta_title">واتساب للأعمال | Odoo.ESY</field>
+        <field name="website_meta_description">صندوق وارد واتساب جماعي داخل نظام Odoo.ESY: إرسال الفواتير بضغطة، إسناد المحادثات للفريق، وتذكير الديون من دفتر الديون.</field>
+    </record>
+    <record id="page_ai_rec" model="website.page">
+        <field name="name">المساعد الذكي</field>
+        <field name="url">/ai</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_ai"/>
+        <field name="website_meta_title">المساعد الذكي | Odoo.ESY</field>
+        <field name="website_meta_description">مساعد ذكي داخل Odoo.ESY يجيب بالعربية من أرقام شركتك الحية ويشرح مهام النظام — إضافة مميزة تعمل بصلاحيات المستخدم وقراءة فقط.</field>
+    </record>
+    <record id="page_sectors_rec" model="website.page">
+        <field name="name">القطاعات</field>
+        <field name="url">/sectors</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sectors"/>
+        <field name="website_meta_title">القطاعات | Odoo.ESY</field>
+        <field name="website_meta_description">إضافات قطاعية على أي باقة: المنجرة والأثاث، مزارع الدواجن، السوبرماركت والتجزئة، الإنشاءات والعقارات، السفر والسياحة، الاستيراد والمشتريات الخارجية.</field>
+    </record>
+    <record id="page_sector_carpentry_rec" model="website.page">
+        <field name="name">قطاع المنجرة والأثاث</field>
+        <field name="url">/sectors/carpentry</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_carpentry"/>
+        <field name="website_meta_title">قطاع المنجرة والأثاث | Odoo.ESY</field>
+        <field name="website_meta_description">إدارة منجرة كاملة: عرض سعر يتحول إلى طلب إنتاج، مراحل تصنعها أنت، استهلاك خامة من المخزون، وقطعة جاهزة في المعرض ودفعات بدفتر تختاره.</field>
+    </record>
+    <record id="page_sector_poultry_rec" model="website.page">
+        <field name="name">قطاع مزارع الدواجن</field>
+        <field name="url">/sectors/poultry</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_poultry"/>
+        <field name="website_meta_title">قطاع مزارع الدواجن | Odoo.ESY</field>
+        <field name="website_meta_description">إدارة مزارع دواجن: قطعان وسجلات يومية ومؤشرات FCR وEPEF وبرامج تحصين وبيع حي بالوزن وتقارير ربحية لكل قطيع.</field>
+    </record>
+    <record id="page_sector_supermarket_rec" model="website.page">
+        <field name="name">قطاع السوبرماركت والتجزئة</field>
+        <field name="url">/sectors/supermarket</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_supermarket"/>
+        <field name="website_meta_title">قطاع السوبرماركت والتجزئة | Odoo.ESY</field>
+        <field name="website_meta_description">سوبرماركت بواقع السوق اليمني: دفتر ديون حي بحدود ائتمان، تنبيه قرب انتهاء الصلاحية، وتحديث أسعار من فاتورة المورد بسعرَي صنعاء وعدن.</field>
+    </record>
+    <record id="page_sector_construction_rec" model="website.page">
+        <field name="name">قطاع الإنشاءات والعقارات</field>
+        <field name="url">/sectors/construction</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_construction"/>
+        <field name="website_meta_title">قطاع الإنشاءات والعقارات | Odoo.ESY</field>
+        <field name="website_meta_description">مشاريع وعقود ومراحل إنشاءات مرتبطة بالمشتريات والمحاسبة — كلفة كل مشروع ظاهرة وهو يُبنى.</field>
+    </record>
+    <record id="page_sector_travel_rec" model="website.page">
+        <field name="name">قطاع السفر والسياحة</field>
+        <field name="url">/sectors/travel</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_travel"/>
+        <field name="website_meta_title">قطاع السفر والسياحة | Odoo.ESY</field>
+        <field name="website_meta_description">حجوزات وبرامج سفر لمكاتب السفر والسياحة من الاستفسار حتى التحصيل، داخل محاسبة النظام نفسها.</field>
+    </record>
+    <record id="page_sector_procurement_rec" model="website.page">
+        <field name="name">قطاع الاستيراد والمشتريات الخارجية</field>
+        <field name="url">/sectors/procurement</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_procurement"/>
+        <field name="website_meta_title">قطاع الاستيراد والمشتريات الخارجية | Odoo.ESY</field>
+        <field name="website_meta_description">دورة استيراد كاملة للمستوردين: طلبات خارجية وشحنات وتكاليف وصول موزعة على البضاعة حتى المخزون.</field>
+    </record>
+    <record id="page_packages_rec" model="website.page">
+        <field name="name">الباقات</field>
+        <field name="url">/packages</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_packages"/>
+        <field name="website_meta_title">الباقات | Odoo.ESY</field>
+        <field name="website_meta_description">باقات Odoo.ESY الثلاث: الأساسية والتجارية والشاملة، تراكمية، مع إضافات قطاعية على أي باقة ومساعد ذكي كإضافة مميزة.</field>
+    </record>
+    <record id="page_demo_rec" model="website.page">
+        <field name="name">اطلب عرضًا حيًا</field>
+        <field name="url">/demo</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_demo"/>
+        <field name="website_meta_title">اطلب عرضًا حيًا | Odoo.ESY</field>
+        <field name="website_meta_description">عرض حي ٢٠ دقيقة في نظام Odoo.ESY على بيانات تشبه بيانات شركتك — بلا التزام. يصل طلبك مباشرة إلى إدارة العملاء عندنا.</field>
+    </record>
+    <record id="page_demo_thanks_rec" model="website.page">
+        <field name="name">شكرًا — وصل طلبك</field>
+        <field name="url">/demo-thank-you</field>
+        <field name="is_published">True</field>
+        <field name="website_indexed" eval="False"/>
+        <field name="view_id" ref="page_demo_thanks"/>
+    </record>
+    <record id="page_about_rec" model="website.page">
+        <field name="name">من نحن</field>
+        <field name="url">/about</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_about"/>
+        <field name="website_meta_title">من نحن | Odoo.ESY</field>
+        <field name="website_meta_description">Odoo.ESY: نظام إدارة أعمال يُبنى محليًا فوق منصة Odoo العالمية للشركات المتوسطة والناشئة — بصدق: لا نبيع ما لم يُبنَ ويُختبَر.</field>
+    </record>
+    <record id="page_contact_rec" model="website.page">
+        <field name="name">تواصل معنا</field>
+        <field name="url">/contact</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_contact"/>
+        <field name="website_meta_title">تواصل معنا | Odoo.ESY</field>
+        <field name="website_meta_description">تواصل مع فريق Odoo.ESY: نموذج رسائل يصل مباشرة إلى إدارة العملاء، وطلب عرض حي، ودخول العملاء إلى النظام.</field>
+    </record>
+
+    <!-- ================= English pages ================= -->
+    <record id="page_home_en_rec" model="website.page">
+        <field name="name">Home (English)</field>
+        <field name="url">/english</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_home_en"/>
+        <field name="website_meta_title">Odoo.ESY — Business Management, Fully in Arabic</field>
+        <field name="website_meta_description">Odoo.ESY: accounting, sales, inventory, people, built-in WhatsApp, an AI assistant and specialised sectors — for medium and growing companies in Yemen and the region.</field>
+    </record>
+    <record id="page_features_en_rec" model="website.page">
+        <field name="name">Features (English)</field>
+        <field name="url">/english/features</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_features_en"/>
+        <field name="website_meta_title">Features &amp; Apps | Odoo.ESY</field>
+        <field name="website_meta_description">The real Odoo.ESY apps: accounting and financial reports, sales, stock, point of sale, employees, payroll, approvals, documents and helpdesk.</field>
+    </record>
+    <record id="page_packages_en_rec" model="website.page">
+        <field name="name">Packages (English)</field>
+        <field name="url">/english/packages</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_packages_en"/>
+        <field name="website_meta_title">Packages | Odoo.ESY</field>
+        <field name="website_meta_description">The three cumulative Odoo.ESY packages — Basic, Commercial and Full — with sector add-ons on any package and the AI assistant as a premium add-on.</field>
+    </record>
+    <record id="page_contact_en_rec" model="website.page">
+        <field name="name">Contact (English)</field>
+        <field name="url">/english/contact</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_contact_en"/>
+        <field name="website_meta_title">Contact Us | Odoo.ESY</field>
+        <field name="website_meta_description">Contact the Odoo.ESY team: a message form that lands directly in our CRM, a live-demo request, and customer login.</field>
+    </record>
+
+    <!-- English mirror completion (19.0.2.5.0): WhatsApp, AI,
+         Sectors hub + six sector pages, and About. -->
+    <record id="page_whatsapp_en_rec" model="website.page">
+        <field name="name">WhatsApp (English)</field>
+        <field name="url">/english/whatsapp</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_whatsapp_en"/>
+        <field name="website_meta_title">WhatsApp for Business | Odoo.ESY</field>
+        <field name="website_meta_description">A shared team WhatsApp inbox inside Odoo.ESY: send invoices in one click, assign conversations to your team, and send debt reminders from the debt book itself.</field>
+    </record>
+    <record id="page_ai_en_rec" model="website.page">
+        <field name="name">AI Assistant (English)</field>
+        <field name="url">/english/ai</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_ai_en"/>
+        <field name="website_meta_title">AI Assistant | Odoo.ESY</field>
+        <field name="website_meta_description">An AI assistant inside Odoo.ESY that answers in Arabic from your company's live numbers and explains system tasks — a premium add-on that works with each user's own permissions, read-only.</field>
+    </record>
+    <record id="page_sectors_en_rec" model="website.page">
+        <field name="name">Sectors (English)</field>
+        <field name="url">/english/sectors</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sectors_en"/>
+        <field name="website_meta_title">Sectors | Odoo.ESY</field>
+        <field name="website_meta_description">Sector add-ons on any package: carpentry and furniture, poultry farms, supermarkets and retail, construction and real estate, travel and tourism, and import and foreign procurement.</field>
+    </record>
+    <record id="page_sector_carpentry_en_rec" model="website.page">
+        <field name="name">Carpentry Sector (English)</field>
+        <field name="url">/english/sectors/carpentry</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_carpentry_en"/>
+        <field name="website_meta_title">Carpentry &amp; Furniture Sector | Odoo.ESY</field>
+        <field name="website_meta_description">Run a complete carpentry workshop: a quotation becomes a production order, stages you define yourself, raw materials consumed from stock, and a finished piece in the showroom with payments in a journal you choose.</field>
+    </record>
+    <record id="page_sector_poultry_en_rec" model="website.page">
+        <field name="name">Poultry Sector (English)</field>
+        <field name="url">/english/sectors/poultry</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_poultry_en"/>
+        <field name="website_meta_title">Poultry Farms Sector | Odoo.ESY</field>
+        <field name="website_meta_description">Poultry farm management: flocks and daily logs, FCR and EPEF indicators, vaccination programmes, live-bird sales by weight, and a profitability report for every flock.</field>
+    </record>
+    <record id="page_sector_supermarket_en_rec" model="website.page">
+        <field name="name">Supermarket Sector (English)</field>
+        <field name="url">/english/sectors/supermarket</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_supermarket_en"/>
+        <field name="website_meta_title">Supermarkets &amp; Retail Sector | Odoo.ESY</field>
+        <field name="website_meta_description">A supermarket run the Yemeni market's way: a live debt book with credit limits, near-expiry alerts, and price updates from the vendor bill at your margin and your Sana'a and Aden prices.</field>
+    </record>
+    <record id="page_sector_construction_en_rec" model="website.page">
+        <field name="name">Construction Sector (English)</field>
+        <field name="url">/english/sectors/construction</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_construction_en"/>
+        <field name="website_meta_title">Construction &amp; Real Estate Sector | Odoo.ESY</field>
+        <field name="website_meta_description">Construction projects, contracts and stages linked to purchasing and accounting — every project's real cost visible while it is being built.</field>
+    </record>
+    <record id="page_sector_travel_en_rec" model="website.page">
+        <field name="name">Travel Sector (English)</field>
+        <field name="url">/english/sectors/travel</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_travel_en"/>
+        <field name="website_meta_title">Travel &amp; Tourism Sector | Odoo.ESY</field>
+        <field name="website_meta_description">Bookings and travel programmes for travel and tourism offices, from the first enquiry to full collection, inside the system's own accounting.</field>
+    </record>
+    <record id="page_sector_procurement_en_rec" model="website.page">
+        <field name="name">Procurement Sector (English)</field>
+        <field name="url">/english/sectors/procurement</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_sector_procurement_en"/>
+        <field name="website_meta_title">Import &amp; Foreign Procurement Sector | Odoo.ESY</field>
+        <field name="website_meta_description">A complete import cycle for importers: foreign orders, shipments, and landed costs allocated across the goods, all the way into stock.</field>
+    </record>
+    <record id="page_about_en_rec" model="website.page">
+        <field name="name">About (English)</field>
+        <field name="url">/english/about</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="page_about_en"/>
+        <field name="website_meta_title">About Us | Odoo.ESY</field>
+        <field name="website_meta_description">Odoo.ESY: a business management system built locally on the global Odoo platform for medium and growing companies — honestly: we don't sell what hasn't been built and tested.</field>
+    </record>
+
+    <!-- ================= Main menu entries ================= -->
+    <record id="menu_features" model="website.menu">
+        <field name="name">المزايا</field>
+        <field name="url">/features</field>
+        <field name="page_id" ref="page_features_rec"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence" type="int">20</field>
+    </record>
+    <record id="menu_sectors" model="website.menu">
+        <field name="name">القطاعات</field>
+        <field name="url">/sectors</field>
+        <field name="page_id" ref="page_sectors_rec"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence" type="int">30</field>
+    </record>
+    <record id="menu_whatsapp" model="website.menu">
+        <field name="name">واتساب</field>
+        <field name="url">/whatsapp</field>
+        <field name="page_id" ref="page_whatsapp_rec"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence" type="int">40</field>
+    </record>
+    <record id="menu_ai" model="website.menu">
+        <field name="name">المساعد الذكي</field>
+        <field name="url">/ai</field>
+        <field name="page_id" ref="page_ai_rec"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence" type="int">50</field>
+    </record>
+    <record id="menu_packages" model="website.menu">
+        <field name="name">الباقات</field>
+        <field name="url">/packages</field>
+        <field name="page_id" ref="page_packages_rec"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence" type="int">60</field>
+    </record>
+    <record id="menu_demo" model="website.menu">
+        <field name="name">اطلب عرضًا حيًا</field>
+        <field name="url">/demo</field>
+        <field name="page_id" ref="page_demo_rec"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence" type="int">70</field>
+    </record>
+    <record id="menu_about" model="website.menu">
+        <field name="name">من نحن</field>
+        <field name="url">/about</field>
+        <field name="page_id" ref="page_about_rec"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence" type="int">80</field>
+    </record>
+    <record id="menu_contact" model="website.menu">
+        <field name="name">تواصل</field>
+        <field name="url">/contact</field>
+        <field name="page_id" ref="page_contact_rec"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence" type="int">90</field>
+    </record>
+</odoo>

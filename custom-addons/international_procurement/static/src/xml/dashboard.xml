@@ -1,0 +1,16 @@
+<templates xml:space="preserve">
+    <t t-name="international_procurement.Dashboard">
+        <div class="o_international_dashboard container-fluid py-4">
+            <div class="d-flex justify-content-between align-items-center mb-4"><div><h1>International Procurement</h1><p class="text-muted mb-0">Sourcing, trade finance, guarantees and inbound logistics</p></div><button class="btn btn-primary" t-on-click="openDeals">Open Deals</button></div>
+            <div class="row g-3 mb-4">
+                <div class="col-12 col-md-6 col-xl-3"><button class="procurement_kpi w-100" t-on-click="openDeals"><span>All Deals</span><strong t-esc="state.deals"/></button></div>
+                <div class="col-12 col-md-6 col-xl-3"><button class="procurement_kpi w-100" t-on-click="openDeals"><span>Deals in Progress</span><strong t-esc="state.inProgress"/></button></div>
+                <div class="col-12 col-md-6 col-xl-3"><button class="procurement_kpi w-100" t-on-click="openLcs"><span>Active Letters of Credit</span><strong t-esc="state.activeLcs"/></button></div>
+                <div class="col-12 col-md-6 col-xl-3"><button class="procurement_kpi w-100 procurement_alert" t-on-click="openGuarantees"><span>Guarantees Near Expiry</span><strong t-esc="state.expiringGuarantees"/></button></div>
+            </div>
+            <div class="row g-3"><div class="col-12 col-xl-8"><section class="procurement_panel"><div class="d-flex justify-content-between align-items-center mb-3"><h3>Open Deals</h3><button class="btn btn-link" t-on-click="openDeals">All deals</button></div><div t-if="!state.recent.length" class="text-muted py-4 text-center">No open deals.</div><div t-foreach="state.recent" t-as="deal" t-key="deal.id" class="procurement_deal"><div><strong t-esc="deal.name"/><div t-esc="deal.title" class="text-muted"/><div class="text-muted" t-esc="deal.vendor_id and deal.vendor_id[1] or 'Supplier not awarded yet'"/></div><div class="text-end"><strong t-esc="deal.expected_delivery_date or 'Delivery date not set'"/><div class="text-muted" t-esc="deal.state"/></div></div></section></div>
+                <div class="col-12 col-xl-4"><section class="procurement_panel"><h3>Quick Access</h3><div class="d-grid gap-2 mt-3"><button class="btn btn-outline-primary" t-on-click="openDeals">Deals and tenders</button><button class="btn btn-outline-primary" t-on-click="openLcs">Letters of credit</button><button class="btn btn-outline-primary" t-on-click="openGuarantees">Bank guarantees</button><button class="btn btn-outline-primary" t-on-click="openShipments">Shipments and customs</button><button class="btn btn-outline-primary" t-on-click="openReports">Procurement analysis</button></div><hr/><div class="text-muted">Shipments in transit <strong class="float-end" t-esc="state.shipments"/></div></section></div>
+            </div>
+        </div>
+    </t>
+</templates>

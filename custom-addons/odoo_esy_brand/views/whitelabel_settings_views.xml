@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        White label (owner order 2026-11-30, brand 19.0.5.10.0):
+        the Odoo-IAP surfaces inside Settings are removed from the
+        settings arch entirely (position="replace" with no content),
+        so their rows never render. This is the settings-view
+        complement of the 19.0.5.9.0 CSS rule (which hides rows whose
+        field carries the Enterprise badge); the IAP rows carry no
+        such badge, so they are cut here by their setting ids — the
+        stable identifiers core itself gives these blocks.
+
+        Priority 99 on both records: this module's inheritances run
+        AFTER the glue modules' own inheritances (default priority
+        16) that add widgets inside these settings, so the setting
+        nodes are guaranteed present in the combined arch.
+
+        UI/arch only: the underlying fields, modules and stored
+        values are untouched. The modules themselves (iap,
+        partner_autocomplete, sms, crm_iap_enrich, crm_iap_mine)
+        stay installed — core glue depends on them; what disappears
+        is only their Settings presence (credit purchases, "View My
+        Services", enrichment/mining toggles). The enrichment is
+        additionally switched off for real (parameter + cron) by the
+        registry hook in models/whitelabel.py.
+    -->
+
+    <!-- General Settings (base_setup form): the "Odoo IAP" credits
+         block, the Partner Autocomplete row and the SMS row (whose
+         only visible content was the IAP buy-credits widget). -->
+    <record id="res_config_settings_hide_iap" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.odoo_esy_brand.whitelabel</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <xpath expr="//setting[@id='iap_credits_setting']" position="replace"/>
+            <xpath expr="//setting[@id='partner_autocomplete']" position="replace"/>
+            <xpath expr="//setting[@id='sms']" position="replace"/>
+        </field>
+    </record>
+
+    <!-- The CRM Settings counterpart (Lead Enrichment / Lead Mining
+         / Visits-to-Leads) is NOT here: crm loads after this module,
+         so a data record cannot reference its settings view on a
+         fresh install. That inheritance is created by the registry
+         hook in models/whitelabel.py instead, once every module's
+         data exists. -->
+</odoo>

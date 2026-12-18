@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_mcc_production" model="ir.actions.act_window">
+        <field name="name">Manufacturing Cost Analysis</field>
+        <field name="res_model">mrp.production</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_id" ref="view_mcc_production_tree"/>
+        <field name="view_ids" eval="[(5, 0, 0), (0, 0, {'view_mode': 'list', 'view_id': ref('view_mcc_production_tree')}), (0, 0, {'view_mode': 'form', 'view_id': ref('view_mcc_production_form')})]"/>
+    </record>
+    <record id="action_mcc_workorders" model="ir.actions.act_window">
+        <field name="name">Work Order Cost Analysis</field>
+        <field name="res_model">mrp.workorder</field>
+        <field name="view_mode">list</field>
+        <field name="view_id" ref="view_mcc_workorder_tree"/>
+    </record>
+    <record id="action_mcc_scrap" model="ir.actions.act_window">
+        <field name="name">Scrap Cost Analysis</field>
+        <field name="res_model">stock.scrap</field>
+        <field name="view_mode">list</field>
+        <field name="view_id" ref="view_mcc_scrap_tree"/>
+    </record>
+    <record id="action_mcc_unbuild" model="ir.actions.act_window">
+        <field name="name">Unbuild Cost Analysis</field>
+        <field name="res_model">mrp.unbuild</field>
+        <field name="view_mode">list</field>
+        <field name="view_id" ref="view_mcc_unbuild_tree"/>
+    </record>
+
+    <menuitem id="menu_mcc_root" name="Manufacturing Cost Control"
+              parent="mrp.menu_mrp_root" sequence="85"
+              groups="mrp.group_mrp_user"/>
+    <menuitem id="menu_mcc_analysis" name="Cost Analysis"
+              parent="menu_mcc_root" sequence="10"/>
+    <menuitem id="menu_mcc_production" name="Manufacturing Orders"
+              parent="menu_mcc_analysis" action="action_mcc_production" sequence="10"/>
+    <menuitem id="menu_mcc_workorders" name="Work Orders"
+              parent="menu_mcc_analysis" action="action_mcc_workorders" sequence="20"/>
+    <menuitem id="menu_mcc_scrap" name="Scrap"
+              parent="menu_mcc_analysis" action="action_mcc_scrap" sequence="30"/>
+    <menuitem id="menu_mcc_unbuild" name="Unbuild"
+              parent="menu_mcc_analysis" action="action_mcc_unbuild" sequence="40"/>
+</odoo>

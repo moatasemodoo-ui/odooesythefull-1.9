@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="module_category_saas" model="ir.module.category">
+            <field name="name">OdooESY SaaS</field>
+            <field name="sequence">90</field>
+        </record>
+        <record id="privilege_saas" model="res.groups.privilege">
+            <field name="name">SaaS Administration</field>
+            <field name="category_id" ref="module_category_saas"/>
+        </record>
+        <record id="group_saas_admin" model="res.groups">
+            <field name="name">SaaS Administrator</field>
+            <field name="privilege_id" ref="privilege_saas"/>
+            <field name="comment">Provider staff only. Full control of
+                SaaS tenants, packages and the stored per-tenant
+                provider passwords. NEVER assign to a client user —
+                this group belongs in the control database only.</field>
+        </record>
+    </data>
+</odoo>

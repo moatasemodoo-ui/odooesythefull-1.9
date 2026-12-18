@@ -1,0 +1,22 @@
+<odoo>
+  <record id="group_mhr_user" model="res.groups">
+    <field name="name">مسؤول شؤون الموظفين</field>
+    <field name="implied_ids" eval="[(4, ref('hr.group_hr_user')), (4, ref('hr_attendance.group_hr_attendance_officer')), (4, ref('hr_holidays.group_hr_holidays_user'))]"/>
+  </record>
+  <record id="group_mhr_manager" model="res.groups">
+    <field name="name">مدير شؤون الموظفين</field>
+    <field name="implied_ids" eval="[(4, ref('group_mhr_user')), (4, ref('hr_holidays.group_hr_holidays_manager'))]"/>
+  </record>
+
+  <!-- Round 7 (2026-11-24): give the Administrator the HR Manager group
+       on install/upgrade. The HR root menu requires group_mhr_user and
+       nothing ever assigned any HR group to admin, so the HR app tile
+       was invisible on the home screen even though the menu now carries
+       its home action (same class of defect as the WhatsApp root menu:
+       the action fix alone cannot help when the user lacks the menu's
+       group). The manager group implies the user group. Other users
+       still get their HR group from Settings → Users as normal. -->
+  <record id="base.user_admin" model="res.users">
+    <field name="group_ids" eval="[(4, ref('group_mhr_manager'))]"/>
+  </record>
+</odoo>

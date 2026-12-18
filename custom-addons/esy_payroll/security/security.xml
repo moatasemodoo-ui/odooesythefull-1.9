@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Multi-company isolation: payroll data is visible only inside
+         the companies the user is allowed to work in. The same rule is
+         applied to HR users (read) and HR managers (full access); the
+         access rights in ir.model.access.csv decide who may write. -->
+    <record id="rule_contract_company" model="ir.rule">
+        <field name="name">Payroll contracts: company isolation</field>
+        <field name="model_id" ref="model_esy_payroll_contract"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('hr.group_hr_user')), (4, ref('hr.group_hr_manager'))]"/>
+    </record>
+
+    <record id="rule_contract_line_company" model="ir.rule">
+        <field name="name">Payroll contract lines: company isolation</field>
+        <field name="model_id" ref="model_esy_payroll_contract_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('hr.group_hr_user')), (4, ref('hr.group_hr_manager'))]"/>
+    </record>
+
+    <record id="rule_run_company" model="ir.rule">
+        <field name="name">Payroll runs: company isolation</field>
+        <field name="model_id" ref="model_esy_payroll_run"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('hr.group_hr_user')), (4, ref('hr.group_hr_manager'))]"/>
+    </record>
+
+    <record id="rule_payslip_company" model="ir.rule">
+        <field name="name">Payslips: company isolation</field>
+        <field name="model_id" ref="model_esy_payroll_payslip"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('hr.group_hr_user')), (4, ref('hr.group_hr_manager'))]"/>
+    </record>
+
+    <record id="rule_payslip_line_company" model="ir.rule">
+        <field name="name">Payslip lines: company isolation</field>
+        <field name="model_id" ref="model_esy_payroll_payslip_line"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('hr.group_hr_user')), (4, ref('hr.group_hr_manager'))]"/>
+    </record>
+</odoo>

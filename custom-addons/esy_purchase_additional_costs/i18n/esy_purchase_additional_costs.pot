@@ -1,0 +1,1358 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* esy_purchase_additional_costs
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 14:22+0000\n"
+"PO-Revision-Date: 2026-12-13 14:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "<strong>أمر الشراء:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "<strong>الإجمالي:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "<strong>التاريخ:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "<strong>الحالة:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "<strong>العملية:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "<strong>فاتورة المورد:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__create_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__create_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__create_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__create_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__create_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__create_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__create_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__create_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__create_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__create_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__create_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__create_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_account_move__display_name
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__display_name
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__display_name
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__display_name
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__display_name
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__display_name
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__display_name
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__display_name
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_purchase_order__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_account_move__id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_purchase_order__id
+msgid "ID"
+msgstr "المعرّف"
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_has_error
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model,name:esy_purchase_additional_costs.model_account_move
+msgid "Journal Entry"
+msgstr "قيد يومية"
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__write_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__write_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__write_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__write_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__write_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__write_uid
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__write_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__write_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__write_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__write_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__write_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__write_date
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model,name:esy_purchase_additional_costs.model_purchase_order
+msgid "Purchase Order"
+msgstr "أمر شراء"
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__rating_ids
+msgid "Ratings"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "purchase_order_id"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "vendor_bill_id"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "| القيد المحاسبي:"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__other_share
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__other_share
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__cost_type__other
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__cost_type__other
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "أخرى"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__selected_purchase_line_ids
+msgid "أصناف أمر الشراء المحددة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost__apply_scope__selected
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard__apply_scope__selected
+msgid "أصناف محددة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "أضف بند تكلفة واحداً على الأقل."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__purchase_order_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__purchase_order_id
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_search
+msgid "أمر الشراء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "أنشئ فاتورة المورد أولاً، ثم أضف التكاليف الإضافية."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "أُلغيت العملية بتكلفة عكسية %(name)s وفق آلية Odoo الأساسية."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "أُلغيت العملية قبل التنفيذ."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid ""
+"أُنشئ %(created)s بند تكلفة تلقائياً من فواتير الخدمات: %(bills)s. تُرك "
+"%(skipped)s بنداً لأنه سبق إنشاؤه من نفس سطر الفاتورة."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid ""
+"أُنشئ %(created)s بند تكلفة، وتُرك %(skipped)s بند مكرر. عدّل طريقة توزيع كل"
+" بند ثم عاين التوزيع."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__amount_total_currency
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__amount_total_currency
+msgid "إجمالي التكاليف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__total_loaded
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__total_loaded
+msgid "إجمالي التكاليف المحملة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "إجمالي المحمل"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__line_total
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__line_total
+msgid "إجمالي قيمة الصنف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_account_move_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "إضافة التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "إضافي/وحدة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "إلغاء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "إلغاء العملية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "إلغاء عملية التكاليف الإضافية %s"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "إلغاء: %s"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "إنشاء البنود من فواتير الخدمات"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "اربط فاتورة المورد بأمر شراء أولاً."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "اعتماد وتحميل التكاليف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "اعتمد أمر الشراء أولاً."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__selected_purchase_line_ids
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "الأصناف المحددة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_list
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "الإجمالي"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__amount_total
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__amount_total
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "الإجمالي بعملة الشركة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__picking_ids
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__picking_ids
+msgid "الاستلامات المخزنية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__insurance_share
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__insurance_share
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__cost_type__insurance
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__cost_type__insurance
+#: model:product.template,name:esy_purchase_additional_costs.product_cost_insurance
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "التأمين"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__date
+msgid "التاريخ"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "التحميل"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__handling_share
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__handling_share
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__cost_type__handling
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__cost_type__handling
+#: model:product.template,name:esy_purchase_additional_costs.product_cost_handling
+msgid "التحميل والتنزيل"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__sequence
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__sequence
+msgid "التسلسل"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.ui.menu,name:esy_purchase_additional_costs.menu_esy_additional_cost
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_account_move_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_purchase_order_additional_costs
+msgid "التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.actions.act_window,name:esy_purchase_additional_costs.action_esy_additional_cost
+msgid "التكاليف الإضافية للمشتريات"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "التكاليف الإضافية متاحة من فاتورة مورد."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__landed_cost_id
+msgid "التكلفة الإضافية المخزنية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__additional_unit_cost
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__additional_unit_cost
+msgid "التكلفة الإضافية للوحدة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__reversal_landed_cost_id
+msgid "التكلفة العكسية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "التكلفة المخزنية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "التكلفة المخزنية:"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__final_unit_cost
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__final_unit_cost
+msgid "التكلفة النهائية للوحدة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "الجمارك"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__customs_share
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__customs_share
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__cost_type__customs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__cost_type__customs
+#: model:product.template,name:esy_purchase_additional_costs.product_cost_customs
+msgid "الجمارك والتخليص"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__state
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_search
+msgid "الحالة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "الربط المحاسبي والمخزني"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__allow_duplicate
+msgid "السماح بعملية مطابقة سابقة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "الشحن"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__shipping_share
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__shipping_share
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__cost_type__shipping
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__cost_type__shipping
+msgid "الشحن والنقل"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__company_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__company_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__company_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__company_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__company_id
+msgid "الشركة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__product_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__product_id
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "الصنف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid ""
+"الصنف %(product)s بطريقة تقييم لا تدعم التكاليف الإضافية. غيّر طريقة تكلفة "
+"فئته إلى متوسط التكلفة AVCO أو FIFO أولاً."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "الصنف %s لم يُستلم بعد."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__operation_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__operation_id
+msgid "العملية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "الفاتورة المستقلة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__account_move_id
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "القيد المحاسبي"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__quantity
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "الكمية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__quantity
+msgid "الكمية المستلمة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__amount_currency
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__amount_currency
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "المبلغ"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__amount_company
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__amount_company
+msgid "المبلغ بعملة الشركة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__name
+msgid "المرجع"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__wizard_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__wizard_id
+msgid "المعالج"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__amount_company
+msgid "النصيب"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "النهائي/وحدة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__name
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__name
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "الوصف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__split_method__equal
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__split_method__equal
+msgid "بالتساوي"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost__tax_mode__untaxed
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard__tax_mode__untaxed
+msgid "بدون الضريبة القابلة للاسترداد"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__signature
+msgid "بصمة العملية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "بعملة الشركة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__cost_line_id
+msgid "بند التكلفة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model,name:esy_purchase_additional_costs.model_esy_purchase_additional_cost_line
+msgid "بند تكلفة إضافية للمشتريات"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model,name:esy_purchase_additional_costs.model_esy_purchase_additional_cost_wizard_line
+msgid "بند تكلفة في معالج التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__cost_line_ids
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__cost_line_ids
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "بنود التكلفة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "بنود التكلفة وطرق التوزيع"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.actions.report,name:esy_purchase_additional_costs.action_report_additional_costs
+msgid "تقرير توزيع التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "تقرير توزيع التكاليف الإضافية للمشتريات"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:product.template,name:esy_purchase_additional_costs.product_cost_other
+msgid "تكاليف إضافية أخرى"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "حدد صنفاً واحداً على الأقل لتحميل التكاليف عليه."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "حدد فاتورة خدمات واحدة على الأقل أولاً."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid ""
+"حدد فواتير الخدمات في الأعلى (يمكن تحديد أكثر من فاتورة) ثم اضغط «إنشاء "
+"البنود من فواتير الخدمات» فتُنزَّل بنودها تلقائياً. لكل بند تكلفة طريقة "
+"توزيع مستقلة تعدّلها بعد الإنشاء."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "حدد منتج الخدمة وحساب التكلفة لبند «%s»."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__account_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__account_id
+msgid "حساب التكلفة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__split_method__volume
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__split_method__volume
+msgid "حسب الحجم"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__split_method__quantity
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__split_method__quantity
+msgid "حسب الكمية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__split_method__weight
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__split_method__weight
+msgid "حسب الوزن"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_line__split_method__value
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard_line__split_method__value
+msgid "حسب قيمة الشراء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_account_bank_statement_line__esy_additional_costs_loaded
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_account_move__esy_additional_costs_loaded
+msgid "حُمّلت التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "حُمّلت بنود من فواتير الخدمات: %s."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "سبق إنشاء تكلفة عكسية لهذه العملية."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__purchase_line_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__purchase_line_id
+msgid "سطر أمر الشراء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__source_move_line_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__source_move_line_id
+msgid "سطر فاتورة الخدمات"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__source_move_line_id
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__source_move_line_id
+msgid "سطر فاتورة الخدمات الذي أُنشئ منه هذا البند تلقائياً، إن وجد."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "سعر الشراء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__unit_price
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__unit_price
+msgid "سعر الشراء الأصلي"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid ""
+"سيتم تحميل التكاليف على المخزون وإنشاء القيود المحاسبية. هل تريد المتابعة؟"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "سيُنشأ قيد وتكلفة عكسية إذا كانت العملية منفذة. هل تريد المتابعة؟"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost__tax_mode__total
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard__tax_mode__total
+msgid "شامل الضريبة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_account_bank_statement_line__esy_additional_costs_loaded
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_account_move__esy_additional_costs_loaded
+msgid ""
+"صحيح عند وجود عملية تكاليف إضافية منفذة لهذه الفاتورة؛ عندها يختفي زر إضافة "
+"التكاليف الإضافية."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "طباعة تقرير التوزيع"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__split_method
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__split_method
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "طريقة التوزيع"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_account_bank_statement_line__esy_additional_cost_count
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_account_move__esy_additional_cost_count
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_purchase_order__esy_additional_cost_count
+msgid "عدد عمليات التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__currency_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__currency_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__currency_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__currency_id
+msgid "عملة التكاليف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__company_currency_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__company_currency_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__company_currency_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__company_currency_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__company_currency_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__company_currency_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_preview__company_currency_id
+msgid "عملة الشركة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_account_bank_statement_line__esy_additional_cost_ids
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_account_move__esy_additional_cost_ids
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_purchase_order__esy_additional_cost_ids
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_list
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_search
+msgid "عمليات التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "عملية التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "عملية التكاليف الإضافية %s لأمر الشراء %s"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model,name:esy_purchase_additional_costs.model_esy_purchase_additional_cost
+msgid "عملية التكاليف الإضافية للمشتريات"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__tax_mode
+msgid ""
+"عند جلب المبلغ من فاتورة مستقلة: بدون الضريبة هو الافتراضي، أو شامل الضريبة "
+"عند اختيار ذلك."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__vendor_bill_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__vendor_bill_id
+msgid "فاتورة المورد"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__vendor_bill_id
+msgid "فاتورة شركة الشحن أو الجمارك أو غيرها، إن وجدت."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__vendor_bill_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__vendor_bill_id
+msgid "فاتورة مستقلة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__service_bill_ids
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__service_bill_ids
+msgid "فواتير الخدمات"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost__service_bill_ids
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__service_bill_ids
+msgid ""
+"فواتير الخدمات (شحن، جمارك، تأمين...) التي تُحمَّل على منتجات أمر الشراء. "
+"يمكن تحديد أكثر من فاتورة، ثم إنشاء بنود التكلفة منها تلقائياً. إزالة فاتورة"
+" من التحديد لا تحذف البنود التي أُنشئت منها؛ تبقى البنود قابلة للتعديل "
+"والحذف يدوياً."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__reversal_move_id
+msgid "قيد الإلغاء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "قيمة الصنف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost__apply_scope__all
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost_wizard__apply_scope__all
+msgid "كامل أمر الشراء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__allow_duplicate
+msgid ""
+"لا تفعّله إلا إذا كانت هذه تكلفة جديدة فعلاً بنفس القيم، لا إعادة تحميل "
+"للتكلفة نفسها."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "لا توجد تكلفة مخزنية مرتبطة بعد."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "لا توجد حركة استلام منجزة للصنف %s داخل الاستلامات المحددة."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "لا يمكن إلغاء عملية منفذة بلا تكلفة مخزنية معتمدة."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "لا يمكن إنشاء بنود من فواتير الخدمات إلا في عملية مسودة."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid ""
+"لا يمكن التوزيع %(method)s لبند «%(name)s» لأن مجموع الأساس صفر. أدخل الوزن "
+"أو الحجم للمنتجات أو اختر طريقة أخرى."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "لا يوجد استلام مخزني منجز مرتبط بأمر الشراء."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid ""
+"لا يوجد قيد محاسبي مرتبط. قد تكون فئة المنتج بتقييم دوري لا ينشئ قيداً "
+"فورياً."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "مبلغ بند التكلفة «%s» لا يمكن أن يكون صفراً."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost__state__draft
+msgid "مسودة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:product.template,name:esy_purchase_additional_costs.product_cost_shipping
+msgid "مصاريف الشحن والنقل"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model,name:esy_purchase_additional_costs.model_esy_purchase_additional_cost_wizard
+msgid "معالج إضافة التكاليف الإضافية للمشتريات"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__tax_mode
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__tax_mode
+msgid "معالجة الضريبة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost__state__preview
+msgid "معاينة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__preview_line_ids
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "معاينة التوزيع"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model,name:esy_purchase_additional_costs.model_esy_purchase_additional_cost_wizard_preview
+msgid "معاينة توزيع التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__note
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "ملاحظات"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost__state__cancelled
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_search
+msgid "ملغاة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__product_id
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__product_id
+msgid "منتج الخدمة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields.selection,name:esy_purchase_additional_costs.selection__esy_purchase_additional_cost__state__done
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_search
+msgid "منفذة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__result_line_ids
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "نتائج التوزيع"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__result_id
+msgid "نتيجة الصنف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model,name:esy_purchase_additional_costs.model_esy_purchase_additional_cost_result
+msgid "نتيجة توزيع التكاليف الإضافية على صنف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model,name:esy_purchase_additional_costs.model_esy_purchase_additional_cost_share
+msgid "نصيب صنف من بند تكلفة إضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_result__share_line_ids
+msgid "نصيب كل تكلفة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "نصيب كل صنف والتكلفة النهائية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost__apply_scope
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__apply_scope
+msgid "نطاق التحميل"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_line__cost_type
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_share__cost_type
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard_line__cost_type
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.report_additional_costs_document
+msgid "نوع التكلفة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "نُفذت التكاليف الإضافية وحُمّلت على المخزون بالتكلفة المخزنية %s."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#. odoo-python
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid ""
+"هذه التكاليف سبق تحميلها في العملية %s. راجع سجل العمليات، أو فعّل خيار "
+"السماح بعملية مطابقة إذا كانت تكلفة جديدة فعلاً."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_form
+msgid "معاينة واعتماد التكاليف"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model_terms:ir.ui.view,arch_db:esy_purchase_additional_costs.view_esy_additional_cost_wizard_form
+msgid "حفظ كمسودة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "لا يمكن متابعة عملية منفذة أو ملغاة."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: code:addons/esy_purchase_additional_costs/models/additional_cost.py:0
+msgid "توجد عمليات مسودة أخرى لهذه الفاتورة: %s. فُتحت الأحدث، وباقي العمليات من زر التكاليف الإضافية."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "لا يمكن تعديل عملية منفذة أو ملغاة."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: code:addons/esy_purchase_additional_costs/wizard/additional_cost_wizard.py:0
+msgid "حُفظت العملية كمسودة من معالج التكاليف الإضافية."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,field_description:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__operation_id
+msgid "عملية التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+#: model:ir.model.fields,help:esy_purchase_additional_costs.field_esy_purchase_additional_cost_wizard__operation_id
+msgid "العملية المسودة التي يُحفظ فيها عمل هذا المعالج عند المعاينة أو الحفظ كمسودة، لتظهر بكامل تفاصيلها عند فتح الفاتورة مجدداً."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "<strong>رقم عملية التوزيع:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "<strong>تاريخ العملية:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "<strong>رقم فاتورة الشراء:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "<strong>المورد:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "<strong>إجمالي قيمة الشراء (بدون الضريبة — من فاتورة المورد):</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "<strong>إجمالي قيمة الشراء (بدون الضريبة — من أمر الشراء):</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "<strong>إجمالي التكاليف الإضافية:</strong>"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "ملخص إجمالي كل نوع تكلفة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "إجمالي التكاليف الإضافية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "المورد"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "إجمالي قيمة الشراء بدون الضريبة"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "مصدر إجمالي قيمة الشراء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "من فاتورة المورد"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "من أمر الشراء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "مورد فاتورة الشراء المرتبطة، أو مورد أمر الشراء عند عدم وجود فاتورة."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "القيمة بدون الضريبة بعملة الشركة: من فاتورة المورد المرتبطة إن وجدت، وإلا من أمر الشراء."
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "رقم عملية التوزيع"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "تاريخ العملية"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "رقم فاتورة الشراء"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "إجمالي قيمة الشراء (بدون الضريبة — من فاتورة المورد)"
+msgstr ""
+
+#. module: esy_purchase_additional_costs
+msgid "إجمالي قيمة الشراء (بدون الضريبة — من أمر الشراء)"
+msgstr ""

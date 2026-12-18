@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_helpdesk_csat_wizard_form" model="ir.ui.view">
+        <field name="name">esy.helpdesk.csat.wizard.form</field>
+        <field name="model">esy.helpdesk.csat.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="ticket_id" invisible="1"/>
+                    <field name="rating" widget="radio"/>
+                    <field name="comment"/>
+                </group>
+                <footer>
+                    <button name="action_record" type="object" string="Record Rating" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

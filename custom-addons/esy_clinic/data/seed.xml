@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Sample clinic data mirroring the course-project live tests:
+             3 patients, 2 doctors, 4 appointments; patient 1 holds two
+             appointments. Dates are relative to install day. -->
+        <record id="demo_patient_1" model="esy.clinic.patient">
+            <field name="name">أحمد محمد</field>
+            <field name="phone">776802199</field>
+        </record>
+        <record id="demo_patient_2" model="esy.clinic.patient">
+            <field name="name">سارة علي</field>
+            <field name="phone">733112455</field>
+        </record>
+        <record id="demo_patient_3" model="esy.clinic.patient">
+            <field name="name">خالد عمر</field>
+            <field name="phone">711445566</field>
+        </record>
+
+        <record id="demo_doctor_1" model="esy.clinic.doctor">
+            <field name="name">د. محمد الحداد</field>
+            <field name="specialty">طب باطني</field>
+        </record>
+        <record id="demo_doctor_2" model="esy.clinic.doctor">
+            <field name="name">د. منى سالم</field>
+            <field name="specialty">طب أسنان</field>
+        </record>
+
+        <record id="demo_appointment_1" model="esy.clinic.appointment">
+            <field name="patient_id" ref="demo_patient_1"/>
+            <field name="doctor_id" ref="demo_doctor_1"/>
+            <field name="date_start" eval="(DateTime.now() + timedelta(days=1)).strftime('%Y-%m-%d') + ' 06:00:00'"/>
+            <field name="state">booked</field>
+        </record>
+        <record id="demo_appointment_2" model="esy.clinic.appointment">
+            <field name="patient_id" ref="demo_patient_1"/>
+            <field name="doctor_id" ref="demo_doctor_2"/>
+            <field name="date_start" eval="(DateTime.now() + timedelta(days=1)).strftime('%Y-%m-%d') + ' 08:00:00'"/>
+            <field name="state">confirmed</field>
+        </record>
+        <record id="demo_appointment_3" model="esy.clinic.appointment">
+            <field name="patient_id" ref="demo_patient_2"/>
+            <field name="doctor_id" ref="demo_doctor_1"/>
+            <field name="date_start" eval="(DateTime.now() + timedelta(days=1)).strftime('%Y-%m-%d') + ' 07:00:00'"/>
+            <field name="state">booked</field>
+        </record>
+        <record id="demo_appointment_4" model="esy.clinic.appointment">
+            <field name="patient_id" ref="demo_patient_3"/>
+            <field name="doctor_id" ref="demo_doctor_2"/>
+            <field name="date_start" eval="(DateTime.now() + timedelta(days=3)).strftime('%Y-%m-%d') + ' 06:30:00'"/>
+            <field name="state">booked</field>
+        </record>
+    </data>
+</odoo>

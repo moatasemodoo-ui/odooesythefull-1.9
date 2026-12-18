@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Daily manager summary over WhatsApp (19.0.2.0.0).
+
+         The job itself is harmless while unconfigured: it runs, logs
+         a «skipped — not configured» row in esy.ai.summary.log and
+         sends nothing. It starts sending only after an administrator
+         enables the feature AND sets the manager's number in the AI
+         Assistant settings. The nextcall is re-placed on the
+         configured hour every time the settings are saved
+         (esy.ai.summary.log.reschedule_cron). -->
+    <record id="cron_daily_summary" model="ir.cron">
+        <field name="name">ESY AI Assistant: Daily WhatsApp Summary</field>
+        <field name="model_id" ref="model_esy_ai_summary_log"/>
+        <field name="state">code</field>
+        <field name="code">model.run_scheduled_summary()</field>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

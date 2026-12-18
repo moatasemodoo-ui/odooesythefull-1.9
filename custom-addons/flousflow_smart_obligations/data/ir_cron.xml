@@ -1,0 +1,11 @@
+<odoo>
+    <record id="ir_cron_flousflow_obligation_reminders" model="ir.cron">
+        <field name="name">FlousFlow: تذكيرات الالتزامات المستحقة</field>
+        <field name="model_id" ref="model_flousflow_smart_obligation"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_send_due_reminders()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="active" eval="True"/>
+    </record>
+</odoo>
